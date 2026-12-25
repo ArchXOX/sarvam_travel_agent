@@ -1,0 +1,499 @@
+{
+ "case": "Vijayawada to Araku Valley 2d Telugu",
+ "version": "v3.0",
+ "at": "2026-12-25T22:00:08",
+ "ok": true,
+ "seconds": 4.5,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 74.2,
+  "repeated_sights": 1,
+  "cost_problems": 1,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 2,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Chandrika Guest House\", \"8V8Q+4P9 paradise ( sun n shine resorts After holiday resorts, opp. Araku, Ravvalaguda, Andhra Pradesh 531149, India\", \"\"], [\"STAY AND CHILL RESORT\", \"behind maruthi suzuki showroom, ravvala guda, Ravvalaguda, Andhra Pradesh 531149, India\", \"\"], [\"Sky Resorts\", \"8VR8+CG6, Yandapallivalasa, Andhra Pradesh 531151, India\", \"\"], [\"Happy Valley Resort Araku\", \"Kuridi, Araku, Andhra Pradesh 531151, India\", \"\"], [\"Hills and Valley Resorts - Jungle Villa\", \"Near Jyothi Cinema Theatre, Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Haritha Hill Resort (Mayuri)\", \"Tribal Museum, near to RTC Complex, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Modest rooms, some with balconies, in a utilitarian hotel offering a restaurant/bar & parking.\"], [\"Hotel Aaradhya\", \"Padmapuram Jn, beside Cinema Hall, Araku Valley, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"USHODAYA RESORTS\", \"Padmapuram, Araku Valley, Andhra Pradesh 531149, India\", \"Bright rooms in a casual resort offering a restaurant, a play area & a free train station shuttle.\"], [\"MSN bamboo Araku Resorts\", \"8VV3+JX, Araku Valley, Andhra Pradesh 531151, India\", \"\"], [\"Hotel Rajadhani Grand\", \"SH 39, Araku Valley, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Nature's Nest Araku\", \"Main road Araku ,Ravvalaguda, Visakhapatnam, Andhra Pradesh 531149, India\", \"\"], [\"GSR resorts\", \"8VHH+X4F GSR resorts, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Araku Hill Resorts\", \"Railway station, opposite Araku valley, Araku Valley, Yandapallivalasa, Andhra Pradesh 531151, India\", \"\"], [\"Winter Valley Grand Araku\", \"beside Chandhrika Guest House, Visakhapatnam, Ravvalaguda, Andhra Pradesh 531149, India\", \"\"], [\"Casa Woods\", \"Araku - Visakhapatnam Rd, Ravvalaguda, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Vihar Holiday Resorts\", \"Raju Dist, Panchayat Alluri Sitharama, Survey No. 61-3A, Main Road, Ravvalaguda Village, Peda Labudu, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Mount Edge Resorts\", \"Ravvalaguda, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Kollaput Resorts\", \"9VX5+8PQ, Visakhapatnam, Korrai, Andhra Pradesh 531151, India\", \"\"], [\"Vistara Homestay and Resort\", \"3-2, Peda gangudi, Sunkarametta, Andhra Pradesh 531149, India\", \"\"], [\"Lalith Resorts\", \"opposite Govt Degree college hostel, Littiguda, Andhra Pradesh 531149, India\", \"\"], [\"USHODAYA RESORTS\", \"Padmapuram, Araku Valley, Andhra Pradesh 531149, India\", \"Bright rooms in a casual resort offering a restaurant, a play area & a free train station shuttle.\"], [\"MSN bamboo Araku Resorts\", \"8VV3+JX, Araku Valley, Andhra Pradesh 531151, India\", \"\"], [\"Bansi Resorts\", \"Araku - Visakhapatnam Rd, Damuku, Andhra Pradesh 535145, India\", \"\"], [\"Casa Woods\", \"Araku - Visakhapatnam Rd, Ravvalaguda, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Nature's Nest Araku\", \"Main road Araku ,Ravvalaguda, Visakhapatnam, Andhra Pradesh 531149, India\", \"\"], [\"Haritha Hill Resort (Mayuri)\", \"Tribal Museum, near to RTC Complex, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Modest rooms, some with balconies, in a utilitarian hotel offering a restaurant/bar & parking.\"], [\"Vihar Holiday Resorts\", \"Raju Dist, Panchayat Alluri Sitharama, Survey No. 61-3A, Main Road, Ravvalaguda Village, Peda Labudu, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Valley Springs Resorts\", \"Madagada, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Desia Resorts\", \"water falls road, near Pantala chinta village, near tarakarama honey bee farms, Chaparai, Bandapanuvalasa, Andhra Pradesh 531151, India\", \"\"], [\"Araku Nest Resort\", \"near Sai Baba Temple, C-Colony, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Vistara Homestay and Resort\", \"3-2, Peda gangudi, Sunkarametta, Andhra Pradesh 531149, India\", \"\"], [\"Krishna Tara Comforts\", \"Araku Valley, Garden Road, Padmapuram, Vizag, Andhra Pradesh 531149, India\", \"\"], [\"Hills and Valley Resorts - Jungle Villa\", \"Near Jyothi Cinema Theatre, Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Araku Hill Resorts\", \"Railway station, opposite Araku valley, Araku Valley, Yandapallivalasa, Andhra Pradesh 531151, India\", \"\"], [\"Kings Court Resort\", \"Araku, Sunkarametta, Andhra Pradesh 531149, India\", \"\"], [\"RESORTS IN ARAKU\", \"KARAKAVALASA (VILLAGE KODIBHA (POST ANANTHAGIRI (MONDAL) BORRA JN, Andhra Pradesh 535145, India\", \"\"], [\"Itsy By Treebo - Abhitej Inn\", \"Abhitej inn, near jaipur junction, araku, village mandal, Dumbriguda, Andhra Pradesh 531151, India\", \"Straightforward rooms, some with sitting areas, in an unassuming budget hotel offering a restaurant.\"], [\"Happy Valley Resort Araku\", \"Kuridi, Araku, Andhra Pradesh 531151, India\", \"\"], [\"Haritha Hill Resort\", \"Guest Houses Path, Ananthagiri, Andhra Pradesh 535145, India\", \"\"], [\"Thanu Resort's\", \"Opp: Government College, Ravvalaguda, Littiguda, Andhra Pradesh 531149, India\", \"\"], [\"Royal Darbar Restaurant\", \"MAIN ROAD, beside MPTO OFFICE, Sarabhaguda, Andhra Pradesh 531149, India\", \"\"], [\"MTR RESTAURANT ARAKU\", \"Junction, beside MTR Resorts, Padmapuram, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"ANR RESTAURANT & CAFE\", \"araku valley, Panirangini, Andhra Pradesh 531149, India\", \"\"], [\"ZAZUU AND LAGO\", \"Araku - Visakhapatnam Rd, panirangini village, Araku Valley, Panirangini, Andhra Pradesh 531149, India\", \"\"], [\"Hotel Star Annapurna multi cuisine\", \"Sarabhaguda, Andhra Pradesh 531149, India\", \"\"], [\"Zamindari Woods\", \"Araku-Vizag, Road, opp. Govt T.W. Ashram School, Ravvalaguda, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"Star Annapurna Vashista inn Rasturant\", \"near Hotel Vashishta Inn, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"ALFA GRANDS\", \"S.90, Araku Valley, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Mangamma Hotel Araku Valley\", \"8V9P+QGR, Ravvalaguda, Andhra Pradesh 531149, India\", \"\"], [\"Dora Vari Hotel\", \"8VFQ+P67, Araku Valley - Pachipenta Vlg, Sarabhaguda, Andhra Pradesh 531149, India\", \"\"], [\"Natures Shack Restaurant\", \"Main road, behind Natures Nest, Araku Valley, Ravvalaguda, Andhra Pradesh 531149, India\", \"\"], [\"Athidhi devo bhava - Araku\", \"Paderu - Araku Rd, Araku Valley, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"A1 GRAND RESTAURANT\", \"8VJG+FMX, near Jyothi theatre, Araku Valley, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"HILL TOP RESTAURANT\", \"Railway station Road, near Railway Station, Araku Valley, Yandapallivalasa, Andhra Pradesh 531151, India\", \"\"], [\"Nature's Nest Araku\", \"Main road Araku ,Ravvalaguda, Visakhapatnam, Andhra Pradesh 531149, India\", \"\"], [\"MELODY FOOD COURT\", \"8VJG+6W3, Araku Valley, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Hussain Biryani’s\", \"8RQW+R59, Paderu - Araku Rd, Araku Valley, Andhra Pradesh 531151, India\", \"\"], [\"Nellore famous biryani\", \"Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Hill shine Garden Restaurant\", \"opp. ioc petrol bunk, Sarabhaguda, Andhra Pradesh 531149, India\", \"\"], [\"Dora's RAINBOW Family RESTAURANT\", \"Aruku Vally, Ravvalaguda, Andhra Pradesh 531149, India\", \"\"], [\"ZAZUU AND LAGO\", \"Araku - Visakhapatnam Rd, panirangini village, Araku Valley, Panirangini, Andhra Pradesh 531149, India\", \"\"], [\"ARAKU VALLEY COFFEE\", \"Jail road, Ambdekar statue circle, opp. Women's College Road, near Rk Family store, Daba Gardens, Visakhapatnam, Andhra Pradesh 530020, India\", \"\"], [\"MTR RESTAURANT ARAKU\", \"Junction, beside MTR Resorts, Padmapuram, Araku Valley, Andhra Pradesh 531149, India\", \"\"], [\"T Naturals\", \"Alluri SitaRamaRaju District, S.No. 131-3, Araku Valley, Nimmagedda, Andhra Pradesh 531151, India\", \"\"], [\"Royal Darbar Restaurant\", \"MAIN ROAD, beside MPTO OFFICE, Sarabhaguda, Andhra Pradesh 531149, India\", \"\"], [\"ARAKU GOLD COFFEE\", \"MAIN ROAD, near JYOTHI CINEMA THEATRE, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"ARAKU COFFEE HOUSE\", \"SH 8, Andhra Pradesh 531024, India\", \"\"], [\"Coffee Museum\", \"Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Venue featuring exhibits on the history of coffee, plus shops for coffee, sandwiches & souvenirs.\"], [\"Native Araku Coffee Pvt Ltd\", \"Native araku coffee, Kshatriya Kalyana Mandapam, 1H-No : 50-1-60/1/16, road Seethamdara, ASR Nagar, Seethammadara, Visakhapatnam, Andhra Pradesh 530013, India\", \"\"], [\"ARAKU VALLEY COFFEE SHOP\", \"QC24+QM5, Yerrampeta, Andhra Pradesh 533347, India\", \"\"], [\"Eatmore fastfood and tiffins\", \"8VP6+F34, Araku - Visakhapatnam Rd, Yandapallivalasa, Andhra Pradesh 531151, India\", \"\"], [\"JSR tiffin center\", \"Araku Valley, Andhra Pradesh 531151, India\", \"\"], [\"Araku Anantagiri Coffee Plantations\", \"7X5Q+3PW, Andhra Pradesh 535145, India\", \"\"], [\"MSN bamboo Araku Resorts\", \"8VV3+JX, Araku Valley, Andhra Pradesh 531151, India\", \"\"], [\"Araku Coffee\", \"Yoga Village, HPCL Colony, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Araku Coffee\", \"East Point Colony, Chinna Waltair, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Araku Pinery\", \"near, Pinery, near shantinagar village, Araku Valley, Arakuvalley, Andhra Pradesh 531151, India\", \"\"], [\"SR Restaurant\", \"near jyothi theatre, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Araku Pinery\", \"near, Pinery, near shantinagar village, Araku Valley, Arakuvalley, Andhra Pradesh 531151, India\", \"\"], [\"ARAKU VALLEY\", \"Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Known for its scenic beauty, this hill station is surrounded by mountains & dense forests.\"], [\"Chaparai Water Cascade\", \"7QRX+W3M, Way to, mandalam, Araku Valley, Dumbriguda, Andhra Pradesh 531151, India\", \"Natural setting known for a cascading waterway with rocky pools for swimming & sliding.\"], [\"Araku valley view point\", \"7WJR+XM, Kuruseela, Andhra Pradesh 531149, India\", \"\"], [\"Tribal Museum Araku\", \"Kantabamsuguda, Andhra Pradesh 531149, India\", \"Museum showcasing traditional art, handicrafts, ornaments & textiles used by indigenous tribes.\"], [\"Araku\", \"8VJG+4C9, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Love Araku\", \"8VFH+CVV, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Padmapuram Gardens\", \"8VPH+MX6, Padmapuram village, Arakuvalley, ITDA Paderu, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Whimsical attraction with colorful statues, flowering plants & kids’ activities like a pool & train.\"], [\"Galikonda View Point, Araku, Andhra Pradesh\", \"7XJR+64G, Andhra Pradesh 535145, India\", \"Scenic overlook atop a 4300-ft. peak offering sweeping vistas of the verdant Araku Valley.\"], [\"Madagada sunrise view point\", \"7WG4+XWF, Unnamed Road, Rampalle, Andhra Pradesh 531149, India\", \"\"], [\"Araku Valley Tourist Hub\", \"Alluri Sitarama Raju district, 13-373-1, near Sarbagudda, zp colony, Sarabhaguda, Andhra Pradesh 531149, India\", \"\"], [\"Rana Jilleda Water Falls\", \"9V7M+XX6, Visakhapatnam, Ranajilleda, Andhra Pradesh 531149, India\", \"\"], [\"Sainadh's Araku view point\", \"7WRF+PGV, Araku Valley, Gadyaguda, Andhra Pradesh 531149, India\", \"\"], [\"DUMUKU View Point\", \"Ninnimamidi, Andhra Pradesh 535145, India\", \"\"], [\"Tribal Museum Araku\", \"Kantabamsuguda, Andhra Pradesh 531149, India\", \"Museum showcasing traditional art, handicrafts, ornaments & textiles used by indigenous tribes.\"], [\"Galikonda View Point, Araku, Andhra Pradesh\", \"7XJR+64G, Andhra Pradesh 535145, India\", \"Scenic overlook atop a 4300-ft. peak offering sweeping vistas of the verdant Araku Valley.\"], [\"ARAKU VALLEY\", \"Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Known for its scenic beauty, this hill station is surrounded by mountains & dense forests.\"], [\"Borra Caves\", \"Borra, Andhra Pradesh 535145, India\", \"Tours of limestone caves formed up to 150 million years ago by water and filled with stalagmites.\"], [\"Viewpoint Araku\", \"7WPX+53G, NH 516E, Pathaballuguda, Andhra Pradesh 531149, India\", \"\"], [\"Araku Pinery\", \"near, Pinery, near shantinagar village, Araku Valley, Arakuvalley, Andhra Pradesh 531151, India\", \"\"], [\"Araku valley view point\", \"7WJR+XM, Kuruseela, Andhra Pradesh 531149, India\", \"\"], [\"Chaparai Water Cascade\", \"7QRX+W3M, Way to, mandalam, Araku Valley, Dumbriguda, Andhra Pradesh 531151, India\", \"Natural setting known for a cascading waterway with rocky pools for swimming & sliding.\"], [\"Padmapuram Gardens\", \"8VPH+MX6, Padmapuram village, Arakuvalley, ITDA Paderu, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Whimsical attraction with colorful statues, flowering plants & kids’ activities like a pool & train.\"], [\"Madagada sunrise view point\", \"7WG4+XWF, Unnamed Road, Rampalle, Andhra Pradesh 531149, India\", \"\"], [\"Coffee Museum\", \"Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh 531149, India\", \"Venue featuring exhibits on the history of coffee, plus shops for coffee, sandwiches & souvenirs.\"], [\"Araku\", \"8VJG+4C9, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"DUMUKU View Point\", \"Ninnimamidi, Andhra Pradesh 535145, India\", \"\"], [\"Love Araku\", \"8VFH+CVV, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"], [\"Rana Jilleda Water Falls\", \"9V7M+XX6, Visakhapatnam, Ranajilleda, Andhra Pradesh 531149, India\", \"\"], [\"Araku Valley\", \"Andhra Pradesh 531151, India\", \"\"], [\"Vanjangi Hills\", \"2JMX+W4R, Road, Paderu, Vanjangi, Andhra Pradesh 531024, India\", \"\"], [\"Ananthagiri Water Falls\", \"62G5+99J, Road, Ananthagiri, Andhra Pradesh 535145, India\", \"\"], [\"Museum of habitat\", \"8VFH+374, Kantabamsuguda, Andhra Pradesh 531149, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Vijayawada to Araku Valley train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vijayawada To Araku Valley Trains | Book From 6 ...\", \"link\": \"https://www.makemytrip.com/railways/vijayawada-araku-valley-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like ALLP DHN EXPRESS, which departs from at 05:25 and reaches by 15:22 in approximately 9:57hrs. Having this daily train timing and ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Vijayawada to Araku Valley Trains - Book from 79 Trains\", \"link\": \"https://www.goibibo.com/trains/vijayawada-to-araku-valley-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 12246 - DURONTO EXPRESS is the quickest option, taking just 6 hrs 4 mins ; it departs from Vijayawada Junction(BZA) at 10:10 PM. For early travelers, the ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 2}, {\"title\": \"Vijayawada to Araku Valley Trains | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Train/Vijayawada/Araku-Valley\", \"displayedLink\": \"https://www.rome2rio.com › Train › Araku-Valley\", \"snippet\": \"Train tickets from Vijayawada to Araku Valley start at ₹1442, and the quickest route takes just 12h. Check timetables and book your tickets with Rome2Rio.\", \"position\": 3}, {\"title\": \"Vijayawada Jn to Arakku Train Ticket Booking\", \"link\": \"https://www.railyatri.in/vijayawada-jn-to-arakku-trains\", \"displayedLink\": \"https://www.railyatri.in › vijayawada-jn-to-arakku-trains\", \"snippet\": \"Book VIJAYAWADA JN to ARAKKU trains. Check timings, fares & seat availability. Get Confirm Ticket or 3× Refund on waitlisted bookings with RailYatri.\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 4}, {\"title\": \"Araku Valley To Vijayawada Trains\", \"link\": \"https://www.makemytrip.com/railways/araku-valley-vijayawada-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like EAST COAST EXP, which departs from at 02:56 and reaches by 10:25 in approximately 7:29hrs. Having this daily train timing and ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 5}, {\"title\": \"Vijayawada to Araku Train Journey part-1 | Vizag | విజయవాడ to ...\", \"link\": \"https://www.youtube.com/watch?v=yUDXx-TFlLU\", \"displayedLink\": \"19.8K+ views  ·  4 years ago\", \"snippet\": \"Vijayawada to Araku Train Journey part-1 | Vizag | విజయవాడ to అరకు | Vanjangi | Lambasingi | ...\", \"date\": \"4 years ago\", \"position\": 6}, {\"title\": \"Showing Visakhapatnam to Araku Valley selected trains\", \"link\": \"https://tickets.paytm.com/trains/visakhapatnam-to-araku%20valley-trains\", \"displayedLink\": \"https://tickets.paytm.com › Train Tickets\", \"snippet\": \"The first train on this route is VSKP KRDL PGRSP and leaves Visakhapatnam at 07:20, and the last train from Visakhapatnam to Araku Valley is VSKP KRDL EXP and ...\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 7}, {\"title\": \"Vijayawada to Ara Trains - 2 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/vijayawada-to-ara-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › vijayawada-to-a...\", \"snippet\": \"The name of the slowest train that runs on Vijayawada to Ara route is 12295 SANGHAMITRA EXP. It departs from Vijayawada at 21:40 and reaches Ara at 06:22. The ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 8}, {\"title\": \"Vijayawada to Araku Train Ticket Price - Via Vizag Route\", \"link\": \"https://www.facebook.com/fb-answers/vijayawada-to-araku-train-ticket-price/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › vijayawada-t...\", \"snippet\": \"Vistadome sells out fast, especially around Dasara when an extra coach is added. Regular Kirandul Express (Train No 18515 / 08551) leaves Vizag around 6:45-7:15 ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Vijayawada to Araku Valley flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Cheap Flights to Araku Valley\", \"link\": \"https://www.expedia.co.in/Cheap-Flights-To-Araku-Valley.d6135828.Travel-Guide-Flights\", \"displayedLink\": \"https://www.expedia.co.in › ... › India › Andhra Pradesh\", \"snippet\": \"Prices were available within the past 7 days. in the air for around 1 hour and 9 minutes before you touchdown in Araku Valley. the flight time is 1 hour and 37 ...\", \"position\": 1}, {\"title\": \"Vijayawada to Visakhapatnam Flights, Fares ...\", \"link\": \"https://www.makemytrip.com/flights/vijayawada-visakhapatnam-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Flights from Vijayawada to Visakhapatnam take approximately 1h on non-stop services. One-way fares on MakeMyTrip start at ₹4380. Booking 3–5 weeks in advance\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 2}, {\"title\": \"Vijayawada to Araku Valley - 7 ways to travel via train, bus ...\", \"link\": \"https://www.rome2rio.com/s/Vijayawada/Araku-Valley\", \"displayedLink\": \"https://www.rome2rio.com › Vijayawada › Araku-Valley\", \"snippet\": \"Estimated price: ₹4,200–4,800. plane. Flights from Vijayawada Airport to Jagdalpur Airport via Hyderabad. Ave. Duration: 7h 2m; When: Every day; Estimated ...\", \"position\": 3}, {\"title\": \"Flight tickets from Vijayawada (VGA) to Visakhapatnam ...\", \"link\": \"https://www.skyscanner.co.in/routes/vga/vtz/vijayawada-to-visakhapatnam.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Vijayawada\", \"snippet\": \"1 hour and 10 minutes is the average flight time from Vijayawada to Visakhapatnam. Which airlines fly direct from Vijayawada to Visakhapatnam?\", \"position\": 4}, {\"title\": \"Araku Valley itineraries and how to fly there - Fare Buster\", \"link\": \"https://farebuster.in/trips/india/araku-valley\", \"displayedLink\": \"https://farebuster.in › Trip ideas › India\", \"snippet\": \"No airport in Araku Valley: fly into Vijayawada and compare live fares. Vijayawada is the nearest airport. Compare live fares to Vijayawada from every supplier ...\", \"position\": 5}, {\"title\": \"Araku Valley Travel Guide\", \"link\": \"https://www.kayak.co.in/Araku-Valley.60507.guide\", \"displayedLink\": \"https://www.kayak.co.in › Araku-Valley.60507.guide\", \"snippet\": \"The shortest domestic flight to Araku Valley departs from Chennai and takes around 1h 40m. Expect to pay ₹ 108 per litre in Araku Valley (average price from ...\", \"position\": 6}, {\"title\": \"Vijayawada to Visakhapatnam Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/vijayawada-to-visakhapatnam-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Fly from Vijayawada to Visakhapatnam with Air India at fares starting from INR 3096. First flight from Vijayawada airport : AI 1851 departs at 08:35 AM 9711 ...\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 7}, {\"title\": \"Which is the nearest airport to the Araku Valley?\", \"link\": \"https://www.quora.com/Which-is-the-nearest-airport-to-the-Araku-Valley\", \"displayedLink\": \"30+ answers  ·  7 years ago\", \"snippet\": \"Which is the nearest airport to the Araku Valley?\", \"date\": \"7 years ago\", \"sitelinks\": [{\"title\": \"33 answers\", \"link\": \"https://www.quora.com/Which-is-the-nearest-airport-to-the-Araku-Valley?top_ans=138219576\"}], \"position\": 8}, {\"title\": \"Vijayawada to Araku Valley Trains - Book from 79 Trains\", \"link\": \"https://www.goibibo.com/trains/vijayawada-to-araku-valley-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The approximate travel distance from Vijayawada to Araku Valley is 343 KM and minimum travel time is 6 hrs 4 mins . From which all stations in Vijayawada we can ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Vijayawada to Araku Valley bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vijayawada to Araku Bus Tickets Booking upto ₹500 Off\", \"link\": \"https://www.abhibus.com/buses/1002826/Vijayawada-Araku\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The bus journey from Vijayawada to Araku takes approx -, covering a total distance of 314 km, depending on traffic condition. Choose from - RTC and private bus ...\", \"position\": 1}, {\"title\": \"Book Bus Ticket to Araku\", \"link\": \"https://www.redbus.in/buses/araku-bus-tickets\", \"displayedLink\": \"https://www.redbus.in › Book Bus Ticket\", \"snippet\": \"Bus Ticket to Araku Distance:115 Km Duration:3 Hr 35 Min (Approx) bus options ₹147 Onwards APSRTC Distance:97 Km Duration:3 Hr 15 Min (Approx) Pendurthi to ...\", \"position\": 2}, {\"title\": \"Vijayawada to Araku Valley - 7 ways to travel via train, bus ...\", \"link\": \"https://www.rome2rio.com/s/Vijayawada/Araku-Valley\", \"displayedLink\": \"https://www.rome2rio.com › Vijayawada › Araku-Valley\", \"snippet\": \"The road distance is 391.1 km. bus and taxi which takes 7h and costs ₹2,300 - ₹5,500. driving distance between Vijayawada to Araku Valley is 391 km.\", \"position\": 3}, {\"title\": \"Vijayawada to Araku Bus Tickets - upto Rs. 200 Cashback\", \"link\": \"https://tickets.paytm.com/bus/ac-sleeper-online-booking/vijayawada-araku\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"Daily, 1 Buses run from Vijayawada to Araku · Currently, 1 bus operators operate on the route, daily. · It take about 11:55 hours to reach Araku from Vijayawada.\", \"position\": 4}, {\"title\": \"Visakhapatnam to Araku Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/visakhapatnam-araku-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 79 Km. The journey typically takes around 3h 35m. Fares start at Rs. 147. departure times, and seat types—all\", \"rating\": 3.6, \"ratingCount\": 48, \"position\": 5}, {\"title\": \"Araku Trip from Vijayawada: Route, Itinerary & Cost\", \"link\": \"https://arakutrip.in/araku-trip-from-vijayawada/\", \"displayedLink\": \"https://arakutrip.in › araku-trip-from-vijayawada\", \"snippet\": \"Plan your Araku trip from Vijayawada with train, bus and cab options, Allow two to three local days and account for the outward. There is no single price that ...\", \"position\": 6}, {\"title\": \"APSRTC Official Website for Online Bus Ticket Booking\", \"link\": \"https://www.apsrtconline.in/oprs-web/home/aboutus.do\", \"displayedLink\": \"https://www.apsrtconline.in › oprs-web › home › aboutus\", \"snippet\": \"Book your tickets online at APSRTConline.in. Customer Support)0866 2570005/149. Services are operated connecting major cities and towns. Vijayawada Guntur,\", \"position\": 7}, {\"title\": \"Vijayawada to Araku Valley Bus Ticket Booking Online\", \"link\": \"https://www.zingbus.com/bus-tickets/vijayawada-to-araku-valley-bus-route\", \"displayedLink\": \"https://www.zingbus.com › Bus Tickets\", \"snippet\": \"Vijayawada to Araku Valley Bus Ticket Booking Online at zingbus.com. Get Lowest Ticket Price, Free Cancellation, & On Time Arrival Guarantee!\", \"rating\": 4.4, \"ratingCount\": 129491, \"position\": 8}, {\"title\": \"How to Reach from vijayawada to araku valley\", \"link\": \"https://www.nivalink.com/how-to-reach/vijayawada-to-araku-valley\", \"displayedLink\": \"https://www.nivalink.com › how-to-reach › vijayawada-t...\", \"snippet\": \"Find Distance between vijayawada and araku valley. Find how araku valley is accessed from vijayawada via Road / Day Train / Overnight Train / Flight / Waterways\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Araku Valley local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vehicle Rental Price List of Araku Taxi Service ...\", \"link\": \"https://www.justdial.com/Visakhapatnam/Araku-taxi-service-Araku-Railway-Station-Araku-Valley/0891PX891-X891-250427234341-B8I4_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Visakhapatnam › service-catal...\", \"snippet\": \"Book Car, Bike, Mini Bus, and. The prices are indicative, and actual charges may vary. ₹11 - ₹25 / Km. Local ₹11 - ₹25 / Km\", \"position\": 1}, {\"title\": \"Bike Rentals in Visakhapatnam: Coastal Rides & Araku ...\", \"link\": \"https://gowheelo.com/blogs/vizag/bike-rentals-in-visakhapatnam-coastal-rides-araku-valley\", \"displayedLink\": \"https://gowheelo.com › Blog\", \"snippet\": \"for as low as ₹400 to ₹600 per day. Even premium motorcycles like Royal Enfields cost between ₹1,000 and ₹1,500 per day.\", \"date\": \"22 Jun 2026\", \"position\": 2}, {\"title\": \"If you are planning a trip to Visakhapatnam (Vizag) or Araku ...\", \"link\": \"https://www.instagram.com/reel/DUGGny8kpGV/?hl=en\", \"displayedLink\": \"1K+ likes  ·  11 months ago\", \"snippet\": \"✔️ Self-drive bikes from ₹499 ✔️ Scooters, bikes, and cars available ✔️ Budget-friendly prices ✔️ Perfect for beach road rides & Araku ...\", \"date\": \"11 months ago\", \"position\": 3}, {\"title\": \"Taxi Services In Araku Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/araku-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Fares start at ₹2229, with options available up to ₹5450. Use promo code CABTRIP to save up to ₹500. Vehicle Type Model Per Km Rate Fare … ₹700 50 KMs\", \"rating\": 4.5, \"ratingCount\": 62520, \"position\": 4}, {\"title\": \"A Guide to Getting Around in Araku Valley\", \"link\": \"https://www.uber.com/global/en/r/cities/araku-valley-andhra-pradesh-in/\", \"displayedLink\": \"https://www.uber.com › araku-valley-andhra-pradesh-in\", \"snippet\": \"You can use your own car or choose a rental through Uber. Bike taxi in Araku Valley Getting around Araku Valley is effortless with Uber Bike. Zip through ...\", \"position\": 5}, {\"title\": \"Freedo Bike Rentals in Visakhapatnam: Bikes From ₹349/Day ...\", \"link\": \"https://www.facebook.com/vizaginsight/videos/bike-rentals-starting-at-just-349day-with-freedo-bike-rentals-vizag-download-fre/1026416270373895/\", \"displayedLink\": \"70+ reactions  ·  4 months ago\", \"snippet\": \"Bikes From ₹349/Day & ₹5599 Monthly. Bike rentals starting at just ₹349/day with Freedo Bike Rentals, Araku Valley (8 km), Bike Taxi Riders,\", \"date\": \"4 months ago\", \"position\": 6}, {\"title\": \"Travel in Araku Valley - Trains, Cabs, Airport, Hotels & Fuel\", \"link\": \"https://rasutrip.com/travel/araku-valley\", \"displayedLink\": \"https://rasutrip.com › City travel guides › Andhra Pradesh\", \"snippet\": \"Bike about ₹43 about ₹79 Auto about ₹65 about ₹117 Mini about ₹103 about ₹182 Sedan about ₹121 about ₹214 SUV about ₹163 about ₹285 All cab and auto fares in ...\", \"position\": 7}, {\"title\": \"Planning a weekend getaway or exploring Vizag on ...\", \"link\": \"https://www.instagram.com/p/DbhTqToieoI/\", \"displayedLink\": \"6 likes  ·  4 months ago\", \"snippet\": \"Rent clean, high-mileage scooters and motorcycles from Call Bike Rentals starting at just ₹499/day! Long road trips to Araku Valley … 📞 Instant ...\", \"date\": \"4 months ago\", \"position\": 8}, {\"title\": \"Araku Valley in Visakhapatnam - Best near me ...\", \"link\": \"https://www.safarcabby.com/visakhapatnam/taxi-services-near-araku-valley-visakhapatnam-andhra-pradesh?page=2\", \"displayedLink\": \"https://www.safarcabby.com › ... › Araku Valley\", \"snippet\": \"Ganesh Self Drive Cars , Bike Rentals & Travels · Self Drive Car Bike On Rental. Plot NO : 53 , G.C.C LAYOUT, Beside Mk vasathi kommadi double road down 2nd ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Araku Valley festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit in Araku Valley | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/araku-valley/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Araku Valley\", \"snippet\": \"March, April and May period experiences moderate weather. So, you can easily avoid facing a large gathering. In peak season the weather is pleasant weather ...\", \"position\": 1}, {\"title\": \"Best Time to Visit Araku Valley: Season Guide\", \"link\": \"https://vibrant.holiday/best-time-to-visit-araku-valley\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"February to mid-March Nights are still cool, the fog thins, and the weekend crowds drop away after Sankranti and the winter festival.\", \"date\": \"2 days ago\", \"position\": 2}, {\"title\": \"Araku Valley Crowd Calendar 2026-27\", \"link\": \"https://www.travelmetry.com/destinations/araku-valley/crowd-calendar\", \"displayedLink\": \"https://www.travelmetry.com › ... › Araku Valley\", \"snippet\": \"Araku Valley is quietest in good weather. A forecast from season, weekends, holidays, school breaks and nearby fairs, not a live count. any mela or festival ...\", \"position\": 3}, {\"title\": \"Araku Fest 2027 #ArakuUltra2027 #AndhraPradesh ...\", \"link\": \"https://www.facebook.com/dpro.knl/posts/araku-fest-2027arakuultra2027-andhrapradesh-sportstourism-trailrunning-saap-andh/3001356403572719/\", \"displayedLink\": \"1 day ago\", \"snippet\": \"Araku Fest 2027. ARAKU ULTRA & MARATHON 2027 📅 12–14 February 2027 📍 Araku Valley, Andhra Pradesh. REGISTRATIONS OPEN NOW! REGISTRATIONS ARE ...\", \"position\": 4}, {\"title\": \"Araku, Andhra Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/araku/202007/march-weather/202007\", \"displayedLink\": \"https://www.accuweather.com › araku › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 92°. 70°. 2. 94°. 66°. 3. 96° ... March Weather in Araku. Araku's March 2026 forecast shows daily high ...\", \"position\": 5}, {\"title\": \"Araku Ultra 100 Miles & Marathon 12-14 Feb 2027 in Eastern ...\", \"link\": \"https://www.facebook.com/SportsAuthorityAP/posts/araku-its-time-to-go-big-one-destination-epic-distances-an-unforgettable-celebra/1459869539588406/\", \"displayedLink\": \"20+ reactions  ·  3 weeks ago\", \"snippet\": \"✨ Balloon Festival | ☕ Coffee Celebration | Tribal Heritage Araku Valley, Eastern Ghats 12–14 February 2027 REGISTRATIONS ARE NOW ...\", \"date\": \"3 weeks ago\", \"position\": 6}, {\"title\": \"Andhra Pradesh to host tourism festivals across State from ...\", \"link\": \"https://www.thehindu.com/news/cities/Visakhapatnam/andhra-pradesh-to-host-tourism-festivals-across-state-from-january-2027/article71844591.ece\", \"displayedLink\": \"https://www.thehindu.com › ... › Cities › Visakhapatnam\", \"snippet\": \"Andhra Pradesh to host tourism festivals across State from January 2027. Visakha Utsav, Gandikota Utsav, Flamingo Festival and Araku Utsav among ...\", \"date\": \"3 days ago\", \"position\": 7}, {\"title\": \"Araku Valley Weather – Hourly, Live Satellite & 15 Days\", \"link\": \"https://www.spaceref.com/weather/india/araku-valley/\", \"displayedLink\": \"https://www.spaceref.com › India\", \"snippet\": \"Check the latest weather in Araku Valley, Andhra Pradesh, with hourly temperatures, rain chances, wind, humidity and the 15-day forecast on SpaceRef.\", \"position\": 8}, {\"title\": \"ARAKU FEST 2026 | 3 Days • One Destination • Endless ...\", \"link\": \"https://www.instagram.com/reel/DUXMXY4kyXq/\", \"displayedLink\": \"420+ likes  ·  10 months ago\", \"snippet\": \"Day 1 – competitions, cycling & flash mob vibes Day 2 – marathon, helicopter ride, tribal dances & Sunitha live concert ✨ Day 3 – trekking ...\", \"date\": \"10 months ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Araku Valley attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Araku Valley Tourist Timings: Opening and Closing Hours\", \"link\": \"https://arakutrip.in/araku-valley-tourist-timings/\", \"displayedLink\": \"https://arakutrip.in › Travel Guides\", \"snippet\": \"Most major attractions in Araku Valley operate between 9:00 AM and 5:00 PM, operate from 10:00 AM to 5:00 PM, Borra Caves are usually open from 10:00 AM to 5: ...\", \"position\": 1}, {\"title\": \"Araku Valley Distance, Timings & Best Time to Visit\", \"link\": \"https://vizagtourism.org.in/araku-valley-vizag\", \"displayedLink\": \"https://vizagtourism.org.in › araku-valley-vizag\", \"snippet\": \"Araku Valley Vizag Timings ; Wednesday, 12:00 am – 12:00 am ; Thursday, 12:00 am – 12:00 am ; Friday, 12:00 am – 12:00 am ; Saturday, 12:00 am – 12:00 am.\", \"rating\": 4, \"ratingCount\": 68, \"position\": 2}, {\"title\": \"ARAKU, BORRA CAVES  HAVE YOU VISITED??  Borra ...\", \"link\": \"https://www.instagram.com/reel/DhP6EGPTB9r/\", \"displayedLink\": \"2.8K+ likes  ·  3 days ago\", \"snippet\": \"⏰ Timings: 10:00 AM – 5:00 PM 🍽️ Lunch Break: 1:00 PM – 2:00 PM 🎟️ Entry Tickets: Adults: ₹60 Children: ₹45 DSLR / Digital ...\", \"date\": \"3 days ago\", \"position\": 3}, {\"title\": \"Tribal Museum Araku Valley\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/tribal-museum-araku-valley\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › attractions › tr...\", \"snippet\": \"The museum remains open from 10:00 a.m. to 6:00 p.m. 3. Visitors need to buy an entry ticket for the museum. Entry Fee For Adults: INR 40 per head For Children ...\", \"position\": 4}, {\"title\": \"Top 10 Best Places to Visit Araku Valley\", \"link\": \"https://www.bajajfinserv.in/best-places-to-visit-in-araku-valley\", \"displayedLink\": \"https://www.bajajfinserv.in › best-places-to-visit-in-araku...\", \"snippet\": \"Borra Caves open from 10 am to 5 pm. Check current opening hours and any entry or activity charges before visiting. By day train you arrive at 11 am and the ...\", \"position\": 5}, {\"title\": \"ARAKU VALLEY Tickets [2026] - Promos, Prices, Reviews ...\", \"link\": \"https://uk.trip.com/travel-guide/attraction/araku/araku-valley-144824661?poiType=3&scene=gsDestination\", \"displayedLink\": \"https://uk.trip.com › ... › Araku › ARAKU VALLEY\", \"snippet\": \"Book ARAKU VALLEY tickets … view updated opening hours, ... Today Open tomorrow at 09:00–17:00  Araku - Visakhapatnam Rd, Kantabamsuguda, Andhra Pradesh ...\", \"position\": 6}, {\"title\": \"Borra Caves Araku Timings & Ticket Prices: 10am-5pm\", \"link\": \"https://www.facebook.com/61573097825779/posts/araku-borra-caves-have-you-visited-borra-caves-timings-ticket-prices-timings-100/122213477336769927/\", \"displayedLink\": \"550+ reactions  ·  3 days ago\", \"snippet\": \"10:00 AM to 5:00 PM (All days) - *Entry Fee:* Rs 60 for Adults, Rs 45 for Children - *Best Time:* October to March / November to February - *How ...\", \"date\": \"3 days ago\", \"position\": 7}, {\"title\": \"Borra Caves Araku Timings & Ticket Prices: 10am-5pm | Vizag ...\", \"link\": \"https://www.facebook.com/61573097825779/videos/araku-borra-caves-have-you-visited-borra-caves-timings-ticket-prices-timings-100/1462376622605793/\", \"displayedLink\": \"670+ reactions  ·  3 days ago\", \"snippet\": \"Araku Borra Caves. Timings: 10:00 AM – 5:00 PM 🍽️ Lunch Break: 1:00 PM – 2:00 PM. Entry Tickets: 👨 Adults: ₹60 🧒 Children: ₹45. Araku Valley, ...\", \"date\": \"3 days ago\", \"position\": 8}, {\"title\": \"THE 10 BEST Places to Visit in Araku Valley (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g1974063-Activities-Araku_Valley_Visakhapatnam_District_Andhra_Pradesh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Araku Valley\", \"snippet\": \"Araku Valley Natural Wonders Day Trip From Vizag. Day Trips. English. from. ₹9,424. per adult (price varies by group size) · Nagpur to Vizag Tribal Villages ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Andhra Pradesh",
+   "city": "Vijayawada",
+   "dest": "Araku Valley",
+   "lang": "Telugu",
+   "d1": "2027-03-06",
+   "d2": "2027-03-07",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "విజయవాడ నుండి అరకు లోయ 2 రోజుల ప్రయాణం",
+   "summary": "ఈ 2 రోజుల ప్రయాణంలో మీరు విజయవాడ నుండి అరకు లోయకు వెళతారు. దారిలో గాలికొండ వ్యూ పాయింట్ మరియు మడగడ సన్‌రైజ్ వ్యూ పాయింట్ వంటి సుందరమైన ప్రదేశాలను చూస్తారు. బన్సీ రిసార్ట్స్ (Bansi Resorts) లో బస చేసి ప్రకృతి అందాలను ఆస్వాదిస్తారు. ఈ చిన్న ట్రిప్ మీ బంధాలను మరింత దృఢం చేస్తుంది.",
+   "why_visit": "అరకు లోయ పచ్చని కాఫీ తోటలు, ఎత్తైన కొండలు మరియు ప్రశాంతమైన వాతావరణానికి ప్రసిద్ధి చెందింది. ప్రకృతి ప్రేమికులకు ఇది ఒక అద్భుతమైన గమ్యస్థానం. ఇక్కడ స్థానిక గిరిజన సంస్కృతి మరియు రుచికరమైన ఆహారం మీకు మరపురాని అనుభూతిని ఇస్తాయి.",
+   "weather": "గత సంవత్సరం మార్చి నెలలో పగటిపూట ఉష్ణోగ్రత 20°C నుండి 31°C వరకు ఉండేది మరియు రాత్రి 18°C నుండి 30°C వరకు ఉండేది. వర్షపాతం 0mm నమోదైంది. చల్లని గాలులు వీస్తాయి కాబట్టి తేలికపాటి దుస్తులు ధరించండి. ఈ గణాంకాలు గత సంవత్సరం వాతావరణం ఆధారంగా ఉన్నాయి.",
+   "packing": [
+    "తేలికపాటి కాటన్ దుస్తులు ధరించడానికి",
+    "చల్లని రాత్రుల కోసం ఒక చిన్న జాకెట్",
+    "నడక కోసం సౌకర్యవంతమైన బూట్లు",
+    "కెమెరా మరియు పవర్ బ్యాంక్",
+    "సన్‌స్క్రీన్ మరియు సన్ గ్లాసెస్",
+    "వ్యక్తిగత మందులు మరియు హైడ్రేషన్ బాటిల్",
+    "వర్షం వస్తే గొడుగు లేదా రెయిన్ కోట్"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "ALLP DHN EXPRESS",
+     "from": "విజయవాడ జంక్షన్",
+     "to": "అరకు వ్యాలీ",
+     "duration": "9 గంటల 57 నిమిషాలు",
+     "fare": 1442,
+     "how": "ముందుగా విజయవాడ జంక్షన్ కు చేరుకోండి. అక్కడ నుండి అరకు వ్యాలీ కు వెళ్ళే ALLP DHN EXPRESS రైలు ఎక్కండి. ఈ రైలు ఉదయం 05:25 కు బయలుదేరి మధ్యాహ్నం 15:22 కు చేరుకుంటుంది. రైలు ప్రయాణం పూర్తయిన తర్వాత స్టేషన్ బయట ఆటో లేదా క్యాబ్ తీసుకుని మీ హోటల్ కు వెళ్ళండి."
+    },
+    {
+     "mode": "flight",
+     "option": "flight",
+     "from": "విజయవాడ",
+     "to": "విశాఖపట్నం",
+     "duration": "1 గంట",
+     "fare": 4380,
+     "how": "విజయవాడ విమానాశ్రయం కు చేరుకుని విశాఖపట్నం కు ఫ్లైట్ ఎక్కండి. ఫ్లైట్ సమయం సుమారు 1 గంట ఉంటుంది. విశాఖపట్నం విమానాశ్రయం దిగిన తర్వాత బయటకు వచ్చి టాక్సీ లేదా బస్సు పట్టుకుని అరకు వ్యాలీ కు రోడ్డు మార్గంలో ప్రయాణించాలి."
+    },
+    {
+     "mode": "bus",
+     "option": "RTC bus",
+     "from": "విజయవాడ",
+     "to": "అరకు వ్యాలీ",
+     "duration": "11 గంటల 55 నిమిషాలు",
+     "fare": 147,
+     "how": "విజయవాడ బస్ స్టేషన్ కు చేరుకుని అరకు కు వెళ్ళే APSRTC బస్సు ఎక్కండి. ఈ బస్సు సుమారు 11 గంటల 55 నిమిషాలు పడుతుంది. రాత్రి బస్సు అయితే నిద్రపోతూ వెళ్ళవచ్చు, ఉదయం దిగి స్థానిక రవాణా ద్వారా మీ హోటల్ కు చేరుకోండి."
+    }
+   ],
+   "recommended_mode": "రైలు ప్రయాణం ఉత్తమం ఎందుకంటే ఇది సౌకర్యవంతంగా ఉంటుంది మరియు ఖర్చు తక్కువగా ఉంటుంది. విజయవాడ నుండి అరకు వ్యాలీ కు నేరుగా రైలు సౌకర్యం ఉంది కాబట్టి రాత్రిపూట ప్రయాణించి ఉదయం చేరుకోవచ్చు.",
+   "return_trip": "తిరుగు ప్రయాణానికి కూడా అదే రైలు లేదా బస్సు మార్గాన్ని ఎంచుకోవచ్చు. రైలులో తిరిగి విజయవాడ చేరుకోవడం సులభం. ప్రయాణానికి ముందు టికెట్లను బుక్ చేసుకోవడం మంచిది.",
+   "hotel_reason": "బన్సీ రిసార్ట్స్ (Bansi Resorts) 4.9 రేటింగ్ తో చాలా ప్రసిద్ధి చెందింది. ఇక్కడ ప్రకృతి అందాల మధ్య ప్రశాంతమైన వాతావరణం లభిస్తుంది. రెండు గదుల వసతి మీ ప్రయాణానికి సౌకర్యవంతంగా ఉంటుంది.",
+   "local_transport": [
+    {
+     "mode": "auto",
+     "best_for": "స్థానిక చిన్న ప్రయాణాలకు",
+     "cost": 65
+    },
+    {
+     "mode": "bike",
+     "best_for": "స్వతంత్రంగా తిరగడానికి",
+     "cost": 400
+    },
+    {
+     "mode": "taxi",
+     "best_for": "కుటుంబంతో కలిసి వెళ్ళడానికి",
+     "cost": 2229
+    }
+   ],
+   "costs": [
+    {
+     "item": "రైలు ప్రయాణం",
+     "amount": 721
+    },
+    {
+     "item": "విమాన ప్రయాణం",
+     "amount": 4380
+    },
+    {
+     "item": "హోటల్ వసతి",
+     "amount": 3000
+    },
+    {
+     "item": "భోజనం",
+     "amount": 1500
+    },
+    {
+     "item": "స్థానిక రవాణా",
+     "amount": 1000
+    }
+   ],
+   "festivals": "ఫిబ్రవరి 12 నుండి 14, 2027 వరకు అరకు ఫెస్ట్ మరియు అరకు అల్ట్రా మారథాన్ జరుగుతాయి. ఈ సమయంలో కాఫీ వేడుక మరియు బెలూన్ ఫెస్టివల్ కూడా ఉంటాయి. ఈ కార్యక్రమాలు స్థానిక సంస్కృతిని చూసే అవకాశం ఇస్తాయి.",
+   "tips": [
+    "రైలు టికెట్లను కనీసం వారం ముందు బుక్ చేసుకోండి.",
+    "అరకు లోయలో మొబైల్ నెట్వర్క్ సరిగ్గా ఉండదు కాబట్టి ఇంటర్నెట్ కోసం ముందుగానే ప్లాన్ చేయండి.",
+    "స్థానిక గిరిజన మార్కెట్లలో కాఫీ పొడి మరియు తేనె కొనడం మర్చిపోకండి.",
+    "సూర్యోదయం చూడటానికి మడగడ వ్యూ పాయింట్ కు ఉదయాన్నే చేరుకోండి.",
+    "చల్లని వాతావరణం వల్ల రాత్రి పూట వెచ్చని దుస్తులు వెంట ఉంచుకోండి.",
+    "హోటల్ వద్ద పార్కింగ్ సదుపాయం ఉందో లేదో ముందుగానే నిర్ధారించుకోండి."
+   ]
+  },
+  "days": [
+   {
+    "title": "ఆరకు లోయ ప్రకృతి అందాలు",
+    "note": "ఈ రోజు ఆరకు లోయలోని అందమైన వ్యూ పాయింట్లను సందర్శించి, రుచికరమైన భోజనంతో మీ రోజును ఆనందంగా ముగించండి. రాత్రి పూట చల్లటి గాలి ఉంటుంది కాబట్టి వెచ్చగా దుస్తులు ధరించండి.",
+    "cost": "₹1500",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Bansi Resorts",
+      "name": "Bansi Resorts (బాన్సీ రిసార్ట్స్)",
+      "activity": "విజయవాడ నుండి ఆరకు చేరుకుని ఈ అందమైన రిసార్ట్‌లో చెక్ ఇన్ చేయండి. విశాలమైన గదులు, పచ్చని ప్రకృతి మధ్య విశ్రాంతి తీసుకోవడం వల్ల మీ ప్రయాణం అలసట లేకుండా ప్రశాంతంగా మారుతుంది.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "రిసార్ట్ రిసెప్షన్‌లో మీ బుకింగ్ వివరాలను సరిచూసుకుని గదిని శుభ్రంగా ఉంచుకోండి.",
+      "rating": 4.9,
+      "ratingCount": 2442,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:25 PM",
+      "start": 865,
+      "dur": 60,
+      "leg": {
+       "km": 25.0,
+       "min": 70
+      },
+      "en": "ANR RESTAURANT & CAFE",
+      "name": "ANR RESTAURANT & CAFE (ఏఎన్ఆర్ రెస్టారెంట్ అండ్ కేఫ్)",
+      "activity": "మధ్యాహ్నం ఆకలి తీర్చుకోవడానికి ఈ రెస్టారెంట్‌కు వెళ్లండి. స్థానిక రుచికరమైన భారతీయ వంటకాలను ఆస్వాదించండి. మంచి రేటింగ్ ఉన్న ఈ ప్రదేశం భోజనానికి సరైన ఎంపిక.",
+      "travel": "మునుపటి ప్రదేశం నుండి 25.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 70 నిమిషాలు పడుతుంది.",
+      "dish": "వెజ్ బిర్యానీ, చికెన్ కర్రీ",
+      "price": "₹300",
+      "fee": "",
+      "tip": "రద్దీ సమయాల్లో వేచి ఉండకుండా ఉండటానికి ముందుగానే టేబుల్ బుక్ చేసుకోవడం మంచిది.",
+      "rating": 4.9,
+      "ratingCount": 160,
+      "hr": "6 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:10 PM",
+      "start": 970,
+      "dur": 60,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "Galikonda View Point, Araku, Andhra Pradesh",
+      "name": "Galikonda View Point, Araku, Andhra Pradesh (గలికొండ వ్యూ పాయింట్)",
+      "activity": "సాయంత్రం వేళ ఈ వ్యూ పాయింట్‌కు వెళ్లి 4300 అడుగుల ఎత్తు నుండి ఆరకు లోయలోని పచ్చని ప్రకృతి అందాలను చూడండి. ఇక్కడి నుండి కనిపించే దృశ్యాలు మీ ప్రయాణాన్ని మరింత మధురంగా మారుస్తాయి.",
+      "travel": "మునుపటి ప్రదేశం నుండి 15.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 45 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "₹40",
+      "tip": "కెమెరాతో ఫోటోలు తీయడానికి సూర్యాస్తమయానికి ముందే ఈ ప్రదేశానికి చేరుకోండి.",
+      "rating": 4.5,
+      "ratingCount": 5807,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Viewpoint Araku",
+      "name": "Viewpoint Araku (వ్యూపాయింట్ ఆరకు)",
+      "activity": "ఈ రెండవ వ్యూ పాయింట్‌కు వెళ్లి చుట్టూ ఉన్న కొండలు, లోయల అందాలను ఆస్వాదించండి. తక్కువ సమయంలో ఎక్కువ ప్రకృతిని చూసేందుకు ఇది చాలా బాగుంటుంది.",
+      "travel": "మునుపటి ప్రదేశం నుండి 7.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 20 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "చల్లటి గాలి ఎక్కువగా ఉంటుంది కాబట్టి ఒక తేలికపాటి జాకెట్ వెంట ఉంచుకోండి.",
+      "rating": 4.6,
+      "ratingCount": 61,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:25 PM",
+      "start": 1165,
+      "dur": 60,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "ZAZUU AND LAGO",
+      "name": "ZAZUU AND LAGO (జజూ అండ్ లాగో)",
+      "activity": "రాత్రి భోజనం కోసం ఈ రెస్టారెంట్‌కు వెళ్లండి. అద్భుతమైన వాతావరణంలో రుచికరమైన భోజనం చేస్తూ రోజును ముగించండి. మంచి రేటింగ్ ఉన్న ఈ ప్రదేశం రాత్రి భోజనానికి అనువైనది.",
+      "travel": "మునుపటి ప్రదేశం నుండి 8.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 25 నిమిషాలు పడుతుంది.",
+      "dish": "పన్నీర్ బటర్ మసాలా, నాన్",
+      "price": "₹400",
+      "fee": "",
+      "tip": "రాత్రి పూట చల్లగా ఉంటుంది కాబట్టి వెచ్చని భోజనం ఆర్డర్ చేయండి.",
+      "rating": 4.8,
+      "ratingCount": 98,
+      "hr": "1:30–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "అరకు లోయ ప్రకృతి విహారం",
+    "note": "ఈ రోజు అరకు లోయ అందాలను చూసి ఆనందించారు. ఇప్పుడు తిరిగి మీ ప్రయాణం ప్రారంభించి విజయవాడ చేరుకోవడానికి సిద్ధంగా ఉండండి.",
+    "cost": "₹1500 నుండి ₹2500 వరకు",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:15 AM",
+      "start": 555,
+      "dur": 60,
+      "leg": {
+       "km": 26.5,
+       "min": 75
+      },
+      "en": "Zamindari Woods",
+      "name": "జమీందారీ వుడ్స్ (Zamindari Woods)",
+      "activity": "ఈ రోజు ఉదయం అల్పాహారం కోసం ఇక్కడికి చేరుకోండి. ఇది కుటుంబాలకు అనుకూలమైన రెస్టారెంట్, దీని వాతావరణం చాలా ప్రశాంతంగా ఉంటుంది. రుచికరమైన స్థానిక వంటకాలను ఆస్వాదిస్తూ మీ రోజును ప్రారంభించడం వల్ల మీకు మంచి శక్తి వస్తుంది.",
+      "travel": "మునుపటి ప్రదేశం నుండి 26.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 75 నిమిషాలు పడుతుంది. సుమారు ₹300 నుండి ₹500 వరకు అద్దె అవుతుంది.",
+      "dish": "వెజ్ బిర్యానీ (శాకాహారం), చికెన్ కర్రీ (మాంసాహారం)",
+      "price": "₹250",
+      "fee": "",
+      "tip": "అల్పాహారం ముందుగా బుక్ చేసుకోండి మరియు స్థానిక వంటకాలను రుచి చూడండి.",
+      "rating": 4.9,
+      "ratingCount": 51,
+      "hr": "7 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:35 AM",
+      "start": 635,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Madagada sunrise view point",
+      "name": "మదగడ సూర్యోదయ దృశ్య బిందువు (Madagada sunrise view point)",
+      "activity": "ఉదయం సూర్యోదయాన్ని చూడటానికి ఈ ప్రదేశానికి వెళ్లండి. ఇది పర్యాటక ఆకర్షణ కేంద్రం, ఇక్కడి నుండి చూస్తే కొండల అందాలు అద్భుతంగా కనిపిస్తాయి. ప్రకృతి ప్రేమికులకు ఇది చాలా ఇష్టమైన ప్రదేశం కాబట్టి మీ ప్రయాణంలో తప్పక సందర్శించాలి.",
+      "travel": "మునుపటి ప్రదేశం నుండి 6.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 20 నిమిషాలు పడుతుంది. సుమారు ₹80 నుండి ₹150 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "తెలుసుకోవడానికి గేటు వద్ద అడగండి",
+      "tip": "సూర్యోదయం చూడటానికి కొంచెం ముందుగానే చేరుకోండి మరియు కెమెరాతో ఫోటోలు తీసుకోండి.",
+      "rating": 4.6,
+      "ratingCount": 1914,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:55 AM",
+      "start": 715,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Araku valley view point",
+      "name": "అరకు వ్యాలీ వ్యూ పాయింట్ (Araku valley view point)",
+      "activity": "ఇక్కడ అరకు లోయ యొక్క అందమైన దృశ్యాలను ఆస్వాదించండి. ఇది పర్యాటక ఆకర్షణ కేంద్రం, ఇక్కడి నుండి లోయ యొక్క పచ్చదనం స్పష్టంగా కనిపిస్తుంది. ప్రశాంతమైన వాతావరణంలో సమయం గడపడానికి ఇది సరైన ప్రదేశం.",
+      "travel": "మునుపటి ప్రదేశం నుండి 5.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 20 నిమిషాలు పడుతుంది. సుమారు ₹70 నుండి ₹120 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "తెలుసుకోవడానికి గేటు వద్ద అడగండి",
+      "tip": "లోయ దృశ్యాలను ఫోటోలు తీసుకోండి మరియు చల్లని గాలిని ఆస్వాదించండి.",
+      "rating": 4.5,
+      "ratingCount": 130,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:30 PM",
+      "start": 810,
+      "dur": 60,
+      "leg": {
+       "km": 11.5,
+       "min": 35
+      },
+      "en": "Royal Darbar Restaurant",
+      "name": "రాయల్ దర్బార్ రెస్టారెంట్ (Royal Darbar Restaurant)",
+      "activity": "మధ్యాహ్నం భోజనం కోసం ఈ రెస్టారెంట్‌కు చేరుకోండి. ఇది మంచి రేటింగ్ ఉన్న రెస్టారెంట్, ఇక్కడ వివిధ రకాల రుచికరమైన వంటకాలు లభిస్తాయి. విశాలమైన వాతావరణంలో భోజనం చేయడం వల్ల మీ అలసట తీరిపోతుంది.",
+      "travel": "మునుపటి ప్రదేశం నుండి 11.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 35 నిమిషాలు పడుతుంది. సుమారు ₹150 నుండి ₹250 వరకు అద్దె అవుతుంది.",
+      "dish": "పప్పుచారు రైస్ (శాకాహారం), మటన్ బిర్యానీ (మాంసాహారం)",
+      "price": "₹350",
+      "fee": "",
+      "tip": "మధ్యాహ్నం భోజనానికి ముందుగా టేబుల్ రిజర్వ్ చేసుకోండి మరియు స్థానిక వంటకాలను రుచి చూడండి.",
+      "rating": 4.4,
+      "ratingCount": 2800,
+      "hr": "7 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:50 PM",
+      "start": 950,
+      "dur": 30,
+      "leg": {
+       "km": 29.0,
+       "min": 80
+      },
+      "en": "Bansi Resorts",
+      "name": "బాన్సీ రిసార్ట్స్ (Bansi Resorts)",
+      "activity": "మధ్యాహ్నం తర్వాత ఈ రిసార్ట్‌కు బయలుదేరండి. ఇది మంచి రేటింగ్ ఉన్న రిసార్ట్ హోటల్, ఇక్కడ విశ్రాంతి తీసుకోవడానికి సమయం ఉంటుంది. చెక్ అవుట్ చేసి తిరిగి ప్రయాణం ప్రారంభించడానికి ఇది సరైన ప్రదేశం.",
+      "travel": "మునుపటి ప్రదేశం నుండి 29.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 80 నిమిషాలు పడుతుంది. సుమారు ₹700 నుండి ₹1500 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "చెక్ అవుట్ ప్రక్రియను త్వరగా పూర్తి చేసి తిరిగి ప్రయాణం ప్రారంభించండి.",
+      "rating": 4.9,
+      "ratingCount": 2442,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 31,
+     "lo": 20,
+     "mm": 0
+    },
+    {
+     "hi": 30,
+     "lo": 18,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Bansi Resorts",
+    "rating": 4.9,
+    "ratingCount": 2442,
+    "address": "Araku - Visakhapatnam Rd, Damuku, Andhra Pradesh 535145, India",
+    "phone": "+91 96669 90456",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj99m30U3WLkdMbCddSE8ND8EdC9ADmAf3rBMWBwOQFTGSd1aBZ8BNZqMULSmUjhBApPvBnsmE5LFfStbSM6tTh8GDbtiEgKEyA7pjxov3dJcktMECwtAeGkenLvNuQq751lP66",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Casa Woods",
+    "rating": 4.8,
+    "ratingCount": 870,
+    "address": "Araku - Visakhapatnam Rd, Ravvalaguda, Araku Valley, Andhra Pradesh 531149, India",
+    "phone": "+91 89776 77799",
+    "website": "https://www.casahotels.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBN5T1yAQzKpbi7Wim4nTMVgQJ7MzoK1fB7Xd242GZGEgf7dAlKrebBKXD-xkYTSVoNr4gLkxaSKb7LgYGtr9kCm8yzUVMFEP1NpzzwfXWHS0lwtN5yWcppuCgscCWJQsMMJWd",
+    "type": "Hotel"
+   },
+   {
+    "title": "USHODAYA RESORTS",
+    "rating": 4.5,
+    "ratingCount": 6403,
+    "address": "Padmapuram, Araku Valley, Andhra Pradesh 531149, India",
+    "phone": "+91 94911 93311",
+    "website": "http://www.ushodayaresortsaraku.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhoNDZBW73YgYe2cZZ9j7afVrLLCVOQ1B4yh5SUcEp9oyoqFBUZLUEu80SJj-DPgvM2CxALzDyEdNCHdelqNyb2fUPvFvNbOSI9j9zSrlzRAbT40y1k0Z3kkw9m_dAixv-F02Rozn5zpCQ",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "MSN bamboo Araku Resorts",
+    "rating": 4.7,
+    "ratingCount": 350,
+    "address": "8VV3+JX, Araku Valley, Andhra Pradesh 531151, India",
+    "phone": "",
+    "website": "https://cards.digifrienz.com/msnbambooresorts",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi3mFLRK2LnX7LWOQgRDrYuT-Uk3XJ3oG-fs90Cx78__RIgAxBRdDYgkmakYrMefKEmUnjIfnNMZIZ8xf-97c5XmSs477ecuHYEg-lF7jXb8tlYK1SK7DtQpVYAUMYfdUJW2z--",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Vihar Holiday Resorts",
+    "rating": 4.6,
+    "ratingCount": 484,
+    "address": "Raju Dist, Panchayat Alluri Sitharama, Survey No. 61-3A, Main Road, Ravvalaguda Village, Peda Labudu, Araku Valley, Andhra Pradesh 531149, India",
+    "phone": "+91 89778 88999",
+    "website": "https://viharholidayresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7htjF2eqM8VFfSnvLnB3LixKADYxzX17aEnxlBRsBqF4Cqb5BWN9mHoiRi_RGWweT-Phsekl6rMMKUG_465S8v-Udqb2PTlXcG978ic1RPpD4FhmSyr5J_QD22KrgZPvy_wmv",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Vijayawada To Araku Valley Trains | Book From 6 ...",
+    "https://www.makemytrip.com/railways/vijayawada-araku-valley-train-tickets.html"
+   ],
+   [
+    "Vijayawada to Araku Valley Trains - Book from 79 Trains",
+    "https://www.goibibo.com/trains/vijayawada-to-araku-valley-trains/"
+   ],
+   [
+    "Cheap Flights to Araku Valley",
+    "https://www.expedia.co.in/Cheap-Flights-To-Araku-Valley.d6135828.Travel-Guide-Flights"
+   ],
+   [
+    "Vijayawada to Visakhapatnam Flights, Fares ...",
+    "https://www.makemytrip.com/flights/vijayawada-visakhapatnam-cheap-airtickets.html"
+   ],
+   [
+    "Vijayawada to Araku Bus Tickets Booking upto ₹500 Off",
+    "https://www.abhibus.com/buses/1002826/Vijayawada-Araku"
+   ],
+   [
+    "Book Bus Ticket to Araku",
+    "https://www.redbus.in/buses/araku-bus-tickets"
+   ],
+   [
+    "Vehicle Rental Price List of Araku Taxi Service ...",
+    "https://www.justdial.com/Visakhapatnam/Araku-taxi-service-Araku-Railway-Station-Araku-Valley/0891PX891-X891-250427234341-B8I4_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Bike Rentals in Visakhapatnam: Coastal Rides & Araku ...",
+    "https://gowheelo.com/blogs/vizag/bike-rentals-in-visakhapatnam-coastal-rides-araku-valley"
+   ],
+   [
+    "Best Time to Visit in Araku Valley | Temperature, Weather & ...",
+    "https://www.makemytrip.com/tripideas/araku-valley/best-time-to-visit"
+   ],
+   [
+    "Best Time to Visit Araku Valley: Season Guide",
+    "https://vibrant.holiday/best-time-to-visit-araku-valley"
+   ],
+   [
+    "Araku Valley Tourist Timings: Opening and Closing Hours",
+    "https://arakutrip.in/araku-valley-tourist-timings/"
+   ],
+   [
+    "Araku Valley Distance, Timings & Best Time to Visit",
+    "https://vizagtourism.org.in/araku-valley-vizag"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 412
+ }
+}

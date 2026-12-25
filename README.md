@@ -36,16 +36,15 @@ flowchart TD
 - **Checks train numbers:** flags five-digit numbers that never appeared in the search results.
 - **Protects credits:** daily limits per visitor and in total, plus cached searches. Addresses are never stored.
 
-## First results (v3.0)
+## Evaluation
 
-Five real trips, in Hindi, Tamil, Odia, Urdu and English:
+30 fixed trips cover 14 languages, 1 to 7 days, and short and long distances. Search results are saved and reused, so
+every version is judged on the same facts. Code scores each plan, and fluent speakers rate some without knowing which
+version made them. Results are in [`runs/RESULTS.md`](runs/RESULTS.md).
 
-| Finished | Average time | Stops written | Right script | Repeats, overlaps or closed places |
-|---|---|---|---|---|
-| 5/5 | 12.7 s | 100% | 100% | 0 |
-
-This is a small baseline. The zeros show that the scheduler works, not that every travel fact is right. Next come 30
-test trips, tougher checks on fares and train names, and ratings from fluent speakers.
+The first five trips scored 100%, but reading the plans showed mistakes those checks missed: one viewpoint visited
+twice under two spellings, a flight and a train added into the same total, and breakfast almost two hours from the
+hotel. The scores now look for these.
 
 ## Run it (Windows)
 
@@ -63,8 +62,9 @@ Add your keys to `.env` before the last command, then open http://127.0.0.1:8000
 To save real test runs and compare versions:
 
 ```
-python -m scripts.record 5
-python -m scripts.compare
+python -m scripts.record 5     # the first 5 trips; leave out the number for all 30
+python -m scripts.compare      # compare versions
+python -m scripts.sheets       # make pages for people to rate
 ```
 
 ## Where things are
@@ -75,7 +75,8 @@ python -m scripts.compare
 | `app/ranking.py` | Rating, type filters and duplicate removal |
 | `app/scheduling.py` | The timetable |
 | `app/sarvam.py`, `app/prompts.py` | Calls to Sarvam and its instructions |
-| `app/checks.py` | Checks on replies, and scores for finished plans |
+| `app/checks.py` | Checks on Sarvam's replies |
+| `app/scoring.py` | Scores for finished plans |
 | `app/planner.py` | One trip from start to finish |
 | `app/store.py` | Daily limits and the run log |
 | `scripts/` | Saves test runs and compares versions |

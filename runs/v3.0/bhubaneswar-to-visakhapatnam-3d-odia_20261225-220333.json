@@ -1,0 +1,713 @@
+{
+ "case": "Bhubaneswar to Visakhapatnam 3d Odia",
+ "version": "v3.0",
+ "at": "2026-12-25T22:03:33",
+ "ok": true,
+ "seconds": 7.5,
+ "retries": 1,
+ "errors": [
+  "day:6_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 75.0,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 5,
+  "unsupported_trains": 1,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Novotel Visakhapatnam Varun Beach\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Polished hotel with sleek rooms & suites, plus 2 restaurants, a spa & an infinity pool.\"], [\"The Park, Visakhapatnam\", \"Beach Rd, Lawsons Bay Colony, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"Upmarket lodging offering Italian dining & sea views, plus an outdoor pool, tennis & a spa.\"], [\"Fairfield by Marriott Visakhapatnam\", \"Ksr Prime R&B Junction, Andhra Pradesh 530018, India\", \"Unfussy rooms & suites in a contemporary hotel with a bright restaurant/bar & a fitness centre.\"], [\"Welcomhotel By ITC Hotels, Devee Grand Bay, Visakhapatnam\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Warm rooms & suites, some with butler service, plus 2 refined restaurants, an outdoor pool & a gym.\"], [\"Four Points by Sheraton Visakhapatnam\", \"10-28-3 Uplands, Waltair Main Rd, Visakhapatnam, Andhra Pradesh 530003, India\", \"Refined hotel offering casual rooms & suites, plus 2 restaurants, an outdoor pool & a gym.\"], [\"Hotel Greenpark Visakhapatnam\", \"P884+5GW, Ram Nagar Rd, Nehru Nagar, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002, India\", \"Informal rooms & suites in a polished hotel featuring a buffet restaurant, a bar & free breakfast.\"], [\"Hotel Daspalla\", \"28-2-48, Suryabagh, Jagadamba Junction, Visakhapatnam, Andhra Pradesh 530020, India\", \"Laid-back property featuring 4 restaurants & a rooftop pool, plus complimentary breakfast.\"], [\"Keys Select By Lemon Tree Hotel, Visakhapatnam\", \"75 Feet Rd, Dolphin Area, Daba Gardens, 104 Area, Visakhapatnam, Andhra Pradesh 530020, India\", \"Straightforward rooms & suites in a city centre hotel with a relaxed, brightly decorated cafe.\"], [\"Best Western Plus Ramachandra Hotel\", \"8-8-36, GNT Rd, Medical Center, Gajuwaka, Visakhapatnam, Gajuwaka, Andhra Pradesh 530026, India\", \"Airy rooms & suites in a casual hotel offering a bar & an eatery, plus free breakfast & parking.\"], [\"Hotel Rockdale\", \"11-5-1, Waltair Main Rd, beside ICICI Bank, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002, India\", \"Informal hotel offering a restaurant & a fitness room, in addition to city views.\"], [\"Olive Hotel Visakhapatnam by Embassy Group\", \"opp, Sampath Vinayaka Temple Rd, Facor Layout, Ram Nagar, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Hotel BUDHIL PARK\", \"48-8-12, 1st Ln, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530016, India\", \"Low-key option offering complimentary Wi-Fi & breakfast, plus a restaurant & a coffee shop.\"], [\"Hotel Winsar Park\", \"18, Collector's Office Road, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Down-to-earth property offering free breakfast, Wi-Fi & parking, plus a restaurant & event space.\"], [\"LJ Dadi's Grand\", \"30-15-132, LIC CIRCLE, Daba Gardens, Mahaarajupeta, Visakhapatnam, Andhra Pradesh 530020, India\", \"\"], [\"Keys Lite by Lemon Tree Hotels, Sreekanya, Visakhapatnam\", \"9-8-63, Main Rd, Gajuwaka, Andhra Pradesh 530026, India\", \"Unassuming rooms with Wi-Fi in a modern hotel, plus a restaurant, a gym & breakfast.\"], [\"StayVista Residences - RK Beach\", \"Sai Kutir Apartment, Beach Rd, Venkateswara nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"The Port Hotel\", \"No. 28, 9-57, Chitralaya Rd, Suryabagh, Near, Jagadamba Junction, Visakhapatnam, Andhra Pradesh 530020, India\", \"Chic rooms in a trendy, naval-themed hotel offering a restaurant, free breakfast & Wi-Fi.\"], [\"Palette Hotel by CheckIn, Visakhapatnam\", \"Plot No. 45-52-2/1, NH-16 Highway, beside Brain Tree School, Abid Nagar, Akkayyapalem, Visakhapatnam, Andhra Pradesh 530016, India\", \"\"], [\"Hotel KGB Coolriver\", \"KA paul convention center, Near, RTC Complex Rd, beside Main Road, Ram Nagar, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Treebo Premium The Regal Park\", \"30 15-164/5/4F, Periera Manor, Dabagarden Road, Nehru nagar, Daba Gardens, Visakhapatnam, Andhra Pradesh 530020, India\", \"\"], [\"Novotel Visakhapatnam Varun Beach\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Polished hotel with sleek rooms & suites, plus 2 restaurants, a spa & an infinity pool.\"], [\"The Park, Visakhapatnam\", \"Beach Rd, Lawsons Bay Colony, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"Upmarket lodging offering Italian dining & sea views, plus an outdoor pool, tennis & a spa.\"], [\"Fairfield by Marriott Visakhapatnam\", \"Ksr Prime R&B Junction, Andhra Pradesh 530018, India\", \"Unfussy rooms & suites in a contemporary hotel with a bright restaurant/bar & a fitness centre.\"], [\"Four Points by Sheraton Visakhapatnam\", \"10-28-3 Uplands, Waltair Main Rd, Visakhapatnam, Andhra Pradesh 530003, India\", \"Refined hotel offering casual rooms & suites, plus 2 restaurants, an outdoor pool & a gym.\"], [\"Hotel Greenpark Visakhapatnam\", \"P884+5GW, Ram Nagar Rd, Nehru Nagar, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002, India\", \"Informal rooms & suites in a polished hotel featuring a buffet restaurant, a bar & free breakfast.\"], [\"Hotel Daspalla\", \"28-2-48, Suryabagh, Jagadamba Junction, Visakhapatnam, Andhra Pradesh 530020, India\", \"Laid-back property featuring 4 restaurants & a rooftop pool, plus complimentary breakfast.\"], [\"Olive Hotel Visakhapatnam by Embassy Group\", \"opp, Sampath Vinayaka Temple Rd, Facor Layout, Ram Nagar, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Keys Select By Lemon Tree Hotel, Visakhapatnam\", \"75 Feet Rd, Dolphin Area, Daba Gardens, 104 Area, Visakhapatnam, Andhra Pradesh 530020, India\", \"Straightforward rooms & suites in a city centre hotel with a relaxed, brightly decorated cafe.\"], [\"Best Western Plus Ramachandra Hotel\", \"8-8-36, GNT Rd, Medical Center, Gajuwaka, Visakhapatnam, Gajuwaka, Andhra Pradesh 530026, India\", \"Airy rooms & suites in a casual hotel offering a bar & an eatery, plus free breakfast & parking.\"], [\"Palette Hotel by CheckIn, Visakhapatnam\", \"Plot No. 45-52-2/1, NH-16 Highway, beside Brain Tree School, Abid Nagar, Akkayyapalem, Visakhapatnam, Andhra Pradesh 530016, India\", \"\"], [\"Hotel Rockdale\", \"11-5-1, Waltair Main Rd, beside ICICI Bank, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002, India\", \"Informal hotel offering a restaurant & a fitness room, in addition to city views.\"], [\"LJ Dadi's Grand\", \"30-15-132, LIC CIRCLE, Daba Gardens, Mahaarajupeta, Visakhapatnam, Andhra Pradesh 530020, India\", \"\"], [\"Beach stay guest house\", \"7-5-79, Yoga Village, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"7 Apple Hotel - Vishakhapatnam\", \"P684+X5C, Gajuwaka, Andhra Pradesh 530012, India\", \"\"], [\"Keys Lite by Lemon Tree Hotels, Sreekanya, Visakhapatnam\", \"9-8-63, Main Rd, Gajuwaka, Andhra Pradesh 530026, India\", \"Unassuming rooms with Wi-Fi in a modern hotel, plus a restaurant, a gym & breakfast.\"], [\"Treebo Premium The Regal Park\", \"30 15-164/5/4F, Periera Manor, Dabagarden Road, Nehru nagar, Daba Gardens, Visakhapatnam, Andhra Pradesh 530020, India\", \"\"], [\"The Port Hotel\", \"No. 28, 9-57, Chitralaya Rd, Suryabagh, Near, Jagadamba Junction, Visakhapatnam, Andhra Pradesh 530020, India\", \"Chic rooms in a trendy, naval-themed hotel offering a restaurant, free breakfast & Wi-Fi.\"], [\"Hotel BUDHIL PARK\", \"48-8-12, 1st Ln, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530016, India\", \"Low-key option offering complimentary Wi-Fi & breakfast, plus a restaurant & a coffee shop.\"], [\"VIZAG'S DESTINY INN\", \"58-18-20/1&2, Nad Junction, Narasimha Nagar, Gopalapatnam, NSTL, Visakhapatnam, Andhra Pradesh 530027, India\", \"\"], [\"Hotel Winsar Park\", \"18, Collector's Office Road, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Down-to-earth property offering free breakfast, Wi-Fi & parking, plus a restaurant & event space.\"], [\"WelcomCafe Oceanic Restaurant\", \"WelcomHotel Grand Bay, Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Chic multicuisine restaurant in a hotel, with an ocean backdrop & a popular buffet.\"], [\"Hotel Jas Vizag\", \"Flat No 1 & 2 1st floor, The Glitz NVP, D No 2, 21/1/22, Law College Rd, Yendada, Rushikonda, Andhra Pradesh 530045, India\", \"\"], [\"Varun's Eat Restaurant (Varun Beach Inox)\", \"Century Club, I st. Floor, Varun Inox Building, B.P, Opp. I, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"Cascades Restaurant\", \"Dolphin Hotels, Dolphin Area, Daba Gardens, 104 Area, Visakhapatnam, Andhra Pradesh 530020, India\", \"Chinese, North Indian & Continental fare offered in a casual, wood-panelled space with pool views.\"], [\"KAI\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"Kailash Parbat Vizag\", \"D.no. 4-66-3, Beach Rd, Lawsons Bay Colony, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Aathidyam Restaurant\", \"CBM Compound, Asilmetta, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Dakshin, The Celebrated Tastes of Southern India\", \"Welcomhotel Devee Grand Bay, Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"House of Spice\", \"NO.1-83-38, 1-83-35, MVP Double Rd, beside State bank of India, A.P.G.O Colony, Sector 2, MVP Colony, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Platform65 The Train Theme Restaurant - Vizag\", \"3rd Floor, D. no 10-50-12,9-Block, Waltair Main Rd, opposite Governor Bungalow, beside Reliance Trends, Siripuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"ZAFFRAN\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Fine dining Indian restaurant with plush interiors.\"], [\"CELEBRATIONS RESTAURANT\", \"D.no.45-56-1/5, S.No. 223/1c, GSP Complex Narasimhanagar Highway, near Port Hospital, Akkayyapalem, Visakhapatnam, Andhra Pradesh 530024, India\", \"\"], [\"Horizon Restaurant\", \"7th floor, Dolphin Hotel, 75 Feet Road, Daba Garden Rd, Dolphin Area, Visakhapatnam, Andhra Pradesh 530020, India\", \"\"], [\"Celebrations Restaurant\", \"FCI Nagar, Railway Colony, Marripalem, Visakhapatnam, Andhra Pradesh 530018, India\", \"\"], [\"Zamindari Restaurant\", \"Near, Nowroji Rd, Port Officers Quarters, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"THE SQUARE\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Spacious & brightly lit restaurant serving a Chinese & North Indian buffet menu.\"], [\"Mekong Restaurant\", \"Hotel Green Park, Ram Nagar LIG 1/IV, Ram Nagar Rd, Nehru Nagar, Ram Nagar, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"Masaledaar Desi Rasoi - Vizag\", \"1st Floor, Uma Vinaygar Building, Diamond Park Rd, next to Gupta Bros Book store, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530016, India\", \"\"], [\"AB's - Absolute Barbecues | Vizag, Andhra Pradesh\", \"FOURTH FLOOR, Plot No. 244A UMA VINAYAGAR, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530016, India\", \"\"], [\"Dine Destiny Fine Dining Restaurant\", \"Hotel Ocean Vista Bay,Cricket Academy, Beach Rd, East Point Colony, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"WelcomCafe Oceanic Restaurant\", \"WelcomHotel Grand Bay, Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Chic multicuisine restaurant in a hotel, with an ocean backdrop & a popular buffet.\"], [\"Wild Leaf Café\", \"Plot no:150, opp. NCC canteen, Lawsons Bay Colony, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Brew n Bistro Café\", \"Ground Madhu Dwarapu, Garden Building, 102, Beach Rd, near KKR Goutham School, Lawsons Bay Colony, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Latte Global Cafe\", \"MVP Double Rd, near Mango Hyundai Showroom, near MVP Double Road, Sector 10, MVP Colony, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Cafooze restro cafe\", \"near to officers club, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Gluttons Garage\", \"7-5-182, Beach Rd, beside Aqua Sports Complex, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"New Cafe Military\", \"JR Nagar, SadaramComplex, Venkojipalem, Visakhapatnam, Andhra Pradesh 530022, India\", \"\"], [\"Have It Vizag\", \"shop no:6, Swathi Enclave, beside Krishna College Road, behind Vinayak Temple Road, Maddilapalem, Visakhapatnam, Andhra Pradesh 530013, India\", \"\"], [\"Pastry Coffee n' Conversation\", \"Shop 21, Siripuram Cir, Dutt Island, Ram Nagar, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Gypsy Resto Cafe\", \"Firing Range Rd, Yendada, Endada, Andhra Pradesh 530045, India\", \"\"], [\"Vasenapoli\", \"RK Beach Rd, near VICTORY AT SEA, beside Hotel Ambica Sea Green, Kirlampudi Layout, Chinna Waltair, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Bean Board - Seetammadhara\", \"P8R3+JW4, 49-54-3/16, BS Layout Rd, North Extension, Balayya Sastri Layout, Seethammadara, Visakhapatnam, Andhra Pradesh 530013, India\", \"\"], [\"V Hangout Resto Cafe\", \"5-189/10, revenue ward 6, 45, Rushikonda, Andhra Pradesh 530045, India\", \"\"], [\"The gallery\", \"10-50-24, Waltair Main Rd, Siripuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Platform65 The Train Theme Restaurant - Vizag\", \"3rd Floor, D. no 10-50-12,9-Block, Waltair Main Rd, opposite Governor Bungalow, beside Reliance Trends, Siripuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"My Kup\", \"P8G8+GGG, VIP Rd, opp. vizag central, CBM Compound, Asilmetta, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"New Bharat Cafe\", \"Allipuram Karnala Street Opposite Gokul Theatre, Nerella Koneru, Allipuram, Visakhapatnam, Andhra Pradesh 530004, India\", \"\"], [\"Dakshin, The Celebrated Tastes of Southern India\", \"Welcomhotel Devee Grand Bay, Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"\"], [\"ARTCOM | 2D Themed | Cafe and Rage Room\", \"5th Floor, Premises Unit 1, Door, 47/3/27, 5th Ln, Dwaraka Nagar, Visakhapatnam, Andhra Pradesh 530016, India\", \"\"], [\"THE SQUARE\", \"Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Spacious & brightly lit restaurant serving a Chinese & North Indian buffet menu.\"], [\"Victory At Sea War Memorial\", \"31, Beach Rd, Kirlampudi Layout, Chinna Waltair, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"Seaside park dedicated to Indian naval victory in 1971, with a tall red memorial, a tank & planes.\"], [\"Visakhapatnam Lighthouse\", \"P8CQ+75G, Jalari Peta, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"VMRDA INS Kursura Submarine Museum\", \"RK Beach Rd, Kirlampudi Layout, Chinna Waltair, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530017, India\", \"Submarine museum & former navy vessel offering cabin tours by retired military personnel.\"], [\"I Love Vizag Point\", \"Beach Rd, opp. Submarine Museum, HPCL Colony, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"MV MAA Ship\", \"P9W2+W82, Steps, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"\"], [\"Hawa Mahal\", \"P846+XP4 Hawa Mahal, Beach Rd, Krishnagar, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Built as a king's summer residence, this historical palace with sea views is now a wedding venue.\"], [\"Dolphin's Nose Lighthouse\", \"Dolphin Hill, Gajuwaka, Andhra Pradesh 530005, India\", \"Scenic destination featuring an old lighthouse offering panoramic vistas of the city & ocean.\"], [\"Indira Gandhi Zoological Park\", \"near Dairy Farm, Yendada, Visakhapatnam, Andhra Pradesh 530040, India\", \"Big wildlife park, toured by vehicle or on foot, showcasing diverse animals, including white tigers.\"], [\"Ramakrishna Beach\", \"Beach Rd, Kirlampudi Layout, Chinna Waltair, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Titanic Sea View Point\", \"P8XW+4GV, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"\"], [\"Kailasa Giri\", \"P8WW+XC5, Kailasagiri Ghat Rd, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"Paragliding, mini-railway rides & landmark Hindu statues in a hilltop park accessed by cable car.\"], [\"VMRDA PARK\", \"Arch, Beach Rd Kailasagiri, Chinna Waltair, Jalari Peta, Visakhapatnam, Andhra Pradesh 530017, India\", \"Landscaped urban park featuring a skating rink, play areas & a musical fountain.\"], [\"Vizag Yarada beach\", \"M727+VJ4, Yarada, Gajuwaka, Andhra Pradesh 530005, India\", \"\"], [\"RK Beach\", \"Beach Rd, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Visakha Museum\", \"505, Beach Rd, opposite Palm Beach Hotel, Dutch Layout, Kirlampudi Layout, Chinna Waltair, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530017, India\", \"Museum featuring regional relics & exhibits on India's naval history, with model ships & submarines.\"], [\"INS Kalvari\", \"505, Beach Rd, Kirlampudi Layout, Chinna Waltair, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Vizag Glass Bridge\", \"P8XW+4GV, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"\"], [\"Shivaji Park\", \"MVP Double Rd, Sector 5, MVP Colony, Visakhapatnam, Andhra Pradesh 530017, India\", \"City green space with walking paths, fountains, a playground & an open-air roller skating rink.\"], [\"Kambalakonda Eco Park\", \"NH 16, Visakhapatnam, Andhra Pradesh 531173, India\", \"\"], [\"Gangavaram beach\", \"Dibbapalem, Gangavaram, Visakhapatnam, Andhra Pradesh 530044, India\", \"\"], [\"VMRDA INS Kursura Submarine Museum\", \"RK Beach Rd, Kirlampudi Layout, Chinna Waltair, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530017, India\", \"Submarine museum & former navy vessel offering cabin tours by retired military personnel.\"], [\"Sri Varaha Lakshmi Narasimha Swami vari devasthanam\", \"Simhachalam Rd, Simhachalam, Adavivaram, Visakhapatnam, Andhra Pradesh 530028, India\", \"Hilltop Hindu temple with a monumental shrine dedicated to Narasimha, an incarnation of Vishnu.\"], [\"VMRDA-Kailasagiri\", \"P8XR+HVC, Hill Top Rd, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"Hilltop park & gardens known for huge Shiva statue & picturesque views of forest & sea.\"], [\"Titanic Sea View Point\", \"P8XW+4GV, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"\"], [\"Dolphin's Nose Lighthouse\", \"Dolphin Hill, Gajuwaka, Andhra Pradesh 530005, India\", \"Scenic destination featuring an old lighthouse offering panoramic vistas of the city & ocean.\"], [\"I Love Vizag Point\", \"Beach Rd, opp. Submarine Museum, HPCL Colony, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530003, India\", \"\"], [\"Ramakrishna Beach\", \"Beach Rd, Kirlampudi Layout, Chinna Waltair, Pedda Waltair, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Visakha Museum\", \"505, Beach Rd, opposite Palm Beach Hotel, Dutch Layout, Kirlampudi Layout, Chinna Waltair, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530017, India\", \"Museum featuring regional relics & exhibits on India's naval history, with model ships & submarines.\"], [\"Shilparamam (Jatara)\", \"Shilparamam, Madhurawada, Madhuravada, Andhra Pradesh 530041, India\", \"\"], [\"View point\", \"P8XV+9Q8, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"\"], [\"Kailasa Giri\", \"P8WW+XC5, Kailasagiri Ghat Rd, Kailasagiri, Visakhapatnam, Andhra Pradesh 530043, India\", \"Paragliding, mini-railway rides & landmark Hindu statues in a hilltop park accessed by cable car.\"], [\"Visakhapatnam\", \"Q6CP+F88, Old Adavivaram, Sri Sai Nagar, Simhachalam, Adavivaram, Andhra Pradesh 530028, India\", \"\"], [\"TU 142 Aircraft Museum\", \"P89H+5WX, Beach Rd, opp. Kursura Submarine museum, AU North Campus, HPCL Colony, Pandurangapuram, Visakhapatnam, Andhra Pradesh 530017, India\", \"\"], [\"Thotlakonda Buddhist Monastery\", \"RCH5+CM3, Kapuluppada, Andhra Pradesh 531163, India\", \"Hilltop area home to the ruins of an ancient Buddhist monastery, plus sweeping beach & ocean views.\"], [\"Vizag Fishing Harbour\", \"Fishing, garbarin, Port Area, Visakhapatnam, Andhra Pradesh 530001, India\", \"One of the most well-known ports of India, this fishing harbor provides views of the Bay of Bengal.\"], [\"Ross Hill Church\", \"M7RP+5RH, Port Area, Visakhapatnam, Andhra Pradesh 530001, India\", \"Sweeping sea & port views draw visitors to this hillside Christian church with a white exterior.\"], [\"Hawa Mahal\", \"P846+XP4 Hawa Mahal, Beach Rd, Krishnagar, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India\", \"Built as a king's summer residence, this historical palace with sea views is now a wedding venue.\"], [\"Borra Caves\", \"Borra, Andhra Pradesh 535145, India\", \"Tours of limestone caves formed up to 150 million years ago by water and filled with stalagmites.\"], [\"Vizag Yarada beach\", \"M727+VJ4, Yarada, Gajuwaka, Andhra Pradesh 530005, India\", \"\"], [\"Three Temples\", \"Venkateswara metta, 530020, Allipuram, Visakhapatnam, Andhra Pradesh 530004, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Bhubaneswar to Visakhapatnam train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bhubaneswar To Vishakapatnam Trains | Book From 54 ...\", \"link\": \"https://www.makemytrip.com/railways/bhubaneswar-vishakapatnam-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Visakhapatnam 01 06:45 hrs. FALAKNUMA EXP, which departs from Bhubaneswar at 14:10 and reaches Visakhapatnam by 21:05 in approximately 06:55hrs.\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"BHUBANESWAR (BBS) to VISAKHAPATNAM (VSKP) Trains\", \"link\": \"https://www.railyatri.in/bhubaneswar-to-visakhapatnam-trains\", \"displayedLink\": \"https://www.railyatri.in › bhubaneswar-to-visakhapatna...\", \"snippet\": \"The fastest train from Bhubaneswar to Visakhapatnam is the Vande Bharat Express which covers a distance of 442 kilometres in approximately 5 Hours 45 Minutes.\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Bhubaneswar to Visakhapatnam Trains - Book from 81 Trains\", \"link\": \"https://www.goibibo.com/trains/bhubaneswar-to-visakhapatnam-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 22974 - PURI GIMB SF is the quickest option, taking just 5 hrs 5 mins … at 12:15 PM. - BBSN CHZ EXP leaving at 10:45 PM. Exp (12841) Daily 21:55 04:20. ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 3}, {\"title\": \"Bhubaneswar To Visakhapatnam Trains | Book From 54 ...\", \"link\": \"https://www.makemytrip.com/railways/bhubaneswar-visakhapatnam-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like PRASHANTHI EXP, which departs from Bhubaneswar at 05:30 and reaches Visakhapatnam by 12:45 in approximately 07:15hrs. Having this ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 4}, {\"title\": \"Bhubaneswar to Visakhapatnam Train — Timings, Ticket ...\", \"link\": \"https://www.redbus.in/train-tickets/bhubaneswar-to-visakhapatnam-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"The fastest is PURI GIMB S F (22974) and the cheapest is 22819 (INTERCITY SF EXP). Fares run from 180.0 to 2130.0. Bhubaneswar to Visakhapatnam Train Route ...\", \"position\": 5}, {\"title\": \"Bhubaneswar to Visakhapatnam Trains\", \"link\": \"https://www.ixigo.com/by-train-rail/bhubaneswar-to-visakhapatnam-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › bhubaneswar-to...\", \"snippet\": \"22819 INTERCITY SF EXP leaves Bhubaneswar BBS at 07:45 and reaches Visakhapatnam VSKP at 15:30. The price of INTERCITY SF EXP ticket is 195 INR. The train ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 6}, {\"title\": \"Bhubaneswar to Visakhapatnam Trains | Book From 19 ...\", \"link\": \"https://www.easemytrip.com/railways/bhubaneswar-to-visakhapatnam-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › railways › bhubaneswar-t...\", \"snippet\": \"Train Name (No.) · Time of Departure · Time of Arrival ; Hwh Smvb Exp (12863) · 05:15 · 12:10 ; Vande Bharat Exp (20841) · 05:15 · 11:00 ; Amaravati Exp (18047) · 05:20.\", \"position\": 7}, {\"title\": \"Bhubaneswar to Visakhapatnam Trains\", \"link\": \"https://erail.in/trains-between-stations/bhubaneswar-BBS/visakhapatnam-VSKP\", \"displayedLink\": \"https://erail.in › visakhapatnam-VSKP\", \"snippet\": \"The fastest train from Bhubaneswar to Visakhapatnam is VANDE BHARAT EXP (20841) departs at 05.15 and train runs on Except Mon. It covers 05.45 hrs.\", \"position\": 8}, {\"title\": \"Bhubaneswar to Visakhapatnam Trains: Book from 25 ...\", \"link\": \"https://www.confirmtkt.com/trains/bhubaneswar-to-visakhapatnam-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › bhubaneswar-to-vi...\", \"snippet\": \"22807 MAS SUF AC EXP departs Bhubaneswar at 00:03 and reaches Visakhapatnam at 07:00 Running days: Wed Sat; 22873 DGHA VSKP SF EX departs Bhubaneswar at 00:50 ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bhubaneswar to Visakhapatnam flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight tickets from Bhubaneswar (BBI) to Visakhapatnam ...\", \"link\": \"https://www.skyscanner.co.in/routes/bbi/vtz/bhubaneswar-to-visakhapatnam.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Bhubaneswar\", \"snippet\": \"Around 1 hour 25 minutes is how long you can expect to be travelling on a direct flight from Bhubaneswar to Visakhapatnam. Bhubaneswar and Visakhapatnam are ...\", \"position\": 1}, {\"title\": \"Bhubaneswar to Visakhapatnam Flights, Fares @ ...\", \"link\": \"https://www.makemytrip.com/flights/bhubaneswar-visakhapatnam-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Bhubaneswar to Visakhapatnam Flights, Fares Starting from ₹ 4585 ... Flights from Bhubaneswar to Visakhapatnam take approximately 4h 25m on non-stop services.\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 2}, {\"title\": \"Bhubaneswar to Visakhapatnam Air Distance - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-bhubaneswar-bbi-to-visakhapatnam-vtz/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Bhubaneswar To Visakhapatnam Flight Distance, 391 Km ; Bhubaneswar To Visakhapatnam Flight Time, 08:27 Hours (For Direct Flights) ; Bhubaneswar To Visakhapatnam ...\", \"position\": 3}, {\"title\": \"Cheap flights from Bhubaneswar to Visakhapatnam\", \"link\": \"https://www.google.com/travel/flights/flights-from-bhubaneswar-to-visakhapatnam.html\", \"displayedLink\": \"https://www.google.com › Flights › From Bhubaneswar\", \"snippet\": \"Fastest flight, 7 hr 20 min, The fastest flight with stops from Bhubaneswar to Visakhapatnam takes 7 hr 20 min. Nonstop flights, None, There are no direct ...\", \"position\": 4}, {\"title\": \"How to reach Visakhapatnam from Bhubaneswar by train, ...\", \"link\": \"https://www.cleartrip.com/tourism/routes/dd/bhubaneswar-to-visakhapatnam-route.html\", \"displayedLink\": \"https://www.cleartrip.com › tourism › routes › bhubanes...\", \"snippet\": \"The total flight time between Bhubaneswar & Visakhapatnam is around 1h 0m. The price of the flight ticket is approximately Rs.2500. Visakhapatnam. 0h 12m. Rs ...\", \"position\": 5}, {\"title\": \"Bhubaneswar to Visakhapatnam Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/bhubaneswar-to-visakhapatnam-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Fly from Bhubaneswar to Visakhapatnam with Air India at fares starting from INR 8610. Apply AISAVER to get up to ₹1000 off on flight bookings and ...\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 6}, {\"title\": \"Bhubaneshwar To Visakhapatnam Flights\", \"link\": \"https://www.goibibo.com/flights/bhubaneswar-to-visakhapatnam-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The shortest duration between Bhubaneshwar and Visakhapatnam is 4h 25m. The first flight is by Air India and departs from Bhubaneswar Airport at 06:00. The last ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 7}, {\"title\": \"Bhubaneswar to Visakhapatnam Flight Schedule\", \"link\": \"https://www.happyfares.in/flights/bhubaneswar-to-visakhapatnam-flight-schedule\", \"displayedLink\": \"https://www.happyfares.in › flights › bhubaneswar-to-vis...\", \"snippet\": \"How long is the flight from Bhubaneswar to Visakhapatnam? Flight time varies by airline, aircraft and stops. The flight distance is about 391 km. What is the ...\", \"position\": 8}, {\"title\": \"Flight tickets from Visakhapatnam (VTZ) to Bhubaneswar ...\", \"link\": \"https://www.skyscanner.co.in/routes/vtz/bbi/visakhapatnam-to-bhubaneswar.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Visakhapatnam\", \"snippet\": \"The average duration of a direct flight from Visakhapatnam to Bhubaneswar is 1 hour 30 minutes. Visakhapatnam and Bhubaneswar are both in the UTC+5:30 timezone.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bhubaneswar to Visakhapatnam bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bhubaneswar to Visakhapatnam Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/bhubaneswar-visakhapatnam-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 399 Km. The journey typically takes around 7h 26m. This popular route offers over 8 daily options.\", \"rating\": 3.7, \"ratingCount\": 533, \"position\": 1}, {\"title\": \"Bhubaneswar to Visakhapatnam Bus from ₹430\", \"link\": \"https://www.uber.com/in/en/r/intercity/bhubaneswar-odisha-to-visakhapatnam-andhra-pradesh/bus/\", \"displayedLink\": \"https://www.uber.com › intercity › bus\", \"snippet\": \"₹430 on Uber. Average distance 487 km. Buses on this route start from ₹430, with the average fare at ₹1679.\", \"position\": 2}, {\"title\": \"Bhubaneswar to Visakhapatnam Bus – 59+ Buses, Fare ...\", \"link\": \"https://www.abhibus.com/buses/4779/Bhubaneswar-Visakhapatnam\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"Starting Fare ₹730 Distance Between Bhubaneswar to Visakhapatnam by Road … takes approx 7 hours 32 minutes, Ticket prices are about INR 730. Ticket prices are ...\", \"position\": 3}, {\"title\": \"Bhubaneswar to Visakhapatnam Bus - Book from 96 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/bhubaneswar-to-visakhapatnam\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The Bhubaneswar to Visakhapatnam bus covers about 445 kms and takes around 7 hrs 32 mins. Ticket prices start at INR 890 and go up to INR 9000. ...\", \"date\": \"26 Dec 2025\", \"position\": 4}, {\"title\": \"Bhubaneswar to Visakhapatnam Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/bhubaneswar-to-visakhapatnam-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Prices for bus booking on the route start as low as Rs. 1610, and attractive discounts are available too, keeping the trips affordable. Also, there are numerous ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Bhubaneswar to Visakhapatnam Bus Tickets Booking Online\", \"link\": \"https://www.ixigo.com/buses/bhubaneswar-visakhapatnam-sts\", \"displayedLink\": \"https://www.ixigo.com › buses › bhubaneswar-visakhap...\", \"snippet\": \"the distance is around 390 km and buses usually take between 7 to 8 hours. Starting Fare ₹749 … complete this journey in roughly 7 to 8 hours,\", \"rating\": 4.8, \"ratingCount\": 298648, \"position\": 6}, {\"title\": \"Bhubaneswar to Visakhapatnam Bus: 52 + Buses from ₹850\", \"link\": \"https://www.easemytrip.com/bus/bhubaneswar-to-visakhapatnam-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"Bhubaneswar to Visakhapatnam Bus Fare and Schedule ; Mayuri Travels, NONAC Seater/Sleeper ( + ), ₹1249, 08h 35m, 14:00 ; Asian Bus Neo, Mercedez Benz AC Semi ...\", \"position\": 7}, {\"title\": \"Bhubaneswar to Visakhapatnam (Vizag) Bus Ticket ...\", \"link\": \"https://www.intrcity.com/bus-booking/bhubaneswar-to-visakhapatnam-buses\", \"displayedLink\": \"https://www.intrcity.com › Bus Tickets\", \"snippet\": \"Book Bhubaneswar to Visakhapatnam (Vizag) bus tickets online with IntrCity SmartBus. Choose AC, sleeper, and Volvo buses with onboard washrooms, ...\", \"rating\": 4.6, \"ratingCount\": 116000, \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Visakhapatnam local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Car & Bus Rental Service, Van Hire in Visakhapatnam\", \"link\": \"https://dir.indiamart.com/visakhapatnam/vehicle-rental-services.html\", \"displayedLink\": \"https://dir.indiamart.com › ... › Car & Bus Rental Service\", \"snippet\": \"Yamaha FZS Rental Services ₹ 750/day Bike model. Yamaha Bike On Rent YAMAHA FZ V2.0 RIDE @ 799 / DAY Ride On Rent. Rental ₹ 1,200/Day\", \"position\": 1}, {\"title\": \"Bike Rentals in Fish Market, Visakhapatnam\", \"link\": \"https://www.sulekha.com/bike-rentals/fish-market-visakhapatnam\", \"displayedLink\": \"https://www.sulekha.com › bike-rentals › fish-market-vis...\", \"snippet\": \"We offer flexible daily rental rates, easy document verification, and quick pickup … low cost compared to a taxi or an auto.\", \"date\": \"3 days ago\", \"rating\": 4.8, \"ratingCount\": 176, \"position\": 2}, {\"title\": \"Freedo Bike Rentals in Visakhapatnam: Bikes From ₹349/Day ...\", \"link\": \"https://www.facebook.com/vizaginsight/videos/bike-rentals-starting-at-just-349day-with-freedo-bike-rentals-vizag-download-fre/1026416270373895/\", \"displayedLink\": \"70+ reactions  ·  4 months ago\", \"snippet\": \"Freedo Bike Rentals in Visakhapatnam: Bikes From ₹349/Day & ₹5599 Monthly. Summarized by AI from the post below.\", \"date\": \"4 months ago\", \"position\": 3}, {\"title\": \"Vehicle Rental Price List of Mr Bike Rentals in Rushikonda, ...\", \"link\": \"https://www.justdial.com/Visakhapatnam/Mr-Bike-Rentals-Rushikonda/0891PX891-X891-220320214452-L8Q3_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Mr Bike Rentals\", \"snippet\": \"Cost of Vehicle on Rent by Mr Bike Rentals in Rushikonda, Visakhapatnam. may vary. Car on Rent - Airport Transfer ₹11 - ₹25 / Km … shuttles, or taxis,\", \"rating\": 4.7, \"ratingCount\": 1360, \"position\": 4}, {\"title\": \"Bike Rental in Railway-station-road, Visakhapatnam at ...\", \"link\": \"https://www.rentrip.in/rent-bike/visakhapatnam/railway-station-road\", \"displayedLink\": \"https://www.rentrip.in › rent-bike › railway-station-road\", \"snippet\": \"Expected daily rental range: Scooters: ₹350 to ₹800 Commuter bikes: ₹450 to ₹1,000 Premium bikes: ₹900 to ₹2,200 Cruisers and performance bikes: ₹1,600 to ₹4, ...\", \"rating\": 4.8, \"ratingCount\": 15966, \"position\": 5}, {\"title\": \"Vehicle Rental in Visakhapatnam | Car, Bike, Bus, Cab & ...\", \"link\": \"https://transrentals.in/visakhapatnam\", \"displayedLink\": \"https://transrentals.in › visakhapatnam\", \"snippet\": \"Rent cars, bikes, buses & trucks in Visakhapatnam. Self-drive & chauffeur options available. Compare prices from verified vendors.\", \"position\": 6}, {\"title\": \"Vizag mein ab Vehicle Rent sirf ₹249 se - Freedo Rental ...\", \"link\": \"https://www.instagram.com/reel/DTIFmJOk_B3/?hl=en\", \"displayedLink\": \"1.5K+ likes  ·  11 months ago\", \"snippet\": \"Vehicle Rent sirf ₹249 se - Freedo Rental Visakhapatnam. Bike Rent: ₹400 / 12 Hours Security Deposit: ₹1,000 Included Distance: 100 KM Extra KM ...\", \"date\": \"11 months ago\", \"position\": 7}, {\"title\": \"Cabs in Visakhapatnam (Vizag) — Book Bike, Auto & Cab\", \"link\": \"https://19cabs.com/cities/visakhapatnam/\", \"displayedLink\": \"https://19cabs.com › Cities\", \"snippet\": \"Bike, auto and cab with upfront fares, live GPS, and verified driver partners. Auto ₹89 Car ₹149 Confirm Auto · ₹89 Live now ~35 km pickup · ~500 km trips\", \"position\": 8}, {\"title\": \"Vizag Taxi Hub - Outstation, Local & Airport Cabs in ...\", \"link\": \"https://vizagtaxihub.com/\", \"displayedLink\": \"https://vizagtaxihub.com\", \"snippet\": \"City tours and local transportation in Visakhapatnam. Hourly taxi rental and point-to-point services within the city. Starting from: ₹2400/-. Airport Taxi ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Visakhapatnam festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vizag Utsav 2027 is all set to welcome the New Year with 3 ...\", \"link\": \"https://www.instagram.com/reel/DhNr7gLBDpg/\", \"displayedLink\": \"14.2K+ likes  ·  4 days ago\", \"snippet\": \"Vizag Utsav 2027 is all set to welcome the New Year with 3 days of grand celebrations, cultural performances, music, food and entertainment!\", \"date\": \"4 days ago\", \"position\": 1}, {\"title\": \"Visakha Utsav 2027 on Jan 1, 2 & 3\", \"link\": \"https://www.instagram.com/reel/DhUZUXsS33c/\", \"displayedLink\": \"4.5K+ likes  ·  1 day ago\", \"snippet\": \"Festival -day festival has now been postponed to January 1, 2 & 3, 2027. Get ready to welcome the New Year with grand celebrations in the City ...\", \"date\": \"1 day ago\", \"position\": 2}, {\"title\": \"Visakha Utsav 2027: Dates, Events & Full Schedule Vizag\", \"link\": \"https://vizagcity.in/visakha-utsav-2027\", \"displayedLink\": \"https://vizagcity.in › Events\", \"snippet\": \"Visakha Utsav 2027 is a three-day cultural festival celebrating the spirit of Visakhapatnam from January 1 to 3. The celebrations feature live ...\", \"date\": \"in 15 hours\", \"position\": 3}, {\"title\": \"Vizag Utsav 2027: 3-Day New Year Cultural Festival in ...\", \"link\": \"https://www.facebook.com/61583843137640/videos/vizag-utsav-2027-is-all-set-to-welcome-the-new-year-with-3-days-of-grand-celebra/1798205911278012/\", \"displayedLink\": \"1.1K+ reactions  ·  4 days ago\", \"snippet\": \"Vizag Utsav 2027 is all set to welcome the New Year with 3 days of grand celebrations, cultural performances, music, food and entertainment!\", \"date\": \"4 days ago\", \"position\": 4}, {\"title\": \"Events in Vizag | Book Tickets Online\", \"link\": \"https://www.district.in/events/upcoming-events-in-vizag?srsltid=AY6E962STir33IFv60GDi1tP3UQb-3B6x-vxWsFTYE8QJRFAAA6180Jz\", \"displayedLink\": \"https://www.district.in › Events\", \"snippet\": \"Club Tropicana – New Year 2027 | A Night in Paradise. ₹7999 onwards ; Gorillaz The Mountain Tour 2027 | Bengaluru. ₹5000 onwards ; The Atrium's New Year 2027.\", \"position\": 5}, {\"title\": \"Visakha Utsav 2027 Curtain Raiser at MGM Park Beach Road ...\", \"link\": \"https://www.facebook.com/manavizag.in/videos/vizags-festive-spirit-hits-beach-road-visakha-utsav-2027-curtain-raiser-at-mgm-p/4760963834149929/\", \"displayedLink\": \"4 reactions  ·  2 days ago\", \"snippet\": \"Vizag Utsav, a three-day night festival held on January 1st, 2nd, and 3rd : JANUARY 1ST, 2ND AND 3RD 2027'. NEW DATES JANUARY 1, 2 & 3, 2027'. ...\", \"date\": \"2 days ago\", \"position\": 6}, {\"title\": \"Andhra Pradesh to host tourism festivals across State from ...\", \"link\": \"https://www.thehindu.com/news/cities/Visakhapatnam/andhra-pradesh-to-host-tourism-festivals-across-state-from-january-2027/article71844591.ece\", \"displayedLink\": \"https://www.thehindu.com › ... › Cities › Visakhapatnam\", \"snippet\": \"Andhra Pradesh to host tourism festivals across State from January 2027. Visakha Utsav, Gandikota Utsav, Flamingo Festival and Araku Utsav among ...\", \"date\": \"3 days ago\", \"position\": 7}, {\"title\": \"Visakha Utsav 2027! …..full info in below  January 1–3 ...\", \"link\": \"https://www.instagram.com/reel/DhUCyWPS2L-/\", \"displayedLink\": \"6.5K+ likes  ·  1 day ago\", \"snippet\": \"The three day tourism festival, Visakha Utsav 2027, will begin on January 1, with a series of events planned at RK Beach, Beach Road and Gokul ...\", \"date\": \"1 day ago\", \"position\": 8}, {\"title\": \"Visakha Utsav\", \"link\": \"https://utsav.gov.in/public/view-event/visakha-utsav\", \"displayedLink\": \"https://utsav.gov.in › public › view-event › visakha-utsav\", \"snippet\": \"The event is organized to promote Visakhapatnam as a world tourist destination and to make Visakha Utsav as one of the leading festivals in the country.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Visakhapatnam attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vizag Port Visiting Hours & Entry Details\", \"link\": \"https://vizagtourism.org.in/visakhapatnam-port\", \"displayedLink\": \"https://vizagtourism.org.in › visakhapatnam-port\", \"snippet\": \"Timing Monday Closed / Holiday Tuesday 1:30 pm – 3:00 pm Wednesday 1:30 pm – 3:00 pm Thursday 1:30 pm – 3:00 pm Friday Closed / Holiday Saturday Closed\", \"rating\": 4, \"ratingCount\": 78, \"position\": 1}, {\"title\": \"Rushikonda Palace Vizag Opens Dec 27: Adults ₹100, Kids ...\", \"link\": \"https://www.facebook.com/vizaglifestylee/videos/comment-your-opinion-rushikonda-palace-open-to-public-from-dec-27th-adults-100-k/1155766827087149/\", \"displayedLink\": \"240+ reactions  ·  4 days ago\", \"snippet\": \"entry fees of Rs 100 for adults and Rs 50 for children, operating from 10am to 6pm. ENTRY FEE: ADULTS 100/ KIDS 50/ - Timings: 10am to 6pm. ' ...\", \"date\": \"4 days ago\", \"position\": 2}, {\"title\": \"THE 30 BEST Places to Visit in Visakhapatnam (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297588-Activities-Visakhapatnam_Visakhapatnam_District_Andhra_Pradesh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Visakhapatnam\", \"snippet\": \"There are entry fees for this. If you go to the main local attractions the admission fees will add up to around 500 INR.\", \"position\": 3}, {\"title\": \"Rushikonda Palace open to public from 27-12-26 Entry fee ...\", \"link\": \"https://www.instagram.com/reel/DhNIkLlS3DU/\", \"displayedLink\": \"6.2K+ likes  ·  4 days ago\", \"snippet\": \"Rushikonda Palace open to public from 27-12-26. Entry fee. Adult 100/- Kids 50/- Timings - 10am to 6pm Rushikonda place, Rushikonda beach, ...\", \"date\": \"4 days ago\", \"position\": 4}, {\"title\": \"Visakhapatnam-Theme-Brochure.pdf\", \"link\": \"https://www.apiic.in/wp-content/themes/custom-theme/assets/uploads/Visakhapatnam-Theme-Brochure.pdf\", \"displayedLink\": \"https://www.apiic.in › themes › assets › uploads\", \"snippet\": \"The main attractions include Siva Parvathi Statue, Shanku Chakra Naama, Ropeway to the hill, Art Gallery, Floral Clock, Jungle Trails, Food Courts, The best ...\", \"position\": 5}, {\"title\": \"Vizag's Royal Landmark Opens to Public!  Dec ...\", \"link\": \"https://www.facebook.com/hareesh.kandepalli/posts/vizags-royal-landmark-opens-to-public-%EF%B8%8F-dec-27do-follow-vizag_hareesh-for-more-u/29025040177174405/\", \"displayedLink\": \"150+ reactions  ·  3 days ago\", \"snippet\": \"🏛️✨ 🎟️ Adults: ₹100 | Children: ₹50 ⏰ Timings: 10 AM – 6 PM A new attraction for Vizag! Are you planning to visit? ❤️ Rushikonda, ...\", \"date\": \"3 days ago\", \"position\": 6}, {\"title\": \"23 Places to Visit in Visakhapatnam & Top Tourist Places\", \"link\": \"https://www.thrillophilia.com/destinations/visakhapatnam/places-to-visit\", \"displayedLink\": \"https://www.thrillophilia.com › ... › Visakhapatnam\", \"snippet\": \"Price: No Entry Fee Timings: Open 24 hours. Price: Rs. 5 for Entry. Free Entry Timings: Open 24 hours. Timings: Every day from 2:00 pm-8:30 pm.\", \"position\": 7}, {\"title\": \"Visakhapatnam 2026: Best Places to Visit & Things to Do in ...\", \"link\": \"https://www.stayvista.com/blog/visakhapatnam-tourism-2025-best-places-to-visit-and-things-to-do-in-vizag/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"Discover the top 10 must-visit spots in Vizag for an unforgettable experience. Explore breathtaking views, rich culture, and hidden gems.\", \"date\": \"12 Sept 2025\", \"position\": 8}, {\"title\": \"Tour Packages\", \"link\": \"https://tourism.ap.gov.in/toursList?type=Road&groupCode=5&adults=1&childs=0\", \"displayedLink\": \"https://tourism.ap.gov.in › toursList\", \"snippet\": \"Visakhapatnam Heritage Tour- NON AC. Dep: 09:00:00 Arri: 17:30:00. Service ... Closed on Monday) with Lunch & Entry Fees Boating Charges Extra. A/c Coach ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Odisha",
+   "city": "Bhubaneswar",
+   "dest": "Visakhapatnam",
+   "lang": "Odia",
+   "d1": "2027-03-05",
+   "d2": "2027-03-07",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ଭୁବନେଶ୍ୱରରୁ ବିଶାଖାପାଟଣା ୩ ଦିନିଆ ଯାତ୍ରା",
+   "summary": "ଏହି ୩ ଦିନିଆ ଯାତ୍ରାରେ ଆପଣ ଭୁବନେଶ୍ୱରରୁ ବିଶାଖାପାଟଣା ଯିବେ। ଏଠାରେ ଆର୍କେ ବିଚ୍, ଭିଏମଆରଡିଏ ଇନସ କୁରୁସୁରା ସବମେରିନ ମ୍ୟୁଜିୟମ ଏବଂ କୈଳାସଗିରି ବୁଲିବେ। ଏହି ଯାତ୍ରା ୨୦୨୦ ମାର୍ଚ୍ଚ ୫ ରୁ ୭ ତାରିଖ ପର୍ଯ୍ୟନ୍ତ ଅଟେ। ଦୁଇଜଣ ଯାତ୍ରୀଙ୍କ ପାଇଁ ଏହି ଯୋଜନା ବହୁତ ଭଲ।",
+   "why_visit": "ବିଶାଖାପାଟଣା ଏହାର ସୁନ୍ଦର ସମୁଦ୍ର କୂଳ ଏବଂ ଐତିହାସିକ ସ୍ଥାନ ପାଇଁ ପ୍ରସିଦ୍ଧ। ଏଠାରେ ଆପଣ ବିଜୟ ଆଟ୍ ସି ୱାର ମେମୋରିଆଲ, ରୋସ ହିଲ ଚର୍ଚ୍ଚ ଏବଂ ହାୱା ମହଲ ଦେଖିପାରିବେ। ଏହି ସ୍ଥାନଗୁଡିକ ପର୍ଯ୍ୟଟକମାନଙ୍କୁ ବହୁତ ଆକର୍ଷିତ କରିଥାଏ।",
+   "weather": "ଗତ ବର୍ଷ ମାର୍ଚ୍ଚ ମାସରେ ଦିନର ତାପମାତ୍ରା 23 ରୁ 34 ଡିଗ୍ରୀ ମଧ୍ୟରେ ଥିଲା। ବର୍ଷା 0 ରୁ 1.1 ମିମି ହୋଇଥିଲା। ତୃତୀୟ ଦିନରେ 24 ରୁ 30 ଡିଗ୍ରୀ ତାପମାତ୍ରା ରହିଥିଲା। ହାଲୁକା ସୁତା ପୋଷାକ ପିନ୍ଧନ୍ତୁ। ଏହି ତାପମାତ୍ରା ଗତ ବର୍ଷର ତଥ୍ୟ।",
+   "packing": [
+    "ହାଲୁକା ସୁତା ପୋଷାକ ପିନ୍ଧିବା ପାଇଁ",
+    "ସୂର୍ଯ୍ୟରୁ ରକ୍ଷା ପାଇବା ପାଇଁ ଚଷମା",
+    "ସମୁଦ୍ର କୂଳରେ ଚାଲିବା ପାଇଁ ଜୋତା",
+    "ଛତା କିମ୍ବା ରେନକୋଟ୍ ଆଣିବା ପାଇଁ",
+    "ଦୈନନ୍ଦିନ ବ୍ୟବହାର ପାଇଁ ଔଷଧ",
+    "କ୍ୟାମେରା ଏବଂ ପାୱାର ବ୍ୟାଙ୍କ",
+    "ସ୍ୱିମିଂ ପୁଲ ପାଇଁ ଗାଧୋଇବା ପୋଷାକ"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "ଟ୍ରେନ",
+     "from": "ଭୁବନେଶ୍ୱର",
+     "to": "ବିଶାଖାପାଟଣା",
+     "duration": "6h 55m",
+     "fare": "195 ରୁ 2130 ଟଙ୍କା ପ୍ରତି ବ୍ୟକ୍ତି",
+     "how": "ପ୍ରଥମେ ଭୁବନେଶ୍ୱର ଷ୍ଟେସନକୁ ଯାଆନ୍ତୁ। ସେଠାରେ ଭିସାଖାପାଟଣା ଯାଉଥିବା ଟ୍ରେନ ଯେପରିକି ଇଣ୍ଟରସିଟି ଏସଏଫ ଏକ୍ସପ୍ରେସ ଧରନ୍ତୁ। ଟ୍ରେନ ଯାତ୍ରା ପରେ ବିଶାଖାପାଟଣା ଷ୍ଟେସନରେ ଓହ୍ଲାନ୍ତୁ। ଶେଷରେ ଷ୍ଟେସନରୁ ହୋଟେଲ କିମ୍ବା ବୁଲିବା ସ୍ଥାନକୁ ଅଟୋ କିମ୍ବା ଟ୍ୟାକ୍ସି ନିଅନ୍ତୁ।"
+    },
+    {
+     "mode": "flight",
+     "option": "ଫ୍ଲାଇଟ",
+     "from": "ଭୁବନେଶ୍ୱର",
+     "to": "ବିଶାଖାପାଟଣା",
+     "duration": "1h 25m",
+     "fare": "4585 ରୁ 8610 ଟଙ୍କା ପ୍ରତି ବ୍ୟକ୍ତି",
+     "how": "ପ୍ରଥମେ ଭୁବନେଶ୍ୱର ବିମାନବନ୍ଦରକୁ ଯାଆନ୍ତୁ। ସେଠାରୁ ବିଶାଖାପାଟଣା ବିମାନବନ୍ଦରକୁ ସିଧାସଳଖ ଫ୍ଲାଇଟ ନିଅନ୍ତୁ। ବିମାନବନ୍ଦରରୁ ବାହାରିବା ପରେ ହୋଟେଲ କିମ୍ବା ବୁଲିବା ସ୍ଥାନକୁ ପହଞ୍ଚିବା ପାଇଁ କ୍ୟାବ କିମ୍ବା ବସ୍ ବ୍ୟବହାର କରନ୍ତୁ।"
+    }
+   ],
+   "recommended_mode": "ଟ୍ରେନ ଯାତ୍ରା ସବୁଠାରୁ ଭଲ କାରଣ ଏହାର ଭଡ଼ା କମ୍ ଏବଂ ବିଶାଖାପାଟଣା ଷ୍ଟେସନ ସହର କେନ୍ଦ୍ର ପାଖରେ ଅଛି। ଫ୍ଲାଇଟ ଭଡ଼ା ବହୁତ ଅଧିକ।",
+   "return_trip": "ଫେରିବା ସମୟରେ ମଧ୍ୟ ଆପଣ ଟ୍ରେନ କିମ୍ବା ଫ୍ଲାଇଟ ବ୍ୟବହାର କରିପାରିବେ। ବିଶାଖାପାଟଣା ଷ୍ଟେସନରୁ ଭୁବନେଶ୍ୱର ଫେରିବା ପାଇଁ ସମାନ ଟ୍ରେନ ବିକଳ୍ପ ଉପଲବ୍ଧ ଅଛି।",
+   "hotel_reason": "ନୋଭୋଟେଲ ବିଶାଖାପାଟଣା ବରୁଣ ବିଚ୍ (Novotel Visakhapatnam Varun Beach) ଏକ ସୁନ୍ଦର ହୋଟେଲ। ଏଠାରେ ୨ଟି ରେଷ୍ଟୁରାଣ୍ଟ, ସ୍ପା ଏବଂ ଇନଫିନିଟି ପୁଲ ଅଛି। ଏହାର ରେଟିଂ 4.6।",
+   "local_transport": [
+    {
+     "mode": "auto",
+     "best_for": "ଛୋଟ ଦୂରତା ଯାତ୍ରା",
+     "cost": "200 ଟଙ୍କା ପ୍ରତି ଦିନ"
+    },
+    {
+     "mode": "bike",
+     "best_for": "ସ୍ୱାଧୀନ ବୁଲାବୁଲି",
+     "cost": "350 ରୁ 800 ଟଙ୍କା ପ୍ରତି ଦିନ"
+    },
+    {
+     "mode": "taxi",
+     "best_for": "ପରିବାର ଯାତ୍ରା",
+     "cost": "1100 ରୁ 2500 ଟଙ୍କା ପ୍ରତି ଦିନ"
+    }
+   ],
+   "costs": [
+    {
+     "item": "ଯାତାୟାତ",
+     "amount": 2000
+    },
+    {
+     "item": "ରହିବା",
+     "amount": 12000
+    },
+    {
+     "item": "ଖାଦ୍ୟ",
+     "amount": 4000
+    },
+    {
+     "item": "ସ୍ଥାନୀୟ ପରିବହନ",
+     "amount": 1500
+    },
+    {
+     "item": "ପ୍ରବେଶ ଶୁଳ୍କ",
+     "amount": 1000
+    }
+   ],
+   "festivals": "ମାର୍ଚ୍ଚ ମାସରେ ବିଶାଖାପାଟଣାରେ କୌଣସି ବଡ଼ ପର୍ବ ନାହିଁ। କିନ୍ତୁ ଜାନୁଆରୀରେ ବିଶାଖା ଉତ୍ତସବ ପାଳନ କରାଯାଏ। ଆପଣ ସ୍ଥାନୀୟ ସଂସ୍କୃତି ଏବଂ ସଙ୍ଗୀତ ଉପଭୋଗ କରିପାରିବେ। ଖାଦ୍ୟ ଏବଂ ମନୋରଞ୍ଜନର ବ୍ୟବସ୍ଥା ମଧ୍ୟ ରହିବ।",
+   "tips": [
+    "ସବମେରିନ ମ୍ୟୁଜିୟମ ଟିକେଟ ଅନଲାଇନରେ ବୁକ କରନ୍ତୁ",
+    "ସମୁଦ୍ର କୂଳରେ ସୂର୍ଯ୍ୟୋଦୟ ଦେଖିବାକୁ ଭୁଲନ୍ତୁ ନାହିଁ",
+    "କୈଳାସଗିରି ମନ୍ଦିରକୁ ଯିବା ପୂର୍ବରୁ ସମୟ ଯାଞ୍ଚ କରନ୍ତୁ",
+    "ହୋଟେଲରେ ଇନଫିନିଟି ପୁଲ ବ୍ୟବହାର ପାଇଁ ସୁଇମସୁଟ ଆଣନ୍ତୁ",
+    "ସ୍ଥାନୀୟ ଖାଦ୍ୟ ଯେପରିକି ବଙ୍ଗାଳି ମିଠା ଚେଷ୍ଟା କରନ୍ତୁ",
+    "ଟ୍ରାଫିକରୁ ବଞ୍ଚିବା ପାଇଁ ସକାଳୁ ବୁଲିବାକୁ ଯାଆନ୍ତୁ"
+   ]
+  },
+  "days": [
+   {
+    "title": "ବିଶାଖାପାଟନମ ଆଗମନ ଏବଂ ସମୁଦ୍ର କୂଳର ମଜା",
+    "note": "ଆଜି ବିଶାଖାପାଟନମରେ ପହଞ୍ଚି ସମୁଦ୍ର କୂଳରେ ବୁଲିବା ଏବଂ ସ୍ୱାଦିଷ୍ଟ ଖାଦ୍ୟର ମଜା ନେଇ ଦିନଟିକୁ ଶେଷ କରନ୍ତୁ। ଆସନ୍ତାକାଲି ଆହୁରି ଅନେକ ସ୍ଥାନ ଦେଖିବାର ଅଛି।",
+    "cost": "ପ୍ରାୟ ୧୫୦୦ ଟଙ୍କା ପ୍ରତି ବ୍ୟକ୍ତି",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Novotel Visakhapatnam Varun Beach",
+      "name": "Novotel Visakhapatnam Varun Beach (ନୋଭୋଟେଲ ବିଶାଖାପାଟଣା ବରୁଣ ବିଚ୍)",
+      "activity": "ଏହି ସୁନ୍ଦର ହୋଟେଲରେ ପହଞ୍ଚିବା ପରେ ନିଜର ରୁମ୍‌ରେ ବିଶ୍ରାମ ନିଅନ୍ତୁ। ଏହାର ସ୍ପା, ଇନଫିନିଟି ପୁଲ୍ ଏବଂ ରେଷ୍ଟୁରାଣ୍ଟଗୁଡ଼ିକ ବହୁତ ଭଲ। ବିଶାଖାପାଟଣା ସହରରେ ପହଞ୍ଚିବା ପରେ ଆରାମ କରିବା ପାଇଁ ଏହା ଏକ ଉପଯୁକ୍ତ ସ୍ଥାନ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ହୋଟେଲର ରିସେପ୍ସନ୍‌ରେ ଆଗରୁ ବୁକିଂ ନିଶ୍ଚିତ କରିନିଅନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 39865,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Dakshin, The Celebrated Tastes of Southern India",
+      "name": "Dakshin, The Celebrated Tastes of Southern India (ଦକ୍ଷିଣ, ଦି ସେଲିବ୍ରେଟେଡ୍ ଟେଷ୍ଟସ୍ ଅଫ୍ ସାଉଦର୍ଣ୍ଣ ଇଣ୍ଡିଆ)",
+      "activity": "ଏଠାରେ ଦକ୍ଷିଣ ଭାରତୀୟ ଖାଦ୍ୟର ସ୍ୱାଦ ଉପଭୋଗ କରନ୍ତୁ। ଏହାର ରେଟିଂ ୪.୮ ଏବଂ ଏହା ୧୦୨୫ ରିଭ୍ୟୁରୁ ପ୍ରମାଣିତ। ସ୍ଥାନୀୟ ତଥା ପାରମ୍ପରିକ ଖାଦ୍ୟ ଚାଖିବା ପାଇଁ ଏହା ଏକ ଶ୍ରେଷ୍ଠ ସ୍ଥାନ।",
+      "travel": "ହୋଟେଲରୁ ୦.୫ କିମି ଦୂର, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹୫୦ ରୁ ₹୧୦୦।",
+      "dish": "ଭେଜ୍ ବିରିୟାନି (Veg Biryani) ବା ନନ୍-ଭେଜ୍ ଚେଟ୍ଟିନାଡ୍ (Non-veg Chettinad), ନାନ୍ (Naan)",
+      "price": "ପ୍ରାୟ ₹୪୦୦",
+      "fee": "",
+      "tip": "ଭିଡ଼ ସମୟକୁ ଏଡ଼ାଇବା ପାଇଁ ଠିକ୍ ସମୟରେ ପହଞ୍ଚନ୍ତୁ।",
+      "rating": 4.8,
+      "ratingCount": 1025,
+      "hr": "12:30–2:45 PM, 7–11:45 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 105,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "RK Beach",
+      "name": "RK Beach (ଆର.କେ. ବିଚ୍)",
+      "activity": "ଏହି ପ୍ରସିଦ୍ଧ ସମୁଦ୍ର କୂଳରେ ବୁଲିବାର ମଜା ନିଅନ୍ତୁ। ଏହାର ରେଟିଂ ୪.୫ ଏବଂ ୫୧୮୦୯ ରିଭ୍ୟୁ ରହିଛି। ସନ୍ଧ୍ୟା ସମୟରେ ଏଠାରେ ସୁନ୍ଦର ଦୃଶ୍ୟ ଦେଖିବା ସହ ପବନର ମଜା ନେବା ବହୁତ ଭଲ ଅନୁଭୂତି ଦେବ।",
+      "travel": "ରେଷ୍ଟୁରାଣ୍ଟରୁ ୦.୫ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹୫୦ ରୁ ₹୧୦୦।",
+      "dish": "",
+      "price": "",
+      "fee": "ପ୍ରାୟ ₹୫୦ ରୁ ₹୨୦୦ ଭିତରେ, ଗେଟ୍‌ରେ ଚେକ୍ କରନ୍ତୁ",
+      "tip": "ସମୁଦ୍ର କୂଳରେ ସୂର୍ଯ୍ୟାସ୍ତ ଦେଖିବା ପାଇଁ ଏକ ଭଲ ସ୍ଥାନ।",
+      "rating": 4.5,
+      "ratingCount": 51809,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 80,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "VMRDA INS Kursura Submarine Museum",
+      "name": "VMRDA INS Kursura Submarine Museum (ଭିଏମଆରଡିଏ ଆଇଏନଏସ କୁର୍ସୁରା ସବମେରିନ ମ୍ୟୁଜିୟମ)",
+      "activity": "ଏହି ସବମେରିନ ମ୍ୟୁଜିୟମ ଏବଂ ପୂର୍ବତନ ନୌସେନା ଜାହାଜ ପରିଦର୍ଶନ କରନ୍ତୁ। ଅବସରପ୍ରାପ୍ତ ସୈନିକମାନେ କ୍ୟାବିନ୍ ଟୁର୍ କରାନ୍ତି। ଏହାର ରେଟିଂ ୪.୬। ଇତିହାସ ଏବଂ ସାମରିକ ଜ୍ଞାନ ବୃଦ୍ଧି ପାଇଁ ଏହା ଏକ ଚମତ୍କାର ସ୍ଥାନ।",
+      "travel": "ଆର.କେ. ବିଚ୍‌ରୁ ୨.୦ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹୧୦୦ ରୁ ₹୧୫୦।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ଜାହାଜ ଭିତରେ ଫଟୋ ଉଠାଇବାକୁ ଅନୁମତି ଅଛି କି ନାହିଁ ପଚାରି ନିଅନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 55220,
+      "hr": "10 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:00 PM",
+      "start": 1080,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Novotel Visakhapatnam Varun Beach",
+      "name": "Novotel Visakhapatnam Varun Beach (ନୋଭୋଟେଲ ବିଶାଖାପାଟଣା ବରୁଣ ବିଚ୍)",
+      "activity": "ପୁଣିଥରେ ହୋଟେଲକୁ ଫେରି ୬୦ ମିନିଟ୍ ବିଶ୍ରାମ ନିଅନ୍ତୁ। ଏହାର ସ୍ପା, ସୁଇଟ୍ ରୁମ୍ ଏବଂ ପୁଲ୍ ସୁବିଧା ଆପଣଙ୍କୁ ଦିନସାରାର ଥକାପଣ ଦୂର କରିବାରେ ସାହାଯ୍ୟ କରିବ।",
+      "travel": "ମ୍ୟୁଜିୟମରୁ ୨.୫ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹୧୦୦ ରୁ ₹୧୫୦।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ସ୍ପା ବୁକିଂ ପାଇଁ ରିସେପ୍ସନ୍ ସହିତ କଥା ହୁଅନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 39865,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "WelcomCafe Oceanic Restaurant",
+      "name": "WelcomCafe Oceanic Restaurant (ୱେଲକମ୍‌କ୍ୟାଫେ ଓସେନିକ୍ ରେଷ୍ଟୁରାଣ୍ଟ)",
+      "activity": "ହୋଟେଲର ଏହି ମଲ୍ଟିକୁଜିନ୍ ରେଷ୍ଟୁରାଣ୍ଟରେ ସମୁଦ୍ର କୂଳର ସୁନ୍ଦର ଦୃଶ୍ୟ ଉପଭୋଗ କରି ରାତ୍ରିଭୋଜନ କରନ୍ତୁ। ଏହାର ରେଟିଂ ୪.୭ ଏବଂ ୧୬୨୦ ରିଭ୍ୟୁ ରହିଛି। ବୁଫେ ଏବଂ ସମୁଦ୍ର ପବନ ସହ ରାତ୍ରିଭୋଜନ ଏକ ସ୍ମରଣୀୟ ଅନୁଭୂତି ହେବ।",
+      "travel": "ହୋଟେଲରୁ ୦.୫ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹୫୦ ରୁ ₹୧୦୦।",
+      "dish": "ଗ୍ରିଲ୍ ଫିସ୍ (Non-veg Grill Fish) ବା ପନିର ଟିକ୍କା (Veg Paneer Tikka), ରସୁଣ ନାନ୍ (Garlic Naan)",
+      "price": "ପ୍ରାୟ ₹୬୦୦",
+      "fee": "",
+      "tip": "ରାତ୍ରିଭୋଜନ ପାଇଁ ଆଗରୁ ଟେବୁଲ୍ ବୁକ୍ କରିନିଅନ୍ତୁ।",
+      "rating": 4.7,
+      "ratingCount": 1620,
+      "hr": "7 AM–11:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ୟାାରାଡା ଏବଂ କୈଳାସଗିରିର ଦର୍ଶନ",
+    "note": "ସନ୍ଧ୍ୟାରେ ମନ୍ଦିର ଦର୍ଶନ ସାରି ସେଲିବ୍ରେସନ୍ସ ରେଷ୍ଟୁରାଣ୍ଟରେ ରାତ୍ରି ଭୋଜନ କରନ୍ତୁ। ଦିନଟି ବହୁତ ବ୍ୟସ୍ତବହୁଳ ଥିଲା, ତେଣୁ ଆରାମରେ ବିଶ୍ରାମ ନିଅନ୍ତୁ।",
+    "cost": "ପ୍ରାୟ ₹2500 ରୁ ₹3500 ପ୍ରତି ବ୍ୟକ୍ତି",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "THE SQUARE",
+      "name": "ଦି ସ୍କୋୟାର୍ (THE SQUARE)",
+      "activity": "ଏହି ସୁନ୍ଦର ଏବଂ ଉଜ୍ଜ୍ୱଳ ରେଷ୍ଟୁରାଣ୍ଟରେ ଚାଇନିଜ୍ ଏବଂ ଉତ୍ତର ଭାରତୀୟ ବୁଫେ ଉପଭୋଗ କରନ୍ତୁ। ବିଶାଳ ସ୍ଥାନ ହୋଇଥିବାରୁ ପରିବାର ସହ ଆରାମରେ ବସି ଭୋଜନ କରିବା ପାଇଁ ଏହା ବହୁତ ଭଲ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ବୁଫେରେ ବିଭିନ୍ନ ପ୍ରକାରର ଖାଦ୍ୟ ଥାଏ, ତେଣୁ ନିଜ ପସନ୍ଦ ଅନୁଯାୟୀ ବାଛନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 1773,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:45 AM",
+      "start": 585,
+      "dur": 105,
+      "leg": {
+       "km": 13.0,
+       "min": 35
+      },
+      "en": "Vizag Yarada beach",
+      "name": "ବିଜାଗ ୟାରାଡା ବିଚ୍ (Vizag Yarada beach)",
+      "activity": "ଏହି ସୁନ୍ଦର ସମୁଦ୍ର କୂଳରେ ବୁଲିବାର ମଜା ନିଅନ୍ତୁ। ଏଠାରେ ପ୍ରାକୃତିକ ସୌନ୍ଦର୍ଯ୍ୟ ଏବଂ ଶାନ୍ତ ପରିବେଶ ଥିବାରୁ ଫଟୋ ଉଠାଇବା ଏବଂ ମନୋରଞ୍ଜନ ପାଇଁ ଏହା ଏକ ଶ୍ରେଷ୍ଠ ସ୍ଥାନ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ 13.0 କିମି, ପ୍ରାୟ 35 ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹300 ରୁ ₹500।",
+      "dish": "",
+      "price": "",
+      "fee": "ପ୍ରାୟ ₹500 (ମୁଖ୍ୟ ସ୍ଥାନୀୟ ଆକର୍ଷଣର ପ୍ରବେଶ ଶୁଳ୍କ ମିଶାଇ)",
+      "tip": "ସମୁଦ୍ର କୂଳରେ ଥଣ୍ଡା ପବନ ଅନୁଭବ କରନ୍ତୁ ଏବଂ ସୁନ୍ଦର ଦୃଶ୍ୟ ଉପଭୋଗ କରନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 2422,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 60,
+      "leg": {
+       "km": 20.5,
+       "min": 60
+      },
+      "en": "Kailasa Giri",
+      "name": "କୈଳାସଗିରି (Kailasa Giri)",
+      "activity": "ଏହି ପାହାଡ଼ିଆ ପାର୍କରେ ପାରାଗ୍ଲାଇଡିଂ, ମିନି-ରେଳଗାଡ଼ି ଏବଂ ହିନ୍ଦୁ ମୂର୍ତ୍ତିଗୁଡ଼ିକ ଦେଖନ୍ତୁ। କେବୁଲ୍ କାର୍ ଯୋଗେ ଉପରକୁ ଯାଇ ସମୁଦ୍ରର ମନୋରମ ଦୃଶ୍ୟ ଦେଖିବା ଏଠାରେ ବହୁତ ରୋମାଞ୍ଚକର।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ 20.5 କିମି, ପ୍ରାୟ 60 ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹500 ରୁ ₹700।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "କେବୁଲ୍ କାର୍ ଏବଂ ମିନି-ରେଳର ମଜା ନିଶ୍ଚୟ ନିଅନ୍ତୁ, ଦୃଶ୍ୟ ବହୁତ ସୁନ୍ଦର ଥାଏ।",
+      "rating": 4.5,
+      "ratingCount": 11674,
+      "hr": "10 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:55 PM",
+      "start": 835,
+      "dur": 60,
+      "leg": {
+       "km": 7.5,
+       "min": 25
+      },
+      "en": "Hotel Jas Vizag",
+      "name": "ହୋଟେଲ ଜାସ ଭିଜାଗ (Hotel Jas Vizag)",
+      "activity": "ଏହି ଆନ୍ଧ୍ର ରେଷ୍ଟୁରାଣ୍ଟରେ ସୁସ୍ୱାଦୁ ସ୍ଥାନୀୟ ଖାଦ୍ୟ ଖାଆନ୍ତୁ। ଉଚ୍ଚ ମାନ୍ୟତା ଥିବାରୁ ସ୍ୱାଦିଷ୍ଟ ପରିବେଶରେ ଶାନ୍ତିରେ ମଧ୍ୟାହ୍ନ ଭୋଜନ କରିବା ପାଇଁ ଏହା ଉପଯୁକ୍ତ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ 7.5 କିମି, ପ୍ରାୟ 25 ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹200 ରୁ ₹300।",
+      "dish": "ଭେଜ୍ ଗୋଙ୍ଗୁରା ପକୁଡ଼ି, ନନ୍-ଭେଜ୍ ଚିକେନ୍ ଦୋସା",
+      "price": "₹400 ରୁ ₹600",
+      "fee": "",
+      "tip": "",
+      "rating": 4.8,
+      "ratingCount": 5841,
+      "hr": "11:30 AM–3:30 PM, 6:30–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:20 PM",
+      "start": 920,
+      "dur": 60,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "VMRDA-Kailasagiri",
+      "name": "ଭିଏମଆରଡିଏ-କୈଳାସଗିରି (VMRDA-Kailasagiri)",
+      "activity": "ଏହି ପାହାଡ଼ିଆ ପାର୍କରେ ବିଶାଳ ଶିବ ମୂର୍ତ୍ତି ଏବଂ ଜଙ୍ଗଲ ଓ ସମୁଦ୍ରର ସୁନ୍ଦର ଦୃଶ୍ୟ ଦେଖନ୍ତୁ। ପ୍ରକୃତି ପ୍ରେମୀଙ୍କ ପାଇଁ ଏହା ଏକ ଶାନ୍ତ ଏବଂ ଆକର୍ଷଣୀୟ ସ୍ଥାନ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ 8.0 କିମି, ପ୍ରାୟ 25 ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹200 ରୁ ₹300।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ବିଶାଳ ଶିବ ମୂର୍ତ୍ତି ପାଖରେ ଫଟୋ ଉଠାଇବାକୁ ଭୁଲନ୍ତୁ ନାହିଁ।",
+      "rating": 4.4,
+      "ratingCount": 61288,
+      "hr": "10 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:05 PM",
+      "start": 1025,
+      "dur": 60,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "Sri Varaha Lakshmi Narasimha Swami vari devasthanam",
+      "name": "ଶ୍ରୀ ବରାହ ଲକ୍ଷ୍ମୀ ନରସିଂହ ସ୍ୱାମୀ ମନ୍ଦିର (Sri Varaha Lakshmi Narasimha Swami vari devasthanam)",
+      "activity": "ଏହି ପାହାଡ଼ ଉପରେ ଥିବା ହିନ୍ଦୁ ମନ୍ଦିରରେ ବିଷ୍ଣୁଙ୍କ ଅବତାର ନରସିଂହଙ୍କ ବିଶାଳ ମନ୍ଦିର ଦର୍ଶନ କରନ୍ତୁ। ଆଧ୍ୟାତ୍ମିକ ଶାନ୍ତି ଏବଂ ଐତିହାସିକ ସ୍ଥାପତ୍ୟ ଦେଖିବା ପାଇଁ ଏହା ଏକ ଭଲ ସ୍ଥାନ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ 15.0 କିମି, ପ୍ରାୟ 45 ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹400 ରୁ ₹600।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ମନ୍ଦିର ପରିସରରେ ଶାନ୍ତିରେ କିଛି ସମୟ ବିତାନ୍ତୁ ଏବଂ ଆଶୀର୍ବାଦ ନିଅନ୍ତୁ।",
+      "rating": 4.7,
+      "ratingCount": 71022,
+      "hr": "7–11:30 AM, 12:30–2:30 PM, 3:30–7 PM, 8:30–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:25 PM",
+      "start": 1165,
+      "dur": 60,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "CELEBRATIONS RESTAURANT",
+      "name": "ସେଲିବ୍ରେସନ୍ସ ରେଷ୍ଟୁରାଣ୍ଟ (CELEBRATIONS RESTAURANT)",
+      "activity": "ଏହି କଣ୍ଟିନେଣ୍ଟାଲ୍ ରେଷ୍ଟୁରାଣ୍ଟରେ ରାତ୍ରି ଭୋଜନ କରନ୍ତୁ। ଭଲ ପରିବେଶ ଏବଂ ସ୍ୱାଦିଷ୍ଟ ଖାଦ୍ୟ ସହ ଦିନର ଶେଷ କରିବା ପାଇଁ ଏହା ଏକ ଉତ୍ତମ ବିକଳ୍ପ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ 8.5 କିମି, ପ୍ରାୟ 25 ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹200 ରୁ ₹300।",
+      "dish": "ଭେଜ୍ ମିକ୍ସ ଭେଜ୍, ନନ୍-ଭେଜ୍ ଗ୍ରିଲ୍ ଚିକେନ୍",
+      "price": "₹500 ରୁ ₹700",
+      "fee": "",
+      "tip": "",
+      "rating": 4.6,
+      "ratingCount": 5838,
+      "hr": "11 AM–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ବିଶାଖାପାଟନମରୁ ପ୍ରତ୍ୟାବର୍ତ୍ତନ",
+    "note": "ଆଜି ବିଶାଖାପାଟନମରୁ ଭୁବନେଶ୍ୱର ଫେରିବା ପାଇଁ ଯାତ୍ରା ଆରମ୍ଭ ହେବ। ରାସ୍ତାରେ ପ୍ରାୟ ୫୦୦ କିଲୋମିଟର ଦୂରତା ଅତିକ୍ରମ କରିବାକୁ ପଡ଼ିବ। ଗାଡ଼ି ଭଡ଼ା କିମ୍ବା ବସ୍ ଟିକେଟ୍ ମୂଲ୍ୟ ଯାଞ୍ଚ କରି ନିଅନ୍ତୁ।",
+    "cost": "₹1400 ରୁ ₹1600",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Varun's Eat Restaurant (Varun Beach Inox)",
+      "name": "ଭରୁଣସ୍ ଇଟ୍ ରେଷ୍ଟୁରାଣ୍ଟ (Varun Beach Inox)",
+      "activity": "ସକାଳୁ ଏହି ଉତ୍ତର ଭାରତୀୟ ରେଷ୍ଟୁରାଣ୍ଟରେ ଜଳଖିଆ ଖାଆନ୍ତୁ। ସମୁଦ୍ର କୂଳରେ ବସି ଗରମ ଜଳଖିଆ ଉପଭୋଗ କରିବା ଦିନର ଆରମ୍ଭ ପାଇଁ ବହୁତ ଭଲ।",
+      "travel": "",
+      "dish": "ପନିର ଟିକ୍କା (Veg), ବଟର ନାନ୍ (Veg)",
+      "price": "₹250",
+      "fee": "",
+      "tip": "ସକାଳର ଭିଡ଼ରୁ ବଞ୍ଚିବା ପାଇଁ ଟିକେ ଶୀଘ୍ର ପହଞ୍ଚନ୍ତୁ।",
+      "rating": 4.4,
+      "ratingCount": 2664,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Victory At Sea War Memorial",
+      "name": "ଭିକ୍ଟୋରୀ ଆଟ୍ ସି ୱାର୍ ମେମୋରିଆଲ୍",
+      "activity": "ଏହି ସମୁଦ୍ର କୂଳ ପାର୍କକୁ ଯାଇ ୧୯୭୧ ମସିହାର ଭାରତୀୟ ନୌସେନା ବିଜୟର ସ୍ମୃତି ଚାରଣ କରନ୍ତୁ। ଏଠାରେ ଥିବା ଏକ ଉଚ୍ଚ ଲାଲ୍ ସ୍ମାରକୀ, ଟ୍ୟାଙ୍କ୍ ଏବଂ ବିମାନ ଦେଖିବା ଯୋଗ୍ୟ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୩.୦ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹100 ରୁ ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "ପ୍ରାୟ ₹500 ମୋଟ, ଗେଟ୍ ପାଖରେ ଯାଞ୍ଚ କରନ୍ତୁ",
+      "tip": "ସ୍ମାରକୀ ପାଖରେ ଫଟୋ ଉଠାଇବାକୁ ଭୁଲନ୍ତୁ ନାହିଁ।",
+      "rating": 4.6,
+      "ratingCount": 6595,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:45 AM",
+      "start": 645,
+      "dur": 60,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "Ross Hill Church",
+      "name": "ରସ୍ ହିଲ୍ ଚର୍ଚ୍ଚ (Ross Hill Church)",
+      "activity": "ଏହି ପାହାଡ଼ ଉପରେ ଥିବା ଧଳା ଖ୍ରୀଷ୍ଟିଆନ ଚର୍ଚ୍ଚକୁ ଯାଇ ସମୁଦ୍ର ଏବଂ ବନ୍ଦର ଦୃଶ୍ୟ ଉପଭୋଗ କରନ୍ତୁ। ଏହାର ସୁନ୍ଦର ଦୃଶ୍ୟ ପର୍ଯ୍ୟଟକମାନଙ୍କୁ ଆକର୍ଷିତ କରେ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୮.୫ କିମି, ପ୍ରାୟ ୨୫ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹200 ରୁ ₹300।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ଚର୍ଚ୍ଚ ଭିତରେ ଶାନ୍ତିରେ କିଛି ସମୟ ବିତାନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 7588,
+      "hr": "5 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Hawa Mahal",
+      "name": "ହୱା ମହଲ",
+      "activity": "ରାଜାଙ୍କ ଗ୍ରୀଷ୍ମକାଳୀନ ବାସସ୍ଥାନ ଭାବରେ ନିର୍ମିତ ଏହି ଐତିହାସିକ ପ୍ରାସାଦକୁ ଦେଖନ୍ତୁ। ଏଠାରେ ସମୁଦ୍ର ଦୃଶ୍ୟ ସହ ଏହା ବର୍ତ୍ତମାନ ଏକ ବିବାହ ସ୍ଥାନ ଭାବରେ ବ୍ୟବହୃତ ହେଉଛି।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୫.୦ କିମି, ପ୍ରାୟ ୧୫ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹100 ରୁ ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "ପ୍ରାୟ ₹500 ମୋଟ, ଗେଟ୍ ପାଖରେ ଯାଞ୍ଚ କରନ୍ତୁ",
+      "tip": "ପ୍ରାସାଦର ବାହାର ପଟରୁ ସମୁଦ୍ର ଦୃଶ୍ୟ ବହୁତ ସୁନ୍ଦର ଦେଖାଯାଏ।",
+      "rating": 4.3,
+      "ratingCount": 1387,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "KAI",
+      "name": "କାଇ (KAI)",
+      "activity": "ଏହି ଏସୀୟ ରେଷ୍ଟୁରାଣ୍ଟରେ ମଧ୍ୟାହ୍ନ ଭୋଜନ କରନ୍ତୁ। ଏହାର ଉଚ୍ଚ ରେଟିଂ ଏବଂ ସ୍ୱାଦିଷ୍ଟ ଖାଦ୍ୟ ଏହାକୁ ବିଶାଖାପାଟନମର ଏକ ଶ୍ରେଷ୍ଠ ସ୍ଥାନ କରିଥାଏ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୧.୦ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹50 ରୁ ₹100।",
+      "dish": "ଭେଜ୍ ଥାଇ ଗ୍ରୀନ୍ କରୀ (Veg), ପିନଟ୍ ନୁଡଲ୍ସ (Veg)",
+      "price": "₹500",
+      "fee": "",
+      "tip": "ସକାଳର ଭିଡ଼ ପରେ ମଧ୍ୟାହ୍ନରେ ଖାଇଲେ ଭଲ ସେବା ମିଳିବ।",
+      "rating": 4.7,
+      "ratingCount": 1490,
+      "hr": "12–2:45 PM, 7–11:45 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Novotel Visakhapatnam Varun Beach",
+      "name": "ନୋଭୋଟେଲ୍ ବିଶାଖାପାଟନମ ଭରୁଣ ବିଚ୍ (Novotel Visakhapatnam Varun Beach)",
+      "activity": "ହୋଟେଲକୁ ଫେରି ଚେକ୍ ଆଉଟ୍ କରନ୍ତୁ ଏବଂ ଘରକୁ ଯାତ୍ରା ଆରମ୍ଭ କରନ୍ତୁ। ଏହି ହୋଟେଲରେ ସୁନ୍ଦର କୋଠରୀ, ସ୍ପା ଏବଂ ଇନଫିନିଟି ପୁଲ୍ ରହିଛି।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୦.୫ କିମି, ପ୍ରାୟ ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ। ଭଡ଼ା ପ୍ରାୟ ₹50 ରୁ ₹100।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ଯାତ୍ରା ପୂର୍ବରୁ ନିଜର ସମସ୍ତ ଜିନିଷପତ୍ର ଯାଞ୍ଚ କରି ନିଅନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 39865,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 34,
+     "lo": 23,
+     "mm": 0
+    },
+    {
+     "hi": 32,
+     "lo": 25,
+     "mm": 1.1
+    },
+    {
+     "hi": 30,
+     "lo": 24,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Novotel Visakhapatnam Varun Beach",
+    "rating": 4.6,
+    "ratingCount": 39865,
+    "address": "Beach Rd, Krishna Nagar, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India",
+    "phone": "+91 89128 22222",
+    "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=7535&merchantid=seo-maps-IN-7535&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhJ-d6ksgr95VMwwH7b-0lqwv8H8aghE1UPILJam-Yff6C9kVI6NZ61MA8OPkdDCImoaJwmbHa5QwfPKKhwy4fB5K-9oD98tXb_Jh85_Ntrst-LKd68-GGJcXz7BVdY1vqwmwFbCg",
+    "type": "Hotel"
+   },
+   {
+    "title": "LJ Dadi's Grand",
+    "rating": 4.6,
+    "ratingCount": 926,
+    "address": "30-15-132, LIC CIRCLE, Daba Gardens, Mahaarajupeta, Visakhapatnam, Andhra Pradesh 530020, India",
+    "phone": "+91 90303 16565",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgW_bq7hKOy5FV8yfcacxlL9-HdikvWK5CafW4yNrWg1dwYZJER8drhM2-WCWxyn7hSKZDigmKRuAXw5M3wHBSJbO9Upg5dqGbTHK2KpYR3wbzZBmpiWyYjVye-oEMw8XUAbyA",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Winsar Park",
+    "rating": 4.5,
+    "ratingCount": 1972,
+    "address": "18, Collector's Office Road, Maharani Peta, Visakhapatnam, Andhra Pradesh 530002, India",
+    "phone": "+91 77997 70450",
+    "website": "http://winsarpark.com/",
+    "img": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC-R9f1NtsE9Uqjr557cVdkTHTJeGc-A-Wi0zXd8qdgKPo-ZvqdmxGuF9V8GltwJaq3H1dD2zB-_xHf3D0pE11Ito_7BqE64aj-nAerciVDQAxTdAa_H2xPCm4gDGt6rN6Osj6yAVOpI8QTFNeEgDLOhx4KD8gYIn4gmLbnkHaYJAAO7ZZI6c9Lu3up2gC-uriM__0LMQ",
+    "type": "Hotel"
+   },
+   {
+    "title": "7 Apple Hotel - Vishakhapatnam",
+    "rating": 4.6,
+    "ratingCount": 341,
+    "address": "P684+X5C, Gajuwaka, Andhra Pradesh 530012, India",
+    "phone": "+91 90631 71684",
+    "website": "https://www.7applehotels.com/hotels/visakhapatnam/overview",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj66XqT1Cuka7U10sT6kn9wwI78XHS6Q63S_jjgs32_Wxwbw1fTjTkvq2pA6s0coJia2PV4o-tdCjQvILpe4dP1tvOf0EIAQArEHjPklvHZJu1VNFUX7kWIHqe5larbQnEyuAFWoHTUZdCy",
+    "type": "Hotel"
+   },
+   {
+    "title": "VIZAG'S DESTINY INN",
+    "rating": 4.8,
+    "ratingCount": 160,
+    "address": "58-18-20/1&2, Nad Junction, Narasimha Nagar, Gopalapatnam, NSTL, Visakhapatnam, Andhra Pradesh 530027, India",
+    "phone": "+91 63037 80397",
+    "website": "https://www.oyorooms.com/252854/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi6ZKyEQAYsTJCsqMhJXqgukrsz5h9nDzvxHWYV0yibbgqxUjqVGrsmveC7-Jtrmgf_bbfTLs2luWc4azhBT2kbD00eft129sRNhS-_9k50wa-jRvuJT00xSYfZDl_k1kdaVwpghYp3tsud",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Bhubaneswar To Vishakapatnam Trains | Book From 54 ...",
+    "https://www.makemytrip.com/railways/bhubaneswar-vishakapatnam-train-tickets.html"
+   ],
+   [
+    "BHUBANESWAR (BBS) to VISAKHAPATNAM (VSKP) Trains",
+    "https://www.railyatri.in/bhubaneswar-to-visakhapatnam-trains"
+   ],
+   [
+    "Flight tickets from Bhubaneswar (BBI) to Visakhapatnam ...",
+    "https://www.skyscanner.co.in/routes/bbi/vtz/bhubaneswar-to-visakhapatnam.html"
+   ],
+   [
+    "Bhubaneswar to Visakhapatnam Flights, Fares @ ...",
+    "https://www.makemytrip.com/flights/bhubaneswar-visakhapatnam-cheap-airtickets.html"
+   ],
+   [
+    "Bhubaneswar to Visakhapatnam Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/bhubaneswar-visakhapatnam-bus-ticket-booking.html"
+   ],
+   [
+    "Bhubaneswar to Visakhapatnam Bus from ₹430",
+    "https://www.uber.com/in/en/r/intercity/bhubaneswar-odisha-to-visakhapatnam-andhra-pradesh/bus/"
+   ],
+   [
+    "Car & Bus Rental Service, Van Hire in Visakhapatnam",
+    "https://dir.indiamart.com/visakhapatnam/vehicle-rental-services.html"
+   ],
+   [
+    "Bike Rentals in Fish Market, Visakhapatnam",
+    "https://www.sulekha.com/bike-rentals/fish-market-visakhapatnam"
+   ],
+   [
+    "Vizag Utsav 2027 is all set to welcome the New Year with 3 ...",
+    "https://www.instagram.com/reel/DhNr7gLBDpg/"
+   ],
+   [
+    "Visakha Utsav 2027 on Jan 1, 2 & 3",
+    "https://www.instagram.com/reel/DhUZUXsS33c/"
+   ],
+   [
+    "Vizag Port Visiting Hours & Entry Details",
+    "https://vizagtourism.org.in/visakhapatnam-port"
+   ],
+   [
+    "Rushikonda Palace Vizag Opens Dec 27: Adults ₹100, Kids ...",
+    "https://www.facebook.com/vizaglifestylee/videos/comment-your-opinion-rushikonda-palace-open-to-public-from-dec-27th-adults-100-k/1155766827087149/"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "୫୧୮୦୯"
+   ]
+  },
+  "road_km": 506
+ }
+}

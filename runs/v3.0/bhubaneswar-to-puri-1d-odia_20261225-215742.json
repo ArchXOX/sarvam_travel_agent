@@ -1,0 +1,363 @@
+{
+ "case": "Bhubaneswar to Puri 1d Odia",
+ "version": "v3.0",
+ "at": "2026-12-25T21:57:42",
+ "ok": true,
+ "seconds": 4.1,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 1,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"MAYFAIR Heritage, Puri\", \"No 122, 124, 125, Chakra Tirtha Rd, Plot, Puri, Odisha 752002, India\", \"Relaxed lodging with beach views & free breakfast, plus a restaurant, a gym, a spa & a pool.\"], [\"Sterling Puri\", \"No. 255/2&255/3, Subrata Sarkar Rd, Sipasurubili, Puri, Odisha 752001, India\", \"Polished rooms & suites in a modern resort offering a relaxed restaurant & an outdoor pool.\"], [\"Swosti Premium Beach Resorts Puri\", \"Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Fortune Beachfront, Puri - Member ITC Hotels' Group\", \"Baliapanda Rd, Sipasartubali, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Pramod Convention & Beach Resort\", \"Infront of RTO Office, Chakra Tirtha Rd, Badasirei, Puri, Odisha 752002, India\", \"Modern rooms & suites in an upmarket hotel offering a spa, an outdoor pool & a restaurant.\"], [\"Empires Hotel Puri\", \"Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Puri, Sipasurubili, Odisha 752001, India\", \"Unfussy rooms in an informal hotel with a restaurant, an outdoor pool & free breakfast.\"], [\"EMPIRES LUXE\", \"Chakratirtha Raod, Beach, Puri, Odisha 752002, India\", \"\"], [\"Regenta Central Puri Odisha\", \"Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Park Inn & Suites by Radisson, Puri\", \"Plot No. 210/309, SCS Nagar VIP Road, Banki Muhan Road, Puri, Odisha 752001, India\", \"\"], [\"Pride Ananya Resort\", \"PLOT NO-12/411, Bankimuhan, VIP Rd, Puri, Odisha 752001, India\", \"Relaxed hotel offering a restaurant & a vegetarian eatery, plus an outdoor pool & a lobby bar.\"], [\"Camellia Hotel & Resort's Puri\", \"New Marin Drive Road, Jagannath Temple Rd, Puri, Odisha 752001, India\", \"Simple rooms, some with balconies & sea views, in a relaxed hotel offering dining & an outdoor pool.\"], [\"Pipul Padmaja Beach Inn\", \"Sipasarubali, Baliapanda Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Pramod House of Classics\", \"Station Rd, in front of Puri Zila School, Puri, Odisha 752002, India\", \"\"], [\"Namastey Puri Hotel\", \"RM Plaza, Police Line Square, VIP Rd, near Khimji Jewellers, Puri, Odisha 752001, India\", \"\"], [\"Puri Palm Resort\", \"Sipasarubli, Matamatha Road, near Kalinga vihar, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Hotel Prabhupada\", \"New Marine Drive Rd, near Light House, Puri, Odisha 752001, India\", \"Relaxed hotel featuring simple rooms, ocean views & a bright restaurant, plus an outdoor pool.\"], [\"New Beach Resort\", \"Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Hotel Royal Grand Horizon\", \"Swami Pranavananda Marg, Goudabad Sahi, Puri, Odisha 752001, India\", \"\"], [\"Hotel Lucky India\", \"Plot no 187/ A, New Marine Drive Road, Baliapanda Rd, Sipasurubili, Odisha 752001, India\", \"\"], [\"Hotel MJR\", \"Kalinga Vihar, Plot.No. 291, near Mata Matha Baliapanda, Sipasurubili, Odisha 752001, India\", \"\"], [\"MAYFAIR Heritage, Puri\", \"No 122, 124, 125, Chakra Tirtha Rd, Plot, Puri, Odisha 752002, India\", \"Relaxed lodging with beach views & free breakfast, plus a restaurant, a gym, a spa & a pool.\"], [\"Sterling Puri\", \"No. 255/2&255/3, Subrata Sarkar Rd, Sipasurubili, Puri, Odisha 752001, India\", \"Polished rooms & suites in a modern resort offering a relaxed restaurant & an outdoor pool.\"], [\"Swosti Premium Beach Resorts Puri\", \"Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Fortune Beachfront, Puri - Member ITC Hotels' Group\", \"Baliapanda Rd, Sipasartubali, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Pramod Convention & Beach Resort\", \"Infront of RTO Office, Chakra Tirtha Rd, Badasirei, Puri, Odisha 752002, India\", \"Modern rooms & suites in an upmarket hotel offering a spa, an outdoor pool & a restaurant.\"], [\"Empires Hotel Puri\", \"Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Puri, Sipasurubili, Odisha 752001, India\", \"Unfussy rooms in an informal hotel with a restaurant, an outdoor pool & free breakfast.\"], [\"EMPIRES LUXE\", \"Chakratirtha Raod, Beach, Puri, Odisha 752002, India\", \"\"], [\"Park Inn & Suites by Radisson, Puri\", \"Plot No. 210/309, SCS Nagar VIP Road, Banki Muhan Road, Puri, Odisha 752001, India\", \"\"], [\"Pipul Padmaja Beach Inn\", \"Sipasarubali, Baliapanda Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Pramod House of Classics\", \"Station Rd, in front of Puri Zila School, Puri, Odisha 752002, India\", \"\"], [\"Pride Ananya Resort\", \"PLOT NO-12/411, Bankimuhan, VIP Rd, Puri, Odisha 752001, India\", \"Relaxed hotel offering a restaurant & a vegetarian eatery, plus an outdoor pool & a lobby bar.\"], [\"Regenta Central Puri Odisha\", \"Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Camellia Hotel & Resort's Puri\", \"New Marin Drive Road, Jagannath Temple Rd, Puri, Odisha 752001, India\", \"Simple rooms, some with balconies & sea views, in a relaxed hotel offering dining & an outdoor pool.\"], [\"Puri Palm Resort\", \"Sipasarubli, Matamatha Road, near Kalinga vihar, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Namastey Puri Hotel\", \"RM Plaza, Police Line Square, VIP Rd, near Khimji Jewellers, Puri, Odisha 752001, India\", \"\"], [\"XYLEM SEA SIDE RESORT\", \"QQVW+HRR, New Marine Drive Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"SKS BEACH HOTEL & SPA\", \"New Marine Drive Rd, Baliapanda Rd, Sipasarubali, Sipasurubili, Odisha 752001, India\", \"\"], [\"Wildberrys Suite\", \"krishna sea sight, Baliapanda Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India\", \"\"], [\"Hotel MJR\", \"Kalinga Vihar, Plot.No. 291, near Mata Matha Baliapanda, Sipasurubili, Odisha 752001, India\", \"\"], [\"Hotel Sapphire International\", \"Chakratirtha Road, Chakra Tirtha Rd, near Pink House, Puri, Odisha 752002, India\", \"Casual venue featuring low-key rooms, some with water views, along with dining & a business centre.\"], [\"Mehfil- Rooftop Restaurant and Cafe\", \"Medical square, Royal Grand Heritage, Grand Rd, above Hotel RGH, Balagandi, Puri, Odisha 752001, India\", \"\"], [\"Song Of Bengal Restaurant\", \"Hotel Pulin Puri, Sea Beach Rd, Puri, Odisha 752001, India\", \"\"], [\"Bangalir Swade Ahlade Restaurant\", \"Gadadhar Resort Gadadhar Resort, New Marine Drive Rd, Puri, Odisha 752001, India\", \"Straightforward restaurant offering regional cuisine, thalis & seafood specialties.\"], [\"Amo Odisha\", \"Ground Floor, No. 255/2 and 255/3, Subrata Sarkar Rd, Sterling Puri, Sipasurubili, Puri, Odisha 752001, India\", \"\"], [\"Surfers Restaurant, Puri\", \"Sea Beach Rd, Bali Nolia Sahi, Puri, Odisha 752001, India\", \"\"], [\"Song of Bengal Restaurant\", \"2nd Floor, New Marine Drive Rd, Swargadwar, Puri, Odisha 752001, India\", \"\"], [\"UTKALA\", \"Ground Floor, Subrata Sarkar Rd, near Sterling Puri, Sipasurubili, Puri, Odisha 752001, India\", \"\"], [\"BT Pure Veg Restaurant\", \"Out Gate, Bus stand, near Indian oil petrol pump, behind Gundicha Temple, Sarbodaya Nagar, Puri, Odisha 752002, India\", \"\"], [\"Mama's cafe\", \"Chakra Tirtha Rd, Penthakata, Puri, Odisha 752002, India\", \"\"], [\"Chung Wah Chinese Restaurant\", \"VIP Rd, Bali Sahi, Puri, Odisha 752001, India\", \"Popular eatery offering classic Chinese dishes in a refined, traditional dining room.\"], [\"KUTUMB RESTAURANT PURI\", \"GOCHIKAR HOUSE, New Marine Drive Rd, Puri, Odisha 752001, India\", \"\"], [\"Lucky aanna pure veg\", \"Bhudamandir, Infront of Sree Ram Medicine, Near, Station Rd, Puri, Odisha 752002, India\", \"\"], [\"Smoke House\", \"Pramod Convention & Beach Resorts, Chakra Tirtha Rd, opp. RTO office, Badasirei, Puri, Odisha 752002, India\", \"\"], [\"Peace Restaurant (Pure Vegetarian)\", \"Chakra Tirtha Rd, Badasirei, Puri, Odisha 752002, India\", \"\"], [\"Phulpatna Multi Cuisine Restaurant\", \"Toshali Sands, Puri-Konark Marine Dr, Puri, Mohanipur, Odisha 752004, India\", \"\"], [\"Panchphutan Veg Restaurant\", \"near Mausima Temple, Market, Balagandi, Puri, Odisha 752001, India\", \"\"], [\"Taste of India\", \"VIP Rd, nr. jhadeswari club, Puri, Odisha 752001, India\", \"\"], [\"NAWABI THALI\", \"Red Cross Rd, Balikuda Sahi, Badasankha, Puri, Odisha 752002, India\", \"\"], [\"SHREEBHOG.Next\", \"Annapurna Theatre Fornt, near Town Thana, Puri, Odisha 752001, India\", \"\"], [\"Flavour’s Fusion Restaurant\", \"Old Sadar Thana Rd, near scs college back gate, Duttatota, Puri, Odisha 752001, India\", \"\"], [\"Mehfil- Rooftop Restaurant and Cafe\", \"Medical square, Royal Grand Heritage, Grand Rd, above Hotel RGH, Balagandi, Puri, Odisha 752001, India\", \"\"], [\"Harry's Cafe\", \"Chakra Tirtha Rd, Badasirei, Puri, Odisha 752002, India\", \"Vegetarian Indian snacks & thali served alongside Chinese staples offered in a casual setting.\"], [\"Cafe Cookies\", \"New Marine Drive Rd, Baliapanda Housing Board Colony, Puri, Odisha 752001, India\", \"\"], [\"Mama's cafe\", \"Chakra Tirtha Rd, Penthakata, Puri, Odisha 752002, India\", \"\"], [\"Sunshine Cafe\", \"RR3V+794, Chakra Tirtha Rd, Badasirei, Puri, Odisha 752002, India\", \"\"], [\"Momo Magic Cafe Puri\", \"VIP Rd, beside Waffle Castle, near Jhadeshwari Club, Puri, Odisha 752001, India\", \"\"], [\"Mitra Cafe Puri\", \"QRR6+99R, New Marine Drive Road, Jagannath Temple Rd, Puri, Odisha 752001, India\", \"\"], [\"Kanha Sandwich Street\", \"VIP Rd, opposite Street Lee Garden, Puri, Odisha 752002, India\", \"\"], [\"Bangalir Swade Ahlade Restaurant\", \"Gadadhar Resort Gadadhar Resort, New Marine Drive Rd, Puri, Odisha 752001, India\", \"Straightforward restaurant offering regional cuisine, thalis & seafood specialties.\"], [\"Wildgrass Restaurant\", \"VIP Road, next to Hotel Lee Garden, Puri, Odisha 752001, India\", \"\"], [\"Ashish Panda Food and Beverage Co.\", \"Bhanumati Rd, Dolamandap Sahi, Puri, Odisha 752001, India\", \"\"], [\"Surfers Restaurant, Puri\", \"Sea Beach Rd, Bali Nolia Sahi, Puri, Odisha 752001, India\", \"\"], [\"Café Daffodil\", \"RR7M+M22, NH316, Badasankha, Puri, Odisha 752002, India\", \"\"], [\"Honey Bee Bakery And Pizzeria\", \"Badasirei, Puri, Odisha 752002, India\", \"\"], [\"Swaadeshi cafe\", \"VIP road, rameswaram temple, near excise barak, Puri, Odisha 752001, India\", \"\"], [\"BT Pure Veg Restaurant\", \"Out Gate, Bus stand, near Indian oil petrol pump, behind Gundicha Temple, Sarbodaya Nagar, Puri, Odisha 752002, India\", \"\"], [\"Song Of Bengal Restaurant\", \"Hotel Pulin Puri, Sea Beach Rd, Puri, Odisha 752001, India\", \"\"], [\"Bumpy Bites\", \"RR4H+FR8 SCS College Back Gate, Duttatota, Puri, Odisha 752001, India\", \"\"], [\"Chung Wah Chinese Restaurant\", \"VIP Rd, Bali Sahi, Puri, Odisha 752001, India\", \"Popular eatery offering classic Chinese dishes in a refined, traditional dining room.\"], [\"The Fisherman's Kitchen Bar and Restaurant\", \"New Marine Drive Rd, near Jagannath Temple Road, Puri, Odisha 752001, India\", \"\"], [\"Shree Jagannatha Temple Puri\", \"Puri, Odisha 752001, India\", \"1161 complex & revered pilgrimage destination, with a main temple & 30 smaller surrounding ones.\"], [\"Chakratirtha Beach\", \"RR2W+8FX, Puri, Odisha 752002, India\", \"\"], [\"Bada danda\", \"RR7J+9FQ, Puri, Odisha 752001, India\", \"\"], [\"Jagannath Puri Beach\", \"QRV9+4GC, Puri, Odisha 752001, India\", \"\"], [\"Blue Flag Beach\", \"QRWJ+JG3, Puri, Odisha 752002, India\", \"Wide, sandy beach home to a kids' playground, decorative statues & cafes, plus a fitness center.\"], [\"Puri Sea Beach\", \"QRQ4+J96, Puri, Odisha 752001, India\", \"\"], [\"Shree mandir\", \"RR39+PRQ, Temple Rd, Puri, Odisha 752001, India\", \"\"], [\"Golden Beach, Puri, Odisha\", \"Puri, Odisha 752001, India\", \"\"], [\"GOUDBAT SAHI BEACH\", \"QRR7+C78, Goudabad Sahi, Puri, Odisha 752001, India\", \"\"], [\"Jagannatha Ballav Matha\", \"RR6F+C9R, Bali Sahi, Puri, Odisha 752001, India\", \"\"], [\"Muhana Beach, Puri\", \"QQMQ+PH, Sipasurubili, Odisha 752001, India\", \"\"], [\"Neeladri Beach & Park Puri\", \"Puri, Odisha 752001, India\", \"\"], [\"Tarini Beach\", \"RR2W+8FX, Puri, Odisha 752002, India\", \"\"], [\"Puri Light House\", \"Light House, New Marine Drive Rd, Puri, Odisha 752001, India\", \"\"], [\"JJAKAMA - Puri Jagannath\", \"RR7J+8QF Bada Medical, Chhak, Puri, Odisha 752002, India\", \"\"], [\"Baisi Pahacha\", \"RR39+VGH, Jagannath Temple Campus Footway, Bhanumati Rd, Puri, Odisha 752001, India\", \"\"], [\"Baby Beach\", \"QRWH+77M, Governer House Rd, Puri, Odisha 752001, India\", \"\"], [\"Niladri Beach\", \"QRXP+HJ, Puri, Odisha 752002, India\", \"\"], [\"Shree Gundicha Temple, Puri\", \"near Jagannath Temple, Puri, Odisha 752002, India\", \"This Kalinga-style sandstone Hindu temple dedicated to Jagannath is surrounded by gardens.\"], [\"Grand Road\", \"Puri King's Gajapati Maharaja Palace, Grand Rd, Puri, Odisha 752001, India\", \"\"], [\"Shree Jagannatha Temple Puri\", \"Puri, Odisha 752001, India\", \"1161 complex & revered pilgrimage destination, with a main temple & 30 smaller surrounding ones.\"], [\"Puri Light House\", \"Light House, New Marine Drive Rd, Puri, Odisha 752001, India\", \"\"], [\"Sudarshan Crafts Museum\", \"Station Rd, Puri, Odisha 752002, India\", \"Stone statues, wood carvings & other art displayed & sold at a Japanese-style Buddhist temple.\"], [\"Shree Gundicha Temple, Puri\", \"near Jagannath Temple, Puri, Odisha 752002, India\", \"This Kalinga-style sandstone Hindu temple dedicated to Jagannath is surrounded by gardens.\"], [\"Shree mandir\", \"RR39+PRQ, Temple Rd, Puri, Odisha 752001, India\", \"\"], [\"Jagannath Puri Beach\", \"QRV9+4GC, Puri, Odisha 752001, India\", \"\"], [\"Srimandira Garden & Museum\", \"RR39+X3X, Puri, Odisha 752001, India\", \"\"], [\"Puri Beach Art\", \"QRVG+V4V, Puri, Odisha 752001, India\", \"\"], [\"Muhana Beach, Puri\", \"QQMQ+PH, Sipasurubili, Odisha 752001, India\", \"\"], [\"Niladri Beach\", \"QRXP+HJ, Puri, Odisha 752002, India\", \"\"], [\"Markandeswar Temple, Puri\", \"Mishras st, Markandeswar Sahi Rd, Puri, Odisha 752001, India\", \"Elaborate carvings & statues at a pink & white temple complex with a pool for holy bathing.\"], [\"Chakratirtha Beach\", \"RR2W+8FX, Puri, Odisha 752002, India\", \"\"], [\"GOUDBAT SAHI BEACH\", \"QRR7+C78, Goudabad Sahi, Puri, Odisha 752001, India\", \"\"], [\"Baby Beach\", \"QRWH+77M, Governer House Rd, Puri, Odisha 752001, India\", \"\"], [\"Silver Beach\", \"QRVC+85J, Renuka Ln, Puri, Odisha 752001, India\", \"\"], [\"Neeladri Beach & Park Puri\", \"Puri, Odisha 752001, India\", \"\"], [\"Tarini Beach\", \"RR2W+8FX, Puri, Odisha 752002, India\", \"\"], [\"Puri Beach\", \"Puri, Odisha 752002, India\", \"\"], [\"Statue Of Vivekananda\", \"QRWG+445, Sea Beach Rd, Puri, Odisha 752001, India\", \"\"], [\"Puri Sea Beach\", \"QRQ4+J96, Puri, Odisha 752001, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Bhubaneswar to Puri train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bhubaneswar To Puri Trains | Book From 34 ...\", \"link\": \"https://www.makemytrip.com/railways/bhubaneswar-puri-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Train Name (No.) SHM PURI SF EXP (12887) Puri 05:50 01 15 01:35 hrs KYQ PURI EXP (15644) NATH DHAM EXP … departs from Bhubaneswar at 03:50 and reaches Puri by ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"BHUBANESWAR (BBS) to PURI (PURI) Trains\", \"link\": \"https://www.railyatri.in/bhubaneswar-to-puri-trains\", \"displayedLink\": \"https://www.railyatri.in › bhubaneswar-to-puri-trains\", \"snippet\": \"Bhubaneswar to Puri Train Time Table ; 18426 Durg - Puri Express, 06:45, 06:45, Mostly Ontime, 2H 45M ; 18401 Bangriposi - Puri Intercity Express, 10:05, 10:05 ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Bhubaneswar to Puri Trains\", \"link\": \"https://erail.in/trains-between-stations/bhubaneswar-BBS/puri-PURI\", \"displayedLink\": \"https://erail.in › bhubaneswar-BBS › puri-PURI\", \"snippet\": \"The fastest train from Bhubaneswar to Puri is VANDE BHARAT EXP (20835) departs at 20.35 and train runs on Except Tue. It covers the distance of 63km in 01.05 ...\", \"position\": 3}, {\"title\": \"Bhubaneswar to Puri Trains | 51 Trains with Timings, Price ...\", \"link\": \"https://www.redbus.in/train-tickets/bhubaneswar-to-puri-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Train Name Departure Time Arrival Time Duration Starting Ticket Price LTT PURI EXPRESS (22865) 06:50 08:35 01 hrs 45 mins ₹175 LTT PURI EXP (12145) train ...\", \"position\": 4}, {\"title\": \"Bhubaneswar to Puri Trains | Book From 17 Trains\", \"link\": \"https://www.easemytrip.com/railways/bhubaneswar-to-puri-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › railways › bhubaneswar-t...\", \"snippet\": \"Train Name (No.) · Time of Departure · Time of Arrival ; Kalingautkal Exp (18478) · 01:40 · 03:35 ; Jagannath Exp (18409) · 02:15 · 04:35 ; Puri Garib Rath (12881) · 03: ...\", \"position\": 5}, {\"title\": \"Bhubaneswar to Puri Trains - 19 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/bhubaneswar-to-puri-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › bhubaneswar-to...\", \"snippet\": \"18303 SBP PURI INT EXP leaves Bhubaneswar BBS at 11:10 and reaches Puri PURI at 13:15. The price of SBP PURI INT EXP ticket is 50 INR. The train operates on Mon ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 6}, {\"title\": \"Bhubaneswar to Puri Trains - Book from 201 Trains\", \"link\": \"https://www.goibibo.com/trains/bhubaneswar-to-puri-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 17479 - PURI TPTY EXP is the quickest option, taking just 23 hrs ; it departs from Khurda Road Junction(KUR) at 07:40 PM. For early travelers, the first ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 7}, {\"title\": \"Bhubaneswar to Puri Trains: Book from 19 ...\", \"link\": \"https://www.confirmtkt.com/trains/bhubaneswar-to-puri-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › bhubaneswar-to-p...\", \"snippet\": \"20835 VANDE BHARAT EXP departs Bhubaneswar at 20:35 and reaches Puri at 21:40 Running days: Sun Mon Wed Thu Fri Sat. How do I book Bhubaneswar to Puri train ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 8}, {\"title\": \"Bhubaneswar to Puri Trains - Time Table, Fares & Seat ...\", \"link\": \"https://tickets.paytm.com/trains/bhubaneswar-to-puri-trains\", \"displayedLink\": \"https://tickets.paytm.com › Train Tickets\", \"snippet\": \"The first train on this route is JYG PURI EXP and leaves Bhubaneswar at 00:50, and the last train from Bhubaneswar to Puri is RATH YATRA SPL and leaves ...\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bhubaneswar to Puri flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Cheap Flights to Bhubaneswar (BBI) Airport - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/flights-to/bbi/cheap-flights-to-bhubaneswar-airport.html\", \"displayedLink\": \"https://www.skyscanner.co.in › Flights › India › Odisha\", \"snippet\": \"fares start from ₹ 7,756. Yes – the average flight time is 1 hour and 38 minutes. returns from ₹ 7,723. It'll take you 1 hour 30 minutes or so to drive to Puri.\", \"position\": 1}, {\"title\": \"Bangalore to Bhubaneswar Flights, Fares ...\", \"link\": \"https://www.makemytrip.com/flights/bangalore-bhubaneswar-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Book cheap flights from Bangalore to Bhubaneswar fares starting from ₹ 6589, take approximately 1h 55m on non-stop services. 1h 55m. the nearest airport for ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 2}, {\"title\": \"How to reach Puri from Bhubaneswar by train, flight, bus or ...\", \"link\": \"https://www.cleartrip.com/tourism/routes/dd/bhubaneswar-to-puri-route.html\", \"displayedLink\": \"https://www.cleartrip.com › tourism › routes › bhubanes...\", \"snippet\": \"Distance between Bhubaneswar & Puri · 1. · Reach Bhubaneswar to Puri by Drive · 0h 53m · Rs. 395 · 2. · Reach Bhubaneswar to Puri by train · 1h 18m ...\", \"position\": 3}, {\"title\": \"Book Bhubaneswar (BBI) Flight Tickets & Check Air Fare\", \"link\": \"https://www.airindiaexpress.com/en-in/book-flights/flights-to-bhubaneswar\", \"displayedLink\": \"https://www.airindiaexpress.com › ... › Flights Booking\", \"snippet\": \"Ticket Price Starts From @ ₹5,956* One Way. Book BBI Fares from ₹5,956* Arrive at your departure airport at least 2 hours ahead of your domestic flight to ...\", \"position\": 4}, {\"title\": \"Puri to Bhubaneswar Airport Distance, Route & Travel Time\", \"link\": \"https://www.puritaxi.in/pages/blogs/puri-to-bhubaneswar-airport-distance\", \"displayedLink\": \"https://www.puritaxi.in › Travel journal\", \"snippet\": \"1 hr 15–30 min. distance from Puri to Bhubaneswar Airport … with a standard travel duration of 1 hour 15 minutes to 1 hour 30 minutes.\", \"date\": \"15 Dec 2026\", \"position\": 5}, {\"title\": \"Cheap Flights to Puri - Book your flight tickets to Puri\", \"link\": \"https://www.expedia.co.in/Cheap-Flights-To-Puri.d6046285.Travel-Guide-Flights\", \"displayedLink\": \"https://www.expedia.co.in › Flights › India › Odisha\", \"snippet\": \"Puri is served by a single airport, Biju Patnaik Airport (BBI). There are a total of 6 airlines 348 nonstop flights each week.\", \"position\": 6}, {\"title\": \"airports in Odisha\", \"link\": \"https://www.goindigo.in/airport-directory/india/odisha.html\", \"displayedLink\": \"https://www.goindigo.in › ... › India\", \"snippet\": \"Puri, a coastal city, make sure to select '6Exclusive Fare' and get up to 10% off on your flight. operating 24 daily non-stop flights … domestic flight ...\", \"position\": 7}, {\"title\": \"Delhi to Bhubaneshwar Flight\", \"link\": \"https://www.goibibo.com/flights/delhi-to-bhubaneswar-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The fastest flight takes 1h 55m, with fares starting at ₹9885. Demand increases before Durga Puja, Diwali and the Rath Yatra in Puri, so booking early can help ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 8}, {\"title\": \"Nearest Airport to Puri: Bhubaneswar (BBI), About ...\", \"link\": \"https://www.happyfares.in/flights/flights-to-puri\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-puri\", \"snippet\": \"Puri has no airport yet, but it has its own railway station. ✈️ Nearest: Bhubaneswar (BBI) About 60 km by road Station: Puri (in town).\", \"date\": \"17 Dec 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bhubaneswar to Puri bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bhubaneswar to Puri Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/bhubaneswar-puri-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 53 Km. The journey typically takes around 1h 54m. This popular route offers over 27 daily options. The first bus departs ...\", \"rating\": 3, \"ratingCount\": 123, \"position\": 1}, {\"title\": \"Bhubaneswar to Puri AC Bus Ticket Booking Online\", \"link\": \"https://www.goibibo.com/bus/bhubaneswar-to-puri-ac-bus-ticket-booking/\", \"displayedLink\": \"https://www.goibibo.com › bus › bhubaneswar-to-puri-...\", \"snippet\": \"fares starting from 76. This route covers about 54 km and usually takes 0h 4m. The cheapest bus fare available between Bhubaneswar to Puri is ₹ 76.\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 2}, {\"title\": \"Bhubaneswar to Puri Bus – Book from 40 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/bhubaneswar-to-puri\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"INR 76 - INR 5999.00 per person, approximately 62 kms. The cheapest bus tickets usually start from around INR 76, especially seater buses.\", \"position\": 3}, {\"title\": \"OSRTC Bhubaneswar to Puri Bus Booking: Timings, Fares\", \"link\": \"https://www.abhibus.com/bus-tickets/osrtc-bhubaneswar-puri-bus-booking\", \"displayedLink\": \"https://www.abhibus.com › OSRTC Bus Routes\", \"snippet\": \"Distance between Bhubaneswar to Puri by Road is 87 Kms. The lowest OSRTC bus fare starting from Rs 90 and the highest OSRTC bus fare at Rs 90 Bhubaneswar to ...\", \"rating\": 4.8, \"ratingCount\": 526138, \"position\": 4}, {\"title\": \"Bhubaneswar to Puri Bus Booking | Tickets, Timings & Fare\", \"link\": \"https://www.odbus.in/routes/bhubaneswar-puri-bus-services\", \"displayedLink\": \"https://www.odbus.in › Bus Routes\", \"snippet\": \"Book Bhubaneswar to Puri buses with ODBUS. Check timings, ticket fares from ₹80.00, seat availability and online booking.\", \"position\": 5}, {\"title\": \"Bhubaneswar to Puri Bus: 10 + Buses from ₹92\", \"link\": \"https://www.easemytrip.com/bus/bhubaneswar-to-puri-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"Bhubaneswar to Puri Bus Fare and Schedule ; Suhanee Travels, 2 X 2 (41) SEAT, ₹850, 00h 40m, 05:55 ; SANA TRAVELS(snvl), AC Seater/Sleeper (2 + 1), ₹1740, 02h ...\", \"position\": 6}, {\"title\": \"Bhubaneshwar to Puri - Multiple Options To Reach By ...\", \"link\": \"https://www.makemytrip.com/routeplanner/bhubaneshwar-puri.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › bhubanes...\", \"snippet\": \"The journey takes approximately 1 hour, depending on traffic, road conditions and the time of travel. Starting at ₹2,953/N … approximately 40+ kms from ...\", \"position\": 7}, {\"title\": \"OSRTC Bhubaneswar to Puri Bus Ticket Booking Online\", \"link\": \"https://tickets.paytm.com/bus/osrtc/bhubaneswar-puri\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"It takes around 01:00 hours to cover the Bhubaneswar-Puri route by bus. departs at 03:00 and the last bus DELUXE AC departs at 18:30.\", \"position\": 8}, {\"title\": \"Bhubaneswar (Station) to Puri Buses | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Bus/Bhubaneswar-Station-India/Puri\", \"displayedLink\": \"https://www.rome2rio.com › Bus › Puri\", \"snippet\": \"Shyamoli Paribahan operates a bus from Bhubaneswar to Puri 3 times a day. Tickets cost ₹700–2,800 and the journey takes 45 min. Four other operators also ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Puri local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bike Rental in Puri | New Year: Flat 100% Cashback\", \"link\": \"https://www.rentrip.in/rent-bike/puri\", \"displayedLink\": \"https://www.rentrip.in › rent-bike › puri\", \"snippet\": \"Bike Rental Price in Puri · Scooters: ₹350 to ₹850 · Commuter bikes: ₹450 to ₹1,100 · Premium bikes: ₹900 to ₹2,300 · Cruisers and performance bikes: ₹1,600 ...\", \"rating\": 4.8, \"ratingCount\": 15966, \"position\": 1}, {\"title\": \"Bike & Scooty Rental in Puri | Best Rates Near Sea Beach ...\", \"link\": \"https://puriride.in/\", \"displayedLink\": \"https://puriride.in\", \"snippet\": \"Rent bikes & scooters in Puri from ₹299/day. Activa, Access, Jupiter available near Puri Beach, Grand Road, Railway Station. Free helmet, no deposit hassle ...\", \"position\": 2}, {\"title\": \"Vehicle Rental Price List of Smart Bike point in Light House ...\", \"link\": \"https://www.justdial.com/Puri/Smart-Bike-Point-Near-Chaitanya-Chhak-Light-House-Lane/9999P6752-6752-250331095828-H7R5_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Puri › service-catalog-vehicle...\", \"snippet\": \"Cost of Vehicle on Rent by Smart Bike point in Light House Lane, Puri. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and Round Trips.\", \"position\": 3}, {\"title\": \"how to rent a Scooty/Bike/Car in Puri at cheap rate 350Rs\", \"link\": \"https://www.youtube.com/watch?v=cH5z6b2zUF4\", \"displayedLink\": \"10K+ views  ·  1 year ago\", \"snippet\": \"how to rent a Scooty/Bike/Car in Puri at cheap rate 350Rs | fare and documents | #puri #2025 #rent · Comments.\", \"date\": \"1 year ago\", \"position\": 4}, {\"title\": \"Bike Rent\", \"link\": \"https://rkhomestaypuri.com/bike-rent/\", \"displayedLink\": \"https://rkhomestaypuri.com › bike-rent\", \"snippet\": \"Rental prices start from ₹300/day (Activa type). Royal Enfield and high-end models available on request. Fuel charges may apply based on usage. Call/ ...\", \"position\": 5}, {\"title\": \"Vehicle Rental in Puri | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/puri\", \"displayedLink\": \"https://transrentals.in › puri\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Puri. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 6}, {\"title\": \"Rapido - Bike taxi, Auto & Cab app\", \"link\": \"https://www.rapido.bike/\", \"displayedLink\": \"https://www.rapido.bike\", \"snippet\": \"Affordable prices designed for everyday rides. Travel more, spend less without compromising on comfort. Never Too Far. Present across 400+ cities and counting.\", \"position\": 7}, {\"title\": \"Bike Rentals in Puri, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/puri\", \"displayedLink\": \"https://www.sulekha.com › Puri › Vehicle Rentals\", \"snippet\": \"8 Bike Rentals in Puri - Hire two wheeler rent in Puri with Zero Deposit for long drive, mountain ride, solo travel. Book Luxury Imported superbikes ...\", \"rating\": 4.9, \"ratingCount\": 9, \"position\": 8}, {\"title\": \"Cabs in Puri — Book Bike, Auto & Cab\", \"link\": \"https://19cabs.com/cities/puri/\", \"displayedLink\": \"https://19cabs.com › Cities\", \"snippet\": \"Book cabs in Puri on 19Cabs — bike, auto & cab in India. Upfront fares, live GPS & verified drivers. Puri City Centre & popular areas covered.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Puri festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit Puri: Nov to Feb\", \"link\": \"https://vibrant.holiday/best-time-to-visit-puri\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"The best time to visit Puri is November to February. The days are dry and bright at 27 to 30°C, the nights are mild, the sea is at its calmest ...\", \"date\": \"5 days ago\", \"position\": 1}, {\"title\": \"Best Time to Visit in Puri | Temperature, Weather & Seasons\", \"link\": \"https://www.makemytrip.com/tripideas/puri/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › Places › Puri\", \"snippet\": \"There are frequent thunderstorms, but the weather remains cool and breezy. The average temperature during these months ranges between 27-31 degrees Celsius.\", \"position\": 2}, {\"title\": \"Puri Dube, Uttar Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/puri-dube/3308442/february-weather/3308442?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Puri Dube's February 2027 forecast shows daily high temperatures ranging from 69° to 91°, with overnight lows between 47° and 62°. The average high for ...\", \"position\": 3}, {\"title\": \"Visiting Puri in February: Weather - Hotel Sea Forest\", \"link\": \"https://www.hotelseaforest.com/blog-details/visiting-puri-in-february\", \"displayedLink\": \"https://www.hotelseaforest.com › Blog\", \"snippet\": \"In February, Puri is mild and comfortable, ideal for the outdoors. The sea breeze keeps the coast comfortable, but plan your day around the sun. What's on in ...\", \"position\": 4}, {\"title\": \"Best Time to Visit Puri: Month-by-Month Guide (2027)\", \"link\": \"https://astralokatours.in/blog/best-time-to-visit-puri\", \"displayedLink\": \"https://astralokatours.in › blog › best-time-to-visit-puri\", \"snippet\": \"February are close behind. Sankranti, Ekadashi and Amavasya. February Mild weather for long walks and queues Book early around the Konark ...\", \"date\": \"4 Nov 2026\", \"position\": 5}, {\"title\": \"Weather in Puri in July 2027\", \"link\": \"https://www.meteospace.in/en/ind/odisha/puri/july-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Odisha › Weather in Puri\", \"snippet\": \"What is the average temperature in Puri in July 2027? The average temperature in Puri in July 2027 is +31°C during the day and +26°C at night.\", \"position\": 6}, {\"title\": \"Festival Tour in Orissa\", \"link\": \"https://dulcimertours.com/orissa-tours/festival-tour-orissa/\", \"displayedLink\": \"https://dulcimertours.com › orissa-tours › festival-tour-...\", \"snippet\": \"SADHU FESTIVAL: (18th to 20th February 2027) It is the festival of Mahima religion Sadhus (holy men) in the month of Feb.\", \"position\": 7}, {\"title\": \"India in February: 24°C Days, 2027 Festivals - Tripians\", \"link\": \"https://tripians.com/india-in-february/\", \"displayedLink\": \"https://tripians.com › Travel guides\", \"snippet\": \"India in February: 24–26°C days in Delhi and Jaipur, dry beaches down south. 2027: Magh Mela bath 6 Feb, Losar 7 Feb, Khajuraho Dance Festival ...\", \"date\": \"2 days ago\", \"position\": 8}, {\"title\": \"Puri in February 2027: weather, temperatures and activities\", \"link\": \"https://www.whereandwhen.net/when/central-and-south-asia/india/puri/month/february/\", \"displayedLink\": \"https://www.whereandwhen.net › ... › Puri\", \"snippet\": \"The weather in Puri in February 2027 is based on statistical data from previous years in February. This allows you to forecast the weather in February 2027.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Puri attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Puri (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g503703-Activities-Puri_Puri_District_Odisha.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Puri District › Puri\", \"snippet\": \"Light house of puri is a nice place to see in the evening as in the day. English from ₹13,327 per adult (price varies by group size)\", \"position\": 1}, {\"title\": \"20 Places to Visit in Puri in 2026 | Top Tourist Attractions & ...\", \"link\": \"https://www.makemytrip.com/tripideas/places-to-visit-in-puri\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › Puri\", \"snippet\": \"If you have just one day in Puri, start with a visit to the Shree Jagannath Temple, followed by the Sakshigopal Temple. End your day with a relaxing stroll on ...\", \"position\": 2}, {\"title\": \"1 Day Puri Tour Packages - Bhubaneswar Tourism\", \"link\": \"https://bhubaneswartourism.in/1-day-puri-tour-packages\", \"displayedLink\": \"https://bhubaneswartourism.in › 1-day-puri-tour-packages\", \"snippet\": \"Timings: 5:30 AM – 9:00 PM Entry Fee: Free 2. Timings: 5:00 AM – 10:00 PM Entry Fee: Free 4. Timings: 12:00 AM – 12:00 AM Entry Fee: Free 5.\", \"position\": 3}, {\"title\": \"Things to do & Places to Visit at Puri\", \"link\": \"https://www.tajhotels.com/en-in/hotels/taj-puri-odisha/places-to-visit\", \"displayedLink\": \"https://www.tajhotels.com › ... › hotels › taj-puri-odisha\", \"snippet\": \"Full Day Tours ; BHUBANESWAR TEMPLE TRAIL. 9:00 am to 7:00 pm ; CAVES OF TIME. 9:00 am to 6:00 pm ; WALK ON THE WILD SIDE: NANDANKANAN ZOO. 9:00 am to 6:00 pm.\", \"position\": 4}, {\"title\": \"10 TOP Things to Do in Puri December 2026\", \"link\": \"https://www.expedia.ca/Things-To-Do-In-Puri.d6046285.Travel-Guide-Activities\", \"displayedLink\": \"https://www.expedia.ca › Asia › India › Odisha\", \"snippet\": \"Find things to see and do in Puri - Discover top tourist attractions, sightseeing tours and activities, and book them on Expedia.\", \"position\": 5}, {\"title\": \"Puri Entry Fee & Timings | Jagannath Temple, Konark ...\", \"link\": \"https://puricabsandtourism.com/travel-guide/puri-entry-fee-and-timings\", \"displayedLink\": \"https://puricabsandtourism.com › Travel Guide\", \"snippet\": \"Opening Hours & Entry Rules at a Glance ; Shree Jagannath Temple. 5:00 AM – 11:30 PM (daily rituals)Free general entry ; Puri Golden Beach (Blue Flag). 6:00 AM – ...\", \"position\": 6}, {\"title\": \"Best Tourist Places In Puri Odisha, India\", \"link\": \"https://holyvoyages.com/puri/pilgrimage-tourist-places-puri-odisha-india.aspx\", \"displayedLink\": \"https://holyvoyages.com › puri › pilgrimage-tourist-pla...\", \"snippet\": \"INR 20 (approx.) October to March. Baliharachandi Temple, Religious/Nature, Seaside temple, scenic picnic spot, tidal landscape, Free, November to February.\", \"rating\": 5, \"ratingCount\": 6548, \"position\": 7}, {\"title\": \"Places of Interest | Puri - Government Of Odisha\", \"link\": \"https://puri.odisha.gov.in/en/tourism/places-of-interest\", \"displayedLink\": \"https://puri.odisha.gov.in › tourism › places-of-interest\", \"snippet\": \"Puri is famous for the world-renowned Jagannath Temple and its long Golden Beach. It is one of the four Dham (holiest places) of India, along with Dwarka, ...\", \"position\": 8}, {\"title\": \"2 Nights 3 Days Puri Package & Itinerary\", \"link\": \"https://www.mypuritour.com/puri-package-for-3-days/\", \"displayedLink\": \"https://www.mypuritour.com › puri-package-for-3-days\", \"snippet\": \"Our 2 Nights 3 Days Puri Tour Package is designed for a comfortable and hassle-free Odisha getaway, from ₹5,999 per person for 4 sharing, or ₹9,300 for 2 ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Odisha",
+   "city": "Bhubaneswar",
+   "dest": "Puri",
+   "lang": "Odia",
+   "d1": "2027-02-13",
+   "d2": "2027-02-13",
+   "n": 1,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ଭୁବନେଶ୍ୱରରୁ ପୁରୀ ଏକ ଦିନିଆ ଭ୍ରମଣ",
+   "summary": "ଏହି ଯୋଜନାରେ ଆପଣ ଭୁବନେଶ୍ୱରରୁ ପୁରୀ ଯିବେ। ଏଠାରେ ଆପଣ ପିପଲ ପଦ୍ମଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn) ରେ ରହିବେ। ଦିନରେ ଆପଣ ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର ଏବଂ ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ ବୁଲିବେ। ଏହି ଯାତ୍ରା ଫେବୃଆରୀ ୧୩, ୨୦୨୭ ରେ ୨ ଜଣ ଯାତ୍ରୀଙ୍କ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ। ରାସ୍ତା ଦୂରତା ପ୍ରାୟ ୭୦ କିଲୋମିଟର।",
+   "why_visit": "ପୁରୀ ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର ଏବଂ ସୁନ୍ଦର ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ ପାଇଁ ପ୍ରସିଦ୍ଧ। ଏଠାରେ ସମୁଦ୍ର କୂଳର ଶାନ୍ତ ପରିବେଶ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ଶାନ୍ତି ଅନୁଭବ କରିହେବ। ଫେବୃଆରୀ ମାସ ଏହି ସ୍ଥାନ ବୁଲିବା ପାଇଁ ବହୁତ ଭଲ ସମୟ।",
+   "weather": "ଗତ ବର୍ଷର ତଥ୍ୟ ଅନୁଯାୟୀ ଦିନର ତାପମାତ୍ରା ୧୭ ରୁ ୨୯ ଡିଗ୍ରୀ ସେଲସିୟସ୍ ମଧ୍ୟରେ ରହିଥିଲା। ବର୍ଷା ୦ ମିଲିମିଟର ହୋଇଥିଲା। ରାତିରେ ଥଣ୍ଡା ଅନୁଭୂତ ହେବ। ହାଲୁକା ଉଲ୍କା ପୋଷାକ ପିନ୍ଧିବା ଉଚିତ। ଏହି ତଥ୍ୟ ଗତ ବର୍ଷର।",
+   "packing": [
+    "ହାଲୁକା ଉଲ୍କା ପୋଷାକ ପିନ୍ଧିବା ପାଇଁ",
+    "ସୂର୍ଯ୍ୟମୁଖୀ ଟୋପି ଏବଂ ସନଗ୍ଲାସ୍ ନେବା ପାଇଁ",
+    "ଆରାମଦାୟକ ଚାଲିବା ଜୋତା ପିନ୍ଧିବା ପାଇଁ",
+    "ସମୁଦ୍ର କୂଳରେ ପାଣି ବୋତଲ ନେବା ପାଇଁ",
+    "ମନ୍ଦିର ଦର୍ଶନ ପାଇଁ ପାରମ୍ପରିକ ପୋଷାକ ନେବା ପାଇଁ",
+    "ଛତା କିମ୍ବା ବର୍ଷା ରୋକା ପୋଷାକ ନେବା ପାଇଁ",
+    "କ୍ୟାମେରା ଏବଂ ଆବଶ୍ୟକୀୟ ଔଷଧ ନେବା ପାଇଁ"
+   ],
+   "getting_there": [
+    {
+     "mode": "ଟ୍ରେନ୍",
+     "option": "ଟ୍ରେନ୍ ଏବଂ ରାସ୍ତା",
+     "from": "ଭୁବନେଶ୍ୱର",
+     "to": "ପୁରୀ",
+     "duration": "୧ ଘଣ୍ଟା ୧୫ ମିନିଟ୍",
+     "fare": "୫୦ ଟଙ୍କା ପ୍ରତି ବ୍ୟକ୍ତି",
+     "how": "ପ୍ରଥମେ ଭୁବନେଶ୍ୱର ଷ୍ଟେସନରୁ ଟ୍ରେନ୍ ଧରି ପୁରୀ ଷ୍ଟେସନରେ ଓହ୍ଲାନ୍ତୁ। ଷ୍ଟେସନରୁ ବାହାରି ଅଟୋ କିମ୍ବା କ୍ୟାବ୍ ନେଇ ପିପଲ ପଦ୍ମଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn) ଆଡକୁ ଯାଆନ୍ତୁ। ଶେଷରେ ସମୁଦ୍ର କୂଳ ରାସ୍ତା ଦେଇ ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ (Blue Flag Beach) ରେ ପହଞ୍ଚନ୍ତୁ।"
+    },
+    {
+     "mode": "ଫ୍ଲାଇଟ୍",
+     "option": "ବିମାନ ଏବଂ ରାସ୍ତା",
+     "from": "ଭୁବନେଶ୍ୱର",
+     "to": "ପୁରୀ",
+     "duration": "୧ ଘଣ୍ଟା ୧୫ ରୁ ୩୦ ମିନିଟ୍",
+     "fare": "୫୯୫୬ ଟଙ୍କା ପ୍ରତି ବ୍ୟକ୍ତି",
+     "how": "ପ୍ରଥମେ ଭୁବନେଶ୍ୱର ବିମାନବନ୍ଦରରୁ ଫ୍ଲାଇଟ୍ ନେଇ ପୁରୀ ପାଖରେ ପହଞ୍ଚନ୍ତୁ। ବିମାନବନ୍ଦରରୁ ବାହାରି ଟ୍ୟାକ୍ସି କିମ୍ବା ବସ୍ ଧରି ପୁରୀ ସହର ଆଡକୁ ଯାଆନ୍ତୁ। ଶେଷରେ ସମୁଦ୍ର କୂଳ ରାସ୍ତା ଦେଇ ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର (Shree Jagannatha Temple Puri) ଏବଂ ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ (Blue Flag Beach) ରେ ପହଞ୍ଚନ୍ତୁ।"
+    }
+   ],
+   "recommended_mode": "ଟ୍ରେନ୍ ସବୁଠାରୁ ଭଲ ବିକଳ୍ପ କାରଣ ଏହାର ଭଡ଼ା ମାତ୍ର ୫୦ ଟଙ୍କା ପ୍ରତି ବ୍ୟକ୍ତି ଏବଂ ଯାତ୍ରା ସମୟ ମାତ୍ର ୧ ଘଣ୍ଟା ୧୫ ମିନିଟ୍। ଏହା ଶସ୍ତା ଏବଂ ସୁବିଧାଜନକ।",
+   "return_trip": "ଫେରିବା ପାଇଁ ମଧ୍ୟ ସେହି ଟ୍ରେନ୍ କିମ୍ବା ବସ୍ ବ୍ୟବହାର କରିପାରିବେ। ପୁରୀ ଷ୍ଟେସନରୁ ଭୁବନେଶ୍ୱର ଫେରିବା ସହଜ। ଯାତ୍ରା ଶେଷରେ ପିପଲ ପଦ୍ମଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn) ରୁ ନିଜର ଜିନିଷପତ୍ର ନେଇ ବାହାରିବେ।",
+   "hotel_reason": "ପିପଲ ପଦ୍ମଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn) ସମୁଦ୍ର କୂଳରେ ଅବସ୍ଥିତ। ଏହାର ରେଟିଂ ୪.୮ ଅଟେ। ଏଠାରେ ସମୁଦ୍ର ଦୃଶ୍ୟ ସହ ଆରାମଦାୟକ ରହଣି ମିଳିଥାଏ। ୨ ଜଣ ଯାତ୍ରୀଙ୍କ ପାଇଁ ଏହାର ମୂଲ୍ୟ ପ୍ରାୟ ୩୦୦୦ ଟଙ୍କା ହେବ।",
+   "local_transport": [
+    {
+     "mode": "ଅଟୋ",
+     "best_for": "ସ୍ଥାନୀୟ ବୁଲାବୁଲି",
+     "cost": "୧୦୦ ଟଙ୍କା ପ୍ରତି ଯାତ୍ରା"
+    },
+    {
+     "mode": "ବାଇକ୍ ଭଡ଼ା",
+     "best_for": "ସ୍ୱାଧୀନ ଯାତ୍ରା",
+     "cost": "୩୫୦ ରୁ ୮୫୦ ଟଙ୍କା ପ୍ରତି ଦିନ"
+    },
+    {
+     "mode": "କ୍ୟାବ୍",
+     "best_for": "ପରିବାର ଯାତ୍ରା",
+     "cost": "୧୫୦୦ ଟଙ୍କା ପ୍ରତି ଗାଡ଼ି"
+    }
+   ],
+   "costs": [
+    {
+     "item": "ଯାତ୍ରା",
+     "amount": 50
+    },
+    {
+     "item": "ରହିବା",
+     "amount": 3000
+    },
+    {
+     "item": "ଖାଦ୍ୟ",
+     "amount": 1500
+    },
+    {
+     "item": "ସ୍ଥାନୀୟ ପରିବହନ",
+     "amount": 500
+    },
+    {
+     "item": "ପ୍ରବେଶ ଶୁଳ୍କ",
+     "amount": 0
+    }
+   ],
+   "festivals": "ଫେବୃଆରୀ ମାସରେ ପୁରୀରେ ମକର ସଂକ୍ରାନ୍ତି, ଏକାଦଶୀ ଏବଂ ଅମାବାସ୍ୟା ପାଳନ କରାଯାଏ। ଏହି ସମୟରେ ମନ୍ଦିରରେ ବିଶେଷ ପୂଜା ହୁଏ। ସମୁଦ୍ର କୂଳରେ ସାଂସ୍କୃତିକ କାର୍ଯ୍ୟକ୍ରମ ମଧ୍ୟ ଦେଖିବାକୁ ମିଳେ। ଦର୍ଶନ ପାଇଁ ଭିଡ଼ ଅଧିକ ଥାଏ ତେଣୁ ଆଗୁଆ ବୁକ୍ କରନ୍ତୁ।",
+   "tips": [
+    "ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର (Shree Jagannatha Temple Puri) ଦର୍ଶନ ପାଇଁ ସକାଳୁ ଯାଆନ୍ତୁ କାରଣ ଭିଡ଼ କମ୍ ଥାଏ.",
+    "ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ (Blue Flag Beach) ରେ ପ୍ରବେଶ ଶୁଳ୍କ ଯାଞ୍ଚ କରନ୍ତୁ କାରଣ ଏହା ବଦଳିପାରେ.",
+    "ପିପଲ ପଦ୍ମଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn) ରେ ରୁମ୍ ଆଗୁଆ ବୁକ୍ କରନ୍ତୁ.",
+    "ଟ୍ରେନ୍ ଟିକେଟ୍ ୫୦ ଟଙ୍କାରୁ ଆରମ୍ଭ ହୁଏ କିନ୍ତୁ ଶୀଘ୍ର ବୁକ୍ କଲେ ଶସ୍ତା ମିଳିପାରେ.",
+    "ସ୍ଥାନୀୟ ଅଟୋ ଭଡ଼ା ଆଗରୁ ସ୍ଥିର କରନ୍ତୁ.",
+    "ଫେବୃଆରୀରେ ଦିନ ବେଳା ଖରା ଅଧିକ ଥାଏ ତେଣୁ ଛତା ନିଅନ୍ତୁ."
+   ]
+  },
+  "days": [
+   {
+    "title": "ପୁରୀ ଦର୍ଶନ",
+    "note": "ସନ୍ଧ୍ୟାରେ ସମୁଦ୍ର କୂଳରେ ବୁଲିବା ପରେ ହୋଟେଲରେ ବିଶ୍ରାମ ନିଅନ୍ତୁ। ପରଦିନ ସକାଳେ ମନ୍ଦିର ଦର୍ଶନ ପାଇଁ ପ୍ରସ୍ତୁତ ରୁହନ୍ତୁ।",
+    "cost": "ପ୍ରତି ବ୍ୟକ୍ତିଙ୍କ ପାଇଁ ପ୍ରାୟ 1500 ରୁ 2500 ଟଙ୍କା",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "8:45 AM",
+      "start": 525,
+      "dur": 45,
+      "leg": null,
+      "en": "Pipul Padmaja Beach Inn",
+      "name": "ପିପୁଲ ପଦ୍ମାଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn)",
+      "activity": "ଏହି ହୋଟେଲରେ ପହଞ୍ଚିବା ପରେ ରୁମ୍‌ରେ ବିଶ୍ରାମ ନିଅନ୍ତୁ। ଏହା ଏକ ସୁନ୍ଦର ସମୁଦ୍ର କୂଳିଆ ହୋଟେଲ ଯେଉଁଠାରେ ଆପଣ ଆରାମରେ ରହିପାରିବେ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ଚେକ୍ ଇନ୍ ସମୟରେ ନିଜର ପରିଚୟ ପତ୍ର ସାଥିରେ ରଖନ୍ତୁ।",
+      "rating": 4.8,
+      "ratingCount": 363,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "UTKALA",
+      "name": "ଉତ୍କଳ (UTKALA)",
+      "activity": "ଏଠାରେ ସ୍ଥାନୀୟ ଓଡ଼ିଆ ଖାଦ୍ୟର ମଜା ନିଅନ୍ତୁ। ଏହି ରେଷ୍ଟୁରାଣ୍ଟଟି ନିଜ ସ୍ୱାଦିଷ୍ଟ ବ୍ୟଞ୍ଜନ ଏବଂ ଭଲ ପରିବେଶ ପାଇଁ ଜଣାଶୁଣା, ଯାହା ମଧ୍ୟାହ୍ନ ଭୋଜନ ପାଇଁ ଉପଯୁକ୍ତ।",
+      "travel": "ହୋଟେଲରୁ 2.5 କିଲୋମିଟର ଦୂର, ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ପ୍ରାୟ 10 ମିନିଟ୍ ଲାଗିବ, ଯାହାର ଭଡ଼ା ପ୍ରାୟ 50 ରୁ 100 ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ଭିଡ଼ ସମୟରୁ ବଞ୍ଚିବା ପାଇଁ ଠିକ୍ ସମୟରେ ପହଞ୍ଚନ୍ତୁ।",
+      "rating": 4.7,
+      "ratingCount": 522,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:30 PM",
+      "start": 810,
+      "dur": 60,
+      "leg": {
+       "km": 6.5,
+       "min": 20
+      },
+      "en": "Shree Jagannatha Temple Puri",
+      "name": "ଶ୍ରୀ ଜଗନ୍ନାଥ ମନ୍ଦିର ପୁରୀ (Shree Jagannatha Temple Puri)",
+      "activity": "ଏହା ଏକ ପ୍ରସିଦ୍ଧ ତୀର୍ଥସ୍ଥାନ ଯେଉଁଠାରେ ମୁଖ୍ୟ ମନ୍ଦିର ଏବଂ 30ଟି ଛୋଟ ମନ୍ଦିର ରହିଛି। ଏହାର ବିଶାଳ ସ୍ଥାପତ୍ୟ ଏବଂ ଆଧ୍ୟାତ୍ମିକ ପରିବେଶ ଦର୍ଶନ କରିବା ଅତ୍ୟନ୍ତ ଆନନ୍ଦଦାୟକ।",
+      "travel": "ରେଷ୍ଟୁରାଣ୍ଟରୁ 6.5 କିଲୋମିଟର ଦୂର, ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ପ୍ରାୟ 20 ମିନିଟ୍ ଲାଗିବ, ଯାହାର ଭଡ଼ା ପ୍ରାୟ 150 ରୁ 200 ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "ମାଗଣା",
+      "tip": "ମନ୍ଦିର ଭିତରକୁ ଯିବା ପୂର୍ବରୁ ଜୋତା ଖୋଲିବାକୁ ପଡ଼ିବ ଏବଂ ସାଦା ପୋଷାକ ପିନ୍ଧିବା ଉଚିତ୍।",
+      "rating": 4.7,
+      "ratingCount": 139810,
+      "hr": "4:30 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:40 PM",
+      "start": 880,
+      "dur": 105,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Blue Flag Beach",
+      "name": "ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ (Blue Flag Beach)",
+      "activity": "ଏହା ଏକ ପ୍ରଶସ୍ତ ବାଲିଆ ସମୁଦ୍ର କୂଳ ଯେଉଁଠାରେ ପିଲାଙ୍କ ଖେଳ ପଡ଼ିଆ, ସୁନ୍ଦର ମୂର୍ତ୍ତି ଏବଂ କାଫେ ରହିଛି। ଏଠାରେ ଫିଟନେସ୍ କେନ୍ଦ୍ର ମଧ୍ୟ ଅଛି, ଯାହା ବିଶ୍ରାମ ଏବଂ ମନୋରଞ୍ଜନ ପାଇଁ ଭଲ।",
+      "travel": "ମନ୍ଦିରରୁ 2.5 କିଲୋମିଟର ଦୂର, ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ପ୍ରାୟ 10 ମିନିଟ୍ ଲାଗିବ, ଯାହାର ଭଡ଼ା ପ୍ରାୟ 50 ରୁ 100 ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "ଯାଞ୍ଚ କରନ୍ତୁ",
+      "tip": "ସୂର୍ଯ୍ୟାସ୍ତ ସମୟରେ ସମୁଦ୍ର କୂଳରେ ବୁଲିବା ବହୁତ ଭଲ ଲାଗିବ।",
+      "rating": 4.6,
+      "ratingCount": 16103,
+      "hr": "5:30 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 30,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Pipul Padmaja Beach Inn",
+      "name": "ପିପୁଲ ପଦ୍ମାଜା ବିଚ୍ ଇନ୍ (Pipul Padmaja Beach Inn)",
+      "activity": "ହୋଟେଲକୁ ଫେରିବା ପରେ ରୁମ୍‌ରେ ବିଶ୍ରାମ ନିଅନ୍ତୁ ଏବଂ ସନ୍ଧ୍ୟାର ସୁନ୍ଦର ଦୃଶ୍ୟ ଉପଭୋଗ କରନ୍ତୁ।",
+      "travel": "ବିଚ୍‌ରୁ 5.5 କିଲୋମିଟର ଦୂର, ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ପ୍ରାୟ 20 ମିନିଟ୍ ଲାଗିବ, ଯାହାର ଭଡ଼ା ପ୍ରାୟ 150 ରୁ 200 ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ଚେକ୍ ଆଉଟ୍ ସମୟରେ ବିଲ୍ ଠିକ ଅଛି କି ନାହିଁ ଦେଖିନିଅନ୍ତୁ।",
+      "rating": 4.8,
+      "ratingCount": 363,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 29,
+     "lo": 17,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Pipul Padmaja Beach Inn",
+    "rating": 4.8,
+    "ratingCount": 363,
+    "address": "Sipasarubali, Baliapanda Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India",
+    "phone": "+91 74400 02571",
+    "website": "http://www.pipulhotelsandresorts.com/beachinn",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgsoX0F227f8-VLY3VPo7X_WJlo2Uo_mP3oAz7IJIBhIllLxUzks0RZe6loG0PdQUuPRsZ8pbeQww9UMApkjYK4J7QhCSQMsrJK-rp5FHDMRpJc2xocs7-Eq_iu4AWTzABJW-1bHvtUd5-v",
+    "type": "Hotel"
+   },
+   {
+    "title": "Regenta Central Puri Odisha",
+    "rating": 4.6,
+    "ratingCount": 1282,
+    "address": "Sipasarubali Baliapanda, New Marine Drive Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India",
+    "phone": "+91 91247 54005",
+    "website": "https://www.royalorchidhotels.com/regenta-central-puri/overview",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjJrpDoMo7qgTonIETgX33pyxBqADYcjM9W7kZDIUaodBjBlYPfXnGFBjGas5ER1muKD348anuYTMb_Gag43OcTNk4xgXCNWkE0tP37KtMvg8xJw4dY3jsOovSeJA5Tgfxnmv4",
+    "type": "Hotel"
+   },
+   {
+    "title": "Wildberrys Suite",
+    "rating": 4.8,
+    "ratingCount": 345,
+    "address": "krishna sea sight, Baliapanda Rd, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India",
+    "phone": "+91 84550 11044",
+    "website": "https://www.wildberrys.in/Suite.html",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5xg4gIw--bqPavSLYALtACjfmL0xEboHUNfkLXLS4ijVJK_UgYaRMHH9CWBQ348bWVGdDyw8s30luov0YlaaJTqHAOvywZ4O2FAF_sYuKOXbtrJWGMjzWNNmUrfwC5LBo6JrFLDrJ7Dlq",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Fortune Beachfront, Puri - Member ITC Hotels' Group",
+    "rating": 4.6,
+    "ratingCount": 936,
+    "address": "Baliapanda Rd, Sipasartubali, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India",
+    "phone": "+91 6752 665 544",
+    "website": "https://www.itchotels.com/in/en/fortunebeachfront-puri",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZMwQmrOcYEFCt6VC0tYvJaZ0SY_88tkgI4wWT7J3krPQKnLioUQY0maunJjeeXw_UPscZ2fJQZfP8lCQms2OzPbvNJbFSsVcurCjbRKwPR5twZMj8P31ZsJRDNKMfo7of2QQb",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Royal Grand Horizon",
+    "rating": 4.8,
+    "ratingCount": 285,
+    "address": "Swami Pranavananda Marg, Goudabad Sahi, Puri, Odisha 752001, India",
+    "phone": "+91 73770 24999",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiQ3H9A7zDif_-epZnxl7r44cYnm-qtS7hXO-eDX64_wy3t3gksNuUi7tbhqTWPd1R_QSmbSoh50gdTmu09fLlpCs3AjXX83wQGrT11dRZI4izwtEG-eiQLI8Nskh0dLNXG_WUuRs39mlO8",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Bhubaneswar To Puri Trains | Book From 34 ...",
+    "https://www.makemytrip.com/railways/bhubaneswar-puri-train-tickets.html"
+   ],
+   [
+    "BHUBANESWAR (BBS) to PURI (PURI) Trains",
+    "https://www.railyatri.in/bhubaneswar-to-puri-trains"
+   ],
+   [
+    "Cheap Flights to Bhubaneswar (BBI) Airport - Skyscanner",
+    "https://www.skyscanner.co.in/flights-to/bbi/cheap-flights-to-bhubaneswar-airport.html"
+   ],
+   [
+    "Bangalore to Bhubaneswar Flights, Fares ...",
+    "https://www.makemytrip.com/flights/bangalore-bhubaneswar-cheap-airtickets.html"
+   ],
+   [
+    "Bhubaneswar to Puri Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/bhubaneswar-puri-bus-ticket-booking.html"
+   ],
+   [
+    "Bhubaneswar to Puri AC Bus Ticket Booking Online",
+    "https://www.goibibo.com/bus/bhubaneswar-to-puri-ac-bus-ticket-booking/"
+   ],
+   [
+    "Bike Rental in Puri | New Year: Flat 100% Cashback",
+    "https://www.rentrip.in/rent-bike/puri"
+   ],
+   [
+    "Bike & Scooty Rental in Puri | Best Rates Near Sea Beach ...",
+    "https://puriride.in/"
+   ],
+   [
+    "Best Time to Visit Puri: Nov to Feb",
+    "https://vibrant.holiday/best-time-to-visit-puri"
+   ],
+   [
+    "Best Time to Visit in Puri | Temperature, Weather & Seasons",
+    "https://www.makemytrip.com/tripideas/puri/best-time-to-visit"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Puri (2026)",
+    "https://www.tripadvisor.in/Attractions-g503703-Activities-Puri_Puri_District_Odisha.html"
+   ],
+   [
+    "20 Places to Visit in Puri in 2026 | Top Tourist Attractions & ...",
+    "https://www.makemytrip.com/tripideas/places-to-visit-in-puri"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 70
+ }
+}

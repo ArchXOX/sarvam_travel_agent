@@ -1,0 +1,1104 @@
+{
+ "case": "Hyderabad to Srinagar 5d Urdu",
+ "version": "v3.0",
+ "at": "2026-12-25T22:04:30",
+ "ok": true,
+ "seconds": 7.3,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 95.3,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 2,
+  "far_meals": 1,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Radisson Collection Hotel & Spa, Riverfront Srinagar\", \"near Silk Factory Road, Jehlum Bund, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"WelcomHeritage Grand, Srinagar\", \"Parraypora, Airport Rd, Baghat, Srinagar, Jammu and Kashmir 190014\", \"\"], [\"Hotel Snowland Srinagar\", \"Old Gagribal Road, Buchwara, Durgjan, Srinagar, Jammu and Kashmir 190001\", \"Refined rooms & suites in an upscale hotel with an indoor pool, a spa & a restaurant.\"], [\"WelcomHeritage Gurkha Houseboats\", \"Lake, opp. Nageen Club, Nagin Bagh, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Radisson Hotel Srinagar\", \"11, MA Road, Kashmir Golf Course, Nohata, Srinagar, Jammu and Kashmir 190001\", \"Warm quarters in a refined hotel featuring a spa & an outdoor pool, plus a restaurant & a tearoom.\"], [\"Hotel Palm Spring\", \"near Town Square Mall, Wazir Bagh, Srinagar, Jammu and Kashmir 190010\", \"\"], [\"Sarovar Portico, Airport Road, Humhama Srinagar.\", \"2QCC+JGV Main Chowk, New Airport Rd, opp. SBI ATM, Humhama, Srinagar, Badgam, Jammu and Kashmir 190021\", \"Warm quarters, some with city views, in a polished hotel offering a rooftop eatery & a tea lounge.\"], [\"Apple Orchard Resort & Spa\", \"Chandpora, Shalimar, Rainawari, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Hotel Meerz\", \"Khayam Chowk, Dalgate Bridge, near Dal Lake, Bishember Nagar, Karapura, Rainawari, Srinagar, Jammu and Kashmir 190001\", \"Upscale hotel featuring city & lake views, plus an infinity pool, a shisha lounge & a rooftop patio.\"], [\"New Jacquline Heritage\", \"Opposite Nagin Club, Nagin Lake, Srinagar, Jammu and Kashmir 190001\", \"Posh hotel offering warm, ornate rooms in wooden houseboats, plus dining, terraces & mountain views.\"], [\"Houseboat Heevan\", \"Nehru Park, Dal Lake, Rainawari, Srinagar, Jammu and Kashmir 190003\", \"\"], [\"Golden Tulip Srinagar\", \"Next To United Nations Head Office Srinagar Jammu and Kashmir, 190001\", \"Polished hotel featuring mountain views, plus 2 upscale restaurants, a spa & a gym.\"], [\"Dilshad Houseboats\", \"Nigeen, Hazratbal (Dargah) Road, near Aashie Bagh bridge, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Regenta Central\", \"3R8H+FGC, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"Warmly decorated rooms & suites in a refined hotel featuring a restaurant, a gym & a sauna.\"], [\"Hotel Mirage\", \"Hotel Mirage, New Era Road, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"Relaxed rooms & suites in a quaint hotel in gardens, plus complimentary breakfast & Wi-FI.\"], [\"Hotel The Grand Mamta\", \"Dalgate Bridge, near Temple, Karapura Pain, Chinar Bagh, Khonakhan, Srinagar, Jammu and Kashmir 190001\", \"Premium hotel featuring warm, colourful rooms, plus a restaurant, an outdoor pool & a spa.\"], [\"Hotel Royal Savoy Kashmir – A Luxurious Stay\", \"behind Shalimar Garden, Shalimar, Srinagar, Jammu and Kashmir 190023\", \"\"], [\"Welcome Hotel\", \"Boulevard Road, Opp. Shikara Ghat No. 7, Dalgate, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Hotel Stepping Stone M&M\", \"Khanyaar, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Harwan Resort\", \"Shalimar Aharbal, near marina masjid, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Radisson Collection Hotel & Spa, Riverfront Srinagar\", \"near Silk Factory Road, Jehlum Bund, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Houseboat Heevan\", \"Nehru Park, Dal Lake, Rainawari, Srinagar, Jammu and Kashmir 190003\", \"\"], [\"Apple Orchard Resort & Spa\", \"Chandpora, Shalimar, Rainawari, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Radisson Hotel Srinagar\", \"11, MA Road, Kashmir Golf Course, Nohata, Srinagar, Jammu and Kashmir 190001\", \"Warm quarters in a refined hotel featuring a spa & an outdoor pool, plus a restaurant & a tearoom.\"], [\"Hotel Meerz\", \"Khayam Chowk, Dalgate Bridge, near Dal Lake, Bishember Nagar, Karapura, Rainawari, Srinagar, Jammu and Kashmir 190001\", \"Upscale hotel featuring city & lake views, plus an infinity pool, a shisha lounge & a rooftop patio.\"], [\"Hotel Palm Spring\", \"near Town Square Mall, Wazir Bagh, Srinagar, Jammu and Kashmir 190010\", \"\"], [\"COR Star bukhara\", \"Peerbagh Bridge, opposite JK Public School, Peerbagh, Srinagar, Jammu and Kashmir 190014\", \"\"], [\"Barzam Lake View Resort\", \"Link road, Gaomarg, Shalimar Garden, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Harwan Resort\", \"Shalimar Aharbal, near marina masjid, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"The Riverside Barn Srinagar\", \"Jhelum Bund Rd, Ram Munshi Bagh, Sriu, Shiv Pora, Srinagar, Jammu and Kashmir 190009\", \"\"], [\"Wangnoo Worth Houseboats\", \"club Gath, Srinagar nigeen lake Nigeen west, no 1, opp. Nigeen, Srinagar, Jammu and Kashmir 190023\", \"\"], [\"74 east ~ luxury boutique stay\", \"Riaz manzil, behind presentation convent school, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Houseboat Wild Rose\", \"ghat no. 15, Nehru park, near floating post office, Karapura, Rainawari, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Young Moon houseboat\", \"gate no.7, Dal lake, Karapura, Rainawari, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Shahenshah Heritage Houseboat\", \"Lake, Mirza Bagh, Nagin Bagh, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Hotel Arison Luxury\", \"3Q2Q+4G8, Hyderpora, Srinagar, Jammu and Kashmir 190014\", \"\"], [\"Nigeen Lake View Resort\", \"116, Mirza Bagh, Nagin Bagh, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Impex Hill Resorts\", \"Gupkar, Nishat, Srinagar, Jammu and Kashmir 191121\", \"\"], [\"Taj Palace Houseboat (Srinagar)\", \"Ghat no 15, Dal lake, Boulevard Rd, Gagribal, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Taj Palace Houseboat 2 (Dal lake)\", \"Ghat No 15, Nehru Park, Dal Lake, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Stream Restaurant\", \"Boulevard Road, Opp.Ghat No. 2, Dalgate Bridge, Srinagar, Jammu and Kashmir 190001\", \"Noodle & rice dishes, tandoori meats & hefty desserts in a comfortable setup with a water feature.\"], [\"Wah Kabab\", \"Court Road, Lal Chowk, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Shamyana Lodge & Restaurant\", \"Ghat No.2, boulevard, Srinagar, Jammu and Kashmir 190001\", \"Relaxed venue in a European villa-style structure offering cosy rooms & a restaurant.\"], [\"Bistro Boulevard by Pincer Foods\", \"Boulevard Rd, opp. Ghat No 9, near Hotel New Park, Durgjan, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Majlis Eatery & Specialty Coffee\", \"1st Floor, Polo Plaza, Polo View Road, Regal Chowk, Market, Munshi Bagh, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Veg Restaurant - Kake Di Hatti Srinagar\", \"KHON KHAN CHOWK KHAYAM, next to HOTEL ROYAL, Karapura Pain, BATOO, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Bollywood Curry Restaurant\", \"Ghat 13, Boulevard Rd, Dal Lake, Gagribal, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"UMNAS The Boulevard Kashmir\", \"Ghat no 24, Dal Lake, Boulevard Rd, Brein, Srinagar, Jammu and Kashmir 190025\", \"\"], [\"Marine Dine\", \"Jawahar Nagar, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Clove- The Art of Dining Srinagar\", \"Rooftop Terrace, Bloom hotel, opposite Ghat. 3, boulevard road, Dalgate Bridge, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Tandoor\", \"near Old Palladium Cinema, Lal Chowk, Srinagar, Jammu and Kashmir 190001\", \"Easygoing restaurant offering traditional meals, plus veggie options & city views.\"], [\"Gauri Rasoi\", \"House no. 9, opposite youth hostel, beside Hotel Kabo, Wazir Bagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Ahdoos Restaurant\", \"Ahdoo's Hotel, Residency Road, Regal Chowk, Srinagar, Jammu and Kashmir 190001\", \"Warm hotel restaurant specializing in Kashmiri food, plus Mughlai & Chinese staples.\"], [\"The Waterfront\", \"3RJJ+MRR, Boulevard Rd, Durgjan, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Little Persia\", \"3RPC+34J, Munawar Link Road, near Azad Filling Station, Chinar Bagh, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Samarkand Silk Route Cafe & Grill\", \"Zero Bridge, Munshi Bagh, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Meydani Cafe\", \"The Bund Road, Residency Road, near Chai Jai, Poloview, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Shahi Dawat by Lake Avenue\", \"Nishat Suth, Lam, Srinagar, Jammu and Kashmir 190025\", \"\"], [\"Aslam Chicken Karan Nagar Srinagar\", \"before gole market masjid, City center plaza, Karan Nagar, Srinagar, Jammu and Kashmir 190010\", \"\"], [\"Noor Lounge\", \"Hotel & Spa Riverfront, Radisson Collection, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Stream Restaurant\", \"Boulevard Road, Opp.Ghat No. 2, Dalgate Bridge, Srinagar, Jammu and Kashmir 190001\", \"Noodle & rice dishes, tandoori meats & hefty desserts in a comfortable setup with a water feature.\"], [\"Winterfell Café\", \"Hotel Paradise Complex Boulevard Road, opposite ghat no 5, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Bistro Boulevard by Pincer Foods\", \"Boulevard Rd, opp. Ghat No 9, near Hotel New Park, Durgjan, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Meydani Cafe\", \"The Bund Road, Residency Road, near Chai Jai, Poloview, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"The Black Vintage Cafe\", \"radio colony, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Shamyana Lodge & Restaurant\", \"Ghat No.2, boulevard, Srinagar, Jammu and Kashmir 190001\", \"Relaxed venue in a European villa-style structure offering cosy rooms & a restaurant.\"], [\"Cafe Emerald\", \"Foreshore Rd, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Wah Kabab\", \"Court Road, Lal Chowk, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"The Garage Café\", \"Food Souk, Main Road, opposite Post Office, Jawahar Nagar, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Books & Bricks Cafe\", \"Iqbal Park - Gogji Bagh Rd, opp. Amar Singh College, Iqbal Park, Wazir Bagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Jhelum Cafe And Fine Dine\", \"Budshah Bridge, Maisuma, Lal Chowk, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"14th Avenue Cafe & Bakeshop\", \"Bride Silk Factory, near Foot, Road, Srinagar, 190008\", \"\"], [\"The Good Food Cafe\", \"Baghat, near sadar police station, Barzulla, Srinagar, Jammu and Kashmir 190005\", \"\"], [\"The Backyard Grill\", \"19-A, Rajbagh, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Al Mataq Street Food Cafe and Restaurant\", \"Al Mataq Street Food Cafe And Restaurant, near Pnb, Khanyaar, Srinagar, Jammu and Kashmir 190003\", \"\"], [\"Cafè liberty\", \"Alijan Shopping Complex, 309, MA Road, Regal Chowk, Lal Chowk, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Cafe Central Perk Srinagar\", \"Road, next to Jamsheed Colony, Habak, Nasim Bagh, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"Barista Diner Dal Lake\", \"Boulevard Road, Srinagar - 190001 Zeethyar, Ghat No. 21, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Café Ertuğrul\", \"Solina bazar, Airport Rd, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Marine Dine\", \"Jawahar Nagar, Srinagar, Jammu and Kashmir 190008\", \"\"], [\"Dal lake\", \"Boulevard Rd, Karapura, Durgjan, Srinagar, 190001\", \"\"], [\"Srinagar Dal Lake\", \"Rainawari, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Hari Parbat\", \"Nohata, Srinagar, Jammu and Kashmir 190003\", \"Hill with dramatic city views & a variety of structures, including a Hindu temple & a fort.\"], [\"Shri Shankaracharya Temple Srinagar\", \"Durgjan, Srinagar, Jammu and Kashmir 190001\", \"Believed to have been built in 371 B.C., this is one of India's most important places of pilgrimage.\"], [\"Chashme Shahi Garden\", \"7, Boulevard Road, Chashma Shahi, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"Bucolic garden & freshwater springs, with landscaped terraced greens, waterfalls & fountains.\"], [\"Pari Mahal\", \"3VJG+FVC, near Pari Mahal Parking, Srinagar, Jammu and Kashmir 191121\", \"Built in the 17th century, this terraced garden offers view of Dal Lake & a stone dwelling.\"], [\"Dal lake view point\", \"Shalimar Ghat, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"\"], [\"AK RENTALS\", \"no. 1, Hotel shahensha place, near dal lake gate, Durgjan, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Tulip Garden Srinagar\", \"Jammu and Kashmir, Cheshma Shahi Rd, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"Expansive tulip garden with different species of flowers & colorful blooms in the spring.\"], [\"Nishat Garden\", \"Boulevard Rd, Nishat, Srinagar, Jammu and Kashmir 191121\", \"Mughal gardens built in 1633, with fountains & pools spreading across 12 landscaped terraces.\"], [\"Dal gate\", \"3RJH+79F, Dalgate Bridge, Karapura, Rainawari, Srinagar, 190001\", \"\"], [\"Shah Kashmir Arts Emporium\", \"Main road Nishat next to mughal garden nishat Srinagar Jammu and Kashmir, 191121\", \"\"], [\"Kabootar Khana\", \"3VV4+5F4, Boulevard Rd, Karapura, Rainawari, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Yousmarg\", \"Yousmarg, Forest Block, Jammu and Kashmir 191113\", \"\"], [\"Char Chinar Dal lake\", \"4V38+7M8, Rainawari, Srinagar, Jammu and Kashmir 190006\", \"\"], [\"SinthanTop Daksum Kashmir\", \"NH 1B, Daksum, Jammu and Kashmir 182205\", \"High pass, accessible only in summer, passing through snow-capped mountains at 12,000 ft.\"], [\"Zabarwan Park زبرون پارک\", \"3RPX+CW3, Boulevard Rd, Rainawari, Srinagar, Jammu and Kashmir 190001\", \"Small park by the lake offering an open grassy lawn for recreation & scenic mountain views.\"], [\"Zabarwan Range Trekking Area\", \"Nishat, Srinagar, Jammu and Kashmir 191121\", \"\"], [\"Shalimar Garden\", \"Chinar chowk, Shalimar, Srinagar, Jammu and Kashmir 191121\", \"Sprawling Mughal garden complex featuring numerous terraces, channels & richly landscaped greens.\"], [\"I LOVE SRINAGAR\", \"Boulevard Rd, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"\"], [\"Shri Shankaracharya Temple Srinagar\", \"Durgjan, Srinagar, Jammu and Kashmir 190001\", \"Believed to have been built in 371 B.C., this is one of India's most important places of pilgrimage.\"], [\"Tulip Garden Srinagar\", \"Jammu and Kashmir, Cheshma Shahi Rd, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"Expansive tulip garden with different species of flowers & colorful blooms in the spring.\"], [\"Shankaracharya View point\", \"3RHQ+FX, Durgjan, Srinagar, 190001\", \"\"], [\"Shah Kashmir Arts Emporium\", \"Main road Nishat next to mughal garden nishat Srinagar Jammu and Kashmir, 191121\", \"\"], [\"Dal lake view point\", \"Shalimar Ghat, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"\"], [\"Srinagar Dal Lake\", \"Rainawari, Srinagar, Jammu and Kashmir 190001\", \"\"], [\"Hari Parbat\", \"Nohata, Srinagar, Jammu and Kashmir 190003\", \"Hill with dramatic city views & a variety of structures, including a Hindu temple & a fort.\"], [\"Pari Mahal\", \"3VJG+FVC, near Pari Mahal Parking, Srinagar, Jammu and Kashmir 191121\", \"Built in the 17th century, this terraced garden offers view of Dal Lake & a stone dwelling.\"], [\"Shalimar Garden\", \"Chinar chowk, Shalimar, Srinagar, Jammu and Kashmir 191121\", \"Sprawling Mughal garden complex featuring numerous terraces, channels & richly landscaped greens.\"], [\"Chashme Shahi Garden\", \"7, Boulevard Road, Chashma Shahi, Rainawari, Srinagar, Jammu and Kashmir 191121\", \"Bucolic garden & freshwater springs, with landscaped terraced greens, waterfalls & fountains.\"], [\"Dal lake\", \"Boulevard Rd, Karapura, Durgjan, Srinagar, 190001\", \"\"], [\"Jawaharlal Nehru Memorial Botanical Garden\", \"Botanical garden, Srinagar, Jammu and Kashmir 191121\", \"\"], [\"Sangeen darwaza\", \"Hawal - Sangeen Darwaza Rd, Tibetan Colony, oppsite, Badaamwari, Srinagar, Jammu and Kashmir 190011\", \"\"], [\"Sri Kheer Bhawani Durga Temple\", \"Tulmulla - Dangerpora Link Rd, Tulmulla, Srinagar, Tulmulla, Jammu and Kashmir 191201\", \"Prominent, tranquil Hindu temple built over a sacred spring that occasionally changes color.\"], [\"Nishat View Point\", \"4VFH+C7G, Srinagar, 190006\", \"\"], [\"Nishat Garden\", \"Boulevard Rd, Nishat, Srinagar, Jammu and Kashmir 191121\", \"Mughal gardens built in 1633, with fountains & pools spreading across 12 landscaped terraces.\"], [\"Shri Chakreshwari Devi Temple (Sharika Mata Temple)\", \"4R58+FGP, Botaraj Colony, Srinagar, Jammu and Kashmir 190003\", \"\"], [\"Craft Museum - School Of Designs\", \"Central Market, Airport (IG) Rd, Shergarhi, Srinagar, 190001\", \"\"], [\"SPS Museum\", \"Lal Mandi, Srinagar, Jammu and Kashmir 190008\", \"Established in 1898, this museum houses archaeological items, weapons, paintings, textiles & more.\"], [\"Burzahom Archaeological Site\", \"70, Batapora - Dalgate Rd, Mulfaq, Burzahom, Srinagar, Jammu and Kashmir 190006\", \"\"]], [{\"searchParameters\": {\"q\": \"Hyderabad to Srinagar train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hyderabad to Srinagar - Multiple Options To Reach By ...\", \"link\": \"https://www.makemytrip.com/routeplanner/hyderabad-srinagar.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › hyderaba...\", \"snippet\": \"The journey takes approximately 3 hours, depending on ₹10,707 Flight Appx. Time12hr 30min Hyderabad Jammu Srinagar Via Jammu Train, Bus Appx. Time1d\", \"position\": 1}, {\"title\": \"HYDERABAD DECCAN (HYB) to JAMMU TAWI (JAT) Trains\", \"link\": \"https://www.railyatri.in/hyderabad-deccan-to-jammu-tawi-trains\", \"displayedLink\": \"https://www.railyatri.in › hyderabad-deccan-to-jammu-t...\", \"snippet\": \"The first train from Hyderabad Deccan to Jammu Tawi leaves at 25:00 hrs from Hyderabad Deccan. Prices start from Rs 9999.\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Hyderabad to Srinagar (Station) Trains | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Train/Hyderabad/Srinagar-Station\", \"displayedLink\": \"https://www.rome2rio.com › Train › Srinagar-Station\", \"snippet\": \"Train tickets from Hyderabad to Srinagar (Station) start at ₹4538, and the quickest route takes just 2d 5h. Check timetables and book your tickets with ...\", \"position\": 3}, {\"title\": \"Hyderabad to Shrirajnagar Trains - Book from 5 Trains\", \"link\": \"https://www.goibibo.com/trains/hyderabad-to-shrirajnagar-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 22534 - YPR GORAKPUR EXP is the quickest option, taking just 1 day 2 hrs 15 mins ; it departs from Secunderabad Junction(SC) at 11:05 AM. For early ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"How to reach Srinagar from Hyderabad by train, flight, bus ...\", \"link\": \"https://www.cleartrip.com/tourism/routes/dd/hyderabad-to-srinagar-route.html\", \"displayedLink\": \"https://www.cleartrip.com › tourism › routes › hyderaba...\", \"snippet\": \"The distance from Hyderabad to Srinagar is approximately 2399kms. By car, it takes roughly 35h 30m to reach Srinagar from Hyderabad . The total flight time ...\", \"position\": 5}, {\"title\": \"Hyderabad to Jammu Trains - 1 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/hyderabad-to-jammu-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › hyderabad-to-ja...\", \"snippet\": \"The name of the slowest train that runs on Hyderabad to Jammu route is 22705 JAT HUMSAFAR. It departs from Hyderabad at 08:40 and reaches Jammu at 18:00. The ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 6}, {\"title\": \"Hyderabad to Jammu Trains: Book from 1 ...\", \"link\": \"https://www.confirmtkt.com/trains/hyderabad-to-jammu-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › hyderabad-to-jam...\", \"snippet\": \"Hyderabad to Jammu distance by train is covered in about 33:20 hours. Day of Departure Time of Departure Time. Wed 08:40 18:00 Secunderabad Junction Jammu Tawi ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 7}, {\"title\": \"Hyderabad to Jammu Trains | 1 Trains with Timings, Price ...\", \"link\": \"https://www.redbus.in/train-tickets/hyderabad-to-jammu-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"JAT HUMSAFAR (22705) 08:50 18:00 33 hrs 10 mins. It departs from Hyderabad (SC) at 08:50 and arrives at Jammu (JAT) at 18:00, covering the distance in just 33 ...\", \"position\": 8}, {\"title\": \"Hyderabad to Srinagar Train - Route, Timings & How to Book\", \"link\": \"https://www.facebook.com/fb-answers/hyderabad-to-srinagar-train/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › hyderabad-to...\", \"snippet\": \"It departs Katra at 08:10 arriving Srinagar at 11:20, about 3 hours 10 minutes. Return leaves Srinagar 15:30 reaching Katra 18:40. Key stops include Udhampur, ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hyderabad to Srinagar flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Cheap Flight Fares from Hyderabad (HYD) to Srinagar (SXR)\", \"link\": \"https://www.skyscanner.co.in/routes/hyd/sxr/hyderabad-to-srinagar.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Hyderabad\", \"snippet\": \"2 hours and 55 minutes is the average flight time from Hyderabad to Srinagar. Which airlines fly direct from Hyderabad to Srinagar?\", \"position\": 1}, {\"title\": \"Hyderabad To Srinagar Flights @ ...\", \"link\": \"https://www.easemytrip.com/flights/hyderabad-hyd-to-srinagar-sxr/\", \"displayedLink\": \"https://www.easemytrip.com › Flights › Flights\", \"snippet\": \"Hyderabad to Srinagar flight ticket price from ₹8640, Fastest flight: 3h, Average Flight Duration 1h 51m Fastest\", \"position\": 2}, {\"title\": \"Hyderabad to Srinagar Flight Schedule & Timings\", \"link\": \"https://www.makemytrip.com/flights/hyderabad-srinagar-flight-schedule.html\", \"displayedLink\": \"https://www.makemytrip.com › ... › Flight Schedule\", \"snippet\": \"The fastest flight takes about 3 hrs. The first flight leaves at 01:40 (IndiGo 6E-2302 | 6E-877), and the last leaves at 22:40 (IndiGo 6E ...\", \"position\": 3}, {\"title\": \"Hyderabad to Srinagar Flight: 3h Nonstop, Airlines & Tips\", \"link\": \"https://viakashmir.in/hyderabad-to-srinagar-flight\", \"displayedLink\": \"https://viakashmir.in › Kashmir Travel Guide\", \"snippet\": \"nonstop in about 3 hours on IndiGo. from ₹8,999/personKashmir. Fares change daily, so book early for December to February and May to June. The ...\", \"date\": \"3 Dec 2026\", \"position\": 4}, {\"title\": \"Hyderabad to Srinagar Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/hyderabad-to-srinagar-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Hyderabad to Srinagar flight duration. 2 hours 55 minutes. Hyderabad to Srinagar flight ticket price. Business class: INR 46,500 | Economy class: INR 16,253\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 5}, {\"title\": \"Book Srinagar to Hyderabad Flight Tickets, Fares ...\", \"link\": \"https://www.cleartrip.com/flight-schedule/srinagar-hyderabad-flights.html\", \"displayedLink\": \"https://www.cleartrip.com › ... › Flights from Srinagar\", \"snippet\": \"Flight price starts at Rs.13952 via Akasa Air Next 90 days: Flight fares drop to Rs.13708 via IndiGo, flight duration ranging from 4h 35m to 17h 20m.\", \"position\": 6}, {\"title\": \"One destination. Countless experiences waiting to be ...\", \"link\": \"https://www.facebook.com/HyderabadAirport/videos/one-destination-countless-experiences-waiting-to-be-discovered-fly-direct-from-h/899864366299376/\", \"displayedLink\": \"10+ reactions  ·  3 months ago\", \"snippet\": \"Fly direct from Hyderabad Airport to Srinagar with IndiGo and discover everything the city has to offer. Rajiv Gandhi International Airport … ...\", \"date\": \"3 months ago\", \"position\": 7}, {\"title\": \"Find Cheap Flights from Hyderabad to Srinagar (HYD - SXR)\", \"link\": \"https://www.google.com/travel/flights/flights-from-hyderabad-to-srinagar.html?gl=IN&hl=en\", \"displayedLink\": \"https://www.google.com › Flights › From Hyderabad\", \"snippet\": \"starting at ₹18036, The fastest nonstop flight from Hyderabad to Srinagar takes 3 hr Nonstop flights Some days There are direct flights on this route 3 days a ...\", \"position\": 8}, {\"title\": \"Hyderabad to Srinagar Flight Status: Live Timings & Delays\", \"link\": \"https://www.happyfares.in/flights/hyderabad-to-srinagar-flight-status\", \"displayedLink\": \"https://www.happyfares.in › Flights\", \"snippet\": \"A typical non-stop flight takes 3h 0m. Compare live Hyderabad to Srinagar fares across every airline on HappyFares. HYD and SXR airports. HYD. Hyderabad. Rajiv ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hyderabad to Srinagar bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hyderabad to Srinagar Dal Lake on a Budget: Complete Train ...\", \"link\": \"https://www.youtube.com/watch?v=UpEDiDWBvJ8\", \"displayedLink\": \"6K+ views  ·  2 years ago\", \"snippet\": \"Planning a budget trip from Hyderabad to Srinagar's stunning Dal Lake? This video covers everything you need to know—train routes, bus options, ...\", \"date\": \"2 years ago\", \"position\": 1}, {\"title\": \"Hire Hyderabad to Srinagar Urbania @30/km | Book Now\", \"link\": \"https://hireurbaniatempotraveller.com/routes/hyderabad-to-srinagar-force-urbania\", \"displayedLink\": \"https://hireurbaniatempotraveller.com › routes › hyderab...\", \"snippet\": \"Fare 5200 km @ ₹26-33/km ₹135,200 - ₹171,600 Driver Allowance 2-3 days ₹2,100 Minimum KM Charges 250 km per day minimum … ₹3,900 - ₹6,500\", \"date\": \"17 Oct 2026\", \"position\": 2}, {\"title\": \"Hyderabad to Hokar Sar - 5 ways to travel via train, plane ...\", \"link\": \"https://www.rome2rio.com/s/Hyderabad/Hokar-Sar\", \"displayedLink\": \"https://www.rome2rio.com › Hyderabad › Hokar-Sar\", \"snippet\": \"The cheapest way to get from Hyderabad to Hokar Sar costs only $54, and the quickest way takes just 5¾ hours. Find the travel option that best suits you.\", \"position\": 3}, {\"title\": \"Hyderabad to Barnagar Bus - Book from 1 Buses, Get ...\", \"link\": \"https://www.redbus.in/bus-tickets/hyderabad-to-barnagar\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The Hyderabad to Barnagar bus covers about 915 kms and takes around 15 hrs 11 mins. Ticket prices start at INR 1800 and go up to INR 2700, depending on the bus ...\", \"rating\": 4.6, \"ratingCount\": 3474682, \"position\": 4}, {\"title\": \"Srinagar to Hyderabad Bus Booking\", \"link\": \"https://www.yatra.com/bus-tickets/srinagar-to-hyderabad\", \"displayedLink\": \"https://www.yatra.com › Bus Booking › Bus Tickets\", \"snippet\": \"Book Srinagar to Hyderabad Bus tickets online. Rs. 100 OFF* On Bus Bookings. Up to Rs. 500 Instant Discount on Bus Bookings\", \"position\": 5}, {\"title\": \"Srinagar to Telangana - 5 ways to travel via train, plane, ...\", \"link\": \"https://www.rome2rio.com/s/Srinagar/Telangana\", \"displayedLink\": \"https://www.rome2rio.com › Srinagar › Telangana\", \"snippet\": \"The cheapest way to get from Srinagar to Telangana costs only $49, and the quickest way takes just 4¾ hours. The road distance is 2259.4 km. costs ₹1,500 - ₹9, ...\", \"position\": 6}, {\"title\": \"Hyderabad to Kashmir, Routes, Costs and Time\", \"link\": \"https://tourwatchout.com/blogs/hyderabad-to-kashmir-routes-costs-and-time\", \"displayedLink\": \"https://tourwatchout.com › Blogs\", \"snippet\": \"It is around 2,300 kilometres from Srinagar, Driving is around 2,400 kilometres and removes a week from a holiday.\", \"date\": \"11 Aug 2026\", \"position\": 7}, {\"title\": \"Hyderabad to Kashinagar Bus Tickets\", \"link\": \"https://tickets.paytm.com/bus/ac-seater-online-booking/hyderabad-kashinagar\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"15h 45m 28 seats. It take about 18:30 hours to reach Kashinagar from Hyderabad. departs at 13:30 hours from Hyderabad. leaves at 17:30 hours, from Hyderabad. ...\", \"position\": 8}, {\"title\": \"Srinagar to Telangana Buses | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Bus/Srinagar/Telangana\", \"displayedLink\": \"https://www.rome2rio.com › Bus › Srinagar › Telangana\", \"snippet\": \"The bus between Srinagar and Telangana takes 2d 7h. The bus runs, on average, once a week from Srinagar to Telangana. The journey time may be longer on weekends ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Srinagar local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Srinagar Car Rental & Kashmir Taxi Rates From ₹ ...\", \"link\": \"https://indeedholidays.com/srinagar-car-rental-taxi-service-kashmir\", \"displayedLink\": \"https://indeedholidays.com › srinagar-car-rental-taxi-ser...\", \"snippet\": \"Book sanitized Srinagar cabs with verified local drivers from ₹2200/day. Innova Crysta, Ertiga, Etios & Tempo Traveller for Gulmarg, Pahalgam & airport.\", \"position\": 1}, {\"title\": \"Srinagar Taxi Rates 2026 - 2027 - Updated List\", \"link\": \"https://vargiskhan.com/log/srinagar-taxi-rates/\", \"displayedLink\": \"https://vargiskhan.com › Home › Jammu & Kashmir\", \"snippet\": \"A taxi from Srinagar to Sonamarg will cost you Rs. 3000 for a drop and Rs. 4055 for a return journey on the same day. If you hire a taxi for 2 days, the charges ...\", \"position\": 2}, {\"title\": \"Taxi Services In Srinagar Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/srinagar-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Srinagar? Book easily on MakeMyTrip for local travel, airport transfers or outstation trips. Fares start at ; ₹1562, with options available up to ; ₹19749. Use ...\", \"rating\": 4.5, \"ratingCount\": 106391, \"position\": 3}, {\"title\": \"Vehicle Rental Price List of Shaukat Taxi Service in Magam ...\", \"link\": \"https://www.justdial.com/Srinagar/Shaukat-Taxi-Service-Near-Jk-Bank-Kunzer-Magam/9999PX194-X194-240506210445-U3U5_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Shaukat Taxi Service\", \"snippet\": \"Cost of Vehicle on Rent by Shaukat Taxi Service in Magam, Srinagar. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and Round Trips.\", \"rating\": 5, \"ratingCount\": 2, \"position\": 4}, {\"title\": \"Kashmir Travelogue | Bike, Car & Scooty Rentals in Srinagar\", \"link\": \"https://kashmirtravelogue.com/\", \"displayedLink\": \"https://kashmirtravelogue.com\", \"snippet\": \"Cost-Effective Adventure – Our bike rental rates start from ₹1,500/day (vs. ₹3,000-5,000 for cabs). Save money, get MORE experience. Self-drive means you ...\", \"position\": 5}, {\"title\": \"Bike Rentals in Srinagar, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/srinagar\", \"displayedLink\": \"https://www.sulekha.com › Srinagar › Vehicle Rentals\", \"snippet\": \"30 Bike Rentals in Srinagar - Hire two wheeler rent in Srinagar with Zero Deposit for long drive, mountain ride, solo travel.\", \"rating\": 5, \"ratingCount\": 22, \"position\": 6}, {\"title\": \"Srinagar Taxi Fares 2026: 7 Best Rates and Easy Safe Tips\", \"link\": \"https://travelnervekashmir.com/srinagar-taxi-fares/\", \"displayedLink\": \"https://travelnervekashmir.com › Blog\", \"snippet\": \"The short answer on Srinagar taxi fares is simple. A ride from the airport to Dal Lake costs about ₹1,200 in a sedan and about ₹1,500 in an ...\", \"date\": \"13 Nov 2026\", \"position\": 7}, {\"title\": \"Car Rental Srinagar - Quick n Host\", \"link\": \"https://fastlanerentals.jkut.in/\", \"displayedLink\": \"https://fastlanerentals.jkut.in\", \"snippet\": \"Fast Lane Rentals Srinagar is a trusted and reliable travel partner offering premium taxi and car rental services across Srinagar and the beautiful destinations ...\", \"position\": 8}, {\"title\": \"Srinagar Cab/Taxi Rental Rates Sheet\", \"link\": \"https://www.clearcarrental.com/srinagar-cab-rates-sheet\", \"displayedLink\": \"https://www.clearcarrental.com › srinagar-cab-rates-sheet\", \"snippet\": \"Srinagar Cab/Taxi Rental Rates Sheet ; Swift Dzire, 48.00, 3200 ; Tata Indigo, 48.00, 3200 ; Toyota Innova, 68.00, 3500 ; Mahindra Xylo, 68.00, 4000 ...\", \"rating\": 4.4, \"ratingCount\": 429, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Srinagar festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Kashmir Honeymoon in March 2027: Snow & Itinerary\", \"link\": \"https://travelcoffee.in/blog/kashmir-honeymoon-in-march\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Plan your Kashmir honeymoon in March 2027 with Gulmarg snow, spring blooms, a romantic 6-day itinerary, couple costs and expert travel tips.\", \"date\": \"9 Dec 2026\", \"position\": 1}, {\"title\": \"Winter Festivals in Kashmir 2026-27: Events & Dates\", \"link\": \"https://www.xogul.in/post/winter-festivals-in-kashmir\", \"displayedLink\": \"https://www.xogul.in › post › winter-festivals-in-kashmir\", \"snippet\": \"Plan around winter festivals in Kashmir: Pheran Day, Gulmarg Winter Carnival, Khelo India Winter Games and Herath, 6 March 2027 (main day) In ...\", \"date\": \"2 Nov 2026\", \"position\": 2}, {\"title\": \"Festivals of Jammu and Kashmir 2026-27: When and Where\", \"link\": \"https://viakashmir.in/kashmir-festivals\", \"displayedLink\": \"https://viakashmir.in › Kashmir Travel Guide\", \"snippet\": \"Tulip Festival in Srinagar (late March to mid-April), March in 2027 Across the valley; prayers at Hazratbal and Jamia Masjid Eid ul-Adha About ...\", \"date\": \"6 Nov 2026\", \"position\": 3}, {\"title\": \"Srinagar, Jharkhand, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/srinagar/3314531/march-weather/3314531?year=2027\", \"displayedLink\": \"https://www.accuweather.com › srinagar › march-weather\", \"snippet\": \"Srinagar's March 2027 forecast shows daily high temperatures ranging from 86° to 87°, with overnight lows between 60° and 60°. The average high for March is 87° ...\", \"position\": 4}, {\"title\": \"Kashmir in March 2027: Weather, Snow, Tulips & 5-Day Plan\", \"link\": \"https://suzutravels.com/kashmir-in-march/?srsltid=AY6E961aOneHJY805lLM2ZAJNpNK32gKlkuYajkyqW8BgHSfDKHAiw1D\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Srinagar averages about 15.5°C by day. Mild days around 15.5°C and cool nights around 4.3°C on average, with frequent showers; March is ...\", \"date\": \"5 Nov 2026\", \"position\": 5}, {\"title\": \"Kashmir Weather in March 2027: Chilly Nights, Sunny ...\", \"link\": \"https://pandatoursandtravels.com/kashmir-weather-in-march-2027/\", \"displayedLink\": \"https://pandatoursandtravels.com › kashmir-weather-in-...\", \"snippet\": \"Kashmir weather in March 2027: is expected to follow the usual March pattern: cool to chilly, with warming sunshine and a few rainy spells.\", \"date\": \"11 Dec 2026\", \"position\": 6}, {\"title\": \"Events\", \"link\": \"https://srinagar.nic.in/events/\", \"displayedLink\": \"https://srinagar.nic.in › events\", \"position\": 7}, {\"title\": \"Best Time to Visit in Srinagar | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/srinagar/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Srinagar\", \"snippet\": \"The temperature during these months usually ranges between 10-25 degrees, usually range between 18-28 degrees. Winters (October to March) the temperatures ...\", \"position\": 8}, {\"title\": \"Kashmir Tulip Festival 2027: Dates, Tickets & Best Time\", \"link\": \"https://travelltech.com/blog/kashmir-tulip-festival-2027\", \"displayedLink\": \"https://travelltech.com › blog › kashmir-tulip-festival-2...\", \"snippet\": \"Kashmir Tulip Festival 2027: The garden usually opens between mid and late March. Usual season: Mid or late March to mid-April, depending on ...\", \"date\": \"29 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Srinagar attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Places to Visit in Srinagar 2026: Full Guide\", \"link\": \"https://travelcoffee.in/blog/places-to-visit-in-srinagar\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Entry fees and closing times may change, so confirm the latest details before visiting. Do not arrive close to dusk without checking that ...\", \"date\": \"24 Jul 2026\", \"position\": 1}, {\"title\": \"Places to Visit in Srinagar: 16 Stops by Area and Season\", \"link\": \"https://thetravelstory.net/post/places-to-visit-in-srinagar\", \"displayedLink\": \"https://thetravelstory.net › post › places-to-visit-in-srina...\", \"snippet\": \"Opening hours, fees and visitor rules can change, so confirm the latest information before visiting. cash for small entry fees, entry rules and ...\", \"date\": \"3 Dec 2026\", \"position\": 2}, {\"title\": \"Tourist Places\", \"link\": \"https://srinagar.nic.in/tourist-places/\", \"displayedLink\": \"https://srinagar.nic.in › tourist-places\", \"snippet\": \"Indira Gandhi Memorial Tulip garden, previously Model Floriculture Center, is a tulip garden in Srinagar. It is the largest tulip garden in Asia spread over an ...\", \"position\": 3}, {\"title\": \"THE 30 BEST Places to Visit in Srinagar (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297623-Activities-Srinagar_Srinagar_District_Kashmir_Jammu_and_Kashmir.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Srinagar\", \"snippet\": \"Rahul Goyal Opening time at 7:30am when. Full day tour of Srinagar with Entrance Fee, Guide, from ₹15,135 per adult\", \"position\": 4}, {\"title\": \"10 Places to Visit in Srinagar in 1 Day\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-srinagar-in-one-day\", \"displayedLink\": \"https://www.thrillophilia.com › ... › Srinagar\", \"snippet\": \"Timing: 6 AM - 6 PM Price: Free Entry … 6:00 AM - 6:00 PM Price: Free Entry. Hours: Monday-Friday, 7:00 AM to 6:00 PMSuggested. Opening Hours: 9:30 AM - 6:30 ...\", \"position\": 5}, {\"title\": \"Srinagar Heritage Zone Tickets [2026]\", \"link\": \"https://ph.trip.com/travel-guide/attraction/srinagar/srinagar-heritage-zone-136156269/\", \"displayedLink\": \"https://ph.trip.com › ... › Srinagar Heritage Zone\", \"snippet\": \"Book Srinagar Heritage Zone tickets online with Trip.com. Check ticket prices, discover deals, read real visitor reviews, view updated opening hours, ...\", \"position\": 6}, {\"title\": \"Places to Visit in Srinagar 2026: Fees, Timings, 2-Day Plan\", \"link\": \"https://suzutravels.com/srinagar-tourist-places/?srsltid=AY6E962zPHdnffw-D7Q8KqSW_y098SxTaXxC7LkBS8gY9-Jox8U9TaKw\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"1. Dal Lake shikara ride, 1–2 hours, ₹700 first hour per shikara · 2. Shalimar Bagh, 1 hour, About ₹30 adult · 3. Nishat Bagh, 1 hour, About ₹ ...\", \"date\": \"5 Nov 2026\", \"position\": 7}, {\"title\": \"20 Best Places to Visit in Srinagar\", \"link\": \"https://www.travelogyindia.com/jammu-kashmir/srinagar/places-to-visit.html\", \"displayedLink\": \"https://www.travelogyindia.com › jammu-kashmir › plac...\", \"snippet\": \"Entry Fee : Rs.10 per person Visiting Time : All days open (9:00 AM to 7:00 PM) except Friday 3. All days open (9:30 AM to 5:30 PM) Entry Fee : Rs.10 per adult ...\", \"position\": 8}, {\"title\": \"Srinagar: 15 BEST Tours and Things to Do in 2027\", \"link\": \"https://www.viator.com/en-IN/Srinagar/d23017\", \"displayedLink\": \"https://www.viator.com › en-IN › Srinagar\", \"snippet\": \"Price varies by group size. Full day tour of Srinagar with Entrance Fee & Guide. Free Cancellation; English; 8 hours.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Telangana",
+   "city": "Hyderabad",
+   "dest": "Srinagar",
+   "lang": "Urdu",
+   "d1": "2027-03-20",
+   "d2": "2027-03-24",
+   "n": 5,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "حیدرآباد سے سری نگر کا 5 روزہ سفر",
+   "summary": "یہ 5 روزہ منصوبہ حیدرآباد سے سری نگر کے خوبصورت مقامات کا احاطہ کرتا ہے۔ آپ دال جھیل، زرون پارک، پہاری محل اور شاہی باغات جیسی جگہیں دیکھیں گے۔ ہوٹل سٹیپنگ سٹون ایم اینڈ ایم (Hotel Stepping Stone M&M) میں قیام کے ساتھ یہ سفر یادگار رہے گا۔",
+   "why_visit": "سری نگر اپنی قدرتی خوبصورتی اور دلکش باغات کے لیے مشہور ہے۔ مارچ میں یہاں بہار کا موسم اور برف باری دیکھنے کو ملتی ہے، جو اسے سیاحوں کے لیے ایک بہترین منزل بناتا ہے۔",
+   "weather": "مارچ 2027 میں دن کا درجہ حرارت 15.5°C اور رات میں 4.3°C کے قریب رہے گا، جس میں ہلکی بارشیں بھی ہو سکتی ہیں۔ یہ اعداد و شمار گزشتہ سال کے ریکارڈ پر مبنی ہیں۔ گرم کپڑے اور واٹر پروف جیکٹ پہننا مناسب رہے گا۔",
+   "packing": [
+    "بارش سے بچنے کے لیے واٹر پروف جیکٹ ضروری ہے۔",
+    "رات کی سردی کے لیے گرم سویٹر اور شال رکھیں۔",
+    "پیدل چلنے کے لیے آرام دہ جوتے لائیں۔",
+    "دھوپ سے بچنے کے لیے دھوپ کے چشمے استعمال کریں۔",
+    "پہاڑی راستوں کے لیے ہلکے گرم کپڑے پیک کریں۔",
+    "روزمرہ کے استعمال کے لیے چھتری ساتھ رکھیں۔",
+    "کیمرے سے خوبصورت مناظر کی تصاویر لیں۔"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "حیدرآباد سے جموں ٹاوی تک ٹرین اور پھر سڑک",
+     "from": "حیدرآباد",
+     "to": "سری نگر",
+     "duration": "تقریباً 33 گھنٹے",
+     "fare": "9999 روپئے فی شخص",
+     "how": "سب سے پہلے حیدرآباد ڈیکن سے جموں ٹاوی کے لیے ٹرین لیں۔ سفر کے بعد جموں ٹاوی اسٹیشن سے باہر نکلیں اور وہاں سے سری نگر کے لیے ٹیکسی یا بس لیں۔ یہ آخری مرحلہ سڑک کے راستے تقریباً 12 گھنٹے کا ہو سکتا ہے۔"
+    },
+    {
+     "mode": "flight",
+     "option": "حیدرآباد سے سری نگر تک پرواز اور پھر سڑک",
+     "from": "حیدرآباد",
+     "to": "سری نگر",
+     "duration": "تقریباً 3 گھنٹے",
+     "fare": "8640 روپئے فی شخص",
+     "how": "حیدرآباد کے ہوائی اڈے سے سری نگر کے ہوائی اڈے کے لیے پرواز لیں۔ لینڈنگ کے بعد ہوائی اڈے سے باہر نکلیں اور سری نگر شہر یا دال جھیل تک پہنچنے کے لیے ٹیکسی یا کیب بک کریں جو تقریباً 30 سے 45 منٹ کا سفر ہے۔"
+    }
+   ],
+   "recommended_mode": "فلائٹ کا انتخاب بہترین ہے کیونکہ یہ وقت بچاتی ہے اور مارچ کے موسم میں سفر کو آرام دہ بناتی ہے۔ حیدرآباد سے سری نگر کا سفر صرف 3 گھنٹے میں مکمل ہو جاتا ہے۔",
+   "return_trip": "واپسی کے لیے بھی فلائٹ یا ٹرین کا انتخاب کیا جا سکتا ہے۔ حیدرآباد واپس آنے کے لیے سری نگر سے حیدرآباد کی پرواز یا جموں ٹاوی سے ٹرین کا سفر مناسب رہے گا۔",
+   "hotel_reason": "ہوٹل سٹیپنگ سٹون ایم اینڈ ایم (Hotel Stepping Stone M&M) ایک شاندار ریزورٹ ہے جس کی ریٹنگ 4.8 ہے۔ یہ دال جھیل کے قریب واقع ہے اور سیاحوں کو بہترین سہولیات فراہم کرتا ہے۔",
+   "local_transport": [
+    {
+     "mode": "ٹیکسی",
+     "best_for": "شہر کے اندر اور باہر کے سفر کے لیے",
+     "cost": "2200 روپئے فی دن"
+    },
+    {
+     "mode": "بائیک رینٹل",
+     "best_for": "خود مختار اور سستا سفر",
+     "cost": "1500 روپئے فی دن"
+    },
+    {
+     "mode": "کیب",
+     "best_for": "ایئرپورٹ ٹرانسفر اور دور دراز مقامات",
+     "cost": "1200 سے 1500 روپئے فی سفر"
+    }
+   ],
+   "costs": [
+    {
+     "item": "سفر دونوں طرف",
+     "amount": 17280
+    },
+    {
+     "item": "رہائش",
+     "amount": 18000
+    },
+    {
+     "item": "خوراک",
+     "amount": 6000
+    },
+    {
+     "item": "مقامی ٹرانسپورٹ",
+     "amount": 3000
+    },
+    {
+     "item": "داخلہ فیس",
+     "amount": 2000
+    }
+   ],
+   "festivals": "مارچ 2027 میں گلmarg ونٹر کارنیول اور ہیرتھ جیسے تہوار منائے جائیں گے۔ اس کے علاوہ دال جھیل کے قریب تلپ فیسٹیول بھی دیکھنے کو ملے گا جو وادی کی خوبصورتی میں اضافہ کرے گا۔",
+   "tips": [
+    "مارچ میں موسم سرد ہو سکتا ہے، اس لیے گرم کپڑے ساتھ رکھیں۔",
+    "دال جھیل پر کشتی کی سواری کے لیے مقامی دکانداروں سے بھاؤ تاؤ کریں۔",
+    "پہاری محل اور شاہی باغات کے داخلہ فیس کے بارے میں پہلے سے معلومات حاصل کر لیں۔",
+    "مقامی ٹیکسی ڈرائیوروں سے راستوں کی تصدیق ضرور کریں۔",
+    "سری نگر کے ہوائی اڈے پر آمد کے بعد موسم کی تازہ ترین معلومات چیک کریں۔",
+    "ہوٹل سٹیپنگ سٹون ایم اینڈ ایم (Hotel Stepping Stone M&M) میں ناشتہ شامل ہے یا نہیں، بکنگ کے وقت تصدیق کر لیں۔"
+   ]
+  },
+  "days": [
+   {
+    "title": "سری نگر کی آمد اور مقامی سیر",
+    "note": "آج کا دن سری نگر کی خوبصورت وادیوں میں آمد اور مقامی کھانوں سے لطف اندوز ہونے کے لیے وقف ہے۔ موسم سرد ہے لہذا گرم کپڑے ساتھ رکھیں۔",
+    "cost": "تقریباً 1700 روپے فی شخص",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Hotel Stepping Stone M&M",
+      "name": "ہوٹل اسٹیپنگ اسٹون ایم اینڈ ایم (Hotel Stepping Stone M&M)",
+      "activity": "آپ کی پرواز یا طویل سفر کے بعد یہاں پہنچ کر چیک ان کریں۔ یہ ایک بہترین ریزورٹ ہوٹل ہے جہاں آپ آرام کر سکتے ہیں اور جموں و کشمیر کے خوبصورت موسم کا لطف اٹھا سکتے ہیں۔",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک ان کے وقت اپنا شناختی کارڈ اور بکنگ کی تفصیلات تیار رکھیں۔",
+      "rating": 4.8,
+      "ratingCount": 1805,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Stream Restaurant",
+      "name": "اسٹریم ریسٹورنٹ (Stream Restaurant)",
+      "activity": "یہاں دوپہر کا کھانا کھائیں۔ یہ ایک کشمیری ریسٹورنٹ ہے جہاں آپ نوڈل اور چاول کے پکوان، تندوری گوشت اور مزیدار میٹھے کا مزہ لے سکتے ہیں۔ پانی کے بہاؤ کے ساتھ اس کا ماحول بہت آرام دہ ہے۔",
+      "travel": "پچھلے اسٹاپ سے 3.0 کلومیٹر کا فاصلہ ہے، جو ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ میں پہنچا جا سکتا ہے۔",
+      "dish": "نوڈل اور تندوری گوشت",
+      "price": "تقریباً 400 روپے",
+      "fee": "",
+      "tip": "ریسٹورنٹ کے قریب پانی کے بہاؤ والے ماحول میں بیٹھ کر کھانا کھانے کا لطف ضرور لیں۔",
+      "rating": 4.7,
+      "ratingCount": 13431,
+      "hr": "12–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 105,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Dal lake",
+      "name": "ڈل جھیل (Dal lake)",
+      "activity": "اس خوبصورت سیاحتی مقام کی سیر کریں۔ یہاں کشتی کی سواری (شیکارا) کریں جو کہ ایک یادگار تجربہ ہے۔ یہاں کے قدرتی مناظر اور پرسکون ماحول سیاحوں کے لیے بہت پرکشش ہے۔",
+      "travel": "پچھلے اسٹاپ سے 1.0 کلومیٹر کا فاصلہ ہے، جو ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ میں پہنچا جا سکتا ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "شیکارا کی سواری کے لیے تقریباً 700 روپے فی گھنٹہ فی کشتی۔",
+      "tip": "شام کے وقت دھند سے بچنے کے لیے دن کے وقت ہی جھیل کی سیر مکمل کر لیں۔",
+      "rating": 4.5,
+      "ratingCount": 2355,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Zabarwan Park زبرون پارک",
+      "name": "زبرون پارک (Zabarwan Park)",
+      "activity": "اس چھوٹے سے پارک کی سیر کریں جو جھیل کے قریب واقع ہے۔ یہاں کھلی ہریالی اور پہاڑوں کے خوبصورت نظارے دیکھنے کو ملتے ہیں، جو تفریح اور آرام کے لیے بہترین جگہ ہے۔",
+      "travel": "پچھلے اسٹاپ سے 2.5 کلومیٹر کا فاصلہ ہے، جو ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ میں پہنچا جا سکتا ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "چیک کریں کہ آیا داخلہ مفت ہے یا کوئی معمولی فیس ہے۔",
+      "tip": "پارک میں کھلے میدان میں چلتے ہوئے پہاڑوں کا نظارہ ضرور دیکھیں۔",
+      "rating": 4.2,
+      "ratingCount": 2024,
+      "hr": "10 AM–8:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Kabootar Khana",
+      "name": "کبوتر خانہ (Kabootar Khana)",
+      "activity": "اس جگہ کا دورہ کریں جہاں کبوتروں کو اڑانے کا مشاہدہ کیا جا سکتا ہے۔ یہ ایک منفرد سیاحتی مقام ہے جہاں آپ مقامی سرگرمیوں کا مشاہدہ کر سکتے ہیں اور تصاویر بنا سکتے ہیں۔",
+      "travel": "پچھلے اسٹاپ سے 1.5 کلومیٹر کا فاصلہ ہے، جو ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ میں پہنچا جا سکتا ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "چیک کریں کہ آیا داخلہ مفت ہے یا کوئی معمولی فیس ہے۔",
+      "tip": "کبوتروں کے اڑنے کے مناظر دیکھنے کے لیے تھوڑی دیر یہاں رکیں۔",
+      "rating": 4.2,
+      "ratingCount": 180,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Majlis Eatery & Specialty Coffee",
+      "name": "مجلس ایٹری اینڈ اسپیشلٹی کافی (Majlis Eatery & Specialty Coffee)",
+      "activity": "رات کا کھانا کھانے کے لیے اس مڈل ایسٹرن ریسٹورنٹ میں جائیں۔ اس کی ریٹنگ بہت اچھی ہے اور یہاں کا ماحول آرام دہ ہے۔ یہاں مزیدار کھانے اور کافی کا لطف اٹھائیں۔",
+      "travel": "پچھلے اسٹاپ سے 6.0 کلومیٹر کا فاصلہ ہے، جو ٹیکسی کے ذریعے تقریباً 20 منٹ میں پہنچا جا سکتا ہے۔",
+      "dish": "مڈل ایسٹرن کھانوں اور کافی",
+      "price": "تقریباً 600 روپے",
+      "fee": "",
+      "tip": "ریسٹورنٹ میں مڈل ایسٹرن کھانوں کا ذائقہ آزمانا مت بھولیں۔",
+      "rating": 4.9,
+      "ratingCount": 661,
+      "hr": "10 AM–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "کنکر نگر اور ڈل جھیل کا روحانی سفر",
+    "note": "آج کا دن تاریخی مندروں اور خوبصورت باغات کی سیر سے بھرا ہوا ہے۔ شام کو مقامی کباب کا لطف اٹھائیں اور رات آرام سے گزاریں۔",
+    "cost": "₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Aslam Chicken Karan Nagar Srinagar",
+      "name": "اسلم چکن کرن نگر",
+      "activity": "یہاں صبح کا ناشتہ کریں تاکہ دن کی شروعات گرم اور مزیدار کھانوں سے ہو سکے۔ اسلم چکن ایک مشہور ریسٹورنٹ ہے جہاں مقامی ذائقے دستیاب ہیں۔",
+      "travel": "",
+      "dish": "چکن کرکرے، نان",
+      "price": "₹300",
+      "fee": "",
+      "tip": "ناشتہ جلدی ختم کریں تاکہ اگلی جگہوں پر وقت پر پہنچ سکیں۔",
+      "rating": 4.7,
+      "ratingCount": 5882,
+      "hr": "12–10 AM, 11:30 AM–12 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 6.5,
+       "min": 20
+      },
+      "en": "Shri Shankaracharya Temple Srinagar",
+      "name": "شری شنکراچاریہ مندر",
+      "activity": "اس قدیم مندر کا دورہ کریں جو 371 قبل مسیح میں تعمیر ہوا تھا۔ یہ ہندوستان کی اہم ترین زیارت گاہوں میں سے ایک ہے اور یہاں سے شہر کا خوبصورت نظارہ ملتا ہے۔",
+      "travel": "پچھلی جگہ سے 6.5 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 20 منٹ، کرایہ ₹200",
+      "dish": "",
+      "price": "",
+      "fee": "₹10",
+      "tip": "مندر کے اندر سکون سے وقت گزاریں اور سیڑھیوں پر احتیاط سے چلیں۔",
+      "rating": 4.8,
+      "ratingCount": 9819,
+      "hr": "7:30 AM–4:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:40 AM",
+      "start": 640,
+      "dur": 105,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Srinagar Dal Lake",
+      "name": "سری نگر ڈل جھیل",
+      "activity": "ڈل جھیل کی سیر کریں جو کشمیر کی شان ہے۔ یہاں کشتی کا سفر کریں اور قدرتی خوبصورتی کا لطف اٹھائیں۔ یہ جگہ سیاحوں کے لیے بہت پرکشش ہے۔",
+      "travel": "پچھلی جگہ سے 3.0 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 10 منٹ، کرایہ ₹150",
+      "dish": "",
+      "price": "",
+      "fee": "شیکارا سواری کے لیے ₹700",
+      "tip": "کشتی کی سواری کا مزہ لیں اور جھیل کے کناروں پر تصاویر بنائیں۔",
+      "rating": 4.6,
+      "ratingCount": 1308,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:35 PM",
+      "start": 755,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Barista Diner Dal Lake",
+      "name": "بارسٹا ڈائنر ڈل جھیل",
+      "activity": "دوپہر کے کھانے کے لیے اس کیفے کا رخ کریں۔ یہاں کا ماحول جھیل کے قریب بہت پرسکون ہے اور آپ تازہ کافی اور ہلکے کھانوں کا لطف اٹھا سکتے ہیں۔",
+      "travel": "پچھلی جگہ سے 0.5 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 10 منٹ، کرایہ ₹50",
+      "dish": "پاستا، کافی",
+      "price": "₹400",
+      "fee": "",
+      "tip": "کھانا آرڈر کرنے سے پہلے مینو ضرور دیکھ لیں۔",
+      "rating": 4.5,
+      "ratingCount": 1905,
+      "hr": "9 AM–9:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:45 PM",
+      "start": 825,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Pari Mahal",
+      "name": "پری محل",
+      "activity": "17ویں صدی میں تعمیر ہونے والے اس باغ کا دورہ کریں جہاں سے ڈل جھیل اور پتھر کا گھر نظر آتا ہے۔ یہ تاریخی جگہ اپنی شاندار فن تعمیر کی وجہ سے دیکھنے لائق ہے۔",
+      "travel": "پچھلی جگہ سے 2.5 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 10 منٹ، کرایہ ₹100",
+      "dish": "",
+      "price": "",
+      "fee": "₹10",
+      "tip": "باغ کے نظاروں سے لطف اندوز ہوں اور پرسکون ماحول میں وقت گزاریں۔",
+      "rating": 4.4,
+      "ratingCount": 9356,
+      "hr": "9:30 AM–7:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:55 PM",
+      "start": 895,
+      "dur": 105,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Chashme Shahi Garden",
+      "name": "چشم شاہی باغ",
+      "activity": "اس باغ کا دورہ کریں جہاں تازہ پانی کے چشمے، آبشاریں اور خوبصورت ہریالی ہے۔ یہ جگہ فطرت سے محبت کرنے والوں کے لیے بہترین ہے۔",
+      "travel": "پچھلی جگہ سے 1.5 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 10 منٹ، کرایہ ₹75",
+      "dish": "",
+      "price": "",
+      "fee": "₹10",
+      "tip": "باغ کے راستوں پر آرام سے چلیں اور چشموں کا پانی دیکھیں۔",
+      "rating": 4.4,
+      "ratingCount": 13311,
+      "hr": "9 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:10 PM",
+      "start": 1030,
+      "dur": 80,
+      "leg": {
+       "km": 10.5,
+       "min": 30
+      },
+      "en": "SPS Museum",
+      "name": "ایس پی ایس میوزیم",
+      "activity": "1898 میں قائم ہونے والے اس میوزیم میں آثار قدیمہ کی اشیاء، ہتھیار، پینٹنگز اور کپڑے موجود ہیں۔ یہ تاریخ کے شوقین افراد کے لیے ایک اہم مقام ہے۔",
+      "travel": "پچھلی جگہ سے 10.5 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 30 منٹ، کرایہ ₹350",
+      "dish": "",
+      "price": "",
+      "fee": "₹10",
+      "tip": "میوزیم کے مختلف حصوں کو دیکھنے کے لیے کافی وقت نکالیں۔",
+      "rating": 4.3,
+      "ratingCount": 732,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Wah Kabab",
+      "name": "واہ کباب",
+      "activity": "رات کے کھانے کے لیے اس مغلیہ ریسٹورنٹ میں جائیں۔ یہاں کا کباب اور روایتی کھانے آپ کے سفر کی یادگار بن جائیں گے۔",
+      "travel": "پچھلی جگہ سے 1.0 کلومیٹر، ٹیکسی یا آٹو سے تقریباً 10 منٹ، کرایہ ₹50",
+      "dish": "لیمب کباب، نان بریانی",
+      "price": "₹500",
+      "fee": "",
+      "tip": "کباب کا آرڈر تازہ اور گرم گرم منگوائیں۔",
+      "rating": 4.8,
+      "ratingCount": 1319,
+      "hr": "10 AM–12 AM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "سرینگر کے باغات اور جھیلوں کا دن",
+    "note": "شام کے وقت مندر کی سیر کے بعد رات کا کھانا کھائیں۔ موسم تھوڑا سرد ہو سکتا ہے اس لیے گرم کپڑے ساتھ رکھیں۔",
+    "cost": "تقریباً 2500 روپئے سے 3500 روپئے فی شخص",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Shamyana Lodge & Restaurant",
+      "name": "شامیانہ لاج اینڈ ریسٹورنٹ (Shamyana Lodge & Restaurant)",
+      "activity": "یہاں ناشتے کے دوران آرام دہ ماحول سے لطف اندوز ہوں۔ یہ ایک یورپی طرز کی عمارت میں واقع ہے جس میں آرام دہ کمرے اور ایک بہترین ریسٹورنٹ موجود ہے، جو دن کے آغاز کے لیے ایک پرسکون جگہ ہے۔",
+      "travel": "پچھلی جگہ سے 3.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ لگیں گے، کرایہ تقریباً 150 روپئے سے 200 روپئے فی شخص۔",
+      "dish": "پھل اور دلیہ",
+      "price": "تقریباً 250 روپئے",
+      "fee": "",
+      "tip": "ناشتے کے لیے وقت پر پہنچیں تاکہ آپ آرام سے کھانا کھا سکیں۔",
+      "rating": 4.5,
+      "ratingCount": 4105,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 105,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Jawaharlal Nehru Memorial Botanical Garden",
+      "name": "جواہر لال نہرو میموریل بوٹینیکل گارڈن (Jawaharlal Nehru Memorial Botanical Garden)",
+      "activity": "اس خوبصورت نباتاتی باغ کی سیر کریں جہاں مختلف قسم کے پودے اور قدرتی مناظر موجود ہیں۔ بہار کے موسم میں یہ جگہ خاص طور پر رنگین پھولوں سے بھری ہوتی ہے، جو فوٹوگرافی اور سکون کے لیے بہترین ہے۔",
+      "travel": "پچھلی جگہ سے 7.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 20 منٹ لگیں گے، کرایہ تقریباً 200 روپئے سے 250 روپئے۔",
+      "dish": "",
+      "price": "",
+      "fee": "تقریباً 10 روپئے فی شخص، لیکن تازہ ترین معلومات کے لیے گیٹ پر چیک کریں۔",
+      "tip": "صبح کی ٹھنڈی ہوا میں باغ کی سیر کریں اور کیمرہ ساتھ رکھیں۔",
+      "rating": 4.5,
+      "ratingCount": 3127,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:25 AM",
+      "start": 685,
+      "dur": 105,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Tulip Garden Srinagar",
+      "name": "تلپ گارڈن سرینگر (Tulip Garden Srinagar)",
+      "activity": "یہ ایشیا کا سب سے بڑا گل لالہ باغ ہے جہاں بہار کے موسم میں رنگ برنگے پھول کھلتے ہیں۔ یہاں مختلف اقسام کے پھولوں کے دلکش مناظر دیکھنے کو ملتے ہیں جو آپ کے سفر کو یادگار بنا دیں گے۔",
+      "travel": "پچھلی جگہ سے 0.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ لگیں گے، کرایہ تقریباً 50 روپئے سے 100 روپئے۔",
+      "dish": "",
+      "price": "",
+      "fee": "داخلہ فیس تقریباً 10 روپئے فی بالغ ہے، لیکن تازہ ترین معلومات کے لیے گیٹ پر چیک کریں۔",
+      "tip": "پھولوں کے درمیان تصاویر لینے کے لیے صبح کا وقت بہترین ہے۔",
+      "rating": 4.5,
+      "ratingCount": 17860,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Shahi Dawat by Lake Avenue",
+      "name": "شاہی دعوت بائے لیک ایونیو (Shahi Dawat by Lake Avenue)",
+      "activity": "دوپہر کے کھانے کے لیے اس شاندار ریسٹورنٹ کا رخ کریں جو اپنے اعلیٰ معیار کے کھانوں کے لیے مشہور ہے۔ یہاں کا ماحول اور سروس بہترین ہے جو آپ کو ایک یادگار کھانے کا تجربہ فراہم کرے گی۔",
+      "travel": "پچھلی جگہ سے 3.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ لگیں گے، کرایہ تقریباً 150 روپئے سے 200 روپئے۔",
+      "dish": "روغن جوش اور کباب",
+      "price": "تقریباً 500 روپئے سے 700 روپئے",
+      "fee": "",
+      "tip": "دوپہر کے کھانے کے لیے ریزرویشن کروا لیں تاکہ انتظار نہ کرنا پڑے۔",
+      "rating": 4.9,
+      "ratingCount": 388,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 105,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Char Chinar Dal lake",
+      "name": "چار چنار ڈل جھیل (Char Chinar Dal lake)",
+      "activity": "ڈل جھیل کے کنارے چار چنار کے درختوں اور کشتیوں کے خوبصورت مناظر دیکھیں۔ یہاں کی قدرتی خوبصورتی اور پرسکون ماحول سیاحوں کے لیے ایک خاص کشش ہے، جہاں آپ کشتی کی سواری کا بھی لطف اٹھا سکتے ہیں۔",
+      "travel": "پچھلی جگہ سے 3.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ لگیں گے، کرایہ تقریباً 150 روپئے سے 200 روپئے۔",
+      "dish": "",
+      "price": "",
+      "fee": "شیکارہ سواری کے لیے پہلے گھنٹے کا کرایہ تقریباً 700 روپئے فی شیکارہ ہے، تازہ ترین معلومات کے لیے مقامی طور پر چیک کریں۔",
+      "tip": "ڈل جھیل میں شیکارہ سواری کا تجربہ ضرور کریں اور پانی کے کنارے بیٹھیں۔",
+      "rating": 4.5,
+      "ratingCount": 1402,
+      "hr": "6 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 15
+      },
+      "en": "Shah Kashmir Arts Emporium",
+      "name": "شاہ کشمیر آرٹس ایمپوریم (Shah Kashmir Arts Emporium)",
+      "activity": "اس آرٹس ایمپوریم میں مقامی دستکاری اور روایتی کشمیری مصنوعات کی خریداری کریں۔ یہاں دستیاب خوبصورت اشیاء آپ کے سفر کی یادگار ثابت ہوں گی اور مقامی ثقافت کو سمجھنے میں مدد دیں گی۔",
+      "travel": "پچھلی جگہ سے 3.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 15 منٹ لگیں گے، کرایہ تقریباً 150 روپئے سے 200 روپئے۔",
+      "dish": "",
+      "price": "",
+      "fee": "خریداری کے لیے قیمتیں مختلف ہوں گی، تازہ ترین معلومات کے لیے دکان پر چیک کریں۔",
+      "tip": "مقامی دستکاری کی اشیاء خریدنے کے لیے قیمتیں ضرور بھاؤ تاؤ کریں۔",
+      "rating": 4.2,
+      "ratingCount": 8352,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:55 PM",
+      "start": 1075,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "Shri Chakreshwari Devi Temple (Sharika Mata Temple)",
+      "name": "شری چکرেশ্বর دیوی مندر (Shri Chakreshwari Devi Temple)",
+      "activity": "اس قدیم ہندو مندر کی سیر کریں جو شاریکا ماتا کے نام سے مشہور ہے۔ یہاں کا روحانی ماحول اور تاریخی اہمیت عقیدت مندوں اور سیاحوں کے لیے یکساں طور پر پرکشش ہے، جہاں آپ سکون محسوس کریں گے۔",
+      "travel": "پچھلی جگہ سے 9.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 25 منٹ لگیں گے، کرایہ تقریباً 300 روپئے سے 400 روپئے۔",
+      "dish": "",
+      "price": "",
+      "fee": "داخلہ فیس تقریباً 10 روپئے فی شخص ہے، لیکن تازہ ترین معلومات کے لیے گیٹ پر چیک کریں۔",
+      "tip": "مندر میں داخل ہونے سے پہلے جوتے باہر اتار دیں اور مقامی رسم و رواج کا احترام کریں۔",
+      "rating": 4.7,
+      "ratingCount": 158,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Meydani Cafe",
+      "name": "مدانی کیفے (Meydani Cafe)",
+      "activity": "رات کے کھانے کے لیے اس مشہور کیفے میں جائیں جو اپنے مزیدار کھانوں کے لیے جانا جاتا ہے۔ یہاں کا پرسکون ماحول اور بہترین سروس آپ کے دن کے اختتام کو خوشگوار بنائے گی۔",
+      "travel": "پچھلی جگہ سے 6.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 20 منٹ لگیں گے، کرایہ تقریباً 150 روپئے سے 200 روپئے۔",
+      "dish": "یخنی پلو اور گرما گرم روٹی",
+      "price": "تقریباً 400 روپئے سے 600 روپئے",
+      "fee": "",
+      "tip": "رات کے کھانے کے لیے وقت پر پہنچیں تاکہ آپ کو اچھی نشست مل سکے۔",
+      "rating": 4.7,
+      "ratingCount": 1621,
+      "hr": "9:30 AM–9 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "سری نگر کے باغات اور مندر کی سیر",
+    "note": "یہ دن سری نگر کے خوبصورت باغات اور تاریخی مندروں کی سیر پر مشتمل ہے۔ موسم تھوڑا سرد ہو سکتا ہے، اس لیے گرم کپڑے ساتھ رکھیں۔",
+    "cost": "تقریباً ₹2500 فی شخص",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Bollywood Curry Restaurant",
+      "name": "بالی وڈ کری ریسٹورنٹ (Bollywood Curry Restaurant)",
+      "activity": "صبح کے ناشتے کے لیے یہاں تشریف لائیں۔ یہ ایک بہترین ریسٹورنٹ ہے جہاں آپ مزیدار ناشتے کا لطف اٹھا سکتے ہیں۔ 282 جائزوں کی بنیاد پر اس کی ریٹنگ 4.7 ہے، جو اس کی شاندار سروس اور صاف ستھرا ماحول ظاہر کرتی ہے۔",
+      "travel": "پچھلے اسٹاپ سے 4.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 15 منٹ کا سفر طے کریں۔",
+      "dish": "پھلیاں اور پراٹھا",
+      "price": "₹300",
+      "fee": "",
+      "tip": "ناشتہ جلدی ختم کریں تاکہ اگلے مقامات کے لیے وقت پر روانگی ممکن ہو سکے۔",
+      "rating": 4.7,
+      "ratingCount": 282,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:40 AM",
+      "start": 580,
+      "dur": 105,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Nishat Garden",
+      "name": "نشاط باغ (Nishat Garden)",
+      "activity": "یہ ایک تاریخی مغل باغ ہے جو 1633 میں تعمیر کیا گیا تھا۔ یہاں فوارے اور تالاب 12 خوبصورت سیڑھیوں پر پھیلے ہوئے ہیں۔ 21298 جائزوں کے ساتھ اس کی ریٹنگ 4.4 ہے۔ یہ باغ اپنی قدرتی خوبصورتی اور پرسکون ماحول کی وجہ سے دیکھنے کے لائق ہے۔",
+      "travel": "پچھلے اسٹاپ سے 8.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 25 منٹ کا سفر۔",
+      "dish": "",
+      "price": "",
+      "fee": "تقریباً ₹10 فی شخص",
+      "tip": "باغ کی سیڑھیوں سے وادی کشمیر کا نظارہ ضرور دیکھیں، کیمرہ ساتھ رکھیں۔",
+      "rating": 4.4,
+      "ratingCount": 21298,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 105,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Shalimar Garden",
+      "name": "شالیمار باغ (Shalimar Garden)",
+      "activity": "یہ ایک وسیع مغل باغ کا کمپلیکس ہے جس میں کئی سیڑھیاں، نہریں اور سرسبز مناظر شامل ہیں۔ 22698 جائزوں کی بنیاد پر اس کی ریٹنگ 4.4 ہے۔ یہ باغ اپنی شاندار تعمیر اور تاریخی اہمیت کی وجہ سے سیاحوں کے لیے بہت پرکشش ہے۔",
+      "travel": "پچھلے اسٹاپ سے 4.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 15 منٹ کا سفر۔",
+      "dish": "",
+      "price": "",
+      "fee": "تقریباً ₹30 بالغ",
+      "tip": "باغ میں چلنے کے لیے آرام دہ جوتے پہنیں کیونکہ یہاں کافی پیدل چلنا پڑتا ہے۔",
+      "rating": 4.4,
+      "ratingCount": 22698,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:35 PM",
+      "start": 815,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Cafe Emerald",
+      "name": "کیف ایمرلڈ (Cafe Emerald)",
+      "activity": "دوپہر کے کھانے کے لیے یہاں تشریف لائیں۔ اس ریسٹورنٹ کی ریٹنگ 861 جائزوں سے 4.5 ہے۔ یہ ایک پرسکون جگہ ہے جہاں آپ روایتی کھانوں کا مزہ لے سکتے ہیں۔ یہاں سبزی خوروں کے لیے بھی بہترین آپشنز موجود ہیں۔",
+      "travel": "پچھلے اسٹاپ سے 3.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ کا سفر۔",
+      "dish": "دال مکھنی اور نان",
+      "price": "₹450",
+      "fee": "",
+      "tip": "دوپہر کے کھانے کے لیے ریزرویشن کروا لیں تاکہ انتظار نہ کرنا پڑے۔",
+      "rating": 4.5,
+      "ratingCount": 861,
+      "hr": "12–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:45 PM",
+      "start": 885,
+      "dur": 105,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Dal lake view point",
+      "name": "ڈل جھیل ویو پوائنٹ (Dal lake view point)",
+      "activity": "یہ ایک خوبصورت جھیل کا نظارہ پیش کرنے والا مقام ہے۔ 373 جائزوں کے ساتھ اس کی ریٹنگ 4.7 ہے۔ یہاں سے ڈل جھیل اور اس کے آس پاس کے مناظر بہت دلکش لگتے ہیں۔ یہ جگہ فوٹوگرافی اور پرسکون ماحول کے لیے بہترین ہے۔",
+      "travel": "پچھلے اسٹاپ سے 1.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 10 منٹ کا سفر۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "شام کی روشنی میں جھیل کا نظارہ بہت خوبصورت ہوتا ہے، اس لیے وقت نکال کر لطف اندوز ہوں۔",
+      "rating": 4.7,
+      "ratingCount": 373,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:35 PM",
+      "start": 1055,
+      "dur": 60,
+      "leg": {
+       "km": 22.5,
+       "min": 65
+      },
+      "en": "Sri Kheer Bhawani Durga Temple",
+      "name": "سری کھییر بھوانی درگا مندر (Sri Kheer Bhawani Durga Temple)",
+      "activity": "یہ ایک نمایاں اور پرسکون ہندو مندر ہے جو ایک مقدس چشمے کے اوپر تعمیر کیا گیا ہے۔ یہاں کا چشمہ کبھی کبھار رنگ بدلتا ہے۔ 2167 جائزوں کی بنیاد پر اس کی ریٹنگ 4.7 ہے۔ یہ مندر اپنی روحانی اہمیت اور تاریخی پس منظر کی وجہ سے بہت مشہور ہے۔",
+      "travel": "پچھلے اسٹاپ سے 22.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 65 منٹ کا سفر۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "مندر میں داخل ہونے سے پہلے جوتے باہر اتار دیں اور مقامی رسم و رواج کا خیال رکھیں۔",
+      "rating": 4.7,
+      "ratingCount": 2167,
+      "hr": "6 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "8:15 PM",
+      "start": 1215,
+      "dur": 60,
+      "leg": {
+       "km": 27.5,
+       "min": 75
+      },
+      "en": "Tandoor",
+      "name": "تندور (Tandoor)",
+      "activity": "رات کے کھانے کے لیے یہاں تشریف لائیں۔ یہ ایک سادہ مزاج ریسٹورنٹ ہے جو روایتی کھانوں کے ساتھ سبزی خوروں کے لیے بھی آپشنز پیش کرتا ہے۔ شہر کے خوبصورت نظارے یہاں سے دیکھے جا سکتے ہیں۔ 1416 جائزوں سے اس کی ریٹنگ 4.7 ہے۔",
+      "travel": "پچھلے اسٹاپ سے 27.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو کے ذریعے تقریباً 75 منٹ کا سفر۔",
+      "dish": "کباب پلاؤ",
+      "price": "₹600",
+      "fee": "",
+      "tip": "رات کے کھانے کے لیے جلدی پہنچیں تاکہ شہر کے نظاروں کے ساتھ پرسکون ماحول کا لطف اٹھا سکیں۔",
+      "rating": 4.7,
+      "ratingCount": 1416,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "سیر و تفریح اور روانگی",
+    "note": "آج آپ کا سری نگر کا سفر اختتام پذیر ہو رہا ہے۔ واپسی کے طویل سفر کے لیے سامان تیار رکھیں اور ٹیکسی بک کر کے آرام سے روانگی کریں۔",
+    "cost": "تقریباً 800 روپے فی شخص",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Clove- The Art of Dining Srinagar",
+      "name": "کلو - دی آرٹ آف ڈائننگ سری نگر (Clove- The Art of Dining Srinagar)",
+      "activity": "یہاں ناشتے سے اپنے آخری دن کا آغاز کریں تاکہ مقامی ذائقوں کا مزہ لے سکیں۔ اس ریسٹورنٹ کا ماحول بہت پرسکون ہے اور سروس بہترین ہے، جو آپ کی پانچ دن کی طویل سفر کی تھکاوٹ دور کرنے کے لیے ایک بہترین جگہ ہے۔",
+      "travel": "",
+      "dish": "پھول مخمل اور دیسی کڑاہی، قیمت تقریباً 400 روپے فی شخص۔",
+      "price": 400,
+      "fee": "",
+      "tip": "ناشتے کا آرڈر وقت پر دے دیں تاکہ سروس جلدی مل سکے۔",
+      "rating": 4.5,
+      "ratingCount": 660,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Dal gate",
+      "name": "ڈل گیٹ (Dal gate)",
+      "activity": "اس خوبصورت سیاحتی مقام کی سیر کریں جہاں سے ڈل جھیل کا شاندار نظارہ ملتا ہے۔ یہاں کی قدرتی خوبصورتی اور پرسکون ماحول آپ کے سفر کی یادوں کو تازہ کر دے گا، اس لیے یہ جگہ ضرور دیکھنے کے لائق ہے۔",
+      "travel": "پچھلے اسٹاپ سے 0.5 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 100 سے 150 روپے۔",
+      "dish": "",
+      "price": "",
+      "fee": "چیک گیٹ پر کریں، تقریباً 10 روپے فی شخص۔",
+      "tip": "صبح کی دھوپ سے بچنے کے لیے ٹوپی اور چشمہ ساتھ رکھیں۔",
+      "rating": 4.5,
+      "ratingCount": 5065,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "AK RENTALS",
+      "name": "اے کے رینٹلز (AK RENTALS)",
+      "activity": "اس مقام پر مقامی ثقافت اور روایات کو قریب سے محسوس کریں۔ یہاں کا تجربہ منفرد ہے اور سیاحوں کے لیے بہت معلوماتی ثابت ہوتا ہے، جو آپ کے سری نگر کے سفر کو مزید یادگار بنائے گا۔",
+      "travel": "پچھلے اسٹاپ سے 0.5 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 100 سے 150 روپے۔",
+      "dish": "",
+      "price": "",
+      "fee": "چیک گیٹ پر کریں، تقریباً 10 روپے فی شخص۔",
+      "tip": "مقامی لوگوں سے بات چیت ضرور کریں تاکہ مزید معلومات مل سکیں۔",
+      "rating": 4.5,
+      "ratingCount": 1480,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:45 AM",
+      "start": 705,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "Sangeen darwaza",
+      "name": "سنگین دروازہ (Sangeen darwaza)",
+      "activity": "اس تاریخی مقام کی سیر کریں جو اپنی قدیم تعمیر اور اہمیت کے لیے مشہور ہے۔ یہاں کا ماحول پرانا اور پراسرار ہے، جو تاریخ کے شوقین افراد کے لیے ایک بہترین تجربہ فراہم کرتا ہے۔",
+      "travel": "پچھلے اسٹاپ سے 5.5 کلومیٹر، تقریباً 15 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 200 سے 300 روپے۔",
+      "dish": "",
+      "price": "",
+      "fee": "چیک گیٹ پر کریں، تقریباً 10 روپے فی شخص۔",
+      "tip": "تاریخی عمارتوں کے قریب احتیاط سے چلیں۔",
+      "rating": 4.3,
+      "ratingCount": 934,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:00 PM",
+      "start": 780,
+      "dur": 60,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "Veg Restaurant - Kake Di Hatti Srinagar",
+      "name": "ویج ریسٹورنٹ - کاکے دی ہٹی سری نگر (Veg Restaurant - Kake Di Hatti Srinagar)",
+      "activity": "دوپہر کے کھانے کے لیے یہاں آئیں اور خالص سبزیوں والے مقامی پکوانوں کا لطف اٹھائیں۔ یہ ریسٹورنٹ اپنے صاف ستھرے ماحول اور مزیدار کھانے کے لیے مشہور ہے، جو آپ کو توانائی بخشے گا۔",
+      "travel": "پچھلے اسٹاپ سے 4.5 کلومیٹر، تقریباً 15 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 150 سے 250 روپے۔",
+      "dish": "راجما چاول اور دال چاول، قیمت تقریباً 250 روپے فی شخص۔",
+      "price": 250,
+      "fee": "",
+      "tip": "دوپہر کے رش سے بچنے کے لیے تھوڑا جلدی آرڈر کر دیں۔",
+      "rating": 4.6,
+      "ratingCount": 2003,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Hotel Stepping Stone M&M",
+      "name": "ہوٹل سٹیپنگ اسٹون ایم اینڈ ایم (Hotel Stepping Stone M&M)",
+      "activity": "یہاں سے چیک آؤٹ کریں اور واپسی کے سفر کی تیاری کریں۔ سامان باندھیں اور ہوٹل سے روانگی کا عمل مکمل کر کے گھر واپسی کے طویل سفر پر نکلیں۔",
+      "travel": "پچھلے اسٹاپ سے 2.0 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 100 سے 150 روپے۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک آؤٹ کے بعد سامان گاڑی میں محفوظ طریقے سے رکھیں۔",
+      "rating": 4.8,
+      "ratingCount": 1805,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 15,
+     "lo": 2,
+     "mm": 0.8
+    },
+    {
+     "hi": 18,
+     "lo": 1,
+     "mm": 0
+    },
+    {
+     "hi": 17,
+     "lo": 4,
+     "mm": 5.0
+    },
+    {
+     "hi": 17,
+     "lo": 4,
+     "mm": 15.5
+    },
+    {
+     "hi": 20,
+     "lo": 2,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Hotel Stepping Stone M&M",
+    "rating": 4.8,
+    "ratingCount": 1805,
+    "address": "Khanyaar, Srinagar, Jammu and Kashmir 190001",
+    "phone": "+91 99455 51239",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjdihDa0bHSKD3yEVFtcieBTb62ZcmLl7BZ1DBQfiMkhIRh9dE9cHVNbrE7kLlo_H3ZRTGO78kuHD64HcGlYE93RY2-I06CfO8eH4VUeCgxjDMn_yMuZybnjTTWIuBPbMuCcKemsA",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Radisson Collection Hotel & Spa, Riverfront Srinagar",
+    "rating": 4.8,
+    "ratingCount": 1551,
+    "address": "near Silk Factory Road, Jehlum Bund, Rajbagh, Srinagar, Jammu and Kashmir 190008",
+    "phone": "+91 194 231 0111",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-collection-srinagar?cid=a:se+b:gmb+c:apac+i:local+e:rco+d:ind+h:INJKSXR1",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgEqP6W3C8UboLpkrbr1zsmMjBWbsU3ZfrektrHVvxA21qihzmFqn78CLmlVeLgaiy8S5K6lB3NMvngP8NeTvFeMttdM0H_bhSoIRujrmFRV7UdZX7W94gCLIopWYEBAWzkRndRa3vq5jdW",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Palm Spring",
+    "rating": 4.7,
+    "ratingCount": 1667,
+    "address": "near Town Square Mall, Wazir Bagh, Srinagar, Jammu and Kashmir 190010",
+    "phone": "+91 95415 44609",
+    "website": "https://hotelpalmspring.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgV6rs2ZjmeVSWwmW9REYAEzqPGs6o_f5TWrSuZjenSokytWdcPp1jNFFq10dQcN28lgEF8xunqxoZQU-bnFDuaRRo1zPCLlZgbugXmEBe566TwXDpwHCdsNvy-EE8gR9ln8Oey1fQg2Sqv",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Snowland Srinagar",
+    "rating": 4.7,
+    "ratingCount": 1250,
+    "address": "Old Gagribal Road, Buchwara, Durgjan, Srinagar, Jammu and Kashmir 190001",
+    "phone": "+91 95967 89512",
+    "website": "https://www.snowlandhotelsandresorts.com/srinagar/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7maFPYsbXSBUVLdhxEmde1uDJpCenJCP17s2sl79AkvqBgHiPa2LOC_yZxh3Gjv8uaLL_LL0aGfLouvAXZh99hVpgiQQbtsQbNaidhC98PCUBPAZ3XtYejnpDXUsN-X_mbma9gwg6M7nA",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Arison Luxury",
+    "rating": 4.8,
+    "ratingCount": 371,
+    "address": "3Q2Q+4G8, Hyderpora, Srinagar, Jammu and Kashmir 190014",
+    "phone": "",
+    "website": "https://arisonluxury.com/index.html",
+    "img": "https://lh3.googleusercontent.com/grass-proxy/AJKnRAC8XHVPRcSQG7KMGNLIU-OwxxXxvYqjymkieJOdj5ObWqY7QZ4jCdSQFzw6B7WUmunXozr-Zfdwhq_rwvBZmw8UkDSQadErX7py_5JEhmRvlmM1jyRjhqrIJwnWLD9EkwN3-d77GY712m7dnCwvClDGJlOmGOW2Gc8JqhDYN7BoZgW0VEexFadOXA",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Hyderabad to Srinagar - Multiple Options To Reach By ...",
+    "https://www.makemytrip.com/routeplanner/hyderabad-srinagar.html"
+   ],
+   [
+    "HYDERABAD DECCAN (HYB) to JAMMU TAWI (JAT) Trains",
+    "https://www.railyatri.in/hyderabad-deccan-to-jammu-tawi-trains"
+   ],
+   [
+    "Cheap Flight Fares from Hyderabad (HYD) to Srinagar (SXR)",
+    "https://www.skyscanner.co.in/routes/hyd/sxr/hyderabad-to-srinagar.html"
+   ],
+   [
+    "Hyderabad To Srinagar Flights @ ...",
+    "https://www.easemytrip.com/flights/hyderabad-hyd-to-srinagar-sxr/"
+   ],
+   [
+    "Hyderabad to Srinagar Dal Lake on a Budget: Complete Train ...",
+    "https://www.youtube.com/watch?v=UpEDiDWBvJ8"
+   ],
+   [
+    "Hire Hyderabad to Srinagar Urbania @30/km | Book Now",
+    "https://hireurbaniatempotraveller.com/routes/hyderabad-to-srinagar-force-urbania"
+   ],
+   [
+    "Srinagar Car Rental & Kashmir Taxi Rates From ₹ ...",
+    "https://indeedholidays.com/srinagar-car-rental-taxi-service-kashmir"
+   ],
+   [
+    "Srinagar Taxi Rates 2026 - 2027 - Updated List",
+    "https://vargiskhan.com/log/srinagar-taxi-rates/"
+   ],
+   [
+    "Kashmir Honeymoon in March 2027: Snow & Itinerary",
+    "https://travelcoffee.in/blog/kashmir-honeymoon-in-march"
+   ],
+   [
+    "Winter Festivals in Kashmir 2026-27: Events & Dates",
+    "https://www.xogul.in/post/winter-festivals-in-kashmir"
+   ],
+   [
+    "Best Places to Visit in Srinagar 2026: Full Guide",
+    "https://travelcoffee.in/blog/places-to-visit-in-srinagar"
+   ],
+   [
+    "Places to Visit in Srinagar: 16 Stops by Area and Season",
+    "https://thetravelstory.net/post/places-to-visit-in-srinagar"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "21298",
+    "22698"
+   ]
+  },
+  "road_km": 2461
+ }
+}

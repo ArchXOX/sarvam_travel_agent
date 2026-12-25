@@ -9,7 +9,8 @@ from app import config, main, recording
 from app.models import PlanError, RunStats
 from app.planner import Planner
 from app.store import LimitReached, Store
-from scripts.compare import table
+from scripts import sheets
+from scripts.compare import table, worst
 from tests.helpers import FakeSarvam, FakeSearch, trip
 
 BODY = json.loads(trip().model_dump_json())
@@ -32,9 +33,9 @@ def client(monkeypatch, tmp_path):
 def test_recovers_from_bad_and_partial_replies():
     stats = RunStats()
     plan = asyncio.run(Planner(FakeSearch(), FakeSarvam()).plan(trip(), stats))
-    scores = recording.score_plan(plan)
-    assert scores["stops_written_pct"] == 100 and scores["in_language_pct"] == 100
-    assert scores["overlaps"] == scores["repeated_sights"] == scores["visits_outside_hours"] == 0
+    scores = recording.score_plan(plan, '12671')
+    assert scores["stops_written_pct"] == 100 and scores["stops_in_language_pct"] == 100
+    assert scores["overlaps"] == scores["repeated_sights"] == scores["closed_visits"] == 0
     assert plan["warnings"]["train_numbers"] == ["99999"]
     assert stats.retries > 0
 
@@ -92,6 +93,23 @@ def test_saved_runs_become_a_comparison_table(tmp_path, monkeypatch):
     plan = asyncio.run(Planner(FakeSearch(), FakeSarvam()).plan(trip(), RunStats()))
     for version in ("v3.0", "v3.1"):
         monkeypatch.setattr(config, "VERSION", version)
-        recording.save_run(str(tmp_path), "Munnar", plan, 12.3, RunStats())
+        recording.save_run(str(tmp_path), "Munnar", plan, 12.3, RunStats(), facts="nothing")
+    recording.save_run(str(tmp_path), "Only in v3.1", None, 1, RunStats(), "It failed")
     text = table(str(tmp_path))
-    assert "| v3.0 | 1/1 | 12.3 |" in text and "| v3.1 | 1/1 |" in text
+    assert "over the 1 test trips" in text and "|  | v3.0 | v3.1 |" in text
+    assert "| Seconds | 12.3 | 12.3 |" in text and "| Trips finished | 1/1 | 1/1 |" in text
+    assert "Only in v3.1: FAILED, It failed" in worst(str(tmp_path))
+
+
+def test_rating_pages_hide_the_version_and_feed_the_table(tmp_path, monkeypatch):
+    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam()).plan(trip(), RunStats()))
+    recording.save_run(str(tmp_path / "runs"), "Munnar", plan, 12.3, RunStats())
+    pages, runs = tmp_path / "pages", str(tmp_path / "runs")
+    sheets.main(runs, str(pages))
+    html = (pages / "Hindi_P001.html").read_text("utf-8")
+    assert config.VERSION not in html and "Tea Valley Resort" in html
+    file = tmp_path / "runs" / "ratings.csv"
+    lines = file.read_text("utf-8-sig").splitlines()
+    file.write_text(lines[0] + "\n" + f"P001,{config.VERSION},Munnar,A,4,2,5,3,4,too costly\n", "utf-8")
+    sheets.main(runs, str(pages))  # running it again must keep the answers
+    assert "| People's rating: costs (1-5) | 2 |" in table(runs)

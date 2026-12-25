@@ -1,0 +1,806 @@
+{
+ "case": "Siliguri to Gangtok 3d Nepali",
+ "version": "v3.0",
+ "at": "2026-12-25T22:04:44",
+ "ok": true,
+ "seconds": 4.9,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 1,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"The Elgin Nor-Khill\", \"Paljor Stadium Rd, Upper Sichey, Arithang, Gangtok, Sikkim 737101, India\", \"Genteel lodging with fine dining & a sophisticated bar, plus a spa & a full-service salon.\"], [\"The Fern Denzong Hotel & Spa Gangtok, Series by Marriott\", \"Kazi Rd, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"Polished rooms with scenic views in an upmarket hotel offering a multi-cuisine restaurant & a spa.\"], [\"Hotel Ronak by Red Panda & Sapana Groups\", \"Dara Goan, Upper Tadong, Tadong, Gangtok, Sikkim 737102, India\", \"\"], [\"Udaan Hotels | Alpine Resort, Gangtok\", \"Chongeytar ,grba road, below poc boys hostel, Gangtok, Sikkim 737103, India\", \"\"], [\"RIDAN - A Boutique Hotel\", \"INDIRA BYPASS - NH 31A Near SDF Bhawan, beside Sernya School, Gangtok, Sikkim 737102, India\", \"\"], [\"Rare Himalayas Meridian, Gangtok\", \"beside Hotel Mayur Central Bank Building, Hospital Dara, Gangtok, Sikkim 737101, India\", \"\"], [\"Tashiling Residency Hotel & Spa\", \"Gaon, near Gumba, Rongyey, Gangtok, Sikkim 737103, India\", \"Elegant rooms & suites in a stylish hotel offering a casual restaurant, outdoor pool & event space.\"], [\"#1 Sungava Resort - Hotel In Gangtok\", \"Dr.B, R Ambedker Road, DC court rd, near Railway Guest House, Upper Sichey, Gangtok, Sikkim 737101, India\", \"\"], [\"Amor Gangtok Resort & Spa\", \"Luing Perbing, near Ban Jhakri Falls, Gangtok, Sikkim 737103, India\", \"\"], [\"Yangthang Heritage Hotel\", \"Near MG Marg, Kazi Rd, Gangtok, Sikkim 737101, India\", \"Warm rooms & suites in an understated hotel offering dining, mountain views & free parking.\"], [\"Udaan Hotels | Woodberry Hotel & Spa\", \"Near Swastik Gate, Upper Burtuk, Gangtok, Sikkim 737101, India\", \"Warm quarters in a down-to-earth hotel offering a restaurant & a spa, plus free Wi-Fi.\"], [\"TEMPO HERITAGE RESORT & SPA\", \"JN Rd, below Mingtokgang, near White Hall, Arithang, Gangtok, Sikkim 737103, India\", \"Laid-back hotel offering an outdoor pool, a gym & mountain views, plus a bar & a restaurant.\"], [\"SUMI SHANGRILA DEORALI GANGTOK\", \"Forest Secretariat, 1, Deorali Bazar, Gangtok, Sikkim 737102, India\", \"\"], [\"Sinclairs Gangtok\", \"Cherry Residency Complex, Zero Point P.O, Raj Bhavan Rd, near to राजभवन, Gangtok, Sikkim 737101, India\", \"Relaxed hotel featuring simple rooms & suites, as well as a low-key restaurant & an outdoor pool.\"], [\"Netuk House\", \"Tibet Rd, P.O, Arithang, Gangtok, Sikkim 737101, India\", \"Cosy lodging in a traditional Sikkimese hotel offering free breakfast & Himalayan cuisine.\"], [\"Magpie Libing Grand Hotels and Resorts\", \"Hotel Magpie Libing Grand, Groove, above Pantaloons, above Gangtok, Gangtok, Sikkim 737101, India\", \"\"], [\"Clarion Hotel DE' RENEES Gangtok\", \"Khatiyan No. 2479, Khel Gaon Village, Plot No. 412/3092, Lower Sichey, Lower Sichey, Gangtok, Sikkim 737101, India\", \"\"], [\"Muscatel Dzeemkhang - 400 Mts from MG Marg\", \"Upper, near All India Radio Quaters, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Sparrow Elements Boutique Hotel\", \"Tibet Rd, near Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Voyage Alpine Abode\", \"10, National Highway, Deorali Bazar, Gangtok, Sikkim 737102, India\", \"\"], [\"MAYFAIR Spa Resort & Casino, Gangtok\", \"Lower Samdur Block, Ranipool, Gangtok, Sikkim 737135, India\", \"Rustic-chic quarters in an upmarket casino resort with dining, bars & a spa, plus free breakfast.\"], [\"The Elgin Nor-Khill\", \"Paljor Stadium Rd, Upper Sichey, Arithang, Gangtok, Sikkim 737101, India\", \"Genteel lodging with fine dining & a sophisticated bar, plus a spa & a full-service salon.\"], [\"Udaan Hotels | Alpine Resort, Gangtok\", \"Chongeytar ,grba road, below poc boys hostel, Gangtok, Sikkim 737103, India\", \"\"], [\"The Fern Denzong Hotel & Spa Gangtok, Series by Marriott\", \"Kazi Rd, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"Polished rooms with scenic views in an upmarket hotel offering a multi-cuisine restaurant & a spa.\"], [\"Ramada by Wyndham Gangtok Hotel & Casino Golden\", \"Golden Play Pvt Ltd, Pani House Rd, Deorali Bazar, Gangtok, Sikkim 737102, India\", \"Sophisticated hotel offering a casino, a spa & a gym, plus a rooftop pool & a 24-hour coffee shop.\"], [\"Amor Gangtok Resort & Spa\", \"Luing Perbing, near Ban Jhakri Falls, Gangtok, Sikkim 737103, India\", \"\"], [\"Summit Norling Resort & Spa, Gangtok\", \"8JVQ+2J7, near Central Jail, Rongey, Gangtok, Sikkim 737103, India\", \"Tranquil mountainside getaway offering a restaurant, a bar & gardens, as well as free breakfast.\"], [\"#1 Sungava Resort - Hotel In Gangtok\", \"Dr.B, R Ambedker Road, DC court rd, near Railway Guest House, Upper Sichey, Gangtok, Sikkim 737101, India\", \"\"], [\"Summit Namnang Courtyard & Spa\", \"Nam Nang Rd, below Big Bazaar, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"Colorful rooms in a relaxed hotel offering a spa & mountain views, plus a cosy restaurant & a bar.\"], [\"Tashiling Residency Hotel & Spa\", \"Gaon, near Gumba, Rongyey, Gangtok, Sikkim 737103, India\", \"Elegant rooms & suites in a stylish hotel offering a casual restaurant, outdoor pool & event space.\"], [\"TEMPO HERITAGE RESORT & SPA\", \"JN Rd, below Mingtokgang, near White Hall, Arithang, Gangtok, Sikkim 737103, India\", \"Laid-back hotel offering an outdoor pool, a gym & mountain views, plus a bar & a restaurant.\"], [\"Udaan Hotels | Woodberry Hotel & Spa\", \"Near Swastik Gate, Upper Burtuk, Gangtok, Sikkim 737101, India\", \"Warm quarters in a down-to-earth hotel offering a restaurant & a spa, plus free Wi-Fi.\"], [\"Sinclairs Gangtok\", \"Cherry Residency Complex, Zero Point P.O, Raj Bhavan Rd, near to राजभवन, Gangtok, Sikkim 737101, India\", \"Relaxed hotel featuring simple rooms & suites, as well as a low-key restaurant & an outdoor pool.\"], [\"Hotel Ronak by Red Panda & Sapana Groups\", \"Dara Goan, Upper Tadong, Tadong, Gangtok, Sikkim 737102, India\", \"\"], [\"Udaan Yalley Resort, Gangtok\", \"Chongeytar, GRBA Road, below POC Boys Hostel, Gangtok, Sikkim 737103, India\", \"\"], [\"Rare Himalayas Meridian, Gangtok\", \"beside Hotel Mayur Central Bank Building, Hospital Dara, Gangtok, Sikkim 737101, India\", \"\"], [\"Tadong Tashi Hotel & Spa\", \"NH 10, Convoy Ground, beside Khangri Petrol pump, Daragaon, Tadong, Gangtok, Sikkim 737102, India\", \"\"], [\"YASA RETREAT\", \"Lower, Lingdum, Barbing, Sikkim 737102, India\", \"\"], [\"Netuk House\", \"Tibet Rd, P.O, Arithang, Gangtok, Sikkim 737101, India\", \"Cosy lodging in a traditional Sikkimese hotel offering free breakfast & Himalayan cuisine.\"], [\"Kunden Fortune Resort\", \"Tathangchen Area Rd, Tathangchen Area, Gangtok, Sikkim 737103, India\", \"\"], [\"Flavours of Punjab Gangtok\", \"Verma Building, National Highway 31A, Upper, Mahatma Gandhi Marg, Gangtok, Sikkim 737101, India\", \"Straightforward operation cooking homestyle Punjabi fare for takeaway or delivery.\"], [\"Grains Pure Veg by Udaan Alpine, Gangtok\", \"Chongeytar, GRBA road, below POC Boys Hostel, Gangtok, Sikkim 737103, India\", \"\"], [\"Grains Pure Veg by Udaan Woodberry, Gangtok\", \"Near, Swastik Rd, Upper, Burtuk, Gangtok, Sikkim 737101, India\", \"\"], [\"Queen's Pod\", \"16, Adampool, Lumsey, Tadong, Gangtok, Sikkim 737102, India\", \"\"], [\"Grains Pure Veg by Udaan Keepsa, Gangtok\", \"Sonam Tshering Marg, Kazi Rd, Gangtok, Sikkim 737103, India\", \"\"], [\"Grains Pure Veg by Udaan Pride Sikkim, Gangtok\", \"Bypass Road, Arithang, Gangtok, Sikkim 737102, India\", \"\"], [\"SHAMBHALA WOK - RESTAURANT & BAR\", \"Tibet Road, Upper, Mahatma Gandhi Marg, Gangtok, Sikkim 737101, India\", \"\"], [\"Gangtok Groove\", \"Above Pantaloons, New Market, Mahatma Gandhi Marg, Gangtok, Sikkim 737101, India\", \"\"], [\"THE SHAHI DARBAR\", \"Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Osm Restro & Lounge\", \"Norbula Complex, Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"North Indian, Continental & Chinese fast food & mains served in a low-key, family-friendly setting.\"], [\"SHER-E-PUNJAB FAMILY RESTAURANT & BAR (MG ROAD)\", \"MG ROAD, above HDFC BANK, opposite BATA, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Latitude 27\", \"Development area, opposite Manan Kendra, Upper Sichey, Sungava, Gangtok, Sikkim 737101, India\", \"\"], [\"The Square Family Restaurant and Bar\", \"Mahatma Gandhi Marg, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Doma Restaurant Since 1963\", \"Doma Residency, Mahatma Gandhi Marg, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Fat Panda's Kitchen\", \"Mahatma Gandhi Marg, East, Arithang, Gangtok, Sikkim, 737101, India\", \"\"], [\"Luing Garden\", \"Ranka-Sichhey Road, Resithang, Gangtok, Sikkim 737103, India\", \"\"], [\"Lhasa Newar\", \"Lower Luing, Road, Bakthang, Gangtok, Sikkim 737103, India\", \"\"], [\"The Neighbourhood Café & Lounge\", \"Barpipal, opposite Newar Bhawan, Indira Bypass Rd, Upper Sichey, Gangtok, Sikkim 737101, India\", \"\"], [\"The Attic Lounge\", \"Tadong, Gangtok, Sikkim 737102, India\", \"\"], [\"Yang Resto & Bar\", \"Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Baker's Cafe\", \"Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"Bakery & cake shop by the hills with a friendly vibe.\"], [\"The Local Cafe\", \"New Market, below bank of Baroda, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Taste of Tibet\", \"Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Osm Restro & Lounge\", \"Norbula Complex, Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"North Indian, Continental & Chinese fast food & mains served in a low-key, family-friendly setting.\"], [\"The Coffee Shop\", \"Anola Building, Mahatma Gandhi Marg, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Queen's Pod\", \"16, Adampool, Lumsey, Tadong, Gangtok, Sikkim 737102, India\", \"\"], [\"Gangtok Groove\", \"Above Pantaloons, New Market, Mahatma Gandhi Marg, Gangtok, Sikkim 737101, India\", \"\"], [\"The Local Café\", \"8JV7+997 Vajra World, Baluakhani Rd, Gangtok, Sikkim 737103, India\", \"\"], [\"Grains Pure Veg by Udaan Woodberry, Gangtok\", \"Near, Swastik Rd, Upper, Burtuk, Gangtok, Sikkim 737101, India\", \"\"], [\"Luing Garden\", \"Ranka-Sichhey Road, Resithang, Gangtok, Sikkim 737103, India\", \"\"], [\"Sikkim Coffee\", \"Sikkim Coffee Road, New Market Rd, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Grains Pure Veg by Udaan Alpine, Gangtok\", \"Chongeytar, GRBA road, below POC Boys Hostel, Gangtok, Sikkim 737103, India\", \"\"], [\"The Travel Cafe Gangtok\", \"Tag Along Backpackers, Development Area, Gangtok, Sikkim 737101, India\", \"\"], [\"Lhasa Newar\", \"Lower Luing, Road, Bakthang, Gangtok, Sikkim 737103, India\", \"\"], [\"M. G. Market\", \"Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Nimtho\", \"Mahatma Gandhi Marg, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"Nepalese, Sikkimese & Tibetan cuisine in a small street-side cafe with plenty of character.\"], [\"The Neighbourhood Café & Lounge\", \"Barpipal, opposite Newar Bhawan, Indira Bypass Rd, Upper Sichey, Gangtok, Sikkim 737101, India\", \"\"], [\"Zongri Bakery and Cafe\", \"Tibet Rd, below Hotel Zi, behind Old Sadar Police Station, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Eastside Caffe\", \"The Fern Denzong Hotel & Spa Gangtok, Series by Marriott, Kazi Rd, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Flavours of Punjab Gangtok\", \"Verma Building, National Highway 31A, Upper, Mahatma Gandhi Marg, Gangtok, Sikkim 737101, India\", \"Straightforward operation cooking homestyle Punjabi fare for takeaway or delivery.\"], [\"Ban Jhakri Falls Park\", \"Gangtok, Sikkim 737103, India\", \"\"], [\"Ganesh Tok\", \"8JRC+HGM, Jawaharlal Nehru Rd, Sungava, Gangtok, Sikkim 737103, India\", \"Quaint Hindu temple with sweeping hilltop views, plus a cafe offering drinks & light bites.\"], [\"I Love Gangtok Signage\", \"8JG7+W26, Mahatma Gandhi Marg, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"\"], [\"Lhasa Waterfall\", \"9J8G+FHV, Gangtok, Sikkim 737103, India\", \"\"], [\"Tashi View Point, Bojoghari\", \"Tashi View Point, Gangtok, Sikkim 737103, India\", \"\"], [\"Bakthang Waterfall\", \"9J5F+4CF, Gangtok, Sikkim 737103, India\", \"Natural waterfall rushing down rocks into a small pool, viewable by a modest footbridge.\"], [\"Gangtok Ropeway\", \"Vishal Gaon, Gangtok, Sikkim 737102, India\", \"Cable car linking Deorali Bazaar with Tashiling Secretariat, offering views of mountains & the city.\"], [\"Do Drul Chorten\", \"8J73+4WP, M.P.Golai, Tadong, Gangtok, Sikkim 737102, India\", \"Large hilltop Buddhist temple with a golden-domed stupa, elaborate shrines & engraved prayer wheels.\"], [\"Hanuman Tok Gangtok Sikkim\", \"8JXH+4FP, Gangtok, Sikkim 737103, India\", \"Colorful, Army-maintained Hindu temple complex with dramatic valley & mountain views.\"], [\"Kanchendzonga national park\", \"8JRC+RG4, Sungava, Gangtok, Sikkim 737103, India\", \"\"], [\"Flower Exhibition Centre - Ridge Park.\", \"8JJ8+MG7, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Tashi View Point\", \"8JJ7+GGV, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Enchey Monastery\", \"3, Enchey Monastery Rd, Chandmari, Gangtok, Sikkim 737103, India\", \"Secluded, colorful Tibetan Buddhist monastery dating to 1908, standing on a hill above Gangtok.\"], [\"Namnang View Point\", \"View Point Rd, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"Landmark destination offering a forested walkway to a scenic overlook with views of the valley.\"], [\"Krishna Technical Point Gangtok\", \"Near, Tibbet road, Mahatma Gandhi Marg, Gangtok, Sikkim 737101, India\", \"\"], [\"Mg Marg\", \"8JJ7+GGV, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Namgyal Institute of Tibetology\", \"8J83+9WF, Deorali Rd, M.P.Golai, Tadong, Gangtok, Sikkim 737102, India\", \"Museum, library & research venue devoted to Tibetan culture, with statues, scrolls & ritual objects.\"], [\"Shri Thakurbari Temple, Gangtok\", \"8JJ7+27W, Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Mahatma Gandhi Statue\", \"8JJ7+22G, Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Saramsa Garden\", \"7HGV+RWX, Sikkim 737135, India\", \"Landscaped gardens & a greenhouse showcasing a variety of flora & fauna, popular with picnickers.\"], [\"Gonjang Monastery\", \"9JC8+6CQ, N Sikkim Hwy, Gangtok, Sikkim 737103, India\", \"Colourful Buddhist monastery featuring golden statues & panoramic mountain views.\"], [\"Flower Exhibition Centre - Ridge Park.\", \"8JJ8+MG7, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Namgyal Institute of Tibetology\", \"8J83+9WF, Deorali Rd, M.P.Golai, Tadong, Gangtok, Sikkim 737102, India\", \"Museum, library & research venue devoted to Tibetan culture, with statues, scrolls & ritual objects.\"], [\"Hanuman Tok Gangtok Sikkim\", \"8JXH+4FP, Gangtok, Sikkim 737103, India\", \"Colorful, Army-maintained Hindu temple complex with dramatic valley & mountain views.\"], [\"Enchey Monastery\", \"3, Enchey Monastery Rd, Chandmari, Gangtok, Sikkim 737103, India\", \"Secluded, colorful Tibetan Buddhist monastery dating to 1908, standing on a hill above Gangtok.\"], [\"Do Drul Chorten\", \"8J73+4WP, M.P.Golai, Tadong, Gangtok, Sikkim 737102, India\", \"Large hilltop Buddhist temple with a golden-domed stupa, elaborate shrines & engraved prayer wheels.\"], [\"Tashi View Point, Bojoghari\", \"Tashi View Point, Gangtok, Sikkim 737103, India\", \"\"], [\"Gangtok Ropeway\", \"Vishal Gaon, Gangtok, Sikkim 737102, India\", \"Cable car linking Deorali Bazaar with Tashiling Secretariat, offering views of mountains & the city.\"], [\"Gangtok Viewpoint\", \"8HRM+HWV, Gangtok, Sikkim 737102, India\", \"\"], [\"Namnang View Point\", \"View Point Rd, Vishal Gaon, Gangtok, Sikkim 737101, India\", \"Landmark destination offering a forested walkway to a scenic overlook with views of the valley.\"], [\"Ban Jhakri Falls Park\", \"Gangtok, Sikkim 737103, India\", \"\"], [\"Kanchenjunga View Point\", \"9MJF+J55, Sikkim 737102, India\", \"\"], [\"Shri Thakurbari Temple, Gangtok\", \"8JJ7+27W, Mahatma Gandhi Marg, Arithang, Gangtok, Sikkim 737101, India\", \"\"], [\"Swastik View point\", \"9J8X+VQ, Gangtok, Sikkim 737102, India\", \"\"], [\"Ganesh Tok\", \"8JRC+HGM, Jawaharlal Nehru Rd, Sungava, Gangtok, Sikkim 737103, India\", \"Quaint Hindu temple with sweeping hilltop views, plus a cafe offering drinks & light bites.\"], [\"Black Cat Museum\", \"8J92+2WQ, Lingding Rd, Upper Tadong, Deorali Bazar, Gangtok, Sikkim 737102, India\", \"\"], [\"Rumtek Dharma Chakra Centre\", \"7HQ6+FHG, Tsurphu Labrang Pal Karmae Sangha Dhuche, Dharma Chakra Centre, Sikkim 737135, India\", \"Colorful & historic Buddhist monastery in a tranquil locale with scenic valley views.\"], [\"Shanti Viewpoint\", \"7HXF+3M3, Ranipool-Rumtek-Sang Rd, Sikkim 737135, India\", \"\"], [\"Organic Point\", \"9J3F+HF3, Jawaharlal Nehru Rd, Sungava, Gangtok, Sikkim 737103, India\", \"\"], [\"Bakthang Waterfall\", \"9J5F+4CF, Gangtok, Sikkim 737103, India\", \"Natural waterfall rushing down rocks into a small pool, viewable by a modest footbridge.\"]], [{\"searchParameters\": {\"q\": \"Siliguri to Gangtok train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Siliguri to Gangtok - Multiple Options To Reach By Bus, Cab\", \"link\": \"https://www.makemytrip.com/routeplanner/siliguri-gangtok.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › siliguri-g...\", \"snippet\": \"Bus, ₹200+, 5 hours, 50+ km, Best for most budget-conscious travellers on this route ; Cab, ₹3650+, 5 hours, 100+ km, Best for door-to-door travel with ...\", \"position\": 1}, {\"title\": \"Darjeeling to Gangtok Trains - Book from 53 Trains\", \"link\": \"https://www.goibibo.com/trains/darjeeling-to-gangtok-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 15778 - APDJ NJP TOURIST is the quickest option, taking just 34 mins ; it departs from Sivok Railway Station(SVQ) at 05:36 PM. For early travelers, the ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 2}, {\"title\": \"How do I reach Gangtok from the Siliguri railway station?\", \"link\": \"https://www.quora.com/How-do-I-reach-Gangtok-from-the-Siliguri-railway-station\", \"displayedLink\": \"30+ answers  ·  3 years ago\", \"snippet\": \"How do I reach Gangtok from the Siliguri railway station?\", \"date\": \"3 years ago\", \"sitelinks\": [{\"title\": \"33 answers\", \"link\": \"https://www.quora.com/How-do-I-reach-Gangtok-from-the-Siliguri-railway-station?top_ans=1477743649187058\"}], \"position\": 3}, {\"title\": \"Distance Between Siliguri to Gangtok Is 114 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-siliguri-to-gangtok.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Rs 57,000 6 Nights. The first train from Siliguri to Gangtok is Karmabhoomi Express departure at 02:50 from Siliguri Jn.\", \"position\": 4}, {\"title\": \"Trains from Siliguri to Sikkim from INR 1770 Dec 2026 ✅\", \"link\": \"https://12go.asia/en/train/siliguri/sikkim\", \"displayedLink\": \"https://12go.asia › India 🎫 › Siliguri › Sikkim\", \"snippet\": \"Departure time. 00:00 - 06:00. $3+. 6. 06:00 - 12:00. $3+. 29. 12:00 - 18:00. $3+. 13 ... Travel time from Siliguri to Sikkim is estimated to be about 7h 30m.\", \"position\": 5}, {\"title\": \"Siliguri to Gangtok Road Trip with best route and travel ...\", \"link\": \"https://www.savaari.com/blog/siliguri/siliguri-to-gangtok/\", \"displayedLink\": \"https://www.savaari.com › blog › siliguri-to-gangtok\", \"snippet\": \"Train Name, Departure, Arrival, Duration ; 12343 – DARJEELING MAIL, 10:05 PM, 10:35 PM, 30 minutes ; 13175 – KANCHENJUNGA EXPRESS, 06:35 AM, 07:15 AM, 40 minutes.\", \"position\": 6}, {\"title\": \"Bus Schedule\", \"link\": \"https://transportdepartment.sikkim.gov.in/visitors/busschedules\", \"displayedLink\": \"https://transportdepartment.sikkim.gov.in › visitors › bu...\", \"snippet\": \"Timing. Bus type. Fare (₹). Gangtok. Siliguri. 6 am. Normal. 275. Gangtok. Siliguri. 7 am. Normal. 275. Gangtok. Siliguri. 9 am. Normal. 275. Gangtok. Siliguri.\", \"position\": 7}, {\"title\": \"Siliguri to Guwahati Trains - 14 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/siliguri-to-guwahati-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › siliguri-to-guwa...\", \"snippet\": \"The fastest train from Siliguri to Guwahati is 22227 VANDE BHARAT EXP. It takes about 05:04 hours to reach Guwahati. This train leaves Siliguri (NJP) at 06:10 ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 8}, {\"title\": \"How to book train tickets quickly for Gangtok trip?\", \"link\": \"https://www.facebook.com/groups/bonnerjee/posts/1904376342947897/\", \"displayedLink\": \"2 comments  ·  8 years ago\", \"snippet\": \"This is one of the best and most convenient ways to travel from Siliguri to Gangtok. ... How to reach NJP station from Gangtok on time for 12:15pm ...\", \"date\": \"8 years ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Siliguri to Gangtok flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flights from Siliguri to Gangtok (PYG)\", \"link\": \"https://12go.asia/en/flights/siliguri/gangtok\", \"displayedLink\": \"https://12go.asia › India 🎫 › Siliguri › Gangtok\", \"snippet\": \"Book tickets online from 312 INR now on 12Go! The estimated Siliguri to Gangtok travel time is 1days 45m. The trip duration from Siliguri and Gangtok is more ...\", \"position\": 1}, {\"title\": \"Cheap Flights from Bagdogra (IXB) to Gangtok (PYG)\", \"link\": \"https://www.expedia.co.in/lp/flights/ixb/pyg/bagdogra-to-gangtok\", \"displayedLink\": \"https://www.expedia.co.in › ... › Flights to Gangtok\", \"snippet\": \"Reserve one-way or return flights from Bagdogra to Gangtok with no change fee on selected flights. Earn your airline miles on top of our rewards!\", \"position\": 2}, {\"title\": \"How to reach Sikkim\", \"link\": \"https://www.sikkim.gov.in/KnowSikkim/about-sikkim/how-to-reach-sikkim\", \"displayedLink\": \"https://www.sikkim.gov.in › KnowSikkim › about-sikkim\", \"snippet\": \"first airport of Sikkim, Pakyong Airport 35kms south of Gangtok ・ it will take only 20 minutes to reach Gangtok from Bagdogra. Siliguri is 114 Kms from ...\", \"position\": 3}, {\"title\": \"Distance Between Siliguri to Gangtok Is 114 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-siliguri-to-gangtok.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Flight is 71 Kms Travel Time from Siliguri to Gangtok by Road is 2:34 hrs Nearest Airport in Siliguri Bagdogra Airport (26.73, 88.4)\", \"position\": 4}, {\"title\": \"Siliguri to Gangtok flight price\", \"link\": \"https://www.udchalo.com/flight/route/siliguri-ixb-gangtok-pyg-price.html\", \"displayedLink\": \"https://www.udchalo.com › flight › route › siliguri-ixb-...\", \"snippet\": \"Based on your preferred date and time of journey, Flight at Indira Gandhi International Airport and deboard it Sardar Vallabhbhai Patel Airport for your ...\", \"position\": 5}, {\"title\": \"Siliguri to Gangtok - Multiple Options To Reach By Bus, Cab\", \"link\": \"https://www.makemytrip.com/routeplanner/siliguri-gangtok.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › siliguri-g...\", \"snippet\": \"The distance between Bagdogra and Gangtok is over 100 kilometers. How long does it take to travel from Bagdogra to Gangtok? • Fastest: approximately 4 hours by ...\", \"position\": 6}, {\"title\": \"Nearest Airport to Gangtok: Pakyong (PYG) or Bagdogra ...\", \"link\": \"https://www.happyfares.in/flights/flights-to-gangtok\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-gangtok\", \"snippet\": \"Pakyong airport is about 12 km away in a straight line, by our own calculation, and Bagdogra is about 78 km. The roads are longer. Bagdogra has ...\", \"date\": \"17 Dec 2026\", \"position\": 7}, {\"title\": \"SILIGURI to GANGTOK in 30 Mins | Sikkim Helicopter Service\", \"link\": \"https://www.youtube.com/watch?v=Lua9fBvyC_8\", \"displayedLink\": \"7.7L+ views  ·  1 year ago\", \"snippet\": \"Call - 8917313559. Watch this video as we fly from Siliguri. SILIGURI to GANGTOK in 30 Mins | Sikkim Helicopter Service | Flying in MI-172. ...\", \"date\": \"1 year ago\", \"position\": 8}, {\"title\": \"Flights To Bagdogra - Compare & Book Best Fares\", \"link\": \"https://www.easemytrip.com/flights/flights-to-bagdogra-ixb/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Flights To Bagdogra ; December. ₹5800 ; January. ₹5261 ; February. ₹5106 ; March. ₹5543 ; April. ₹6577.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Siliguri to Gangtok bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Siliguri to Gangtok Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/siliguri-gangtok-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 70 Km. The journey typically takes around 4h 29m. This popular route offers over 2 daily options. The first bus departs ...\", \"rating\": 1.7, \"ratingCount\": 28, \"position\": 1}, {\"title\": \"Siliguri to Gangtok Bus – Book from 20 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/siliguri-to-gangtok\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 115 kms, in around 4 hrs 37 mins. starting from INR 240 - INR 2000.00. between INR 240 - INR 2000.00. The distance between ...\", \"position\": 2}, {\"title\": \"Bus Schedule\", \"link\": \"https://transportdepartment.sikkim.gov.in/visitors/busschedules\", \"displayedLink\": \"https://transportdepartment.sikkim.gov.in › visitors › bu...\", \"snippet\": \"Bus type Fare (₹) Gangtok Siliguri 6 am Normal 275. Gangtok Booking Office - Contact: +91 8900002930. Contact: + 91 7319512233\", \"position\": 3}, {\"title\": \"Siliguri to Gangtok Bus – 18+ Buses, Fare Starts @ ₹240\", \"link\": \"https://www.abhibus.com/buses/22336/Siliguri-Gangtok\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"Last Bus. 16:15. No of Buses. 18. Starting Fare. ₹240. Distance Between Siliguri to Gangtok by Road. Distance. 113Km. Time Taken ...\", \"position\": 4}, {\"title\": \"Siliguri to Gangtok SNT Bus Journey - Sikkim\", \"link\": \"https://www.youtube.com/watch?v=RYfeaVnhs-Y\", \"displayedLink\": \"43K+ views  ·  1 year ago\", \"snippet\": \"Distance - 111 KM ◾️ Travel time - 5:30 hrs ◾️ Fare starts from Rs. 275 (Non AC) Fare starts from Rs. 275 (Non AC) & Rs. 500 (AC) ◾️ Online Ticket ...\", \"date\": \"1 year ago\", \"position\": 5}, {\"title\": \"Siliguri to Gangtok - 3 ways to travel via bus, car, and taxi\", \"link\": \"https://www.rome2rio.com/s/Siliguri/Gangtok\", \"displayedLink\": \"https://www.rome2rio.com › Siliguri › Gangtok\", \"snippet\": \"The road distance is 111.5 km. costs ₹270 - ₹600. driving distance between Siliguri to Gangtok is 111 km. Duration: 4h 20m\", \"position\": 6}, {\"title\": \"Siliguri to Gangtok Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/siliguri-to-gangtok-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"8 Buses ₹240 Onwards First Bus : 06:00 AM Last Bus : 03:00 PM Duration : 4Hrs 30Mins ・ 05:00 AM Last Bus : 04:15 PM Duration : 3Hrs 30Mins. Duration 4h 44m ・ ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 7}, {\"title\": \"Siliguri to Gangtok - Multiple Options To Reach By Bus, Cab\", \"link\": \"https://www.makemytrip.com/routeplanner/siliguri-gangtok.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › siliguri-g...\", \"snippet\": \"The recommended way to reach Gangtok from Siliguri is by Bus which would take approximately 5 hours. taking a bus is the cheapest option, with a travel time of ...\", \"position\": 8}, {\"title\": \"Distance Between Siliguri to Gangtok Is 114 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-siliguri-to-gangtok.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Siliguri to Gangtok by Road is, 114 Kms ; Distance between Siliguri to Gangtok by Flight is, 71 Kms ; Travel Time from Siliguri to Gangtok by ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gangtok local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Taxi & Cab Booking Service in Gangtok I ...\", \"link\": \"https://www.sikkimtaxis.in/gangtok-cab-service.php\", \"displayedLink\": \"https://www.sikkimtaxis.in › gangtok-cab-service\", \"snippet\": \"Sikkim Taxis offers excellent taxi service in Gangtok … cars Rs. 1000 Rs. 1500 Rs. 10/km Rs. 12/km Swift Dzire Rs. 1800 Rs. 2000 Rs. 10/km. Tavera Rs. 4500 Rs. ...\", \"rating\": 4.4, \"ratingCount\": 20, \"position\": 1}, {\"title\": \"Taxi Services In Gangtok Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/gangtok-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Full Day/ Hourly Rental, Fares start at ₹3402, with options available up to ₹14157. Use promo code CABTRIP to save up to ₹500.\", \"rating\": 4.5, \"ratingCount\": 22444, \"position\": 2}, {\"title\": \"Sikkim Taxi Fare Chart | Gangtok, NJP & Bagdogra\", \"link\": \"https://www.sikkimtravellers.com/page/taxi-tariff\", \"displayedLink\": \"https://www.sikkimtravellers.com › page › taxi-tariff\", \"snippet\": \"Sikkim Taxi Fare Chart: Private Cab Rates & Booking Guide ; Gangtok to Bagdogra, ₹3,500, ₹4,000, ₹4,500 ; Gangtok to Namchi, ₹4,000, ₹4,500, ₹5,000.\", \"position\": 3}, {\"title\": \"Best taxi service to visit Nathula pass sikkim - Gangtok\", \"link\": \"https://www.cabinsikkim.com/sikkim/taxi-services-nathula-pass.aspx\", \"displayedLink\": \"https://www.cabinsikkim.com › sikkim › taxi-services-n...\", \"snippet\": \"pass to Gangtok taxi fare = Rs. 4,999 * [ Full Vehicle ]. price Rs. 2,499. price starting at Rs. 3,999 *. Contact us for sikkim car rental,\", \"position\": 4}, {\"title\": \"NO:GOS/Transport/Secy/02/2024(VIl)\", \"link\": \"https://transportdepartment.sikkim.gov.in/notificationdoc/notificationdoc-ghFzdQc2B3LCDcAUiTPGBkk3SDhfh0qbD5ngtHon.pdf\", \"displayedLink\": \"https://transportdepartment.sikkim.gov.in › notifi...\", \"snippet\": \"GANGTOK: 737101. Rate Fares for 'Sikkim Cab' 0 KM to 2 km- Rs 100 (fixed) 2) - Rs 200 (fixed) The above enlisted fares of Local Taxis shall be increased by 50% ...\", \"position\": 5}, {\"title\": \"New Cab Fare/ Taxi Rate in Sikkim ...\", \"link\": \"https://www.facebook.com/100064038390527/posts/new-cab-fare-taxi-rate-in-sikkim-new-taxi-fare-in-gangtok-and-surrounding-areas/881305704014035/\", \"displayedLink\": \"70+ reactions  ·  2 years ago\", \"snippet\": \"Sikkim hereby fixes the following fares for Transport Vehicles plying in Gangtok and Surrounding Areas with immediate effect.\", \"date\": \"2 years ago\", \"position\": 6}, {\"title\": \"Best Taxi Service in Gangtok | Book Local Cabs & ...\", \"link\": \"https://sikkimtourism.in/cab/taxi-service-in-gangtok/\", \"displayedLink\": \"https://sikkimtourism.in › cab › taxi-service-in-gangtok\", \"snippet\": \"Hire the best taxi service in Gangtok for family-safe travel, clean vehicles, polite drivers, and smooth sightseeing or intercity transfers.\", \"position\": 7}, {\"title\": \"Top Motorcycle Taxi Services in Gangtok - Best Bike ...\", \"link\": \"https://www.justdial.com/Gangtok/Motorcycle-Taxi-Services/nct-11299021\", \"displayedLink\": \"https://www.justdial.com › Gangtok › nct-11299021\", \"snippet\": \"Top Motorcycle Taxi Services in Gangtok. a plethora of car rental services at cheaper rates than OLD and UBER. motorcycle taxi fares are lower than those of ...\", \"position\": 8}, {\"title\": \"Car Rental for Gangtok Sightseeing 2026-27\", \"link\": \"https://www.attaricarservice.com/travel-guide/car-rental-for-gangtok-sightseeing\", \"displayedLink\": \"https://www.attaricarservice.com › Travel Guide\", \"snippet\": \"Quick answer: what does a Gangtok sightseeing car cost? Expect about ₹2,500 in a hatchback or ₹3,500 in an Innova for a half-day 7-point city ...\", \"date\": \"1 Dec 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gangtok festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Gangtok, Sikkim, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/gangtok/190542/march-weather/190542\", \"displayedLink\": \"https://www.accuweather.com › gangtok › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 36°. 22°. 2. 47°. 18°. 3. 53° ... Temperatures giving a complete picture of how March weather will actually feel in Gangtok ...\", \"position\": 1}, {\"title\": \"Fairs/Festivals | Gangtok District | Government Of Sikkim ...\", \"link\": \"https://gangtokdistrict.nic.in/fairs-festivals/\", \"displayedLink\": \"https://gangtokdistrict.nic.in › fairs-festivals\", \"snippet\": \"Gangtok is the venue for the Flower Festival. The flower festival begins with the Orchid Show in March. Namchi, South Sikkim every year. Sikkim ...\", \"date\": \"1 Dec 2023\", \"position\": 2}, {\"title\": \"Best Time to Visit in Gangtok | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/gangtok/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Gangtok\", \"snippet\": \"The temperatures in Gangtok usually ranges between 12-28 degrees during these months, with pleasant days and evenings. The temperature usually ranges between 8 ...\", \"position\": 3}, {\"title\": \"Fairs and Festivals\", \"link\": \"https://www.sikkim.gov.in/departments/tourism-civil-aviation-department/fairs-and-festivals\", \"displayedLink\": \"https://www.sikkim.gov.in › departments › fairs-and-fes...\", \"snippet\": \"Gangtok is the venue for the Flower Festival. The flower festival begins with the Orchid Show in March during which competitions are held in different sections.\", \"position\": 4}, {\"title\": \"Best Time to Visit Gangtok\", \"link\": \"https://www.thomascook.in/india-tourism/best-time-to-visit-gangtok\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"Peak Season – Temperatures range from 11 C and 24 C in the peak season. This is between the months of March and April. With the clear skies and weather giving ...\", \"position\": 5}, {\"title\": \"Best Time to Visit Gangtok (2027): Month-by- ...\", \"link\": \"https://breeziah.com/best-time-to-visit-gangtok\", \"displayedLink\": \"https://breeziah.com › best-time-to-visit-gangtok\", \"snippet\": \"Gangtok weather month by month ; March. Spring; flowers. 9–19 °C · Some rain ; April. Pleasant; busy. 11–21 °C · Some rain ; May. Peak holidays. 14– ...\", \"date\": \"10 Nov 2026\", \"position\": 6}, {\"title\": \"Weather in Gangtok in August 2027\", \"link\": \"https://www.meteospace.in/en/ind/sikkim/gangtok/august-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Gangtok\", \"snippet\": \"What is the average temperature in Gangtok in August 2027? The average temperature in Gangtok in August 2027 is +17°C during the day and +16°C at night.\", \"position\": 7}, {\"title\": \"The Tsomgo Ultra 5.0 marathon was successfully flagged off ...\", \"link\": \"https://www.instagram.com/reel/DVm4KrHDPVh/?hl=en\", \"displayedLink\": \"570+ likes  ·  9 months ago\", \"snippet\": \"Tsomgo Ultra 2027 is scheduled for 14 March 2027 in Gangtok, Sikkim and this high-altitude Himalayan road-running event offers four distances – ...\", \"date\": \"9 months ago\", \"position\": 8}, {\"title\": \"MONTHLY WEATHER REPORT FOR SIKKIM - IMD\", \"link\": \"https://mausam.imd.gov.in/gangtok/mcdata/monthly_wx_report.pdf\", \"displayedLink\": \"https://mausam.imd.gov.in › gangtok › mcdata\", \"snippet\": \"Temperature observed at Gangtok and Tadong. Maximum Temperature (Gangtok): Average Maximum Temperature recorded during the month was 20.4°C ...\", \"date\": \"9 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gangtok attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Gangtok (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g659796-Activities-Gangtok_East_Sikkim_Sikkim.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › East Sikkim › Gangtok\", \"snippet\": \"Heritage & Cultural Walk of Gangtok (2 Hours Guided Walking Tour) from ₹1,069 per adult (price varies by group size) Hours Guided Walking Tour) $1620 in Oct ...\", \"position\": 1}, {\"title\": \"Signature Attractions of Gangtok - Tourism\", \"link\": \"https://gangtokdistrict.nic.in/signature-attractions/\", \"displayedLink\": \"https://gangtokdistrict.nic.in › signature-attractions\", \"snippet\": \"Timings. 8:00 am to 5:00 pm (Throughout the week) ; Ticketed/ Non-ticketed. Special permits for domestic visitors must be obtained from the ...\", \"date\": \"1 Dec 2023\", \"position\": 2}, {\"title\": \"Gangtok Local Sightseeing Package 7 10 Points Tour ...\", \"link\": \"https://exploresikkim.in/gangtok-local-sightseeing\", \"displayedLink\": \"https://exploresikkim.in › gangtok-local-sightseeing\", \"snippet\": \"Attractions complete travel guide, timings, entry fees. Prices Below ₹10,000. Entry Fee To Differnet. Rs 100 per person. Rs 10 per peron.\", \"position\": 3}, {\"title\": \"Places to visit in Gangtok in 2026 | 30+ Places with Image\", \"link\": \"https://sikkimtourism.org/places-to-visit-in-gangtok/\", \"displayedLink\": \"https://sikkimtourism.org › Sikkim Tourism Blogs\", \"snippet\": \"Opening Hours: 9:30 AM to 3:00 PM, Thursdays closed; Entry Fee: Adults INR 40/- per head and Children INR 10/- per head; Time Required: A minimum of 3 hours ...\", \"position\": 4}, {\"title\": \"Gangtok Tourist Spots & Entry Fees: Free and Paid Places Guide\", \"link\": \"https://www.facebook.com/sidhu3456/videos/explore-gangtok-follow-for-more/1616077743443016/\", \"displayedLink\": \"70+ reactions  ·  3 months ago\", \"snippet\": \"It is divided into two columns: 'Free Entry Spots' listing 10 locations including Bathang Waterfall, Rumtek Monastery, Tashi Viewpoint, Hanuman ...\", \"date\": \"3 months ago\", \"position\": 5}, {\"title\": \"Park Tickets [2026] - Promos, Prices, Reviews & Opening ...\", \"link\": \"https://uk.trip.com/travel-guide/attraction/gangtok/park-144669320?poiType=3\", \"displayedLink\": \"https://uk.trip.com › ... › East Sikkim › Gangtok › Park\", \"snippet\": \"view updated opening hours, Please contact the attraction to confirm specific opening hours  Enchey Monastery Rd, Chandmari, Gangtok, Sikkim 737103, India\", \"position\": 6}, {\"title\": \"Places to Visit in Gangtok (2026): Top Attractions\", \"link\": \"https://www.esikkimtourism.in/places-to-visit-in-gangtok/\", \"displayedLink\": \"https://www.esikkimtourism.in › places-to-visit-in-gangtok\", \"snippet\": \"Timings 10:00 am to 4:00 pm. Closed on Sundays, the second Saturday of each month, and public holidays. Entry approx Rs 10. Timings roughly 9:00 am to 6:00 pm. ...\", \"position\": 7}, {\"title\": \"Gangtok Ropeway Ticket Price (About ₹110–130), Timings ...\", \"link\": \"https://breeziah.com/attractions/gangtok-ropeway\", \"displayedLink\": \"https://breeziah.com › Attractions\", \"snippet\": \"Gangtok Ropeway: roughly ₹110–130 per adult return, about 9:30 am–4:30 pm, from Deorali via Namnang to Tashiling. How long the ride takes and what to see ...\", \"position\": 8}, {\"title\": \"Gangtok Tourism | Top Attractions & Sightseeing\", \"link\": \"https://www.incredibleindia.gov.in/en/sikkim/gangtok\", \"displayedLink\": \"https://www.incredibleindia.gov.in › ... › Sikkim\", \"snippet\": \"Gangtok is the capital of Sikkim, India. It is a popular tourist destination known for its beautiful landscapes, monasteries, and vibrant culture.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "West Bengal",
+   "city": "Siliguri",
+   "dest": "Gangtok",
+   "lang": "Nepali",
+   "d1": "2027-03-05",
+   "d2": "2027-03-07",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "सिलिगुडी देखि गान्तोक सम्मको ३ दिने यात्रा",
+   "summary": "यो ३ दिने यात्रा सिलिगुडी, पश्चिम बंगालबाट गान्तोक, सिक्किम सम्मको छ। यहाँ तपाईंले एन्चे मोनेस्ट्री, ब्ल्याक क्याट म्युजियम, महात्मा गान्धी मूर्ति, श्री ठाकुरबारी मन्दिर, हनुमान टोक, गोन्जाङ मोनेस्ट्री, कञ्चनजङ्घा भ्यू पोइन्ट, रुमटेक धर्म चक्र केन्द्र, एमजी मार्ग, गणेश टोक, बान झाक्री फल्स पार्क, बक्थाङ वाटरफल, तासी भ्यू पोइन्ट र बोजोघारी जस्ता सुन्दर स्थलहरूको भ्रमण गर्नुहुनेछ। SUMI SHANGRILA DEORALI GANGTOK (SUMI SHANGRILA DEORALI GANGTOK) मा बस्ने व्यवस्था गरिएको छ।",
+   "why_visit": "गान्तोक प्राकृतिक सुन्दरता र शान्त वातावरणको लागि प्रसिद्ध छ। यहाँ कञ्चनजङ्घा हिमालको मनमोहक दृश्य, प्राचीन बौद्ध गुम्बाहरू, र सिक्किमको समृद्ध संस्कृति देख्न पाइन्छ। मार्च महिनामा यहाँ फूल फुल्ने मौसम र ओर्किड शोको कारणले विशेष आकर्षण हुन्छ।",
+   "weather": "मार्च महिनामा गान्तोकको तापक्रम ८ देखि २२ डिग्री सेल्सियससम्म हुन्छ। रातमा चिसो र दिउँसो न्यानो हुन्छ। गत वर्षको तथ्याङ्क अनुसार ० देखि ०.८ मिलिमिटरसम्म पानी परेको थियो। हल्का पानीको सम्भावना भएकाले हल्का ज्याकेट र पानी नछिर्ने जुत्ता लगाउनु उपयुक्त हुन्छ। यी तापक्रमहरू गत वर्षको वास्तविक तथ्याङ्क हुन्।",
+   "packing": [
+    "न्यानो ज्याकेट र स्वेटर, किनभने रातमा तापक्रम ८ डिग्रीसम्म झर्छ।",
+    "पानी नछिर्ने जुत्ता, बाटोमा हल्का पानी पर्न सक्ने भएकाले।",
+    "दिनको घामबाट बच्न सनग्लास र टोपी।",
+    "क्यामेरा र पावर बैंक, सुन्दर दृश्यहरू खिच्न।",
+    "औषधि र व्यक्तिगत सामानहरू।",
+    "हल्का रेनकोट वा छाता।",
+    "आरामदायी हिँड्ने जुत्ता।"
+   ],
+   "getting_there": [
+    {
+     "mode": "बस",
+     "option": "सिल्लिगुडी देखि गान्तोक सम्मको बस",
+     "from": "सिल्लिगुडी",
+     "to": "गान्तोक",
+     "duration": "४ घण्टा ३० मिनेट",
+     "fare": "₹275",
+     "how": "सिल्लिगुडीको बसपार्कबाट गान्तोक जाने बस चढ्नुहोस्। यात्रा लगभग ४ घण्टा ३० मिनेटको हुन्छ। बस सिट बुक गरेर सुरक्षित यात्रा गर्नुहोस्।"
+    },
+    {
+     "mode": "उडान",
+     "option": "बागडोग्रा देखि पाक्योंग सम्मको उडान र सडक यात्रा",
+     "from": "सिल्लिगुडी",
+     "to": "गान्तोक",
+     "duration": "१ दिन ४५ मिनेट",
+     "fare": "₹305",
+     "how": "सिल्लिगुडीबाट बागडोग्रा एयरपोर्टसम्म सडक यात्रा गर्नुहोस्। बागडोग्राबाट पाक्योंग एयरपोर्टसम्म उडान लिनुहोस्। पाक्योंग एयरपोर्टबाट गान्तोकसम्म करिब २० मिनेटको सडक यात्रा गर्नुहोस्।"
+    }
+   ],
+   "recommended_mode": "बस यात्रा सबैभन्दा राम्रो विकल्प हो किनभने यसको भाडा सस्तो छ र यात्रा समय पनि उचित छ। यसले सिधै गान्तोक पुर्‍याउँछ र अन्य यातायातको झन्झट हुँदैन।",
+   "return_trip": "यात्राको अन्त्यमा सिधै बस वा ट्याक्सी चढेर सिलिगुडी फर्कन सकिन्छ। बसको भाडा लगभग ₹275 जति लाग्छ।",
+   "hotel_reason": "SUMI SHANGRILA DEORALI GANGTOK (SUMI SHANGRILA DEORALI GANGTOK) उत्कृष्ट स्थानमा रहेको र ४.८ रेटिङ प्राप्त होटल हो। यहाँबाट मुख्य स्थलहरूमा जान सजिलो हुन्छ र यात्रीहरूले आरामदायी सुविधा पाउँछन्।",
+   "local_transport": [
+    {
+     "mode": "ट्याक्सी",
+     "best_for": "स्थानीय स्थलहरूको भ्रमण र दिनभरिको यात्राको लागि",
+     "cost": "₹1000 देखि ₹4500"
+    },
+    {
+     "mode": "सडक यातायात",
+     "best_for": "छोटो दूरी र बजार घुम्नको लागि",
+     "cost": "₹100 देखि ₹200"
+    },
+    {
+     "mode": "हिँड्ने",
+     "best_for": "एमजी मार्ग र नजिकैका मन्दिरहरू भ्रमण गर्न",
+     "cost": "निःशुल्क"
+    }
+   ],
+   "costs": [
+    {
+     "item": "यात्रा",
+     "amount": 275,
+     "for": "यात्रा दुवै तिर"
+    },
+    {
+     "item": "बसाइ",
+     "amount": 3000,
+     "for": "बसाइ"
+    },
+    {
+     "item": "खाना",
+     "amount": 2000,
+     "for": "खाना"
+    },
+    {
+     "item": "स्थानीय यातायात",
+     "amount": 2000,
+     "for": "स्थानीय यातायात"
+    },
+    {
+     "item": "प्रवेश शुल्क",
+     "amount": 500,
+     "for": "प्रवेश शुल्क"
+    }
+   ],
+   "festivals": "मार्च महिनामा गान्तोकमा फ्लावर फेस्टिभल आयोजना हुन्छ। यसमा ओर्किड शोबाट सुरुवात हुन्छ र विभिन्न प्रतियोगिताहरू पनि गरिन्छ। यो समयमा शहर प्राकृतिक फूलहरूले सजाइएको हुन्छ।",
+   "tips": [
+    "एमजी मार्गमा जाँदा स्थानीय हस्तकलाका सामानहरू किन्न नछुटाउनुहोस्।",
+    "उच्च स्थानमा भएकाले सनस्क्रिन र चिसोबाट बच्ने औषधि सँगै राख्नुहोस्।",
+    "स्थानीय ट्याक्सीको भाडा पहिले नै तय गरेर मात्र यात्रा सुरु गर्नुहोस्।",
+    "गुम्बाहरूमा जाँदा शालीन पहिरन लगाउनुहोस् र शान्त रहनुहोस्।",
+    "पानीको बोतल सँगै राख्नुहोस् किनभने बाहिर घुम्दा पानीको आवश्यकता पर्छ।",
+    "बसको टिकट अनलाइन वा बसपार्कबाट अग्रिम बुक गर्नु राम्रो हुन्छ।"
+   ]
+  },
+  "days": [
+   {
+    "title": "गंगटोक आगमन र दर्शन",
+    "note": "आजको दिन ग्याङटोकको ऐतिहासिक र सांस्कृतिक स्थलहरूको भ्रमण गर्दै बिताउनुहोस्। बेलुकाको भोजनपछि होटलमा आराम गर्नुहोस्। मौसम चिसो हुन सक्छ, त्यसैले न्यानो लुगा लगाउनुहोस्।",
+    "cost": "₹४५०० देखि ₹६०००",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "9:15 AM",
+      "start": 555,
+      "dur": 45,
+      "leg": null,
+      "en": "SUMI SHANGRILA DEORALI GANGTOK",
+      "name": "SUMI SHANGRILA DEORALI GANGTOK (सुमी शङ्ग्रिला देओराली ग्याङटोक)",
+      "activity": "सिल्गुडीबाट करिब ९१ किलोमिटरको यात्रापछि होटलमा पुगेर चेक-इन गर्नुहोस्। यो ठाउँ शान्त वातावरणमा रहेको छ र आराम गर्नका लागि एकदम राम्रो छ। यहाँबाट सहरको सुन्दर दृश्य देख्न सकिन्छ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होटलमा पुग्दा आफ्नो परिचयपत्र र बुकिङ विवरण तयार राख्नुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 2164,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Flavours of Punjab Gangtok",
+      "name": "Flavours of Punjab Gangtok (फ्लेवर्स अफ पञ्जाब ग्याङटोक)",
+      "activity": "यहाँ घरजस्तै पञ्जाबी खानाको स्वाद लिनुहोस्। यो रेस्टुरेन्टले टेकअवे र डेलिभरी पनि गर्छ। स्थानीय र पर्यटकहरूमाझ यो निकै लोकप्रिय छ र खाना ताजा हुन्छ।",
+      "travel": "अघिल्लो होटलबाट २.० किलोमिटरको दूरीमा ट्याक्सी वा अटोबाट १० मिनेट लाग्छ। भाडा लगभग ₹१०० देखि ₹१५० सम्म पर्न सक्छ।",
+      "dish": "पनीर बटर मसला (शाकाहारी), चिकन टिक्का (मांसाहारी)",
+      "price": "₹३०० देखि ₹५००",
+      "fee": "",
+      "tip": "पञ्जाबी खाना मन पर्नेहरूका लागि यो उत्कृष्ट विकल्प हो।",
+      "rating": 4.8,
+      "ratingCount": 890,
+      "hr": "10 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Enchey Monastery",
+      "name": "Enchey Monastery (एन्चेय गुम्बा)",
+      "activity": "सन् १९०८ मा निर्मित यो गुम्बा शान्त र रंगीन छ। यो ग्याङटोकको पहाडमा अवस्थित छ। यहाँ तिब्बती बौद्ध धर्मको संस्कृति र कला हेर्न लायक छ।",
+      "travel": "अघिल्लो रेस्टुरेन्टबाट १.५ किलोमिटरको दूरीमा ट्याक्सी वा अटोबाट १० मिनेट लाग्छ। भाडा लगभग ₹१०० देखि ₹१५० सम्म।",
+      "dish": "",
+      "price": "",
+      "fee": "₹४० प्रति वयस्क र ₹१० प्रति बच्चा, गेटमा जाँच गर्नुहोस्।",
+      "tip": "गुम्बाको शान्त वातावरणको सम्मान गर्दै बिस्तारै घुम्नुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 3519,
+      "hr": "7 AM–4 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 80,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Black Cat Museum",
+      "name": "Black Cat Museum (ब्ल्याक क्याट म्युजियम)",
+      "activity": "यो संग्रहालयले सिक्किमको इतिहास र संस्कृति प्रस्तुत गर्छ। यहाँ पुराना वस्तुहरू र जानकारीमूलक प्रदर्शनीहरू छन्। स्थानीय इतिहास बुझ्न यो ठाउँ महत्त्वपूर्ण छ।",
+      "travel": "अघिल्लो गुम्बाबाट ४.० किलोमिटरको दूरीमा ट्याक्सी वा अटोबाट १५ मिनेट लाग्छ। भाडा लगभग ₹४०० देखि ₹६०० सम्म।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क लगभग ₹१० छ, गेटमा जाँच गर्नुहोस्।",
+      "tip": "संग्रहालयका प्रदर्शनीहरू राम्ररी हेर्न कम्तीमा १ घण्टा समय दिनुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 1585,
+      "hr": "10 AM–1 PM, 3–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Mahatma Gandhi Statue",
+      "name": "Mahatma Gandhi Statue (महात्मा गान्धीको मूर्ति)",
+      "activity": "यो ऐतिहासिक स्मारक ग्याङटोकमा रहेको छ। यहाँ शान्त वातावरणमा फोटो खिच्न र देशको इतिहास सम्झन सकिन्छ। यो ठाउँ स्थानीयहरूको लागि महत्त्वपूर्ण छ।",
+      "travel": "अघिल्लो संग्रहालयबाट २.५ किलोमिटरको दूरीमा ट्याक्सी वा अटोबाट १० मिनेट लाग्छ। भाडा लगभग ₹३०० देखि ₹४००।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश निःशुल्क छ।",
+      "tip": "मूर्ति वरिपरि शान्तपूर्वक उभिएर दृश्यको आनन्द लिनुहोस्।",
+      "rating": 4.5,
+      "ratingCount": 2514,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Shri Thakurbari Temple, Gangtok",
+      "name": "Shri Thakurbari Temple, Gangtok (श्री ठाकुरबारी मन्दिर, ग्याङटोक)",
+      "activity": "यो पर्यटक आकर्षण भक्तजन र पर्यटकहरूका लागि महत्त्वपूर्ण छ। यहाँको वास्तुकला र आध्यात्मिक वातावरणले मनलाई शान्ति दिन्छ। स्थानीय संस्कृति अनुभव गर्न यो राम्रो ठाउँ हो।",
+      "travel": "अघिल्लो मूर्तिबाट ०.५ किलोमिटरको दूरीमा ट्याक्सी वा अटोबाट १० मिनेट लाग्छ। भाडा लगभग ₹५० देखि ₹१००।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश निःशुल्क छ।",
+      "tip": "मन्दिरमा प्रवेश गर्दा जुत्ता फुकाल्न नबिर्सनुहोस्।",
+      "rating": 4.5,
+      "ratingCount": 462,
+      "hr": "6 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:15 PM",
+      "start": 1155,
+      "dur": 60,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "Grains Pure Veg by Udaan Woodberry, Gangtok",
+      "name": "Grains Pure Veg by Udaan Woodberry, Gangtok (ग्रेन्स प्योर भेज बाइ udaan Woodberry, ग्याङटोक)",
+      "activity": "यहाँ शुद्ध शाकाहारी खाना पाइन्छ। यो रेस्टुरेन्टले स्वस्थ र स्वादिष्ट परिकारहरू तयार पार्छ। रात्रिकालीन भोजनका लागि यो उत्कृष्ट ठाउँ हो।",
+      "travel": "अघिल्लो मन्दिरबाट ४.५ किलोमिटरको दूरीमा ट्याक्सी वा अटोबाट १५ मिनेट लाग्छ। भाडा लगभग ₹५०० देखि ₹७००।",
+      "dish": "दाल मखनी (शाकाहारी), मिक्स भेज थाली (शाकाहारी)",
+      "price": "₹४०० देखि ₹६००",
+      "fee": "",
+      "tip": "शाकाहारी खाना मन पराउनेहरूले यहाँको स्वाद अवश्य लिनुहोस्।",
+      "rating": 4.9,
+      "ratingCount": 1151,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "गंगटोकको सांस्कृतिक र प्राकृतिक यात्रा",
+    "note": "आज दिनभरि विभिन्न मन्दिर र भ्यू पोइन्ट घुमेर साँझ होटलमा आराम गर्नुहोस्। त्यसपछि क्विन्स पोडमा स्वादिष्ट खाना खानुहोस्। मौसम चिसो छ, न्यानो कपडा लगाउनुहोस्।",
+    "cost": "₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:25 AM",
+      "start": 505,
+      "dur": 60,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Grains Pure Veg by Udaan Alpine, Gangtok",
+      "name": "उडान अल्पाइन (Udaan Alpine)",
+      "activity": "बिहानको खाना खान यहाँ आउनुहोस्। यो शुद्ध शाकाहारी रेस्टुरेन्ट हो जहाँ स्थानीय र तातो खाना पाइन्छ। राम्रो वातावरणमा बिहानको सुरुवात गर्दा दिनभरिको यात्राको लागि ऊर्जा मिल्छ।",
+      "travel": "",
+      "dish": "दाल र रोटी (Veg)",
+      "price": "₹200",
+      "fee": "",
+      "tip": "बिहानको खाना समयमै खाइसक्नुहोस् ताकि बाँकी कार्यक्रममा ढिलाइ नहोस्।",
+      "rating": 4.9,
+      "ratingCount": 646,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:35 AM",
+      "start": 575,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Hanuman Tok Gangtok Sikkim",
+      "name": "हनुमान टोक (Hanuman Tok)",
+      "activity": "यहाँको आर्मीद्वारा सञ्चालित सुन्दर मन्दिर परिसर घुम्नुहोस्। यहाँबाट उपत्यका र पहाडको मनमोहक दृश्य देखिन्छ। शान्त वातावरणमा प्रकृतिको आनन्द लिन र फोटो खिच्न यो ठाउँ उत्कृष्ट छ।",
+      "travel": "पछिल्लो ठाउँबाट ३.० किलोमिटर, करिब १० मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹100-150।",
+      "dish": "",
+      "price": "",
+      "fee": "₹40/- per adult, ₹10/- per child (approximate)",
+      "tip": "मन्दिर परिसर सफा छ, शान्त भएर दर्शन गर्नुहोस् र दृश्यको आनन्द लिनुहोस्।",
+      "rating": 4.7,
+      "ratingCount": 5727,
+      "hr": "5 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:50 AM",
+      "start": 650,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Gonjang Monastery",
+      "name": "गोनजाङ गुम्बा (Gonjang Monastery)",
+      "activity": "यो रंगीन बौद्ध गुम्बा घुम्नुहोस् जहाँ सुनौला मूर्तिहरू र पहाडको फराकिलो दृश्य छ। आध्यात्मिक शान्ति र वास्तुकलाको सुन्दरता अनुभव गर्न यो भ्रमण निकै महत्त्वपूर्ण छ।",
+      "travel": "पछिल्लो ठाउँबाट ४.० किलोमिटर, करिब १५ मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹100-150।",
+      "dish": "",
+      "price": "",
+      "fee": "₹10 per person (approximate)",
+      "tip": "गुम्बा भित्र शान्त रहनुहोस् र स्थानीय नियमहरूको पालना गर्दै फोटो खिच्नुहोस्।",
+      "rating": 4.5,
+      "ratingCount": 8282,
+      "hr": "7 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:15 PM",
+      "start": 735,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "Kanchenjunga View Point",
+      "name": "कञ्चनजङ्घा भ्यू पोइन्ट (Kanchenjunga View Point)",
+      "activity": "यहाँबाट कञ्चनजङ्घा हिमालको सुन्दर दृश्य देखिन्छ। प्राकृतिक सौन्दर्य र चिसो हावाको आनन्द लिन यो भ्यू पोइन्टमा जानुहोस्। पहाडको मनोरम दृश्यले मन लोभ्याउँछ।",
+      "travel": "पछिल्लो ठाउँबाट ९.० किलोमिटर, करिब २५ मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹200-300।",
+      "dish": "",
+      "price": "",
+      "fee": "₹10 (approximate)",
+      "tip": "दृश्य हेर्नको लागि क्यामेरा बोक्नुहोस् र चिसो मौसमको लागि हल्का ज्याकेट लगाउनुहोस्।",
+      "rating": 4.7,
+      "ratingCount": 1300,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:50 PM",
+      "start": 830,
+      "dur": 60,
+      "leg": {
+       "km": 12.5,
+       "min": 35
+      },
+      "en": "SHAMBHALA WOK - RESTAURANT & BAR",
+      "name": "शम्भला वोक (SHAMBHALA WOK)",
+      "activity": "दिउँसोको खाना खान यहाँ आउनुहोस्। यो रेस्टुरेन्ट र बारमा स्थानीय र अन्तर्राष्ट्रिय स्वादका परिकार पाइन्छन्। खानाको गुणस्तर राम्रो छ र वातावरण पनि रमाइलो छ।",
+      "travel": "पछिल्लो ठाउँबाट १२.५ किलोमिटर, करिब ३५ मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹300-400।",
+      "dish": "थुक्पा र मोमो (Veg/Non-Veg)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "खाना अर्डर गर्दा स्थानीय हिमाली परिकारहरू पनि प्रयास गर्नुहोस्।",
+      "rating": 4.9,
+      "ratingCount": 309,
+      "hr": "11 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:20 PM",
+      "start": 920,
+      "dur": 60,
+      "leg": {
+       "km": 10.0,
+       "min": 30
+      },
+      "en": "Rumtek Dharma Chakra Centre",
+      "name": "रुम्तेक धर्म चक्र केन्द्र (Rumtek Dharma Chakra Centre)",
+      "activity": "यो शान्त र ऐतिहासिक बौद्ध गुम्बा घुम्नुहोस्। यहाँ रंगीन भित्ता चित्र र उपत्यकाको दृश्य छ। आध्यात्मिक वातावरणमा समय बिताउन यो ठाउँ निकै उपयुक्त छ।",
+      "travel": "पछिल्लो ठाउँबाट १०.० किलोमिटर, करिब ३० मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹200-300।",
+      "dish": "",
+      "price": "",
+      "fee": "₹100 per person (approximate)",
+      "tip": "गुम्बा परिसरमा शान्ति कायम राख्नुहोस् र भिक्षुहरूको सम्मान गर्नुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 4259,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:50 PM",
+      "start": 1010,
+      "dur": 60,
+      "leg": {
+       "km": 10.5,
+       "min": 30
+      },
+      "en": "Mg Marg",
+      "name": "एम जी मार्जिन (Mg Marg)",
+      "activity": "गंगटोकको मुख्य पैदल यात्री क्षेत्र घुम्नुहोस्। यहाँका पसलहरू, क्याफे र सडकको जीवन्त वातावरणले पर्यटकलाई आकर्षित गर्छ। स्थानीय जीवनशैली नजिकबाट हेर्न यो ठाउँ उत्कृष्ट छ।",
+      "travel": "पछिल्लो ठाउँबाट १०.५ किलोमिटर, करिब ३० मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹200-300।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "सडकमा हिँड्दा स्थानीय हस्तकलाका सामानहरू किन्न सक्नुहुन्छ।",
+      "rating": 4.7,
+      "ratingCount": 186,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:00 PM",
+      "start": 1080,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "SUMI SHANGRILA DEORALI GANGTOK",
+      "name": "सुमी सङ्ग्रिला (Sumi Shangrila)",
+      "activity": "आराम गर्न र चेक इन गर्न यहाँको होटलमा जानुहोस्। यो उच्च रेटिङ भएको होटल हो जहाँबाट शान्त वातावरण र राम्रो सेवा पाइन्छ। दिनभरिको थकान मेटाउन यो विश्राम महत्त्वपूर्ण छ।",
+      "travel": "पछिल्लो ठाउँबाट २.५ किलोमिटर, करिब १० मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹50-100।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "चेक इन गरेपछि होटलको सुविधाको उपयोग गर्नुहोस् र आराम गर्नुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 2164,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Queen's Pod",
+      "name": "क्विन्स पोड (Queen's Pod)",
+      "activity": "साँझको खाना खान यहाँ जानुहोस्। यो रेस्टुरेन्टमा स्थानीय र नेपाली परिकारको स्वाद लिन सकिन्छ। परिवारसँग बसेर खाना खाने वातावरण निकै राम्रो छ।",
+      "travel": "पछिल्लो ठाउँबाट २.० किलोमिटर, करिब १० मिनेट ट्याक्सी वा अटोमा। भाडा लगभग ₹50-100।",
+      "dish": "थुक्पा र मोमो (Veg/Non-Veg)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "साँझको खाना समयमै खानुहोस् र स्थानीय परिकारको स्वाद लिन नछुटाउनुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 1969,
+      "hr": "11 AM–10 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ग्याङ्तोकबाट फिर्ती यात्रा",
+    "note": "आज ग्याङ्तोकबाट सिलिगुडीतर्फको यात्रा सुरु गर्दै हुनुहुन्छ। मौसम सामान्य रहनेछ, त्यसैले हल्का पानीबाट बच्न छाता बोक्नुहोला। सुरक्षित यात्रा गर्नुहोस्।",
+    "cost": "₹2500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Eastside Caffe",
+      "name": "इस्टसाइड क्याफे (Eastside Caffe)",
+      "activity": "आइतबार बिहानको यो खाना खाने समयमा स्थानीय स्वाद र शान्त वातावरणको मज्जा लिनुहोस्। यो क्याफे बिहानको खानाका लागि निकै लोकप्रिय छ र यसले दिनको सुरुवात ऊर्जावान बनाउँछ।",
+      "travel": "अघिल्लो स्टपबाट १.५ किमी, करिब १० मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "भेज प्यानकेक, नन-भेज स्यान्डविच",
+      "price": "₹300",
+      "fee": "",
+      "tip": "बिहानको समयमा यहाँ निकै भिड हुन सक्छ, त्यसैले छिट्टै पुग्नु राम्रो हुन्छ।",
+      "rating": 4.8,
+      "ratingCount": 251,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Ganesh Tok",
+      "name": "गणेश टोक (Ganesh Tok)",
+      "activity": "यो शान्त हिन्दु मन्दिरबाट ग्याङ्तोक सहर र हिमालको सुन्दर दृश्य देख्न सकिन्छ। यहाँको क्याफेमा बसेर चिया वा कफी पिउँदै प्राकृतिक सौन्दर्यको आनन्द लिनु विशेष लायक छ।",
+      "travel": "अघिल्लो स्टपबाट ३.० किमी, करिब १० मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "",
+      "price": "",
+      "fee": "₹10",
+      "tip": "हवा चलेको बेला दृश्य अझै राम्रो देखिन्छ, न्यानो कपडा बोकेर जानुहोला।",
+      "rating": 4.5,
+      "ratingCount": 5068,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 80,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Ban Jhakri Falls Park",
+      "name": "बान झकरी फल्स पार्क (Ban Jhakri Falls Park)",
+      "activity": "यो पार्कमा प्राकृतिक झरना र स्थानीय संस्कृति झल्काउने मूर्तिहरू छन्। यहाँको शान्त वातावरणमा हिँड्दै प्रकृति र परम्पराको संगम हेर्नु एक यादगार अनुभव हुनेछ।",
+      "travel": "अघिल्लो स्टपबाट ३.० किमी, करिब १० मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "",
+      "price": "",
+      "fee": "₹40",
+      "tip": "पार्क सफा राख्न प्लास्टिकका सामानहरू नल्याउनुहोला।",
+      "rating": 4.5,
+      "ratingCount": 13883,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 80,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Bakthang Waterfall",
+      "name": "बख्ताङ झरना (Bakthang Waterfall)",
+      "activity": "यो प्राकृतिक झरना चट्टानबाट तल सानो पोखरीमा खस्छ। सानो पुलबाट यसको दृश्य हेर्नु निकै रोमाञ्चक छ र फोटो खिच्नका लागि यो उत्कृष्ट ठाउँ हो।",
+      "travel": "अघिल्लो स्टपबाट ३.० किमी, करिब १० मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "",
+      "price": "",
+      "fee": "₹10",
+      "tip": "पुलमा उभिएर फोटो खिच्दा होसियार हुनुहोला।",
+      "rating": 4.3,
+      "ratingCount": 5915,
+      "hr": "7 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:30 PM",
+      "start": 810,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Lhasa Newar",
+      "name": "ल्हासा नेवार (Lhasa Newar)",
+      "activity": "दिउँसोको खानाका लागि यो तिब्बती रेस्टुरेन्टमा जानुहोस्। यहाँको स्थानीय खानाले पेट भर्ने मात्र नभई ग्याङ्तोकको मौलिक स्वाद पनि दिन्छ, जुन यात्राको लागि उपयुक्त छ।",
+      "travel": "अघिल्लो स्टपबाट १.० किमी, करिब १० मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "भेज थुक्पा, नन-भेज मोमो",
+      "price": "₹500",
+      "fee": "",
+      "tip": "यहाँको थुक्पा र मोमो निकै प्रख्यात छ, प्रयास गर्न नछुटाउनुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 327,
+      "hr": "10 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:40 PM",
+      "start": 880,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Tashi View Point, Bojoghari",
+      "name": "तासी भ्यू पोइन्ट, बोजोघरि (Tashi View Point, Bojoghari)",
+      "activity": "यो ठाउँबाट कञ्चनजङ्घा हिमालको मनमोहक दृश्य देख्न सकिन्छ। दिउँसोको समयमा यहाँको चिसो हावा र खुला आकाशले यात्राको थकान मेटाउन मद्दत गर्छ।",
+      "travel": "अघिल्लो स्टपबाट १.५ किमी, करिब १० मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "क्यामेरा बोक्न नबिर्सनुहोला किनकि यहाँ दृश्य निकै सुन्दर छ।",
+      "rating": 4.2,
+      "ratingCount": 10900,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "SUMI SHANGRILA DEORALI GANGTOK",
+      "name": "सुमी शान्ग्रिला देओराली ग्याङ्तोक (SUMI SHANGRILA DEORALI GANGTOK)",
+      "activity": "यो होटलमा चेक आउट गरेर सिलिगुडीतर्फको यात्रा सुरु गर्नुहोस्। यहाँबाट घर फर्किने यात्रा सुखद बनाउन होटलको सेवाको अन्तिम पटक आनन्द लिनुहोस्।",
+      "travel": "अघिल्लो स्टपबाट ९.० किमी, करिब २५ मिनेट ट्याक्सी वा अटोबाट।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होटलबाट निस्किनु अघि बिल र सामानहरू ठीक छन् कि छैनन् पक्का गर्नुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 2164,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 22,
+     "lo": 8,
+     "mm": 0
+    },
+    {
+     "hi": 21,
+     "lo": 11,
+     "mm": 0.3
+    },
+    {
+     "hi": 20,
+     "lo": 12,
+     "mm": 0.8
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "SUMI SHANGRILA DEORALI GANGTOK",
+    "rating": 4.8,
+    "ratingCount": 2164,
+    "address": "Forest Secretariat, 1, Deorali Bazar, Gangtok, Sikkim 737102, India",
+    "phone": "+91 87448 57070",
+    "website": "https://www.sumiyashshreehotels.com/sumitel-shangrila-deorali",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgcMVxNTYhAf00OTMPgbosmSjXriwaucXIGhRct4WQJWsetUdPQuWcGCe8OaSjFIs3-kjMU2DMEDopmaib9M7_Q0jw--MjcanvqMAkbRW5WVAEVIIf-iy8jyY7zKlexf9M1qxXl1YAZvGM",
+    "type": "Hotel"
+   },
+   {
+    "title": "#1 Sungava Resort - Hotel In Gangtok",
+    "rating": 4.8,
+    "ratingCount": 632,
+    "address": "Dr.B, R Ambedker Road, DC court rd, near Railway Guest House, Upper Sichey, Gangtok, Sikkim 737101, India",
+    "phone": "+91 70470 92696",
+    "website": "https://www.sungavaresort.co.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjAQ8bPtDEyY1AY5KRhveZLWTBINTJOQ1nsoeKrq2_vSdEiERrHu_9Fb4M_k4uS7YAywjvkwoxKmtzfrhvn68QHgBGpc7qiHNKJnzS1pRHeuprgQDQbwe-ocrC1YPm-ByM-EeKibQ",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Yangthang Heritage Hotel",
+    "rating": 4.6,
+    "ratingCount": 2729,
+    "address": "Near MG Marg, Kazi Rd, Gangtok, Sikkim 737101, India",
+    "phone": "+91 97344 89362",
+    "website": "https://yangthangheritage.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiV6ING_3H_VjdyQjhqE-4jU_1RDFrGI4jmZcD2uasLGcIy8B_g7reNzG3hLuHdDBuK_3S88XZ_Ob2pLFG6pGuAM70MsokiRj_ZZg6CDjCTS2IhSpwTX5avwhVZPQYWoqorpU5w",
+    "type": "Hotel"
+   },
+   {
+    "title": "Kunden Fortune Resort",
+    "rating": 4.9,
+    "ratingCount": 282,
+    "address": "Tathangchen Area Rd, Tathangchen Area, Gangtok, Sikkim 737103, India",
+    "phone": "+91 62891 61264",
+    "website": "https://fortunefounders.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhrKTAzxP3AvfFs5IWhOpGu07zq8vHHWiEsXlJt8wBewa0iQARuHgPkoQs5hZovOEUzhXuveihqKix4OtI-7RMhn7_jSQEgg4YovUIv5Zi7ddIxCxwr5yogAe_lewykdpZiQF3PdAS8iL4q",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Muscatel Dzeemkhang - 400 Mts from MG Marg",
+    "rating": 4.6,
+    "ratingCount": 914,
+    "address": "Upper, near All India Radio Quaters, Arithang, Gangtok, Sikkim 737101, India",
+    "phone": "+91 97320 81111",
+    "website": "http://www.muscatelhotels.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiTb6uhu1KW3xJEBkXyvKRCqLTGUpatAblj05E9GWcjJt5JwGBAHo7-lhDKuQaP431Tfkvu59sPJ4m7N09SrJZlkWC1uhOKfdYsIN7WZVrT62LoOu6e9sJfDirUSHqmVcS28FcZ1nQVWSDt",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Siliguri to Gangtok - Multiple Options To Reach By Bus, Cab",
+    "https://www.makemytrip.com/routeplanner/siliguri-gangtok.html"
+   ],
+   [
+    "Darjeeling to Gangtok Trains - Book from 53 Trains",
+    "https://www.goibibo.com/trains/darjeeling-to-gangtok-trains/"
+   ],
+   [
+    "Flights from Siliguri to Gangtok (PYG)",
+    "https://12go.asia/en/flights/siliguri/gangtok"
+   ],
+   [
+    "Cheap Flights from Bagdogra (IXB) to Gangtok (PYG)",
+    "https://www.expedia.co.in/lp/flights/ixb/pyg/bagdogra-to-gangtok"
+   ],
+   [
+    "Siliguri to Gangtok Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/siliguri-gangtok-bus-ticket-booking.html"
+   ],
+   [
+    "Siliguri to Gangtok Bus – Book from 20 Buses ...",
+    "https://www.redbus.in/bus-tickets/siliguri-to-gangtok"
+   ],
+   [
+    "Best Taxi & Cab Booking Service in Gangtok I ...",
+    "https://www.sikkimtaxis.in/gangtok-cab-service.php"
+   ],
+   [
+    "Taxi Services In Gangtok Near You | New Cabs & On-Time ...",
+    "https://www.makemytrip.com/car-rental/gangtok-city-cabs.html"
+   ],
+   [
+    "Gangtok, Sikkim, India Monthly Weather",
+    "https://www.accuweather.com/en/in/gangtok/190542/march-weather/190542"
+   ],
+   [
+    "Fairs/Festivals | Gangtok District | Government Of Sikkim ...",
+    "https://gangtokdistrict.nic.in/fairs-festivals/"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Gangtok (2026)",
+    "https://www.tripadvisor.in/Attractions-g659796-Activities-Gangtok_East_Sikkim_Sikkim.html"
+   ],
+   [
+    "Signature Attractions of Gangtok - Tourism",
+    "https://gangtokdistrict.nic.in/signature-attractions/"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 91
+ }
+}

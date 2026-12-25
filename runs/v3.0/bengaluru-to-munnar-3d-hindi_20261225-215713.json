@@ -1,0 +1,688 @@
+{
+ "case": "Bengaluru to Munnar 3d Hindi",
+ "version": "v3.0",
+ "at": "2026-12-25T21:57:13",
+ "ok": true,
+ "seconds": 8.5,
+ "retries": 1,
+ "errors": [
+  "day:6_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 92.0,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 1,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Amber Dale Munnar-Kondody Hotels\", \"KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India\", \"Refined rooms in an upscale property offering a spa, a terrace & dining, plus mountain views.\"], [\"Ambady Estate\", \"3rd Mile, Pallivasal, Chithirapuram, Munnar, Keralam 685565, India\", \"Colonial bungalows & an organic restaurant on a 28-hectare plantation offering outdoor activities.\"], [\"Golden Green Resorts\", \"Golden Green Resorts, Near govt Hr.sec.,school ,Devikulam, Munnar, Keralam 685613, India\", \"\"], [\"Edelweiss Resort\", \"New Colony, Munnar, Keralam 685612, India\", \"Simple quarters, some with balconies, in an informal hotel offering a restaurant & mountain views.\"], [\"Aroma Hills Resort Munnar\", \"20 Acre - Munnar Rd, Iruttala, Munnar, Keralam 685565, India\", \"\"], [\"Sky blue resort& restaurant\", \"22RP+CPG, Mankulam, Keralam 685565, India\", \"\"], [\"Grace Inn Munnar Homestay\", \"Ward No 10, Vinu Villa, Door No 330, 1, Tea Nagar Rd, Chithirapuram, Keralam 685565, India\", \"\"], [\"Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar\", \"Attukad Waterfalls, Aluva - Munnar Rd, Pallivasal, Keralam 685565, India\", \"Refined rooms in a plush resort featuring an infinity pool, an open-air restaurant & a luxe spa.\"], [\"Hotel Emerald Inn\", \"Silent Valley Road, near NH-49, Silent Valley, Munnar, Keralam 685612, India\", \"Unassuming hotel offering a restaurant & free breakfast, plus valley & tea plantation views.\"], [\"Royal Villa Homestay\", \"St.peters Church, 647, Devikulam Circular Road, near State Bank of india, opposite of C.S.I, Devikulam, Keralam 685613, India\", \"\"], [\"G Mount INN\", \"Munnar Colony Rd, opposite of Maruthi suzuki authorised service station, Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"Green Spaces\", \"Ottamaram, Munnar, Pallivasal, Keralam 685565, India\", \"Woodsy guesthouse on a cardamom plantation offering free breakfast, a shared kitchen & a garden.\"], [\"Eden Holidays,Riverside Inn, EV\", \"500 meters from post office junction, road, Silent Valley, Munnar, Keralam 685612, India\", \"Laid-back rooms, some with balconies, in a low-key hotel offering a simple restaurant.\"], [\"Pavithra Homestay Munnar\", \"Vatanappally, Munnar, Keralam 685612, India\", \"\"], [\"Lumino Highrange\", \"Old Munnar Main road, NH-49, Munnar Cochin Road, near Govt High School, Munnar, Keralam 685612, India\", \"Understated rooms in a humble hotel with an international restaurant, plus a terrace & hill views.\"], [\"Red Sparrow Hotels & Resorts\", \"old, Munnar, Keralam 685612, India\", \"Warmly decorated rooms & suites, some with canopy beds, plus vegetarian dining & an Ayurvedic spa.\"], [\"Lumino Dwellings\", \"Tea County Rd, near KTDC, Ikka Nagar, Munnar, Keralam 685612, India\", \"Relaxed hotel offering a top-floor restaurant & mountain views, plus parking & Wi-Fi.\"], [\"Issacs Residency\", \"Munnar - Gudarala Rd, Mattupetty, Munnar, Keralam 685612, India\", \"Warm quarters in a relaxed hotel offering a restaurant, a cafe & complimentary breakfast.\"], [\"Dream Casa\", \"22MR+6PC, SH 16, Chithirapuram, Keralam 685565, India\", \"\"], [\"Kacholam Serviced Villa\", \"2nd Mile, Munnar, Keralam 685565, India\", \"\"], [\"Amber Dale Munnar-Kondody Hotels\", \"KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India\", \"Refined rooms in an upscale property offering a spa, a terrace & dining, plus mountain views.\"], [\"Ambady Estate\", \"3rd Mile, Pallivasal, Chithirapuram, Munnar, Keralam 685565, India\", \"Colonial bungalows & an organic restaurant on a 28-hectare plantation offering outdoor activities.\"], [\"Golden Green Resorts\", \"Golden Green Resorts, Near govt Hr.sec.,school ,Devikulam, Munnar, Keralam 685613, India\", \"\"], [\"Aroma Hills Resort Munnar\", \"20 Acre - Munnar Rd, Iruttala, Munnar, Keralam 685565, India\", \"\"], [\"Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar\", \"Attukad Waterfalls, Aluva - Munnar Rd, Pallivasal, Keralam 685565, India\", \"Refined rooms in a plush resort featuring an infinity pool, an open-air restaurant & a luxe spa.\"], [\"Sky blue resort& restaurant\", \"22RP+CPG, Mankulam, Keralam 685565, India\", \"\"], [\"Edelweiss Resort\", \"New Colony, Munnar, Keralam 685612, India\", \"Simple quarters, some with balconies, in an informal hotel offering a restaurant & mountain views.\"], [\"Gems Munnar by VOYE HOMES\", \"22PV+322, Chithirapuram, Keralam 685565, India\", \"\"], [\"The Valle Munnar\", \"KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India\", \"\"], [\"Eden Holidays,Riverside Inn, EV\", \"500 meters from post office junction, road, Silent Valley, Munnar, Keralam 685612, India\", \"Laid-back rooms, some with balconies, in a low-key hotel offering a simple restaurant.\"], [\"1924 Clock House Munnar | The Best Luxury Five star Resort in Munnar\", \"near Attukad waterfalls, Pallivasal, Munnar, Keralam 685565, India\", \"\"], [\"Hotel Emerald Inn\", \"Silent Valley Road, near NH-49, Silent Valley, Munnar, Keralam 685612, India\", \"Unassuming hotel offering a restaurant & free breakfast, plus valley & tea plantation views.\"], [\"Lumino Dwellings\", \"Tea County Rd, near KTDC, Ikka Nagar, Munnar, Keralam 685612, India\", \"Relaxed hotel offering a top-floor restaurant & mountain views, plus parking & Wi-Fi.\"], [\"Lumino Highrange\", \"Old Munnar Main road, NH-49, Munnar Cochin Road, near Govt High School, Munnar, Keralam 685612, India\", \"Understated rooms in a humble hotel with an international restaurant, plus a terrace & hill views.\"], [\"Green Tea Hotel\", \"opposite Forest Range Office, Devikulam, Keralam 685613, India\", \"\"], [\"Chandys Windy Woods 5 Star Resort Munnar\", \"Pallivasal, 2nd Mile, Meencut P.O, Chittiarpuram, Munnar, Keralam 685565, India\", \"Refined lodging overlooking the forest, offering a pool & dining, plus a garden & a spa.\"], [\"Parakkat Nature Hotel & Resorts\", \"2nd mile Chithirapuram, Pallivasal, Keralam 685565, India\", \"Airy rooms & suites with countryside views in a serene hotel featuring an open-air restaurant.\"], [\"Red Sparrow Hotels & Resorts\", \"old, Munnar, Keralam 685612, India\", \"Warmly decorated rooms & suites, some with canopy beds, plus vegetarian dining & an Ayurvedic spa.\"], [\"Issacs Residency\", \"Munnar - Gudarala Rd, Mattupetty, Munnar, Keralam 685612, India\", \"Warm quarters in a relaxed hotel offering a restaurant, a cafe & complimentary breakfast.\"], [\"Lumino Karthika\", \"Colony, Road, Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"Top Station Multi Cuisine Restaurant\", \"33PF+FF6 Maximunnar Pvt Ltd, Road, Mattupetty, Munnar, Keralam 685612, India\", \"\"], [\"Parakkat Spice Merchant Restaurant - Munnar\", \"P.O, Parakkat NATURE 2nd Mile Chithirapuram, Munnar, Keralam 685565, India\", \"\"], [\"MUNNAR MESS\", \"Munnar Mess, 2, Munnar - Udumalpet Rd, nearby Munnar Market, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Wood 'n' Spice Riverview Restaurant Munnar\", \"MSA Rd, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Saravana Bhavan\", \"Market, MG Rd, Nullatanni, Munnar, Kannan Devan Hills, Keralam 685612, India\", \"\"], [\"Grand Spices Restaurant\", \"MSA Rd, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"The Hornbill Restaurant\", \"Nature Resort & Spa, Blackberry Hills, Bison Vly Rd, Pothamedu, Munnar, Kannan Devan Hills, Keralam 685612, India\", \"Intimate, nature-focused mountain restaurant at a spa retreat serving global & Keralan cuisine.\"], [\"Radhika Pure Vegetarian\", \"Lakshmi road, near panchayat parking, near ground, Old, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Homely Meals\", \"Kanimallai Factory, opp. p.o, Munnar, Kannan Devan Hills, Keralam 685612, India\", \"\"], [\"Arabian Grills Munnar\", \"Near, Gandhi Statute, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Hotel Gurubhavan\", \"Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"Spice Aromas Open Air Restaurant\", \"Munnar Bypass, Ambazhachal, Keralam 685565, India\", \"\"], [\"(SAP) SREE ANNAPOORANI PURE VEG\", \"Moolakadai, near ksrtc bus stand, sc, Munnar, Keralam 685612, India\", \"\"], [\"Prakrithi Multi Cuisine Restaurant\", \"Chithirapuram, PO, Anachal, Munnar, Keralam 685565, India\", \"\"], [\"SREE MAHAVEER RESTAURANT\", \"No. 89, Chithirapuram P.O, near Wonder Valley Adventure and Amusement Park, Anachal, Munnar, Keralam 685565, India\", \"\"], [\"Oraa Restaurant\", \"Kozhi Penna, Munnar - Udumalpet Rd, Nachivayal, Marayoor, Keralam 685620, India\", \"\"], [\"KTDC Restaurant Munnar (Multi Cuisine), Tea County KTDC Ktd\", \"33P7+JX5, colony, Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"ChillOut Restaurant in Green valley vista , Munnar\", \"Munnar Bypass, Chithirapuram, Keralam 685565, India\", \"\"], [\"Desi Aromas\", \"The Panoramic Getaway, Chithirapuram, Keralam 685565, India\", \"\"], [\"Planter's Kitchen\", \"Ground Floor, Suryanelli Rd, near Sterling, Chinnakanal, Munnar, Keralam 685613, India\", \"\"], [\"Maxi cafe\", \"33PF+F75, Mattupetty, Munnar, Keralam 685612, India\", \"\"], [\"Tea Tales Cafe\", \"1st floor, Kalnivas complex, Munnar, Keralam 685612, India\", \"\"], [\"Saravana Bhavan\", \"Market, MG Rd, Nullatanni, Munnar, Kannan Devan Hills, Keralam 685612, India\", \"\"], [\"GURUS BARISTA CAFE\", \"K.T.D.C ROAD, Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"Los Pollos Hermanos , Munnar\", \"Munnar-Nadayar Rd, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Top Station Multi Cuisine Restaurant\", \"33PF+FF6 Maximunnar Pvt Ltd, Road, Mattupetty, Munnar, Keralam 685612, India\", \"\"], [\"Parakkat Spice Merchant Restaurant - Munnar\", \"P.O, Parakkat NATURE 2nd Mile Chithirapuram, Munnar, Keralam 685565, India\", \"\"], [\"Cafe Arabia\", \"munnar Building, 81, Aluva - Munnar Rd, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Rochas Restaurant\", \"Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"Alibaba & 41 Dishes\", \"13/421(1) & 13/421(2, Aluva - Munnar Road, Kallar - Mankulam Rd, Munnar, Keralam 685612, India\", \"\"], [\"MUNNAR MESS\", \"Munnar Mess, 2, Munnar - Udumalpet Rd, nearby Munnar Market, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"The Hornbill Restaurant\", \"Nature Resort & Spa, Blackberry Hills, Bison Vly Rd, Pothamedu, Munnar, Kannan Devan Hills, Keralam 685612, India\", \"Intimate, nature-focused mountain restaurant at a spa retreat serving global & Keralan cuisine.\"], [\"Al Buhari Restaurant\", \"General Hospital Rd, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Hotel Gurubhavan\", \"Ikka Nagar, Munnar, Keralam 685612, India\", \"\"], [\"MUNNAR SAMRUDHI RESTAURANT\", \"Hillview Building, A M Road, near KSRTC Bus Depot, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"1925 The Planters' Cafè\", \"Main Bazaar, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Radhika Pure Vegetarian\", \"Lakshmi road, near panchayat parking, near ground, Old, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Grand Spices Restaurant\", \"MSA Rd, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"ChillOut Restaurant in Green valley vista , Munnar\", \"Munnar Bypass, Chithirapuram, Keralam 685565, India\", \"\"], [\"Rapsy Restaurant\", \"Main Bazaar, SH17, Munnar, Keralam 685612, India\", \"\"], [\"Munnar views\", \"33Q5+HRC, Munnar - Udumalpet Rd, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Sunrise Munnar\", \"Hills, Station, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Attukad Waterfalls\", \"3335+9GH, Attukad Waterfall Rd, Pallivasal, Keralam 685612, India\", \"Multiple waterfalls cascading amid rolling hills, surrounded by hiking trails & panoramic views.\"], [\"Kolukkumalai Tea Estate\", \"33Q5+HRC, Kolukkumalai, Suryanelli, Munnar, Keralam 685612, India\", \"Tea tastings, jeep tours & birdwatching at a lush plantation surrounded by steep, forested peaks.\"], [\"I Love Munnar\", \"33J6+JRJ Devikulam Y Junction, bridge, near Sujatha Inn, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Nayamakad Waterfall\", \"43P6+999, Munnar - Udumalpet Rd, Kannan Devan Hills, Keralam 685612, India\", \"\"], [\"The Blossom Hydel Park\", \"Bus Stand, Highway, Aluva - Munnar Rd, near KSRTC, Moolakadai, Munnar, Keralam 685612, India\", \"Lush, expansive park known for its nature trails, bird-watching & scenic lookout points.\"], [\"Munnar Tourism Destination\", \"33Q5+FQ5, General Hospital Rd, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Tea Valley Photo Point\", \"SH 16, Munnar, Keralam 685612, India\", \"\"], [\"Munnar Hill Station (The Kashmir of South India) - Idukki District, Kerala, India\", \"33Q5+HRC, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"ECHO point Munnar\", \"Munnar - Top Station Hwy, Kannan Devan Hills, Keralam 685616, India\", \"\"], [\"Munnar Rose Garden\", \"Aluva - Munnar Rd, Rose Nagar, Mattupetty, Munnar, Keralam 685612, India\", \"\"], [\"Lockhart Gap View\", \"Lockhart, Gap Road, Munnar, Keralam 685613, India\", \"Picnic spot & hiking trails at an observation point with vistas of tea plantations & forested peaks.\"], [\"Munnar Explore the South India Kashmir, Kannan Devan\", \"Munnar685612 Taxi stand, 493,Near workshop recreation club, Highrange club road, Munnar - Udumalpet Rd, Munnar, Keralam 685612, India\", \"\"], [\"District Tourism Promotion Council(DTPC), Tourist information centre, Munnar\", \"Moolakadai, OLD AM ROAD,Mankulam-Munnar Trail, Kannan Devan Hills, Keralam 685612, India\", \"\"], [\"Pothamedu\", \"Ottamaram, Road, Bison Valley, Munnar, Keralam 685565, India\", \"\"], [\"Fun Forest\", \"33M6+R5V, second mile, Kochi - Madurai - Tondi Pt Rd, Munnar, Keralam 685612, India\", \"Scenic adventure park with many activities including ziplining & an obstacle course.\"], [\"Route49 Adventures & Offbeat Experiences\", \"1st Floor Kalinivas Building, near Gandhi Statue, Munnar, Keralam 685612, India\", \"\"], [\"Lakkam Waterfalls\", \"Munnar - Udumalpet Rd, near Eravikulam National Park, Marayoor, Kannan Devan Hills, Keralam 685614, India\", \"Hidden amongst dense jungle, these famous cascading falls require a hike to access.\"], [\"Munnar\", \"33Q6+34C, Munnar - Udumalpet Rd, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Lockhart Gap View\", \"Lockhart, Gap Road, Munnar, Keralam 685613, India\", \"Picnic spot & hiking trails at an observation point with vistas of tea plantations & forested peaks.\"], [\"Tea Museum\", \"KDHP House, NH 49, Nullatanni, Munnar, Kannan Devan Hills, Keralam 685612, India\", \"Museum tracing the history & production of tea with old machinery, photographs & demonstrations.\"], [\"Kundala Dam\", \"45VX+CFC, Munnar, Kannan Devan Hills, Keralam 685615, India\", \"1700-m-tall concrete dam in lush surrounds also offering boating, horse riding & elephant sighting.\"], [\"ECHO point Munnar\", \"Munnar - Top Station Hwy, Kannan Devan Hills, Keralam 685616, India\", \"\"], [\"Mattupetty Dam\", \"Mattupatty Dam, Mattupetty, Keralam 685616, India\", \"This concrete dam built into a mountain has scenic surrounds & draws elephants & other animals.\"], [\"2nd Mile View Point\", \"22RQ+HP7, Munnar Bypass, Keralam 685565, India\", \"\"], [\"Top Station View Point\", \"468V+RHP, Munnar, Kottagudi, Tamil Nadu 625582, India\", \"\"], [\"Chinnar Wildlife Sanctuary\", \"8644+PC6, Munnar - Udumalpet Rd, Munnar, Keralam 685612, India\", \"Trekking through a sprawling wildlife reserve with a diverse range of mammals, amphibians & plants.\"], [\"Munnar Tourist Places\", \"Factory Division, Pallivasal, Estate, Munnar, Keralam 685565, India\", \"\"], [\"Eravikulam National Park\", \"Kannan Devan Hills, Keralam 685612, India\", \"This scenic natural area with wild goats & greenery has buses that take visitors up a mountain.\"], [\"Munnar Rose Garden\", \"Aluva - Munnar Rd, Rose Nagar, Mattupetty, Munnar, Keralam 685612, India\", \"\"], [\"Kolukkumalai Tea Estate\", \"33Q5+HRC, Kolukkumalai, Suryanelli, Munnar, Keralam 685612, India\", \"Tea tastings, jeep tours & birdwatching at a lush plantation surrounded by steep, forested peaks.\"], [\"I Love Munnar\", \"33J6+JRJ Devikulam Y Junction, bridge, near Sujatha Inn, Moolakadai, Munnar, Keralam 685612, India\", \"\"], [\"Tea Valley Photo Point\", \"SH 16, Munnar, Keralam 685612, India\", \"\"], [\"Munnar views\", \"33Q5+HRC, Munnar - Udumalpet Rd, Nullatanni, Munnar, Keralam 685612, India\", \"\"], [\"Attukad Waterfalls\", \"3335+9GH, Attukad Waterfall Rd, Pallivasal, Keralam 685612, India\", \"Multiple waterfalls cascading amid rolling hills, surrounded by hiking trails & panoramic views.\"], [\"View point\", \"44V2+GCH, Munnar - Udumalpet Rd, Kannan Devan Hills, Keralam 685612, India\", \"\"], [\"Pothamedu\", \"Ottamaram, Road, Bison Valley, Munnar, Keralam 685565, India\", \"\"], [\"Chinnakanel Waterfalls\", \"25Q3+3X3, NH-49, Chinnakanal, Keralam 685613, India\", \"\"], [\"Munnar Explore the South India Kashmir, Kannan Devan\", \"Munnar685612 Taxi stand, 493,Near workshop recreation club, Highrange club road, Munnar - Udumalpet Rd, Munnar, Keralam 685612, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Bengaluru to Munnar train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Bangalore to Munnar train name number departure time duration fare\"}, \"organic\": [{\"title\": \"Bangalore To MONR Trains | Book From 12 ...\", \"link\": \"https://www.makemytrip.com/railways/bangalore-monr-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"The last train from Bangalore to MONR is LTT CBE EXPRESS (11013) , which leaves around 22:02. Book Now. Suggest the travel time by train between Bangalore to ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Bangalore to Munnar - Multiple Options To Reach By Cab, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/bangalore-munnar.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › bangalore...\", \"snippet\": \"reach Munnar from Bangalore is by Cab which would take approximately 11 hours. Bus ₹1850+ 12 hours 350+ km. Cab ₹8750+ 11 hours 450+ km … ₹4750+ 9 hours 500+ km\", \"position\": 2}, {\"title\": \"Bengaluru to Munnar - 5 ways to travel via bus, plane, taxi ...\", \"link\": \"https://www.rome2rio.com/s/Bengaluru/Munnar\", \"displayedLink\": \"https://www.rome2rio.com › Bengaluru › Munnar\", \"snippet\": \"The cheapest way to get from Bengaluru to Munnar costs only $10, and the quickest way takes just 5¼ hours. Find the travel option that best suits you.\", \"position\": 3}, {\"title\": \"Bengaluru to Kochi Trains - 4 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/bengaluru-to-kochi-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › bengaluru-to-k...\", \"snippet\": \"The name of the slowest train that runs on Bengaluru to Kochi route is 16315 MYS TVCN EXP. It departs from Bengaluru at 16:35 and reaches Kochi at 04:10.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 4}, {\"title\": \"What is the best way to travel from Bangalore to Munnar?\", \"link\": \"https://www.quora.com/What-is-the-best-way-to-travel-from-Bangalore-to-Munnar\", \"displayedLink\": \"40+ answers  ·  9 years ago\", \"snippet\": \"What is the best way to travel from Bangalore to Munnar?\", \"date\": \"9 years ago\", \"sitelinks\": [{\"title\": \"42 answers\", \"link\": \"https://www.quora.com/What-is-the-best-way-to-travel-from-Bangalore-to-Munnar?top_ans=33414187\"}], \"position\": 5}, {\"title\": \"Bangalore to Munnar Distance, Route and 4-Day Plan\", \"link\": \"https://www.tejastravels.com/blogs/travel-guides/bangalore-to-munnar-guide\", \"displayedLink\": \"https://www.tejastravels.com › Blogs › Travel Guides\", \"snippet\": \"Bangalore to Munnar distance is about 480 km, 10 hours by car via Salem and Udumalpet. Best time, 4-day … 4-day plan and fares. About ₹24,000 ...\", \"date\": \"14 Aug 2025\", \"position\": 6}, {\"title\": \"What is the best route and ideal itinerary for a family trip ...\", \"link\": \"https://www.facebook.com/groups/428542408284950/posts/1472513363887844/\", \"displayedLink\": \"10+ comments  ·  1 year ago\", \"snippet\": \"Hello everyone,\\nI’m planning a family trip to Munnar from Bangalore, and we’re looking to travel by train. Could someone please suggest the best route ...\", \"date\": \"1 year ago\", \"position\": 7}, {\"title\": \"How to Reach Munnar from Bangalore\", \"link\": \"https://traveltriangle.com/kerala-tourism/munnar/how-to-reach-from-bangalore\", \"displayedLink\": \"https://traveltriangle.com › ... › From Bangalore\", \"snippet\": \"Train (name + no.) From, To, Journey time, Fare band (SL / 3A). Ernakulam Express (12677), Bengaluru (SBC), Ernakulam Jn (ERS), ~10 to 11 hrs, Rs.450 SL / Rs.\", \"position\": 8}, {\"title\": \"Bangalore to Munnar by Train\", \"link\": \"https://bangalore.ind.in/bangalore-to-munnar-by-train/\", \"displayedLink\": \"https://bangalore.ind.in › bangalore-to-munnar-by-train\", \"snippet\": \"There are three daily trains from Bangalore To Coimbatore – The Coimbatore Express (Train No.1013), Kanyakumari Express (Train No: 6526) and the Ernakulam ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bengaluru to Munnar flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight tickets from Bengaluru to Munnar - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/routes/blr/32581051/bengaluru-to-munnar.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Bengaluru\", \"snippet\": \"Bengaluru Airport to Munnar flight deals ; ₹ 3,531 per passenger.Departing Mon, 15 Feb. · From ₹ 3,531, select. ; ₹ 3,531 per passenger.Departing Tue, 6 Apr.\", \"position\": 1}, {\"title\": \"Bangalore to Munnar - Multiple Options To Reach By Cab, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/bangalore-munnar.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › bangalore...\", \"snippet\": \"The fastest travel time is around 7 hours by flight and cab, while the cheapest option by bus takes about 12 hours. What is the cheapest way to travel from ...\", \"position\": 2}, {\"title\": \"Bengaluru Airport (BLR) to Munnar - 7 ways to travel via ...\", \"link\": \"https://www.rome2rio.com/s/Bengaluru-Airport-BLR/Munnar\", \"displayedLink\": \"https://www.rome2rio.com › Bengaluru-Airport-BLR\", \"snippet\": \"The cheapest way to get from Bengaluru Airport (BLR) to Munnar costs only $12, and the quickest way takes just 2¾ hours. - ₹5,500.\", \"position\": 3}, {\"title\": \"Distance Between Bengaluru to Munnar Is 530 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-bengaluru-to-munnar.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Bengaluru to Munnar by Flight is 326 Kms Travel Time from Bengaluru to Munnar by Road is 9:46 hrs Nearest Airport in Bengaluru\", \"position\": 4}, {\"title\": \"Bangalore to Munnar Trip-Distance, Routes, Time & Cost ...\", \"link\": \"https://munnarkerala.com/munnartourism/bangalore-to-munnar/\", \"displayedLink\": \"https://munnarkerala.com › ... › Munnar Travel Guide\", \"snippet\": \"Bengaluru–Kochi flight generally takes around 1 to 1.5 hours. The airport-to-Munnar road journey is approximately 105 to 115 kilometres and ...\", \"date\": \"23 Nov 2026\", \"position\": 5}, {\"title\": \"How to reach Munnar from Bengaluru - Raahi\", \"link\": \"https://raahinow.in/route/bengaluru-to-munnar\", \"displayedLink\": \"https://raahinow.in › Popular routes › From Bengaluru\", \"snippet\": \"cheapest from ₹570. The fastest door-to-door option from Bengaluru to Munnar is Flight + Transfers (about 7h 15m … estimated at ₹6,640–₹10,160. ...\", \"date\": \"3 days ago\", \"position\": 6}, {\"title\": \"Flight Tickets to Munnar - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/flights-to/32581051/cheap-flights-to-munnar.html\", \"displayedLink\": \"https://www.skyscanner.co.in › Flights › India › Kerala\", \"snippet\": \"Fly into: Kochi Airport ; Distance to Munnar: 72.4 km ; Average flight time: 1 hr, 35 mins ; Most popular airline: IndiGo ; Cheapest flight found: ₹ 5,480.\", \"position\": 7}, {\"title\": \"Bangalore to Munnar Distance, Route and 4-Day Plan\", \"link\": \"https://www.tejastravels.com/blogs/travel-guides/bangalore-to-munnar-guide\", \"displayedLink\": \"https://www.tejastravels.com › Blogs › Travel Guides\", \"snippet\": \"Kochi airport, about 110 km. at ₹24/km, about ₹28,800 for 4 days and 1,200 km, plus permits, driver allowance, tolls and parking.\", \"date\": \"14 Aug 2025\", \"position\": 8}, {\"title\": \"Bangalore to Munnar Flight Options and Travel Routes\", \"link\": \"https://www.facebook.com/fb-answers/bangalore-to-munnar-flight/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › bangalore-to...\", \"snippet\": \"The closest airport is Cochin International Airport, about 110 km away, or you can fly to Madurai and drive the rest of the way. Closest Airports for Munnar ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bengaluru to Munnar bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Bangalore to Munnar bus and road distance duration fare\"}, \"organic\": [{\"title\": \"Bangalore to Munnar Bus – 18+ Buses, Fare Starts @ ₹1148\", \"link\": \"https://www.abhibus.com/buses/527/Bangalore-Munnar\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"takes approx 11 hours 34 minutes, bus ticket prices starts from Rs 1148 and goes upto Rs 3500. Ticket prices are about INR 1148.\", \"position\": 1}, {\"title\": \"Bengaluru to Munnar Bus – Book from 25 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/bangalore-to-munnar\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 439 kms, in around 11 hrs 39 mins. starting from INR 999 - INR 6999.00. ranges between INR 999 - INR 6999.00. takes 09:05.\", \"position\": 2}, {\"title\": \"Bangalore to Munnar Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/bangalore-munnar-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Bangalore to Munnar Bus Timings And Fare ; SBM TRAANSPORT · ₹2509 Onwards. First bus: 09:45 PM. Last bus: 09:45 PM. Duration: 10Hrs 0Mins ; GSM Trans India · ₹ ...\", \"rating\": 3.8, \"ratingCount\": 651, \"position\": 3}, {\"title\": \"Bangalore to Munnar Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/bangalore-to-munnar-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"1 Buses available ₹980 - 980. Distance 325 Km Avg. Bus Duration 12h 35m Bus. Munnar Earliest Bus 08:20 PM Last Bus 08:30 PM. It would take nearly 12h 35m to ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Bangalore to Munnar Bus from ₹1009\", \"link\": \"https://www.uber.com/in/en/r/intercity/bangalore-south-karnataka-to-munnar-kerala/bus/\", \"displayedLink\": \"https://www.uber.com › intercity › bus\", \"snippet\": \"Average distance 408 km. Buses on this route start from ₹1009, with the average fare at ₹1654. average fare on this route is ₹1654.\", \"position\": 5}, {\"title\": \"Bangalore to Munnar Bus Tickets Booking Online\", \"link\": \"https://www.ixigo.com/buses/bangalore-munnar-sts\", \"displayedLink\": \"https://www.ixigo.com › buses › bangalore-munnar-sts\", \"snippet\": \"the distance is around 327 km and buses usually take between 11 to 12 hours. Bus Ticket fares start from ₹1000, buses complete this journey in roughly 11 to 12 ...\", \"rating\": 4.8, \"ratingCount\": 298648, \"position\": 6}, {\"title\": \"Bengaluru to Munnar - 5 ways to travel via bus, plane, taxi ...\", \"link\": \"https://www.rome2rio.com/s/Bengaluru/Munnar\", \"displayedLink\": \"https://www.rome2rio.com › Bengaluru › Munnar\", \"snippet\": \"The distance between Bengaluru and Munnar is 519 km. The road distance is 424.8 km. which takes 11h 35m and costs . driving distance between Bengaluru to ...\", \"position\": 7}, {\"title\": \"Bengaluru to Munnar Bus Tickets: Get Up to ₹500 Off\", \"link\": \"https://www.easemytrip.com/bus/bengaluru-to-munnar-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"24 buses available, fares from ₹1999 to ₹3509. 326 Km 11h 21m. The average Bengaluru to Munnar bus ticket price starts from INR 1999 per passenger.\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Munnar local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Price List of Vehicle on Rent Munnar Bike Rental in ...\", \"link\": \"https://www.justdial.com/Munnar/Munnar-Bike-Rental-Munnar-Colony/9999P4865-4865-160212154558-Z5K4_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Munnar Bike Rental\", \"snippet\": \"₹11 - ₹25 / Km Car … service typically includes options for private cars, shuttles, or taxis, With easy booking and competitive rates, competitive rates. ...\", \"rating\": 4, \"ratingCount\": 357, \"position\": 1}, {\"title\": \"Vehicle Rental in Munnar | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/munnar\", \"displayedLink\": \"https://transrentals.in › munnar\", \"snippet\": \"Vehicle rental in Munnar starts from ₹299/day for bikes and ₹999/day for cars with TransRentals. provides outstation cabs from Munnar, including one-way and ...\", \"position\": 2}, {\"title\": \"Complete Munnar Bike Rental Guide 2026 — Prices, Tips ...\", \"link\": \"https://munnarrentals.in/blog/munnar-bike-rental-guide\", \"displayedLink\": \"https://munnarrentals.in › Blog\", \"snippet\": \"A shared taxi for a day of sightseeing can cost ₹2,000–₹4,000. A rental bike costs ₹399–₹449 per day. Rental prices in Munnar vary by bike ...\", \"date\": \"1 Jun 2026\", \"position\": 3}, {\"title\": \"Bike & Car Rental in Munnar for Hill Trips\", \"link\": \"https://gowheelo.com/in/munnar\", \"displayedLink\": \"https://gowheelo.com › munnar\", \"snippet\": \"Transparent daily, weekly and monthly rates for bike and car rentals. Bikes start from ₹400–₹800/day and cars from ₹1500/day. with flexible plans and ...\", \"position\": 4}, {\"title\": \"Munnar Local Sightseeing Tour Packages\", \"link\": \"https://www.munnartaxiservice.com/munnarlocalsightseeing_taxibooking.html\", \"displayedLink\": \"https://www.munnartaxiservice.com › munnarlocalsights...\", \"snippet\": \"Kerala Munnar Taxi Service Munnar Local sightseeing ; Car Booking,Cab Rental Munnar Local Munnar Rajamali Tour · Rs1500/- · Rs1800/- Booknow. Rs2000/- Booknow.\", \"position\": 5}, {\"title\": \"Book Tempo Traveller on Rent in Munnar\", \"link\": \"https://www.makemytrip.com/car-rental/tempo-traveller-in-munnar.html\", \"displayedLink\": \"https://www.makemytrip.com › ... › Tempo Traveller\", \"snippet\": \"Our fares range from Rs.58/Km. We offer 9-seater, 12-seater, 16-seater options starting at just ₹14,355. Extra fare ₹58/km after 261 kms ₹14355 + ₹1338 (Taxes ...\", \"position\": 6}, {\"title\": \"What are the options for local travel in Munnar ...\", \"link\": \"https://www.quora.com/What-are-the-options-for-local-travel-in-Munnar-What-is-the-most-economical-car-bike-or-public-transport\", \"displayedLink\": \"30+ answers  ·  9 years ago\", \"snippet\": \"What are the options for local travel in Munnar? What is the most economical, car, bike, or public transport?\", \"date\": \"9 years ago\", \"sitelinks\": [{\"title\": \"32 answers\", \"link\": \"https://www.quora.com/What-are-the-options-for-local-travel-in-Munnar-What-is-the-most-economical-car-bike-or-public-transport?top_ans=43474347\"}, {\"title\": \"Is it a good idea to travel to Munnar on a rented two ...\", \"link\": \"https://www.quora.com/Is-it-a-good-idea-to-travel-to-Munnar-on-a-rented-two-wheeler\", \"date\": \"35 answers20 Oct 2014\"}, {\"title\": \"What is the cost for renting a bike in Munnar? - Quora\", \"link\": \"https://www.quora.com/What-is-the-cost-for-renting-a-bike-in-Munnar\", \"date\": \"31 answers14 Sept 2022\"}], \"position\": 7}, {\"title\": \"Cabs in Munnar — Book Bike, Auto & Cab\", \"link\": \"https://19cabs.com/cities/munnar/\", \"displayedLink\": \"https://19cabs.com › Cities\", \"snippet\": \"Book cabs in Munnar on 19Cabs — bike, auto & cab in Kerala. Upfront fares, live GPS & verified drivers. Munnar City Centre & popular areas covered.\", \"position\": 8}, {\"title\": \"Need Help for Travel in Munnar : r/Kerala\", \"link\": \"https://www.reddit.com/r/Kerala/comments/1nddut9/need_help_for_travel_in_munnar/\", \"displayedLink\": \"9 comments  ·  1 year ago\", \"snippet\": \"They charge you 2200-2500 per day for 80kms of driving. That should be your thumb rule, if hiring a local cab.\", \"date\": \"1 year ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Munnar festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Kerala in February 2027: Weather, Best Places & 5-Day Plan\", \"link\": \"https://suzutravels.com/kerala-in-february/?srsltid=AY6E9624NU928bnt5dhrK3ZQWOGuoALGWCLb2_tfLnIsITMLDe9wtVIu\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Kerala in February is dry and sunny: Kochi averages 24–32°C with about one rainy day, the sea is warm and calm, Munnar has mild days and ...\", \"date\": \"4 Dec 2026\", \"position\": 1}, {\"title\": \"Kerala in February: Weather, Crowds, Costs and Festivals\", \"link\": \"https://trip2keralam.com/blogs/kerala-in-february/\", \"displayedLink\": \"https://trip2keralam.com › blogs › kerala-in-february\", \"snippet\": \"February gives you Kerala's dry weather with a little more breathing room than January. If you want mild Munnar mornings, a calm-water houseboat ...\", \"date\": \"23 Oct 2026\", \"position\": 2}, {\"title\": \"Best time to visit Kerala, month by month\", \"link\": \"https://www.bayardvacations.com/blogs/best-time-to-visit-kerala\", \"displayedLink\": \"https://www.bayardvacations.com › Blogs\", \"snippet\": \"For most travellers the best time to visit Kerala is October to February, when the coast sits at about 22–32 °C, the air is drier and the ...\", \"date\": \"2 Dec 2026\", \"position\": 3}, {\"title\": \"Weather in Munnar in February 2027\", \"link\": \"https://www.meteospace.in/en/ind/bez-regiona/munnar/february-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Munnar\", \"snippet\": \"The average temperature in Munnar in February 2027 is +24°C during the day and +16°C at night. Climate normals by month. average daytime ...\", \"position\": 4}, {\"title\": \"Kerala Festivals in February 2027\", \"link\": \"https://ponnyathankam.com/kerala-festivals-february-2027\", \"displayedLink\": \"https://ponnyathankam.com › Articles\", \"snippet\": \"What is the weather like in Kerala in February? ... Dry and warm. Afternoons are hot, especially on the coast and in the plains, while mornings ...\", \"date\": \"14 Dec 2026\", \"position\": 5}, {\"title\": \"Munnar, Kerala, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/kannan-devan-hills/1-2875401_1_al/february-weather/1-2875401_1_al\", \"displayedLink\": \"https://www.accuweather.com › february-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 87°. 76°. 2. 89°. 77°. 3. 86° ... February weather will actually feel in Kannan Devan Hills. See also: March ...\", \"position\": 6}, {\"title\": \"10 Best Places to Visit in India in February (2027 Guide)\", \"link\": \"https://www.wovoyage.com/blog/best-places-to-visit-in-india-in-february\", \"displayedLink\": \"https://www.wovoyage.com › Blog\", \"snippet\": \"The Desert Festival is Jaisalmer's big event of the year, usually held over three days in February ending on the full moon. Expect decorated ...\", \"date\": \"8 Dec 2026\", \"position\": 7}, {\"title\": \"Best Time to Visit Kerala in 2027: Month by Month Guide\", \"link\": \"https://theunboredclub.com/feeds/blog/best-time-to-visit-kerala\", \"displayedLink\": \"https://theunboredclub.com › Resources\", \"snippet\": \"What will the weather in Kerala be like in January, February and March 2027? Expect warm, mostly dry weather in Kerala from January to March ...\", \"date\": \"4 Nov 2026\", \"position\": 8}, {\"title\": \"Best Time to Visit Kerala: Month-by-Month 2026-27\", \"link\": \"https://tourfly.in/blog/best-time-to-visit-kerala-month-by-month/\", \"displayedLink\": \"https://tourfly.in › Tourfly Blog\", \"snippet\": \"Here is the weather, the crowds, the 2027 festival dates and the ... October to February suits honeymooners: Munnar is cool and misty ...\", \"date\": \"20 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Munnar attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Munnar Tourist Places 2026-27: Fees, Timings, Plan\", \"link\": \"https://tourfly.in/blog/munnar-travel-guide/\", \"displayedLink\": \"https://tourfly.in › Tourfly Blog\", \"snippet\": \"In short: The main Munnar tourist places are Eravikulam National Park (₹200 Indian adults, ₹500 foreigners, entry 8 am to 2 pm, closed in ...\", \"date\": \"6 Dec 2026\", \"position\": 1}, {\"title\": \"THE 30 BEST Places to Visit in Munnar (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g303881-Activities-Munnar_Idukki_District_Kerala.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Idukki District › Munnar\", \"snippet\": \"Overall, the park is great - really beautiful views of the mountains and tea plantations, but the section where people can walk is very short (maybe max 2km).\", \"position\": 2}, {\"title\": \"Entry Fees in Munnar Sightseeing Places\", \"link\": \"https://www.munnartourguide.com/2012/05/entry-fees-in-munnar-sightseeing-places.html\", \"displayedLink\": \"https://www.munnartourguide.com › 2012/05 › entry-fe...\", \"snippet\": \"Entry Fees in Munnar Sightseeing Places | Mattuppety Pedal Boating Charge | Tea Museum Entry Charge | Entry Charges for different Activities in Munnar | Charges ...\", \"position\": 3}, {\"title\": \"1 Day Munnar (Top Places to visit in Munnar in One Day)\", \"link\": \"https://munnartourism.co.in/one-day-munnar-top-places-to-visit\", \"displayedLink\": \"https://munnartourism.co.in › one-day-munnar-top-place...\", \"snippet\": \"Open from 9 AM to 7 PM every day, The Blossom Hydel Park is one of the most pocket-friendly attractions to see in Munnar. You pay just INR 10 for an adult and ...\", \"position\": 4}, {\"title\": \"Munnar Tourist Places: 15 Places with Timings and Fees\", \"link\": \"https://suzutravels.com/munnar-tourist-places/?srsltid=AY6E961ZDh0_UAebjUYWBVDAVbZw9NbpeghNCOqzh4KTp0sxD0ITG8YX\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Eravikulam: roughly 07:30/08:00 to 16:00, about ₹200 for Indian adults, closed for about two months in February–March; confirm at the gate. Tea ...\", \"date\": \"30 Oct 2026\", \"position\": 5}, {\"title\": \"16 Best Things to Do in Munnar in Monsoon 2026\", \"link\": \"https://www.stayvista.com/blog/munnar-in-monsoon-things-to-do/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"– Entry fee: ₹75 adults; ₹35 children (6–12); ₹20 for a camera. – Timings: 9:00 AM–4:00 PM; closed Mondays. – Best time to visit: A rainy ...\", \"date\": \"3 Jul 2024\", \"rating\": 5, \"ratingCount\": 1, \"position\": 6}, {\"title\": \"20 Places to Visit in Munnar in 2 Days\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-munnar-in-2-days\", \"displayedLink\": \"https://www.thrillophilia.com › India › Kerala › Munnar\", \"snippet\": \"Timings: 8:00 a.m. – 2:00 p.m.. Entry Fee: INR 200 per person. Best Time to Visit: December to April for dry trails and better wildlife visibility\", \"position\": 7}, {\"title\": \"Top 5 beautiful places to visit in Munnar\", \"link\": \"https://www.goindigo.in/get-inspired/places-to-visit-in-munnar.html\", \"displayedLink\": \"https://www.goindigo.in › Get Inspired\", \"snippet\": \"The entry fee for Mattupetty Dam is INR 10 per person, and the opening time is between 9:30 am to 5:00 pm. 2. Eravikulam National Park. Home to ...\", \"date\": \"22 Mar 2024\", \"position\": 8}, {\"title\": \"Eravikulam National Park, Munnar - Safari Timing, Ticket ...\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/eravikulam-national-park\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › attractions › e...\", \"snippet\": \"1. The park remains open from 7 a.m. to 6 p.m. · 2. The park is closed for about 45-60 days from 1st February during the calving season. · 3. The entry fee is Rs.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "dest": "Munnar",
+   "lang": "Hindi",
+   "d1": "2027-02-12",
+   "d2": "2027-02-14",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "बैंगलोर से मुन्नार 3 दिन का सफर",
+   "summary": "यह 3 दिन का सफर बैंगलोर से मुन्नार तक है। आप 2 सेकंड माइल व्यू पॉइंट, कोलुकुमलाई टी एस्टेट, चिन्नाकनेल वॉटरफॉल्स, टॉप स्टेशन व्यू पॉइंट, इको पॉइंट मुन्नार और लॉकहार्ट गैप व्यू देखेंगे। ईराविकुलम नेशनल पार्क भी घूमेंगे। Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar में रुकेंगे। यह एक शानदार जगह है।",
+   "why_visit": "मुन्नार अपनी सुंदर हरियाली, चाय के बागानों और ठंडे मौसम के लिए मशहूर है। फरवरी में यहाँ का मौसम बहुत सुहावना रहता है। यह जगह प्रकृति प्रेमियों और शांति चाहने वालों के लिए एकदम सही है।",
+   "weather": "फरवरी में मुन्नार का तापमान दिन में 24°C और रात में 16°C के आसपास रहता है। पिछले साल के आंकड़ों के अनुसार बारिश लगभग 0.5mm से 1.0mm के बीच हुई थी। मौसम सूखा और धूप वाला रहता है। हल्के गर्म कपड़े और एक हल्की जैकेट साथ रखें।",
+   "packing": [
+    "ठंडी रातों के लिए हल्की जैकेट, क्योंकि रात में तापमान गिरता है।",
+    "दिन की धूप और हल्की गर्मी के लिए सूती कपड़े।",
+    "चाय के बागानों और पहाड़ियों पर चलने के लिए आरामदायक जूते।",
+    "बारिश की हल्की संभावना के लिए छोटी छाता या रेनकोट।",
+    "धूप से बचने के लिए सनस्क्रीन और चश्मा।",
+    "कैमरा, ताकि सुंदर नजारों की तस्वीरें खींच सकें।",
+    "यात्रा के कागजात और होटल की बुकिंग की प्रिंटआउट।"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "ट्रेन और सड़क",
+     "from": "बैंगलोर",
+     "to": "मुन्नार",
+     "duration": "लगभग 12 घंटे",
+     "fare": "₹1500 से ₹2500 प्रति व्यक्ति",
+     "how": "सबसे पहले बैंगलोर से कोच्चि या मोनाकर स्टेशन के लिए ट्रेन लें। ट्रेन के बाद स्टेशन से बस या टैक्सी लेकर मुन्नार के लिए सड़क मार्ग से सफर करें। यह रास्ता लगभग 105 से 115 किलोमीटर लंबा है और इसमें लगभग 3 से 4 घंटे लगते हैं।"
+    },
+    {
+     "mode": "flight",
+     "option": "फ्लाइट और सड़क",
+     "from": "बैंगलोर",
+     "to": "मुन्नार",
+     "duration": "लगभग 7 से 8 घंटे",
+     "fare": "₹3531 से ₹5500 प्रति व्यक्ति",
+     "how": "सबसे पहले बैंगलोर एयरपोर्ट से कोच्चि के लिए फ्लाइट लें। कोच्चि एयरपोर्ट से मुन्नार के लिए सड़क मार्ग से टैक्सी या बस लें। यह सड़क यात्रा लगभग 105 से 115 किलोमीटर की है और इसमें 3 से 4 घंटे का समय लगता है।"
+    }
+   ],
+   "recommended_mode": "ट्रेन और सड़क का विकल्प सबसे अच्छा है। यह सस्ता है और बैंगलोर से मुन्नार का सफर आरामदायक बनाता है। सड़क मार्ग से चाय के बागानों के सुंदर नजारे देखने को मिलते हैं।",
+   "return_trip": "वापसी के लिए भी ट्रेन या फ्लाइट से कोच्चि या नजदीकी स्टेशन तक आएं। वहां से सड़क मार्ग से बैंगलोर लौटें। वापसी का सफर भी लगभग उतना ही समय लेगा जितना आने में लगा था।",
+   "hotel_reason": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar में रुकना एक शानदार अनुभव है। यहाँ का इन्फिनिटी पूल और स्पा बहुत अच्छे हैं। यह होटल ईराविकुलम नेशनल पार्क के करीब है और यहाँ की सेवा बेहतरीन है।",
+   "local_transport": [
+    {
+     "mode": "कार",
+     "best_for": "पूरे परिवार के साथ आराम से घूमना",
+     "cost": "₹999 से ₹1500 प्रतिदिन"
+    },
+    {
+     "mode": "बाइक",
+     "best_for": "अकेले या जोड़े के लिए सस्ता सफर",
+     "cost": "₹399 से ₹449 प्रतिदिन"
+    },
+    {
+     "mode": "टैक्सी",
+     "best_for": "साइटसीइंग के लिए साझा यात्रा",
+     "cost": "₹2000 से ₹4000 प्रतिदिन"
+    }
+   ],
+   "costs": [
+    {
+     "item": "यात्रा दोनों तरफ",
+     "amount": 6000
+    },
+    {
+     "item": "ठहरना",
+     "amount": 12000
+    },
+    {
+     "item": "भोजन",
+     "amount": 3000
+    },
+    {
+     "item": "स्थानीय परिवहन",
+     "amount": 2000
+    },
+    {
+     "item": "प्रवेश शुल्क",
+     "amount": 1000
+    }
+   ],
+   "festivals": "फरवरी में मुन्नार में कोई बड़ा त्योहार नहीं होता, लेकिन मौसम सूखा और सुहावना रहता है। यह समय स्थानीय संस्कृति और प्रकृति का आनंद लेने के लिए बहुत अच्छा है।",
+   "tips": [
+    "ईराविकुलम नेशनल पार्क जाने के लिए एंट्री टिकट पहले से बुक कर लें।",
+    "कोलुकुमलाई टी एस्टेट में ठंड हो सकती है, इसलिए गर्म कपड़े रखें।",
+    "सड़कें पहाड़ी हैं, इसलिए यात्रा के दौरान पानी और स्नैक्स साथ रखें।",
+    "मुन्नार में कैश कम चलता है, इसलिए कार्ड और UPI तैयार रखें।",
+    "टॉप स्टेशन और लॉकहार्ट गैप व्यू पॉइंट पर सुबह जल्दी जाएं।",
+    "होटल के स्पा और पूल का आनंद लेने के लिए समय निकालें।"
+   ]
+  },
+  "days": [
+   {
+    "title": "मन्नार पहुँच और चाय बागान",
+    "note": "आज का दिन यात्रा और मन्नार के खूबसूरत नज़ारों को देखने में बीता। शाम को होटल में आराम करें और रात का भोजन शांति से करें। कल और भी रोमांचक जगहें देखी जाएँगी।",
+    "cost": "प्रति व्यक्ति लगभग ₹2500 से ₹4000",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+      "name": "ब्लैंकेट होटल एंड स्पा (Blanket Hotel & Spa)",
+      "activity": "बेंगलुरु से 429 किमी का सफर तय करके मन्नार पहुँचें और इस शानदार रिज़ॉर्ट में चेक इन करें। यहाँ का इन्फिनिटी पूल और लग्ज़री स्पा आपकी थकान मिटाने के लिए एकदम सही हैं। यह जगह अपनी शांति और सुंदर नज़ारों के लिए बहुत खास है।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "चेक इन के समय अपना आईडी प्रूफ तैयार रखें और रिज़ॉर्ट की सुविधाओं का पूरा आनंद लें।",
+      "rating": 4.8,
+      "ratingCount": 5991,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:30 PM",
+      "start": 810,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Parakkat Spice Merchant Restaurant - Munnar",
+      "name": "पराक्कट स्पाइस मर्चेंट रेस्टोरेंट - मन्नार (Parakkat Spice Merchant Restaurant - Munnar)",
+      "activity": "यहाँ स्थानीय मसालों से बने स्वादिष्ट व्यंजनों का आनंद लें। यह रेस्टोरेंट अपने बेहतरीन स्वाद और आरामदायक माहौल के लिए मशहूर है। स्थानीय सामग्री से बना खाना यहाँ की खासियत है जो आपकी भूख को पूरी तरह संतुष्ट करेगा।",
+      "travel": "पिछले स्टॉप से 4.0 किमी की दूरी है, लगभग 15 मिनट में टैक्सी या ऑटो द्वारा पहुँच सकते हैं।",
+      "dish": "वेज थाली, नॉन-वेज करी",
+      "price": "लगभग ₹300 से ₹500",
+      "fee": "",
+      "tip": "यहाँ के स्थानीय मसालों वाले व्यंजनों को ज़रूर आज़माएँ और आराम से भोजन का आनंद लें।",
+      "rating": 4.8,
+      "ratingCount": 5105,
+      "hr": "7:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:40 PM",
+      "start": 880,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "2nd Mile View Point",
+      "name": "2nd Mile View Point",
+      "activity": "इस खूबसूरत व्यू पॉइंट पर जाकर मन्नार की प्राकृतिक सुंदरता को करीब से देखें। यहाँ की हरियाली और चाय के बागान मन को शांति देते हैं। यह जगह फोटोग्राफी के लिए बहुत अच्छी है और यहाँ का नज़ारा बहुत ही मनोरम है।",
+      "travel": "पिछले स्टॉप से 0.5 किमी की दूरी है, लगभग 10 मिनट में टैक्सी या ऑटो द्वारा पहुँच सकते हैं।",
+      "dish": "",
+      "price": "",
+      "fee": "लगभग ₹100 से ₹200 (गेट पर पुष्टि करें)",
+      "tip": "कैमरा साथ रखें और सुरक्षित किनारे से खूबसूरत तस्वीरों का आनंद लें।",
+      "rating": 4.6,
+      "ratingCount": 5439,
+      "hr": "8 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:05 PM",
+      "start": 965,
+      "dur": 105,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "Kolukkumalai Tea Estate",
+      "name": "कोलुकुमलई टी एस्टेट",
+      "activity": "इस हरे-भरे चाय बागान में जीप टूर और पक्षी देखने का मज़ा लें। यहाँ की खड़ी पहाड़ियों और जंगलों के बीच चाय की खेती देखना एक अद्भुत अनुभव है। चाय चखना और प्रकृति के बीच समय बिताना यहाँ का मुख्य आकर्षण है।",
+      "travel": "पिछले स्टॉप से 8.5 किमी की दूरी है, लगभग 25 मिनट में टैक्सी या ऑटो द्वारा पहुँच सकते हैं।",
+      "dish": "",
+      "price": "",
+      "fee": "लगभग ₹200 (गेट पर पुष्टि करें)",
+      "tip": "ठंड से बचने के लिए जैकेट साथ रखें और जीप टूर के लिए गाइड से बात करें।",
+      "rating": 4.5,
+      "ratingCount": 2971,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:10 PM",
+      "start": 1090,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+      "name": "ब्लैंकेट होटल एंड स्पा (Blanket Hotel & Spa)",
+      "activity": "दिन भर की थकान के बाद रिज़ॉर्ट लौटें और यहाँ के इन्फिनिटी पूल में आराम करें। ओपन-एयर रेस्टोरेंट और लग्ज़री स्पा आपकी शाम को और भी खास बना देंगे। यह रिज़ॉर्ट अपनी बेहतरीन सेवा और आरामदायक कमरों के लिए जाना जाता है।",
+      "travel": "पिछले स्टॉप से 6.0 किमी की दूरी है, लगभग 20 मिनट में टैक्सी या ऑटो द्वारा पहुँच सकते हैं।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "स्पा बुक करने के लिए रिसेप्शन पर पहले से जानकारी ले लें और आराम करें।",
+      "rating": 4.8,
+      "ratingCount": 5991,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "MUNNAR SAMRUDHI RESTAURANT",
+      "name": "मन्नार समृद्धि रेस्टोरेंट",
+      "activity": "शाम को यहाँ आकर स्वादिष्ट दक्षिण भारतीय और स्थानीय व्यंजनों का आनंद लें। यह रेस्टोरेंट अपने शानदार स्वाद और अच्छे माहौल के लिए लोकप्रिय है। परिवार के साथ डिनर करने के लिए यह एक बेहतरीन जगह है।",
+      "travel": "पिछले स्टॉप से 3.0 किमी की दूरी है, लगभग 10 मिनट में टैक्सी या ऑटो द्वारा पहुँच सकते हैं।",
+      "dish": "इडली, डोसा",
+      "price": "लगभग ₹250 से ₹400",
+      "fee": "",
+      "tip": "यहाँ की स्थानीय मिठाइयों और करी को ज़रूर चखें, यह आपके डिनर को यादगार बना देगा।",
+      "rating": 4.7,
+      "ratingCount": 4108,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "शनिवार: झरने, चाय बागान और सूर्यास्त",
+    "note": "आज का दिन प्रकृति और स्वादिष्ट भोजन से भरा है। शाम को व्यू पॉइंट से सूर्यास्त देखने के बाद रेस्टोरेंट में रात का खाना लें। ठंड से बचने के लिए गर्म कपड़े साथ रखें।",
+    "cost": "लगभग ₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:25 AM",
+      "start": 505,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "Spice Aromas Open Air Restaurant",
+      "name": "स्पाइस अरोमास ओपन एयर रेस्टोरेंट (Spice Aromas Open Air Restaurant)",
+      "activity": "यहाँ सुबह का नाश्ता करें। यह खुली हवा वाला रेस्टोरेंट स्थानीय स्वाद और ताज़ा मसालों के लिए बहुत लोकप्रिय है। यहाँ बैठकर प्रकृति का आनंद लेना दिन की शुरुआत को यादगार बनाता है।",
+      "travel": "पिछले स्थान से 9.0 किमी, लगभग 25 मिनट टैक्सी या ऑटो से।",
+      "dish": "इडली और फिल्टर कॉफी (शाकाहारी)",
+      "price": "लगभग ₹150",
+      "fee": "",
+      "tip": "यहाँ जल्दी पहुँचें ताकि अच्छी सीट मिल सके।",
+      "rating": 4.9,
+      "ratingCount": 1811,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 80,
+      "leg": {
+       "km": 23.0,
+       "min": 65
+      },
+      "en": "Chinnakanel Waterfalls",
+      "name": "चिन्नकानल वॉटरफॉल (Chinnakanel Waterfalls)",
+      "activity": "इस खूबसूरत झरने के पास जाएँ। यहाँ की हरियाली और बहता पानी मन को शांति देता है। यह जगह फोटोग्राफी के लिए बेहतरीन है और प्रकृति प्रेमियों को बहुत पसंद आती है।",
+      "travel": "पिछले स्थान से 23.0 किमी, लगभग 65 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "चेक करें।",
+      "tip": "पानी में फिसलने से बचने के लिए अच्छे जूते पहनें।",
+      "rating": 4.5,
+      "ratingCount": 3491,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:45 PM",
+      "start": 765,
+      "dur": 60,
+      "leg": {
+       "km": 19.5,
+       "min": 55
+      },
+      "en": "Top Station View Point",
+      "name": "टॉप स्टेशन व्यू पॉइंट (Top Station View Point)",
+      "activity": "इस ऊँचे व्यू पॉइंट से घाटियों का शानदार नज़ारा देखें। यह Munnar की सबसे ऊँची जगहों में से एक है जहाँ से दूर तक फैले चाय बागान दिखते हैं। यहाँ का सूर्यास्त बहुत ही सुंदर होता है।",
+      "travel": "पिछले स्थान से 19.5 किमी, लगभग 55 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "चेक करें।",
+      "tip": "ठंडी हवा चलती है इसलिए जैकेट साथ रखें।",
+      "rating": 4.5,
+      "ratingCount": 2098,
+      "hr": "5 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 18.0,
+       "min": 50
+      },
+      "en": "Planter's Kitchen",
+      "name": "प्लांटर्स किचन (Planter's Kitchen)",
+      "activity": "दोपहर के भोजन के लिए यहाँ रुकें। यह रेस्टोरेंट स्थानीय और पारंपरिक व्यंजनों के लिए जाना जाता है। यहाँ का शांत माहौल और स्वादिष्ट खाना भूख मिटाने के लिए एकदम सही है।",
+      "travel": "पिछले स्थान से 18.0 किमी, लगभग 50 मिनट टैक्सी या ऑटो से।",
+      "dish": "केरला फिश करी और अप्पम (गैर-शाकाहारी)",
+      "price": "लगभग ₹300",
+      "fee": "",
+      "tip": "स्थानीय करी ज़रूर चखें।",
+      "rating": 4.5,
+      "ratingCount": 267,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:15 PM",
+      "start": 975,
+      "dur": 60,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "ECHO point Munnar",
+      "name": "इको पॉइंट मुन्नार (ECHO point Munnar)",
+      "activity": "इस अनोखे इको पॉइंट पर जाएँ। यहाँ आप ज़ोर से चिल्लाकर अपनी आवाज़ की गूँज सुन सकते हैं। यह बच्चों और परिवारों के लिए एक मज़ेदार गतिविधि है जो प्रकृति के बीच रोमांच का अनुभव कराती है।",
+      "travel": "पिछले स्थान से 14.0 किमी, लगभग 40 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "चेक करें।",
+      "tip": "आवाज़ को साफ़ सुनने के लिए बीच में खड़े हों।",
+      "rating": 4.3,
+      "ratingCount": 7379,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:45 PM",
+      "start": 1065,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 30
+      },
+      "en": "View point",
+      "name": "व्यू पॉइंट (View point)",
+      "activity": "शाम के समय इस व्यू पॉइंट पर जाएँ। यहाँ से पहाड़ों और बादलों का मनमोहक दृश्य दिखता है। यह दिन भर की थकान के बाद आराम करने और तस्वीरें खींचने के लिए एक बेहतरीन जगह है।",
+      "travel": "पिछले स्थान से 9.0 किमी, लगभग 30 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "चेक करें।",
+      "tip": "धुंध वाले नज़ारों के लिए कैमरा तैयार रखें।",
+      "rating": 4.5,
+      "ratingCount": 137,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:30 PM",
+      "start": 1170,
+      "dur": 60,
+      "leg": {
+       "km": 10.5,
+       "min": 30
+      },
+      "en": "Top Station Multi Cuisine Restaurant",
+      "name": "टॉप स्टेशन मल्टी कुज़ीन रेस्टोरेंट (Top Station Multi Cuisine Restaurant)",
+      "activity": "रात के भोजन के लिए यहाँ आएं। यह रेस्टोरेंट विभिन्न प्रकार के व्यंजनों के लिए प्रसिद्ध है। यहाँ का शानदार नज़ारा और स्वादिष्ट खाना दिन का एक बेहतरीन अंत प्रदान करता है।",
+      "travel": "पिछले स्थान से 10.5 किमी, लगभग 30 मिनट टैक्सी या ऑटो से।",
+      "dish": "बटर चिकन और नान (गैर-शाकाहारी)",
+      "price": "लगभग ₹400",
+      "fee": "",
+      "tip": "टेरेस सीट बुक करें ताकि नज़ारा दिख सके।",
+      "rating": 4.7,
+      "ratingCount": 1650,
+      "hr": "7 AM–10 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "मुन्नार से वापसी और बेंगलुरु की यात्रा",
+    "note": "रविवार को मुन्नार से अपनी वापसी की यात्रा शुरू करें। बेंगलुरु की यात्रा के लिए बस या टैक्सी बुक करें और सुरक्षित घर पहुँचें।",
+    "cost": "लगभग ₹2500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:20 AM",
+      "start": 500,
+      "dur": 60,
+      "leg": {
+       "km": 6.5,
+       "min": 20
+      },
+      "en": "Maxi cafe",
+      "name": "मैक्सी कैफे (Maxi cafe)",
+      "activity": "यहाँ सुबह का नाश्ता करें और ताज़ा कॉफी का आनंद लें। यह जगह स्थानीय माहौल में दिन की शुरुआत करने के लिए बहुत अच्छी है।",
+      "travel": "",
+      "dish": "इडली और फिल्टर कॉफी",
+      "price": "लगभग ₹150",
+      "fee": "",
+      "tip": "यहाँ की कॉफी बहुत मशहूर है, इसलिए जल्दी पहुँचकर अच्छी सीट ले लें।",
+      "rating": 4.8,
+      "ratingCount": 674,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:55 AM",
+      "start": 595,
+      "dur": 60,
+      "leg": {
+       "km": 11.5,
+       "min": 35
+      },
+      "en": "Lockhart Gap View",
+      "name": "लॉखार्ट गैप व्यू (Lockhart Gap View)",
+      "activity": "यहाँ चाय के बागानों और घने जंगलों के सुंदर नज़ारे देखें। यह पिकनिक और छोटी पैदल यात्रा के लिए एक बेहतरीन जगह है।",
+      "travel": "पिछले स्टॉप से 11.5 किमी, लगभग 35 मिनट टैक्सी या ऑटो से, लगभग ₹300",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "नज़ारे देखने के लिए कैमरा ज़रूर लाएँ और आरामदायक जूते पहनें।",
+      "rating": 4.7,
+      "ratingCount": 1318,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 150,
+      "leg": {
+       "km": 23.0,
+       "min": 65
+      },
+      "en": "Eravikulam National Park",
+      "name": "एराविकुलम नेशनल पार्क (Eravikulam National Park)",
+      "activity": "यह प्राकृतिक क्षेत्र जंगली बकरियों और हरियाली से भरा है। यहाँ बसें पर्यटकों को पहाड़ पर ले जाती हैं, जो वन्यजीव देखने के लिए शानदार है।",
+      "travel": "पिछले स्टॉप से 23 किमी, लगभग 65 मिनट टैक्सी या ऑटो से, लगभग ₹600",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "पार्क में जंगली बकरियों को देखने का सबसे अच्छा समय सुबह का है।",
+      "rating": 4.3,
+      "ratingCount": 24439,
+      "hr": "7 AM–4 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:45 PM",
+      "start": 885,
+      "dur": 60,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "Homely Meals",
+      "name": "होमली मील्स (Homely Meals)",
+      "activity": "परिवार द्वारा संचालित इस रेस्तरां में स्थानीय स्वाद का आनंद लें। यहाँ का खाना घर जैसा और ताज़ा होता है।",
+      "travel": "पिछले स्टॉप से 4.5 किमी, लगभग 15 मिनट टैक्सी या ऑटो से, लगभग ₹150",
+      "dish": "केरल स्टाइल फिश करी और ऐपम",
+      "price": "लगभग ₹300",
+      "fee": "",
+      "tip": "यहाँ का खाना बहुत स्वादिष्ट है, इसलिए पेट भरकर खाएँ।",
+      "rating": 4.8,
+      "ratingCount": 139,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 30,
+      "leg": {
+       "km": 12.5,
+       "min": 35
+      },
+      "en": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+      "name": "ब्लैंकेट होटल एंड स्पा (Blanket Hotel & Spa)",
+      "activity": "चेक आउट करें और इस शानदार रिसॉर्ट से विदा लें। यहाँ का इन्फिनिटी पूल और स्पा बहुत शानदार है।",
+      "travel": "पिछले स्टॉप से 12.5 किमी, लगभग 35 मिनट टैक्सी या ऑटो से, लगभग ₹350",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "सामान पैक करते समय रिसॉर्ट की सुविधाओं का अंतिम बार आनंद लें।",
+      "rating": 4.8,
+      "ratingCount": 5991,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 25,
+     "lo": 13,
+     "mm": 0.5
+    },
+    {
+     "hi": 24,
+     "lo": 14,
+     "mm": 1.0
+    },
+    {
+     "hi": 25,
+     "lo": 13,
+     "mm": 0.6
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+    "rating": 4.8,
+    "ratingCount": 5991,
+    "address": "Attukad Waterfalls, Aluva - Munnar Rd, Pallivasal, Keralam 685565, India",
+    "phone": "+91 82818 06633",
+    "website": "https://www.blanketmunnar.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjWo9r3DyvPs6VaBZqmbbDN06kL8cl2QXEOMQ6XPKKyrAhtMHUhCZoe1Ndbj5eZ_xyBWvIh95TiB1cKKS_7kKKwxKTld_VPAd8dZS4_Mgx1ixL3fjS0cwwFSiqhKuxqiTXS54I-",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "The Valle Munnar",
+    "rating": 4.8,
+    "ratingCount": 1802,
+    "address": "KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India",
+    "phone": "+91 96455 52155",
+    "website": "https://thevallemunnar.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUTAi8KmU65Gv5jlpzyqZb711W4yfWY4wKQX5yxShHn-3ukINl1mib_F-pBH4U7Qn0vq4qz4s8T7as9TJC0r6-P8fMU7aDuqcv2DDSWBmX9Rfpq_By8Csj4Melz_miv35P17iHYDN4CBND",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Amber Dale Munnar-Kondody Hotels",
+    "rating": 4.7,
+    "ratingCount": 5819,
+    "address": "KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India",
+    "phone": "+91 94977 15028",
+    "website": "https://kondodyhotels.com/amber-dale-luxury-hotel-spa-munnar.html",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whx_U9PQQVYqAnTOe93aydqJi3o7CcGdVsqW2KAv6GL0v5lLsCdCSsOvn5zuEvC0ySVImW3vKGnm7FFmQkz9267qTNvdJ1EMUUPFL45PFsosKBJ6UiXzwDb1cM44t7L3ph968KOdN_eaPo",
+    "type": "Hotel"
+   },
+   {
+    "title": "Chandys Windy Woods 5 Star Resort Munnar",
+    "rating": 4.7,
+    "ratingCount": 3650,
+    "address": "Pallivasal, 2nd Mile, Meencut P.O, Chittiarpuram, Munnar, Keralam 685565, India",
+    "phone": "+91 98466 28888",
+    "website": "https://chandyshotelsandresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIuzU5qAyATNXezHI5mzuMK_J6aat-cNTrJW1NcKaWwpQAcYCbDoUET622UFrzyWgxjz84k4qJrRGUCVbst7S1FnXVoKCzb_TZP4xMh-JMpenVSro18fwAidsBN1WAwlsrxs5ucU6Hcoji",
+    "type": "Hotel"
+   },
+   {
+    "title": "Parakkat Nature Hotel & Resorts",
+    "rating": 4.6,
+    "ratingCount": 11484,
+    "address": "2nd mile Chithirapuram, Pallivasal, Keralam 685565, India",
+    "phone": "+91 82816 33111",
+    "website": "http://www.parakkatresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUYva_COllWH7MRoe6FNjrk4VobQjramLI6TeIjZYHTjMALlKs-x0xAJLrwgDjN1N6KS4Bpbd6tgdDTbuw3UzWOHFutB2_Aru-gqzkN2g0185f5zuXm_MF_NpfnqHOKSejVxo",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Bangalore To MONR Trains | Book From 12 ...",
+    "https://www.makemytrip.com/railways/bangalore-monr-train-tickets.html"
+   ],
+   [
+    "Bangalore to Munnar - Multiple Options To Reach By Cab, ...",
+    "https://www.makemytrip.com/routeplanner/bangalore-munnar.html"
+   ],
+   [
+    "Flight tickets from Bengaluru to Munnar - Skyscanner",
+    "https://www.skyscanner.co.in/routes/blr/32581051/bengaluru-to-munnar.html"
+   ],
+   [
+    "Bangalore to Munnar - Multiple Options To Reach By Cab, ...",
+    "https://www.makemytrip.com/routeplanner/bangalore-munnar.html"
+   ],
+   [
+    "Bangalore to Munnar Bus – 18+ Buses, Fare Starts @ ₹1148",
+    "https://www.abhibus.com/buses/527/Bangalore-Munnar"
+   ],
+   [
+    "Bengaluru to Munnar Bus – Book from 25 Buses ...",
+    "https://www.redbus.in/bus-tickets/bangalore-to-munnar"
+   ],
+   [
+    "Price List of Vehicle on Rent Munnar Bike Rental in ...",
+    "https://www.justdial.com/Munnar/Munnar-Bike-Rental-Munnar-Colony/9999P4865-4865-160212154558-Z5K4_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Vehicle Rental in Munnar | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/munnar"
+   ],
+   [
+    "Kerala in February 2027: Weather, Best Places & 5-Day Plan",
+    "https://suzutravels.com/kerala-in-february/?srsltid=AY6E9624NU928bnt5dhrK3ZQWOGuoALGWCLb2_tfLnIsITMLDe9wtVIu"
+   ],
+   [
+    "Kerala in February: Weather, Crowds, Costs and Festivals",
+    "https://trip2keralam.com/blogs/kerala-in-february/"
+   ],
+   [
+    "Munnar Tourist Places 2026-27: Fees, Timings, Plan",
+    "https://tourfly.in/blog/munnar-travel-guide/"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Munnar (2026)",
+    "https://www.tripadvisor.in/Attractions-g303881-Activities-Munnar_Idukki_District_Kerala.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 429
+ }
+}

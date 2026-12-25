@@ -1,0 +1,755 @@
+{
+ "case": "Chennai to Ooty 3d Tamil",
+ "version": "v3.0",
+ "at": "2026-12-25T21:57:29",
+ "ok": true,
+ "seconds": 7.3,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 90.5,
+  "repeated_sights": 1,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Accord Highland Ooty\", \"4/278, Kotagiri Road, Doddabetta Rd, Ooty, Tamil Nadu 643002, India\", \"Airy rooms in a low-key, valley-view hotel offering international dining, a play area & a game room.\"], [\"Beverly villa ooty\", \"Beverly villa, near new era school, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Unpretentious rooms & suites, some featuring whirlpool baths, in a relaxed hotel with parking.\"], [\"Zostel Ooty\", \"Minerva House, 217, Dasaprakash Rd, opp. Nizam School, behind Mahindra Club Derby Garden, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"Basic tents, dorms & private rooms in a low-key hostel with a shared lounge & free Wi-Fi.\"], [\"Gem Park Ooty\", \"Sheddon Rd, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Upmarket hillside hotel featuring an indoor pool & a spa, plus terrace dining & 2 bars.\"], [\"King's Cliff\", \"Havelock Rd, Police Quarters, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Refined hotel in a 1900s mansion offering a restaurant & a lounge, plus a garden.\"], [\"Savoy, Ooty - IHCL SeleQtions\", \"77, Sylks Rd, Monterosa Colony, Ooty, Tamil Nadu 643001, India\", \"Chic mountain retreat featuring refined dining, an Ayurvedic spa & complimentary breakfast.\"], [\"Sterling Ooty - Fern Hill\", \"No. 73, Kundah House Road, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Sterling Ooty Elk Hill\", \"No. 25, Ramakrishna Mutt Road, R.K.Puram, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"Functional, modern rooms & suites in a resort with an international restaurant & a 24-hour cafe.\"], [\"TRIDENT\", \"94A, Ettines road, Main-bus stand Junction, Ooty, Tamil Nadu 643001, India\", \"Simply furnished rooms with Wi-Fi in a relaxed hotel offering breakfast, parking & a restaurant.\"], [\"Hotel Mayura Sudarshan\", \"Lake Rd, opp. Good Shepherd International School Campus, Fern Hill, Ooty, Tamil Nadu 643004, India\", \"Unassuming rooms with cable TV in a no-nonsense hotel offering a modest restaurant & a garden.\"], [\"Delightz Inn Resorts\", \"Belmont Terrace, Tiger Hl Rd, Melthalayatimund, Thalayathimund, Ooty, Tamil Nadu 643002, India\", \"Relaxed lodging offering casual suites & cottages with kitchenettes, free breakfast & a restaurant.\"], [\"Fortune Resort Sullivan Court, Ooty - Member ITC Hotels’ Group\", \"123, Selbourne Road, near Rose Garden, Bombay Castel, Ooty, Tamil Nadu 643001, India\", \"Formal option offering conservative rooms & suites, plus a 24-hour restaurant & landscaped gardens.\"], [\"The Byke Select - Sunshine Grand | (Pan India Pure Veg Hotel Chain)\", \"162, Thalayathimund Rd, near Aavin Milk Dairy, Thalayathimund, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Hotel Lakeview\", \"Hotel Lakeview West, Lake Rd, West Mere, Ooty, Tamil Nadu 643006, India\", \"Casual rooms, suites & villas with lake views in a low-key resort featuring a restaurant.\"], [\"Meraki Maison\", \"Sylks Rd, near Taj savoy, hilbunk, Ooty, Tamil Nadu 643001, India\", \"Down-to-earth rooms, some with 4-poster beds, in a casual hotel offering breakfast.\"], [\"Lakefront Home Hotel\", \"Lake Boat House, 1/A, Woodcock Rd, opposite Ooty, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Mango Hill Central Ooty\", \"137F100, Blue Mountian School Road, Udhagamandalam, Ooty, Tamil Nadu 643001, India\", \"Laid-back hillside hotel offering a restaurant & a lounge, as well as Wi-Fi & parking.\"], [\"Club Mahindra Derby Green, Ooty\", \"29-49, Baikey Road, off Ettines Road, near Ooty, Race Course, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"Cosy rooms in a polished lodging with tranquil gardens, an international restaurant & a spa.\"], [\"WelcomHeritage Fernhills Royal Palace\", \"Ferrnhills Post, Ooty, Tamil Nadu 643004, India\", \"Opulent hotel in a 19th-century palace offering lush gardens, antiques-filled suites & fine dining.\"], [\"Kluney Manor\", \"Patna House, 196/197, Mount Pleasant Rd, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Savoy, Ooty - IHCL SeleQtions\", \"77, Sylks Rd, Monterosa Colony, Ooty, Tamil Nadu 643001, India\", \"Chic mountain retreat featuring refined dining, an Ayurvedic spa & complimentary breakfast.\"], [\"Accord Highland Ooty\", \"4/278, Kotagiri Road, Doddabetta Rd, Ooty, Tamil Nadu 643002, India\", \"Airy rooms in a low-key, valley-view hotel offering international dining, a play area & a game room.\"], [\"Club Mahindra Derby Green, Ooty\", \"29-49, Baikey Road, off Ettines Road, near Ooty, Race Course, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"Cosy rooms in a polished lodging with tranquil gardens, an international restaurant & a spa.\"], [\"Fortune Resort Sullivan Court, Ooty - Member ITC Hotels’ Group\", \"123, Selbourne Road, near Rose Garden, Bombay Castel, Ooty, Tamil Nadu 643001, India\", \"Formal option offering conservative rooms & suites, plus a 24-hour restaurant & landscaped gardens.\"], [\"Mango Hill Shola Ooty\", \"Fernhill Palace, 437 to 474, Theettukal Road, West, Ooty, Tamil Nadu 643004, India\", \"\"], [\"Hotel Lakeview\", \"Hotel Lakeview West, Lake Rd, West Mere, Ooty, Tamil Nadu 643006, India\", \"Casual rooms, suites & villas with lake views in a low-key resort featuring a restaurant.\"], [\"Virgin Valley Leisure Resort\", \"Fern Hills, West Mere, Ooty, Tamil Nadu 643004, India\", \"\"], [\"King's Cliff\", \"Havelock Rd, Police Quarters, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Refined hotel in a 1900s mansion offering a restaurant & a lounge, plus a garden.\"], [\"West Downs - The Heritage Resort\", \"100, Westbury Road, Coimbatore-Ooty-Gundlupet Hwy, Kandal, Ooty, Tamil Nadu 643001, India\", \"Polished rooms & suites in an upmarket hotel with gardens, plus dining & a cocktail lounge.\"], [\"Al Woodlands Residency\", \"123-P, Rose Gdn Rd, Bombay Castel, Ooty, Tamil Nadu 643001, India\", \"Streamlined rooms in an understated budget hotel featuring a terrace, breakfast & bike rentals.\"], [\"LA MONTANA BY TGI\", \"No.278-A1, Valley View, Granduff Road, Post, Lovedale, Ketti, Tamil Nadu 643003, India\", \"Relaxed resort offering international dining, plus unfussy rooms with mountain & valley views.\"], [\"Mountain Retreat Ooty by Hill Country\", \"Valley View, Grand Duff Road, Ooty, Ketti, Tamil Nadu 643003, India\", \"Warm rooms, suites and cottages in an informal resort featuring valley views & a restaurant.\"], [\"Delightz Inn Resorts\", \"Belmont Terrace, Tiger Hl Rd, Melthalayatimund, Thalayathimund, Ooty, Tamil Nadu 643002, India\", \"Relaxed lodging offering casual suites & cottages with kitchenettes, free breakfast & a restaurant.\"], [\"Beverly villa ooty\", \"Beverly villa, near new era school, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Unpretentious rooms & suites, some featuring whirlpool baths, in a relaxed hotel with parking.\"], [\"Lazo Silver Lake Resort , Ooty\", \"252, Woodcock Rd, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Fortune Retreats\", \"Belmont Terrace, Belmounte Terrace, Thalayathimund, Ooty, Tamil Nadu 643215, India\", \"Rural property offering 1- to 3-bedroom cottages with terraces, plus mountain views & a 24/7 eatery.\"], [\"Treebo Skydale Inn & Suites With Mountain View\", \"Boat House, 284, Ooty West Lake Road, Thettukkal Road, near Hotel Lake View, Ooty, Tamil Nadu 643006, India\", \"Casual hotel on a hill, offering relaxed rooms with nature views, plus free breakfast & parking.\"], [\"Vista Suites Doddabetta By Bestinn Leisure Resort Ooty\", \"doddabetta, Kotagiri Rd, Ooty, Tamil Nadu 643002, India\", \"\"], [\"Windsor Heights\", \"No 392, Windsor Court, Hobart Rd, Udhagal Town east, Udhagal Funcity, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Cozy Retreat Inn Ooty by VOYE HOMES\", \"4/297, Road, Selas, Ketti, Tamil Nadu 643213, India\", \"\"], [\"Earl's Secret\", \"Havelock Rd, Police Quarters, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Tables sit in the garden or in a glass conservatory at this warm multi-cuisine venue.\"], [\"Kailash Parbat - Pure Vegetarian Restaurant\", \"Door no :59 A, Main, Commercial Rd, behind Chelaram Departmental Store, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"The Periodic Table\", \"Littlearth Square, Oriental Buildings Commissioner's Road, Ooty, Tamil Nadu 643001, India\", \"\"], [\"The Fern\", \"Ground Floor, No.73, Hobart Rd, near Tall Tails, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"The Pavilion\", \"Fortune Resort Sullivan Court, 123, Selbourne Road, near Rose Garden Road, Bombay Castel, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Nilgiri Express\", \"Ground Floor, Ramakrishna Mutt Road, near Sterling Hotel, R.K.Puram, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Darshan veg\", \"Darshan Hotel, Woodcock Rd, Kandal, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Angaara Restaurant Ooty\", \"420, Ettines Rd, next to Karur Vysya Bank, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Kaimanam Restaurant by The Beehives\", \"Circle, Club Road, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Spice code Restaurant\", \"94A, Ettines Road, inside Hotel Trident, near Main Bus Stand, Junction, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Alibaba & 41 Dishes 'n' Bab Arabia - Ooty\", \"CM9G+8H7, Ooty- Gundlupet Hwy, near Suji Surya's Chocolate Factory Outlet, Anna Nagar, Ooty, Tamil Nadu 643006, India\", \"\"], [\"Toda Cafe\", \"Sheddon Rd, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Traditional Indian & Asian fare served in a polished restaurant offering outdoor seating.\"], [\"Pankaj Bhojanalaya(Pure veg & Jain food)\", \"No.1, Bharathiyar Complex, Charing Cross, Commercial Rd, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Sri vana bhojanam family restaurant ooty boat house\", \"Shop Number-308, Bus stop, Segur Rd, Fingerpost, Ooty, Tamil Nadu 643006, India\", \"\"], [\"Hotel Ooty Ranga Vilas\", \"Main Bazzar, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"Old-school meals, seafood dishes & vegetarian options served in a tiny, utilitarian eatery.\"], [\"Aasife Biriyani - Ooty (Commercial road)\", \"32A, Church Hill Rd, near NCMS Parking, Pudumund, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Tibet Corner Cafe\", \"Door No 154, Hospital Rd, opposite Municipal Office, Summer House Colony, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ooty Junction - Pure Veg Restaurant\", \"Hill bunk, 170A, Hadfield Road, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Colonel's Kitchen\", \"160, Coonoor Rd, Thalayathimund, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ruchi Bhavanam\", \"Hotel Charring Cross Complex, 14C, Garden Rd, near Botanical Garden, Pudumund, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Le Cafe\", \"Littlearth Square, Oriental Buildings, Commissioner's Road, Summer House Colony, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Blooming Garden Cafe\", \"Tiverton Bungalow, 160, Coonoor Rd, Thalayathimund, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Earl's Secret\", \"Havelock Rd, Police Quarters, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Tables sit in the garden or in a glass conservatory at this warm multi-cuisine venue.\"], [\"Toda Cafe\", \"Sheddon Rd, Pudumund, Ooty, Tamil Nadu 643001, India\", \"Traditional Indian & Asian fare served in a polished restaurant offering outdoor seating.\"], [\"Sugar Dribble Cafe\", \"GROUND FLOOR, BLOCK Land mark : 1, Inside SANJAY HOTEL , 8/10 USSS BUILDING, Kotagiri Rd, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Tibet Corner Cafe\", \"Door No 154, Hospital Rd, opposite Municipal Office, Summer House Colony, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Willy's Coffee Pub\", \"1st Floor, KCR Arcade, 64, Walsham Rd, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ooty Coffee House\", \"2nd Floor, Commercial Rd, Ooty, Tamil Nadu 643001, India\", \"\"], [\"The little cafe\", \"The little cafe, good shed road, near JD mart, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Bollywood cafe ooty\", \"Segur Rd, Anna Nagar, Ooty, Tamil Nadu 643006, India\", \"\"], [\"Cosmic Cups\", \"Fern Hills, Virgin Earth, West Mere, Ooty, Tamil Nadu 643004, India\", \"\"], [\"The Fern\", \"Ground Floor, No.73, Hobart Rd, near Tall Tails, Fern Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Anma Ooty\", \"bishops down, AVENTURA, 356/C, SOUTH, Hobart Rd, Ooty, Tamil Nadu 643004, India\", \"\"], [\"Kailash Parbat - Pure Vegetarian Restaurant\", \"Door no :59 A, Main, Commercial Rd, behind Chelaram Departmental Store, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Kaimanam Restaurant by The Beehives\", \"Circle, Club Road, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Nilgiri Express\", \"Ground Floor, Ramakrishna Mutt Road, near Sterling Hotel, R.K.Puram, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Buddies Cafe - Danjo Teas - Garden Road\", \"Garden Rd, near Tribe India RCTC Building, Pudumund, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Darshan veg\", \"Darshan Hotel, Woodcock Rd, Kandal, Ooty, Tamil Nadu 643001, India\", \"\"], [\"The Periodic Table\", \"Littlearth Square, Oriental Buildings Commissioner's Road, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Hotel Ooty Ranga Vilas\", \"Main Bazzar, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"Old-school meals, seafood dishes & vegetarian options served in a tiny, utilitarian eatery.\"], [\"Tamilnadu Tourism Boat House, Ooty\", \"Boat House, 2, N Lake Rd, West Mere, Ooty, Tamil Nadu 643006, India\", \"Large, scenic lake popular for paddleboating, rowing & other activities in & out of the water.\"], [\"Ooty Toy Train Tourist Park\", \"Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ooty Hill Station\", \"Kandal, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ooty Viewpoint\", \"CP49+6VJ, Thalayathimund, Ooty, Tamil Nadu 643001, India\", \"Viewpoint on a high, grassy plateau known for seasonal wildflowers & swirling morning mists.\"], [\"I love Ooty\", \"CM4W+5FC, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Adam's Fountain Charring Cross\", \"Charring Cross, Upper Bazar, Ooty, Tamil Nadu 643001, India\", \"Landmark circa-1886 fountain with multiple tiers featuring gilded accents & fanciful cherubs.\"], [\"Ketti Valley View Point (Ooty) - Nilgiris\", \"9PQG+H24, Nagapattinam - Coimbatore - Gundlupet Hwy, Thalayathimund, Ketti, Tamil Nadu 643215, India\", \"Views across tea fields, grassy plains & hillside vistas of wildflowers, with rustic lodges nearby.\"], [\"Ooty City Night View Point\", \"341/A, R.K.Puram, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Sunset View Point\", \"CP6C+J5G, Unnamed Road, Kil Kodappamund, Ooty, Tamil Nadu 643002, India\", \"\"], [\"Ooty Lake View point\", \"CM4Q+986, N Lake Rd, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Government Botanical Garden\", \"CP96+HH2, Vannarapettai, Ooty, Tamil Nadu 643001, India\", \"Landscaped gardens featuring rare trees, a fern house & an Italian-style garden set in 55 acres.\"], [\"Ooty View point\", \"Coimbatore High way -, Sai nagar-,Valley view area, Coonoor Rd, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Lamb's Rock Tea Garden View Point\", \"CM6V+CV8, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Doddabetta Ooty Highest Point\", \"RCAG Station, Airports Authority of India, T Mynalai, Ooty, Tamil Nadu 643002, India\", \"\"], [\"Virgin Earth\", \"West Mere, Ooty, Tamil Nadu 643004, India\", \"\"], [\"Doddabetta Peak\", \"CP2P+R95, Doddabetta Rd, Ooty, Tamil Nadu 643002, India\", \"\"], [\"6th Mile Shooting Point (Ooty) - Nilgiris\", \"CJRP+4FW, NH 181, Sholur, Tamil Nadu 643237, India\", \"\"], [\"Murugan Temple, Elk Hill\", \"9PX5+PW2, Nondimedu, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Government Museum\", \"near Arts College, Stone House, Stone House Area, Thalayathimund, Ooty, Tamil Nadu 643002, India\", \"Small museum featuring exhibits on cultural history as well as zoology, botany & archaeology.\"], [\"International Wax Museum\", \"Boat House, N Lake Rd, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ooty View point\", \"Coimbatore High way -, Sai nagar-,Valley view area, Coonoor Rd, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Government Botanical Garden\", \"CP96+HH2, Vannarapettai, Ooty, Tamil Nadu 643001, India\", \"Landscaped gardens featuring rare trees, a fern house & an Italian-style garden set in 55 acres.\"], [\"Ooty Viewpoint\", \"CP49+6VJ, Thalayathimund, Ooty, Tamil Nadu 643001, India\", \"Viewpoint on a high, grassy plateau known for seasonal wildflowers & swirling morning mists.\"], [\"Sunset View Point\", \"CP6C+J5G, Unnamed Road, Kil Kodappamund, Ooty, Tamil Nadu 643002, India\", \"\"], [\"Ooty City Night View Point\", \"341/A, R.K.Puram, Elk Hill, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Government Museum\", \"near Arts College, Stone House, Stone House Area, Thalayathimund, Ooty, Tamil Nadu 643002, India\", \"Small museum featuring exhibits on cultural history as well as zoology, botany & archaeology.\"], [\"Ooty Hill Station\", \"Kandal, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Ketti Valley View Point (Ooty) - Nilgiris\", \"9PQG+H24, Nagapattinam - Coimbatore - Gundlupet Hwy, Thalayathimund, Ketti, Tamil Nadu 643215, India\", \"Views across tea fields, grassy plains & hillside vistas of wildflowers, with rustic lodges nearby.\"], [\"Murugan Temple, Elk Hill\", \"9PX5+PW2, Nondimedu, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Government Rose Garden\", \"Rose garden, Davisdale, Bombay Castle, Ooty, Tamil Nadu 643001, India\", \"Landscaped garden with multiple terraces showcasing thousands of species of roses.\"], [\"Tamilnadu Tourism Boat House, Ooty\", \"Boat House, 2, N Lake Rd, West Mere, Ooty, Tamil Nadu 643006, India\", \"Large, scenic lake popular for paddleboating, rowing & other activities in & out of the water.\"], [\"Karnataka Siri Horticulture Garden\", \"Fern Hills, West Mere, Ooty, Tamil Nadu 643004, India\", \"\"], [\"International Wax Museum\", \"Boat House, N Lake Rd, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Needle Rock View Point\", \"FGXC+M8X, Ooty Main Road, NH67, Tamil Nadu 643211, India\", \"Panoramic views are the highlight at this verdant lookout point with established hiking trails.\"], [\"Ooty Lake View point\", \"CM4Q+986, N Lake Rd, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Toda Temple\", \"CPC8+27G, Vannarapettai, Ooty, Tamil Nadu 643002, India\", \"Tiny thatched-roofed Hindu temple with a carved wooden door, crafted in the traditional Toda style.\"], [\"Doddabetta Ooty Highest Point\", \"RCAG Station, Airports Authority of India, T Mynalai, Ooty, Tamil Nadu 643002, India\", \"\"], [\"Thunder World\", \"N Lake Rd, near Boat House, Mani Vihar, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"Kid-oriented amusement park with a dinosaur attraction & an indoor snow room, plus a food court.\"], [\"I love Ooty\", \"CM4W+5FC, Kathadimattam, Ooty, Tamil Nadu 643001, India\", \"\"], [\"Lamb's Rock Tea Garden View Point\", \"CM6V+CV8, Ooty, Tamil Nadu 643001, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Chennai to Ooty train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Chennai To Ooty Trains | Book From 13 Trains, Timetable, ...\", \"link\": \"https://www.makemytrip.com/railways/chennai-ooty-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like MS MAQ EXPRESS, which departs from at 23:15 and reaches by 09:44 in approximately 10:29hrs. Having this daily train timing and ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Chennai to Ooty Trains | 30 Trains with Timings, Price and ...\", \"link\": \"https://www.redbus.in/train-tickets/chennai-to-ooty-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Weekly Trains from Chennai to Ooty ; INDB KCVL SF EXP (22645), 23:10, 06:42, 07 hrs 32 mins, ₹325 ; SCL TVC EXPRESS (12508), 03:15, 11:32, 08 hrs 17 mins, ₹320.\", \"position\": 2}, {\"title\": \"MGR CHENNAI CENTRAL (MAS) to METUPALAIYAM ...\", \"link\": \"https://www.railyatri.in/mgr-chennai%20central-to-metupalaiyam-trains\", \"displayedLink\": \"https://www.railyatri.in › mgr-chennai central-to-metup...\", \"snippet\": \"A) The fastest train from Mgr Chennai Central to Metupalaiyam is Nilagiri SF Express which covers a distance of 530 Kilometers in approximately 9H 15M hours.\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 3}, {\"title\": \"Chennai to Ooty Trains - Book from 29 Trains\", \"link\": \"https://www.goibibo.com/trains/chennai-to-ooty-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 20643 - CBE VANDEBHARAT is the quickest option, taking just 6 hrs ; it departs from Chennai Central Railway Station(MAS) at 02:15 PM. For early travelers, ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Chennai to Ooty Trains - Book from 20 Alternate ...\", \"link\": \"https://www.ixigo.com/by-train-rail/chennai-to-ooty-by-train\", \"displayedLink\": \"https://www.ixigo.com › chennai-to-ooty-by-train\", \"snippet\": \"Chennai to Ooty Trains ; 16360. PNBE ERS EXPRES · 03:05. PER. 07h 27m. 10:32. CBE · ₹310 ; 12675. KOVAI SF EXPRESS · 06:10. MAS. 07h 55m. 14:05. CBE · ₹205 ; 12243.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 5}, {\"title\": \"What are the trains that go from Chennai to Ooty?\", \"link\": \"https://www.quora.com/What-are-the-trains-that-go-from-Chennai-to-Ooty\", \"displayedLink\": \"30+ answers  ·  4 years ago\", \"snippet\": \"What are the trains that go from Chennai to Ooty?\", \"date\": \"4 years ago\", \"sitelinks\": [{\"title\": \"33 answers\", \"link\": \"https://www.quora.com/What-are-the-trains-that-go-from-Chennai-to-Ooty?top_ans=393596506\"}], \"position\": 6}, {\"title\": \"Chennai to Ooty - 10 ways to travel via train, taxi, bus, car, ...\", \"link\": \"https://www.rome2rio.com/s/Chennai/Ooty\", \"displayedLink\": \"https://www.rome2rio.com › Chennai › Ooty\", \"snippet\": \"The cheapest way to get from Chennai to Ooty costs only $19, and the quickest way takes just 5¼ hours. Find the travel option that best suits you.\", \"position\": 7}, {\"title\": \"chennai-ooty-mudumalai-chennai\", \"link\": \"https://www.irctctourism.com/pacakage_description?packageCode=SMR007\", \"displayedLink\": \"https://www.irctctourism.com › pacakage_description\", \"snippet\": \"Day 01 Thursday: Departure from Chennai Central railway station by Train no: 12671, Nilagiri Express at 21.05 hrs. · Day 02 Friday: Arrival Mettupalayam at 06.20 ...\", \"position\": 8}, {\"title\": \"Chennai to Ooty Train Ticket Price\", \"link\": \"https://www.facebook.com/fb-answers/chennai-to-ooty-train-ticket-price/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › chennai-to-o...\", \"snippet\": \"For the Toy Train itself, Second Sitting tickets run about ₹100–₹250 and First Class about ₹300–₹500, while special services can be ₹1,050–₹1,450 plus GST ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Chennai to Ooty flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight tickets from Chennai to Ooty - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/routes/maa/32582137/chennai-to-ooty.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Chennai\", \"snippet\": \"No airlines currently offer direct flights between Chennai Airport and Ooty. Most routes have one or more stops.\", \"position\": 1}, {\"title\": \"Chennai to Ooty - Multiple Options To Reach By Cab, Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/chennai-ooty.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › chennai-o...\", \"snippet\": \"ChennaitoOoty ; Flight, Bus · 7hr · Coimbatore · Via Coimbatore · ₹4,895 ; Flight, Cab · 5hr 57min · Coimbatore · Via Coimbatore · ₹7,030 ; Train, Cab · 8hr 45min.\", \"position\": 2}, {\"title\": \"Cheap Flights to Ooty - Book your flight tickets to Ooty\", \"link\": \"https://www.expedia.co.in/Cheap-Flights-To-Ooty.d6234125.Travel-Guide-Flights\", \"displayedLink\": \"https://www.expedia.co.in › Flights › India › Tamil Nadu\", \"snippet\": \"From Chennai to Ooty, the average flight time is 1 hour and 4 minutes. From Mumbai it usually takes 1 hour and 52 minutes, and from Bengaluru it's 1 hour and 5 ...\", \"position\": 3}, {\"title\": \"Distance Between Chennai to Ooty Is 556 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-chennai-to-ooty.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Chennai to Ooty by Flight is 431 Kms Travel Time from Chennai to Ooty by Road is 10:12 hrs Nearest Airport in Chennai Chennai International ...\", \"position\": 4}, {\"title\": \"Book Chennai to Ooty Flights, Ticket Price ...\", \"link\": \"https://www.adanione.com/domestic-flights/chennai-to-ooty-flights\", \"displayedLink\": \"https://www.adanione.com › Flights › Domestic Flights\", \"snippet\": \"Chennai to Ooty flights starts @ ₹5000 – 01h 00m is the shortest flight time from Chennai to Ooty. The minimum flight ticket fare from Chennai to Ooty is ₹5000.\", \"position\": 5}, {\"title\": \"Here are the ways to reach Ooty: By Air: The nearest airport ...\", \"link\": \"https://www.instagram.com/reel/CurZbkSgRJh/?hl=en\", \"displayedLink\": \"170+ likes  ·  3 years ago\", \"snippet\": \"Here are the ways to reach Ooty: By Air: The nearest airport to Ooty is Coimbatore International Airport, which is about 85 kilometers away.\", \"date\": \"3 years ago\", \"position\": 6}, {\"title\": \"Madras Airport (MAA) to Ooty - 10 ways to travel via train ...\", \"link\": \"https://www.rome2rio.com/s/Madras-Airport-MAA/Ooty\", \"displayedLink\": \"https://www.rome2rio.com › Madras-Airport-MAA › O...\", \"snippet\": \"The cheapest way to get from Madras Airport (MAA) to Ooty costs only $19, and the quickest way takes just 3¾ hours. Estimated price ₹4,800–8,000 plane\", \"position\": 7}, {\"title\": \"Nearest Airport & Railway Station to Ooty (2026 Guide)\", \"link\": \"https://ootymade.com/pages/ooty-nearest-airport-and-railway-station-travel-tips-for-tamil-nadus-gem?srsltid=AY6E9637jY7GHAs5eSg8pLHSX0D-Y25aqPoT9x1D4uLshjgmDJtMVsZf\", \"displayedLink\": \"https://ootymade.com › pages › ooty-nearest-airport-and...\", \"snippet\": \"operate daily flights from Chennai (50 min), ₹500–₹700 per seat. First class fare is approximately ₹530–₹600 and second class is ₹275\", \"position\": 8}, {\"title\": \"How to reach Ooty from Chennai — Train, Flight, Bus & Cab\", \"link\": \"https://raahinow.in/route/chennai-to-ooty\", \"displayedLink\": \"https://raahinow.in › Popular routes › From Chennai\", \"snippet\": \"Door-to-door guide from Chennai to Ooty (~612 km): fastest 6h 30m (Flight + Transfers), cheapest from ₹720. Compare live trains, flights, ...\", \"date\": \"3 days ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Chennai to Ooty bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Chennai to Ooty Bus – Book from 23 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/chennai-to-ooty\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 573 kms, in around 11 hrs 21 mins. You can book affordable bus tickets from Chennai to Ooty starting from INR 614 - INR ...\", \"position\": 1}, {\"title\": \"Chennai to Ooty Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/chennai-ooty-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Chennai to Ooty Bus Timings And Fare ; (SBLT) Shri Bhagiyalakshimi Travels (MAARA) · ₹650 Onwards. First bus: 07:30 PM. Last bus: 09:15 PM. Duration: 11Hrs 0Mins.\", \"rating\": 3.5, \"ratingCount\": 1989, \"position\": 2}, {\"title\": \"Chennai to Ooty Bus – 17+ Buses, Fare Starts @ ₹849\", \"link\": \"https://www.abhibus.com/buses/341/Chennai-Ooty\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"Starting Fare. ₹849. Distance Between Chennai to Ooty by Road. Distance. 432Km. Time Taken. 11:35hr. Total Operators ...\", \"position\": 3}, {\"title\": \"Chennai to Ooty bus ticket booking\", \"link\": \"https://www.flixbus.in/bus-routes/in-in/chennai-ooty\", \"displayedLink\": \"https://www.flixbus.in › Bus Routes › India › Chennai\", \"snippet\": \"Bus tickets from Chennai to Ooty start from ₹2,000. Fares vary by date and demand so booking early or travelling midweek usually gets you the best price. How ...\", \"position\": 4}, {\"title\": \"Chennai to Ooty Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/chennai-to-ooty-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Bus Duration, 11h. Bus Depart From, Chennai. Bus Arrives In, Ooty. Earliest ... Which bus operators are popular on the Chennai to Ooty route? How many buses ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Chennai to Ooty - 10 ways to travel via train, taxi, bus, car, ...\", \"link\": \"https://www.rome2rio.com/s/Chennai/Ooty\", \"displayedLink\": \"https://www.rome2rio.com › Chennai › Ooty\", \"snippet\": \"The cheapest way to get from Chennai to Ooty costs only $19, and the quickest way takes just 5¼ hours. Find the travel option that best suits you.\", \"position\": 6}, {\"title\": \"Chennai to Ooty Bus Tickets booking, Fare ...\", \"link\": \"https://www.yatra.com/bus-tickets/chennai-to-ooty\", \"displayedLink\": \"https://www.yatra.com › Bus Booking › Bus Tickets\", \"snippet\": \"The minimum travel time by bus from Chennai to Ooty is 10h : 05m and ticket price is starting from ₹ 900 only. Q. When does the first bus depart from Chennai ...\", \"position\": 7}, {\"title\": \"Chennai to Ooty AC Bus Ticket Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/ac-buses-from-chennai-to-ooty-online-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › bus-tickets › ac-buses-fr...\", \"snippet\": \"Book AC bus tickets from Chennai to Ooty on MakeMyTrip starting at competitive fares. The journey spans nearly 430 km and usually takes 11 hr 25 mins (appx.) ...\", \"rating\": 3.8, \"ratingCount\": 2788, \"position\": 8}, {\"title\": \"Chennai to Ooty Bus: 30 + Buses from ₹1199\", \"link\": \"https://www.easemytrip.com/bus/chennai-to-ooty-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"Chennai To Ooty Bus Schedule & Fare ; AC Seater/Sleeper (2 + 1) NSDT. 19:30. 10h 30m. 06:00. ₹ 1199 ; A/C, Seater Sleeper. 20:45. 11h 00m. 07:45. ₹ 1460 ; A/C, ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Ooty local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Ooty Local Taxi Tariff\", \"link\": \"http://www.ootycabservice.com/ooty-local-taxi-tariff/\", \"displayedLink\": \"http://www.ootycabservice.com › ooty-local-taxi-tariff\", \"snippet\": \"ooty car rental charges and. Taxi Cab Type 5hrs/40 Tour package 8hrs / 80km Tour package Tata Indica 4+1 Rs. 1200 Rs.1600 Tata … quoted the best and lowest ...\", \"position\": 1}, {\"title\": \"Taxi Services In Ooty Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/ooty-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Fares start at ₹2601, with options available up to ₹7150. Use promo code CABTRIP to save up to ₹500.\", \"rating\": 4.5, \"ratingCount\": 62520, \"position\": 2}, {\"title\": \"Price List of Vehicle on Rent Ooty Bike Rental in Church ...\", \"link\": \"https://www.justdial.com/Ooty/Ooty-Bike-Rental-Church-Road/9999PX423-X423-191120013027-I8G8_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Ooty Bike Rental\", \"snippet\": \"Cost of Vehicle on Rent by Ooty Bike Rental in Church Road, Ooty. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and Round Trips.\", \"rating\": 3.5, \"ratingCount\": 2, \"position\": 3}, {\"title\": \"Bike Rentals in Ooty, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/ooty\", \"displayedLink\": \"https://www.sulekha.com › Ooty › Vehicle Rentals\", \"snippet\": \"Hire two wheeler rent in Ooty with Zero Deposit for long drive, mountain ride, solo travel. I paid Rs 4000 and enjoyed the trip. Really happy with the service.\", \"rating\": 5, \"ratingCount\": 11, \"position\": 4}, {\"title\": \"Scooty Rental Ooty - Prices, Providers & Tips\", \"link\": \"https://www.facebook.com/fb-answers/scooty-rental-ooty/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › scooty-rental...\", \"snippet\": \"have active providers with daily rates starting around Rs 500-600. Local Transport & Taxi Alternatives. CAR, BIKE & SCOOTY RENTAL SERVICE! 13 ALL BIKES & ...\", \"position\": 5}, {\"title\": \"Local Duty - Hour Basis - OOTY TAXI | Ootytaxi.com - Ooty Taxi\", \"link\": \"https://www.ootytaxi.com/localduty-tariff-hour-basis\", \"displayedLink\": \"https://www.ootytaxi.com › localduty-tariff-hour-basis\", \"snippet\": \"Ooty Taxi offers affordable cab service to Coimbatore, Mysore, Bangalore, ... Driver 4 Hrs 40 Kms Rs. 1,800.00. Fare for 4 Hrs + 40 KmsRs. 1,890.00 Rs. 150. ...\", \"position\": 6}, {\"title\": \"Book Bike Taxi in Ooty\", \"link\": \"https://localtaxi.in/book-bike-taxi-in-ooty/\", \"displayedLink\": \"https://localtaxi.in › Blog\", \"snippet\": \"Call +91 8219797182. The price depends on the route and trip type. Live one-way and round-trip Local Taxi rates are shown above when published.\", \"position\": 7}, {\"title\": \"Bike and scooter rental in Ooty and Coonoor - India GO\", \"link\": \"https://indiago.app/en/ooty-coonoor/bike-rental/\", \"displayedLink\": \"https://indiago.app › ooty-coonoor › bike-rental\", \"snippet\": \"Ooty costs roughly ₹500–800 a day, but rentals are few. Car with driver ₹1,850–2,500 a day ・ an operator licensed by the State Transport Authority ・ cash is ...\", \"position\": 8}, {\"title\": \"Ooty Cab Budget Guide: Fares, Shared Costs and Saving Tips\", \"link\": \"https://ootycabs.com/pocket-friendly-cab-services/\", \"displayedLink\": \"https://ootycabs.com › pocket-friendly-cab-services\", \"snippet\": \"If your confirmed vehicle fare is ₹2,200, two travellers sharing it pay ₹1,100 each; four travellers sharing it pay ₹550 each. These are simple cost-sharing ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Ooty festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best time to visit Ooty: Weather, festivals and places to visit\", \"link\": \"https://www.skyscanner.co.in/destinations/advice/the-best-time-to-visit-ooty\", \"displayedLink\": \"https://www.skyscanner.co.in › destinations › advice › t...\", \"snippet\": \"Festival February 20–22°C / 5–8°C Dry Moderate. Peak Flower Show, Rose Show, Summer Festival Temperatures are long-term averages. Nights get ...\", \"date\": \"24 Nov 2026\", \"position\": 1}, {\"title\": \"Events & Festivals | The Nilgiris District, Tamilnadu | India\", \"link\": \"https://nilgiris.nic.in/tourism/events-festivals/\", \"displayedLink\": \"https://nilgiris.nic.in › tourism › events-festivals\", \"snippet\": \"Events & Festivals ; Spices Show, Gudalur, May 9th to 11th ; Rose Show, Ooty, May 10th to 12th ; Flower Show, Ooty, May 15th to 25th ; Fruit Show, Coonoor, May 23rd ...\", \"position\": 2}, {\"title\": \"Best Time to Visit Ooty: Month by Month Guide\", \"link\": \"https://vibrant.holiday/best-time-to-visit-ooty\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"The best time to visit Ooty is March to June if you want warm, sunny days and the summer festival, and October to February if you prefer clear views, cold ...\", \"position\": 3}, {\"title\": \"Best Time to Visit Ooty (Weather, Events, & More)\", \"link\": \"https://www.shortform.com/pages/travel/best-time-to-visit/best-time-to-visit-ooty.html\", \"displayedLink\": \"https://www.shortform.com › pages › travel › best-time...\", \"snippet\": \"Enjoy pleasant weather and vibrant festivals! February Dry 3 61-70°F / 16-21°C. Average Temperature: 10°C / 50°F Days of Rainfall: 3 days Season: Average ...\", \"position\": 4}, {\"title\": \"Goa in February 2027: Weather, Carnival Dates & 4-Day Plan\", \"link\": \"https://suzutravels.com/goa-in-february/?srsltid=AY6E9616lS27vKuNTjTEbRfyAIGvSDdE87sGcOL3X2XFvoaEWOn60t5Z\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Goa Carnival, expected from Saturday 6 to Tuesday 9 February 2027; average high 32.4°C, low. Goa Carnival Expected around 5–9 February 2027. ...\", \"date\": \"7 Dec 2026\", \"position\": 5}, {\"title\": \"Weather forecast in Ooty, Tamil Nadu, India, for February\", \"link\": \"https://yandex.com.tr/hava/en/ooty/month/february\", \"displayedLink\": \"https://yandex.com.tr › ... › Monthly weather\", \"snippet\": \"In February, the weather in Ooty is typically warm. The average daily high in February is 22 degrees above zero. On average, Ooty has 18 sunny, for 10 days\", \"position\": 6}, {\"title\": \"Weather in Ooty in July 2027\", \"link\": \"https://www.meteospace.in/en/ind/bez-regiona/ooty/july-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Ooty\", \"snippet\": \"What is the average temperature in Ooty in July 2027? The average temperature in Ooty in July 2027 is +23°C during the day and +16°C at night.\", \"position\": 7}, {\"title\": \"Discover Ooty's Best Visiting Month: A Month-by-Month Guide\", \"link\": \"https://www.agoda.com/travel-guides/india/ooty/discover-ootys-best-visiting-month-a-month-by-month-guide/\", \"displayedLink\": \"https://www.agoda.com › Travel Guides\", \"snippet\": \"The best time to visit Ooty is from April to June during the summer months when the weather is pleasant and perfect for outdoor activities. Is ...\", \"date\": \"25 Apr 2025\", \"position\": 8}, {\"title\": \"Best Time to Visit in Ooty | Temperature, Weather & Seasons\", \"link\": \"https://www.makemytrip.com/tripideas/ooty/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › Places › Ooty\", \"snippet\": \"In the peak season months October, November, December, January, February and March you will experience chilly and windy weather wherein around moderate season ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Ooty attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Ooty Tourist Places: Top 15 with Timings, Entry Fees ...\", \"link\": \"https://www.travel2ooty.com/ooty-tourist-places.aspx\", \"displayedLink\": \"https://www.travel2ooty.com › ooty-tourist-places\", \"snippet\": \"10:00–18:30Park ticket (varies) Timings/fees can change by season; re-check locally on the day. Before 10:30 AM and after 4 PM. Phone: +91 ...\", \"date\": \"3 Nov 2025\", \"position\": 1}, {\"title\": \"1 Day \\\"Ooty Town Tour\\\" | Local Sightseeing Itinerary & Price\", \"link\": \"https://ootytours.in/1-day-ooty-town-tour\", \"displayedLink\": \"https://ootytours.in › 1-day-ooty-town-tour\", \"snippet\": \"Timings: 7:00 AM to 6:00 PM Holiday / Closed on: Open on All Days Recommended Duration: 45 Minutes Entry Fee: Rs.6 / Person … 9:00 AM to 5:00 PM Holiday\", \"rating\": 4.6, \"ratingCount\": 143, \"position\": 2}, {\"title\": \"Ooty Places to Visit | Ooty Sightseeing Places | Tourist Places\", \"link\": \"https://ootytourpackage.co.in/sightseeing-places\", \"displayedLink\": \"https://ootytourpackage.co.in › sightseeing-places\", \"snippet\": \"Entry Fee: Adults: Rs. 30/- per person || Children: Rs. 15/- per person Timings: 7:00 am – 6:00 pm … 10:00 am – 5:00 pm (5 to 15 Yrs) Timings: 9:00 am to 5:00 ...\", \"position\": 3}, {\"title\": \"Entry Fees & Local Travel Tips (2026)  Planning an Ooty trip ...\", \"link\": \"https://www.instagram.com/reel/DaAo6ieP5Yq/?hl=en\", \"displayedLink\": \"50+ likes  ·  6 months ago\", \"snippet\": \"Ooty Boat House – Entry: ₹20 per person. Entry: ₹100 per adult, ₹50 per child 🌼 Thread Garden – Entry: ₹30 per person ・ most Ooty local ...\", \"date\": \"6 months ago\", \"position\": 4}, {\"title\": \"Explore Ooty: Sightseeing Guide | Lakes, Parks, Viewpoints\", \"link\": \"https://ootytours.co.in/sightseeing-in-ooty/\", \"displayedLink\": \"https://ootytours.co.in › Ooty Cab Services\", \"snippet\": \"Opening Time: 9:00 AM Closing Time: 6:00 PM Entrance Fee: ₹10 for adults, ₹5 for children. Fees: ₹180-₹450. AM Closing Time: 5:30 PM\", \"date\": \"30 Jul 2024\", \"position\": 5}, {\"title\": \"Ooty Tourist Places: Entry Fees & Timings 2026\", \"link\": \"https://ootytourstravelss.com/ooty-tourist-places-entry-fees-timings/\", \"displayedLink\": \"https://ootytourstravelss.com › Travel guide\", \"snippet\": \"Every Ooty attraction with its entry fee and opening hours: Botanical Garden ... Most gardens open 09:00 and close 18:00. Emerald Lake is free, and ...\", \"position\": 6}, {\"title\": \"Ooty Lake Timings, Ticket Price & Boating\", \"link\": \"https://ootytourism.co.in/ooty-lake\", \"displayedLink\": \"https://ootytourism.co.in › Places to Visit in Ooty\", \"snippet\": \"Friday 9:00 am – 6:00 pm Saturday 9:00 am – 6:00 pm Sunday 9:00 am – 6:00 pm. Ooty Lake entry fee is ₹20 per person and it is open from 9 AM to 6 PM.\", \"rating\": 3.8, \"ratingCount\": 111, \"position\": 7}, {\"title\": \"Best Free Things to Do in Ooty (Udhagamandalam)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297679-Activities-zft11292-Ooty_Udhagamandalam_The_Nilgiris_District_Tamil_Nadu.html\", \"displayedLink\": \"https://www.tripadvisor.in › Attractions-g297679-Activi...\", \"snippet\": \"Highly rated activities with free entry in Ooty (Udhagamandalam): temple in evening, but temple was closed. Emerald Lake and Avalanche Lake\", \"position\": 8}, {\"title\": \"Are the tourist places open in Ooty?\", \"link\": \"https://www.facebook.com/groups/weekends.longweekendTrips/posts/2957512747852827/\", \"displayedLink\": \"10+ comments  ·  5 years ago\", \"snippet\": \"Places covered were Dodabetta (Highest Peak in Nilgiris) (7 INR Entry fee ... Best Time to Visit Ooty: March to June Ideal duration: 2 days Places ...\", \"date\": \"5 years ago\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Tamil Nadu",
+   "city": "Chennai",
+   "dest": "Ooty",
+   "lang": "Tamil",
+   "d1": "2027-02-12",
+   "d2": "2027-02-14",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "சென்னை முதல் ஊட்டி பயணம்",
+   "summary": "2027 பிப்ரவரி 12 முதல் 14 வரை 3 நாட்கள், 2 பேருக்கான சென்னை முதல் ஊட்டி பயணம். சாலை தூரம் 562 கிமீ. ஊட்டி லேக்ஃபிரண்ட் ஹோம் ஹோட்டலில் தங்கி, அரசு தாவரவியல் பூங்கா, டாடாபாட்டா பீக், எல்க் ஹில் போன்ற இடங்களை சுற்றிப் பார்க்கலாம். இந்த திட்டம் சாலை வழியாக ஒரு அழகான மலைப்பகுதி அனுபவத்தை வழங்குகிறது.",
+   "why_visit": "ஊட்டி குளிரான மற்றும் அழகான மலைப்பிரதேசம். பிப்ரவரி மாதத்தில் 8°C முதல் 20°C வரை மிதமான குளிர் இருக்கும். மழை குறைவாக இருப்பதால் சுற்றிப் பார்க்க ஏற்றது. பூங்காக்கள், தாவரவியல் பூங்கா மற்றும் இயற்கை காட்சிகள் மனதை மயக்கும்.",
+   "weather": "பிப்ரவரி மாதத்தில் ஊட்டியில் பகல் 20°C வரையும் இரவு 8°C வரையும் இருக்கும். கடந்த ஆண்டு இதே தேதிகளில் 8°C முதல் 20°C வரை இருந்தது. மழை 0 முதல் 1.1 மிமீ வரை மட்டுமே பெய்தது. லேசான ஸ்வெட்டர் மற்றும் ஜாக்கெட் அணியவும். இந்த புள்ளிவிவரங்கள் கடந்த ஆண்டின் சராசரி ஆகும்.",
+   "packing": [
+    "குளிரான இரவுகளுக்கு தடிமனான ஜாக்கெட்",
+    "மழைக்காலத்திற்கு சிறிய குடை",
+    "பகல் நேரத்திற்கு சாதாரண உடைகள்",
+    "மலைப்பாதைக்கு வசதியான காலணிகள்",
+    "கேமரா மற்றும் சூரிய கண்ணாடி",
+    "தனிப்பட்ட மருந்துகள் மற்றும் லோஷன்",
+    "நீர் பாட்டில் மற்றும் சிற்றுண்டிகள்"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "மெட்ராஸ் சென்னை சென்ட்ரலில் இருந்து மெட்டுப்பாளையம் வரை ரயில்",
+     "from": "சென்னை சென்ட்ரல்",
+     "to": "மெட்டுப்பாளையம்",
+     "duration": "9h 15m",
+     "fare": 325,
+     "how": "முதலில் சென்னை சென்ட்ரல் ரயில் நிலையத்திற்கு செல்லுங்கள். அங்கு இருந்து மெட்டுப்பாளையம் செல்லும் ரயிலில் ஏறவும். பயணம் முடிந்ததும் மெட்டுப்பாளையம் நிலையத்திலிருந்து ஊட்டிக்கு ஒரு டாக்ஸி அல்லது பேருந்து பிடிக்கவும். கடைசி 40 கிமீ சாலை பயணம் ஊட்டிக்கு செல்லும்."
+    },
+    {
+     "mode": "flight",
+     "option": "சென்னை விமான நிலையத்திலிருந்து கோயம்புத்தூர் விமானம்",
+     "from": "சென்னை",
+     "to": "கோயம்புத்தூர்",
+     "duration": "1h 00m",
+     "fare": 5000,
+     "how": "சென்னை சர்வதேச விமான நிலையத்திற்கு செல்லுங்கள். அங்கிருந்து கோயம்புத்தூர் சர்வதேச விமான நிலையத்திற்கு விமானத்தில் செல்லுங்கள். விமானம் இறங்கியதும் கோயம்புத்தூரிலிருந்து ஊட்டிக்கு 85 கிமீ சாலை வழியாக டாக்ஸி அல்லது பேருந்து மூலம் பயணிக்கவும்."
+    }
+   ],
+   "recommended_mode": "ரயில் பயணம் சிறந்தது. ஏனெனில் இது குறைந்த கட்டணம் மற்றும் வசதியானது. மெட்டுப்பாளையம் வரை ரயில் சென்று ஊட்டிக்கு சாலை வழியாக செல்வது பாதுகாப்பானது மற்றும் நேரடியானது.",
+   "return_trip": "ஊட்டியிலிருந்து சென்னை திரும்பவும் ரயில் அல்லது சாலை வழியாக செல்லலாம். மெட்டுப்பாளையம் வரை ரயில் எடுத்து சென்னை திரும்ப வசதியாக இருக்கும். இல்லையெனில் பேருந்து மூலம் 11 மணி நேரத்தில் சென்னை அடையலாம்.",
+   "hotel_reason": "லேக்ஃபிரண்ட் ஹோம் ஹோட்டல் (Lakefront Home Hotel) 4.9 ரேட்டிங் பெற்றுள்ளது. 1749 மதிப்புரைகள் இதை சிறந்ததாக காட்டுகின்றன. ஊட்டியின் அழகிய ஏரி அருகே தங்குவதற்கு இது சரியான தேர்வு.",
+   "local_transport": [
+    {
+     "mode": "டாக்ஸி",
+     "best_for": "முழு நாள் மலைப்பகுதி பயணம்",
+     "cost": 1200
+    },
+    {
+     "mode": "பைக் வாடகை",
+     "best_for": "சுயாதீனமான சிறிய பயணம்",
+     "cost": 500
+    },
+    {
+     "mode": "ஆட்டோ",
+     "best_for": "குறுகிய உள்ளூர் தூரம்",
+     "cost": 200
+    }
+   ],
+   "costs": [
+    {
+     "item": "போக்குவரத்து இரு வழிகளுக்கும்",
+     "amount": 1625
+    },
+    {
+     "item": "தங்கும் விடுதி இருவருக்கும்",
+     "amount": 8000
+    },
+    {
+     "item": "உணவு",
+     "amount": 3000
+    },
+    {
+     "item": "உள்ளூர் போக்குவரத்து",
+     "amount": 900
+    },
+    {
+     "item": "நுழைவுக் கட்டணம்",
+     "amount": 1500
+    }
+   ],
+   "festivals": "பிப்ரவரி மாதத்தில் ஊட்டியில் குறிப்பிட்ட பெரிய திருவிழாக்கள் இல்லை. ஆனால் கோடைக்கால திருவிழாக்கள் மே மாதத்தில் நடைபெறும். ரோஜா கண்காட்சி மற்றும் மலர் கண்காட்சி மே மாதத்தில் நடக்கும். எனவே பிப்ரவரியில் அமைதியான இயற்கை அழகை ரசிக்கலாம்.",
+   "tips": [
+    "ஊட்டிக்கு செல்லும் முன் ரயில் டிக்கெட்டுகளை முன்கூட்டியே பதிவு செய்யவும்.",
+    "மலைப்பாதையில் குளிர் அதிகமாக இருப்பதால் ஸ்வெட்டர் கட்டாயம் எடுத்துச் செல்லவும்.",
+    "சர்வதேச மெழுகு அருங்காட்சியகம் மற்றும் எல்க் ஹில் செல்ல காலை நேரமே சிறந்தது.",
+    "டாக்ஸி வாடகை பேசுவதற்கு முன் கட்டணத்தை உறுதி செய்யவும்.",
+    "அரசு தாவரவியல் பூங்காவில் நுழைவுக் கட்டணம் தனியாக செலுத்த வேண்டியிருக்கும், சரிபார்க்கவும்.",
+    "பிப்ரவரியில் மழை குறைவாக இருப்பதால் சாலைகள் தெளிவாக இருக்கும்."
+   ]
+  },
+  "days": [
+   {
+    "title": "ஓட்டிக்கு முதல் நாள் பயணம்",
+    "note": "ஓட்டி நகரின் இரவு நேர அழகை ரசித்துவிட்டு ஹோட்டலில் ஓய்வெடுக்கவும். அடுத்த நாள் காலைப் பயணத்திற்குத் தயாராகுங்கள். குளிர் அதிகமாக இருக்கும் என்பதால் சூடான ஆடைகளை எடுத்துச் செல்லவும்.",
+    "cost": "சுமார் ₹2500",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Lakefront Home Hotel",
+      "name": "லேக்ஃபிரண்ட் ஹோம் ஹோட்டல் (Lakefront Home Hotel)",
+      "activity": "சென்னை இலிருந்து சுமார் 562 கி.மீ பயணம் செய்து ஓட்டி வந்து லேக்ஃபிரண்ட் ஹோம் ஹோட்டலில் செக் இன் செய்யவும். இந்த இடம் அமைதியான சூழல் கொண்டது மற்றும் சிறந்த விருந்தோம்பல் வழங்குகிறது, எனவே ஓய்வெடுக்க இது மிகவும் ஏற்ற இடமாகும்.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "செக் இன் செய்த பிறகு அறையைச் சுத்தம் செய்துவிட்டு ஓய்வெடுக்கவும்.",
+      "rating": 4.9,
+      "ratingCount": 1749,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Darshan veg",
+      "name": "தர்ஷன் வெஜ் (Darshan veg)",
+      "activity": "ஹோட்டலில் இருந்து 0.5 கி.மீ தொலைவில் உள்ள தர்ஷன் வெஜ் உணவகத்திற்குச் சென்று மதிய உணவு அருந்தவும். இது சுத்தமான சைவ உணவு வழங்கும் சிறந்த இடமாகும், ஓட்டி நகரின் உள்ளூர் சுவைகளை இங்கு சுவைக்கலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 0.5 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லவும்.",
+      "dish": "பிரியாணி (veg), தோசை (veg)",
+      "price": "சுமார் ₹300",
+      "fee": "",
+      "tip": "மதிய நேரத்தில் கூட்டம் அதிகமாக இருக்கும் என்பதால் சற்று விரைவாகச் சென்றுவிடவும்.",
+      "rating": 4.8,
+      "ratingCount": 2165,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 80,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "International Wax Museum",
+      "name": "இன்டர்நேஷனல் வேக்ஸ் மியூசியம் (International Wax Museum)",
+      "activity": "மதிய உணவிற்குப் பிறகு இன்டர்நேஷனல் வேக்ஸ் மியூசியத்திற்குச் சென்று பல்வேறு பிரபலங்களின் மெழுகுச் சிலைகளைப் பார்வையிடவும். இது குடும்பத்துடன் சென்று ரசிக்கக்கூடிய ஒரு சிறந்த சுற்றுலாத் தலமாகும், புகைப்படங்கள் எடுக்கவும் ஏற்ற இடமாகும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 0.5 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லவும்.",
+      "dish": "",
+      "price": "",
+      "fee": "சுமார் ₹10 முதல் ₹60 வரை, நுழைவுக் கட்டணம் சீசனுக்கு ஏற்ப மாறலாம் என்பதால் கேட்டில் சரிபார்க்கவும்.",
+      "tip": "சிலைகளின் அருகே நின்று புகைப்படங்கள் எடுக்க மறக்காதீர்கள்.",
+      "rating": 4.5,
+      "ratingCount": 990,
+      "hr": "9:30 AM–6:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:05 PM",
+      "start": 965,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Virgin Earth",
+      "name": "வர்ஜின் எர்த் (Virgin Earth)",
+      "activity": "அடுத்து வர்ஜின் எர்த் சுற்றுலாத் தலத்திற்குச் சென்று இயற்கையை ரசிக்கவும். இது ஓட்டி நகரின் அழகிய சூழலைக் காணக்கூடிய இடமாகும், அமைதியான நேரத்தை இங்கு செலவிடுவது மனதிற்கு மகிழ்ச்சி தரும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.0 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லவும்.",
+      "dish": "",
+      "price": "",
+      "fee": "சுமார் ₹6 முதல் ₹30 வரை, நுழைவுக் கட்டணத்தை கேட்டில் சரிபார்க்கவும்.",
+      "tip": "மாலை நேரத்திற்கு முன் இங்கு சென்று இயற்கையை ரசிப்பது நல்லது.",
+      "rating": 4.6,
+      "ratingCount": 1851,
+      "hr": "9 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:15 PM",
+      "start": 1035,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Ooty City Night View Point",
+      "name": "ஓட்டி சிட்டி நைட் வியூ பாயிண்ட் (Ooty City Night View Point)",
+      "activity": "மாலை நேரத்தில் ஓட்டி சிட்டி நைட் வியூ பாயிண்டிற்குச் சென்று நகரத்தின் இரவு அழகைக் காணவும். இது இரவு நேர ஒளியமைப்புடன் கூடிய அழகிய காட்சியை வழங்குகிறது, குளிர்ச்சியான காற்றை சுவாசிக்க இது சிறந்த இடம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 3.5 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லவும்.",
+      "dish": "",
+      "price": "",
+      "fee": "சுமார் ₹6 முதல் ₹30 வரை, நுழைவுக் கட்டணத்தை கேட்டில் சரிபார்க்கவும்.",
+      "tip": "இரவு நேரக் காட்சியை முழுமையாக ரசிக்க சற்று நேரம் அங்கேயே நிற்கவும்.",
+      "rating": 4.4,
+      "ratingCount": 282,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:25 PM",
+      "start": 1105,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Lakefront Home Hotel",
+      "name": "லேக்ஃபிரண்ட் ஹோம் ஹோட்டல் (Lakefront Home Hotel)",
+      "activity": "நைட் வியூ பாயிண்டில் இருந்து 3.0 கி.மீ தொலைவில் உள்ள லேக்ஃபிரண்ட் ஹோம் ஹோட்டலுக்குத் திரும்பி ஓய்வெடுக்கவும். நாள் முழுவதும் பயணம் செய்த களைப்பைப் போக்க அறையில் சிறிது நேரம் அமைதியாக ஓய்வெடுப்பது அவசியம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 3.0 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லவும்.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "அறையில் சூடான நீர் வசதி உள்ளதா என்பதை உறுதி செய்து கொண்டு ஓய்வெடுக்கவும்.",
+      "rating": 4.9,
+      "ratingCount": 1749,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:35 PM",
+      "start": 1175,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Cosmic Cups",
+      "name": "காஸ்மிக் கப்ஸ் (Cosmic Cups)",
+      "activity": "இரவு உணவிற்காக காஸ்மிக் கப்ஸ் கஃபேய்க்குச் செல்லவும். இது சிறந்த காபி மற்றும் இலகுவான உணவுகளை வழங்கும் அருமையான இடமாகும். நாள் முழுவதுமான பயணத்திற்குப் பிறகு சூடான பானங்களுடன் உணவருந்துவது இனிமையாக இருக்கும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.0 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லவும்.",
+      "dish": "காபி (veg), சாண்ட்விச் (veg)",
+      "price": "சுமார் ₹400",
+      "fee": "",
+      "tip": "இங்கு கிடைக்கும் காபியை கண்டிப்பாக முயற்சிக்கவும்.",
+      "rating": 4.7,
+      "ratingCount": 1070,
+      "hr": "10:30 AM–9 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ஓட்டி இயற்கை அழகு நாள்",
+    "note": "இந்த நாள் முழுவதும் ஓட்டி நகரத்தின் இயற்கை அழகை ரசித்து மகிழலாம். மாலை நேரத்தில் ஹோட்டலில் ஓய்வெடுத்து அடுத்த நாளுக்கான பயணத்திற்கு தயாராகுங்கள்.",
+    "cost": "₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Bollywood cafe ooty",
+      "name": "பாலிவுட் கஃபே (Bollywood cafe ooty)",
+      "activity": "இந்த கஃபேயில் காலை உணவை சுவைத்து மகிழுங்கள். இது அதிக ரேட்டிங் பெற்ற இடம் என்பதால் சுவையான உணவும் அமைதியான சூழலும் கிடைக்கும். ஓய்வெடுத்து அடுத்த பயணத்திற்கு தயாராகுங்கள்.",
+      "travel": "",
+      "dish": "இட்லி, தோசை",
+      "price": "₹150",
+      "fee": "",
+      "tip": "காலை உணவை முன்கூட்டியே ஆர்டர் செய்து கொள்ளுங்கள்.",
+      "rating": 4.9,
+      "ratingCount": 449,
+      "hr": "6 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 105,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Government Botanical Garden",
+      "name": "அரசு தாவரவியல் பூங்கா (Government Botanical Garden)",
+      "activity": "55 ஏக்கர் பரப்பளவில் அமைந்துள்ள இந்த பூங்காவில் அரிய வகை மரங்கள், பெர்ன் ஹவுஸ் மற்றும் இத்தாலிய பாணி தோட்டம் உள்ளன. இயற்கை அழகை ரசிக்கவும் புகைப்படங்கள் எடுக்கவும் இது சிறந்த இடம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 5.5 கிமீ, சுமார் 20 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹200.",
+      "dish": "",
+      "price": "",
+      "fee": "₹6 முதல் ₹30 வரை (சரிபார்க்கவும்)",
+      "tip": "பூங்காவில் நடக்கும்போது வசதியான காலணிகளை அணியுங்கள்.",
+      "rating": 4.3,
+      "ratingCount": 104731,
+      "hr": "8 AM–6:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:30 AM",
+      "start": 690,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "Ketti Valley View Point (Ooty) - Nilgiris",
+      "name": "கெட்டி பள்ளத்தாக்கு பார்வை முனை (Ketti Valley View Point (Ooty) - Nilgiris)",
+      "activity": "தேயிலை தோட்டங்கள், புல்வெளிகள் மற்றும் காட்டுப்பூக்கள் நிறைந்த மலைப்பகுதிகளின் அழகிய காட்சிகளை இங்கே காணலாம். அருகிலுள்ள மர வீடுகள் ஓய்வெடுக்க ஏற்றவை.",
+      "travel": "முந்தைய இடத்திலிருந்து 5.5 கிமீ, சுமார் 15 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹180.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "காலை பனிமூட்டம் தெளிவாக தெரிய சூரிய ஒளி வரும் வரை காத்திருக்கவும்.",
+      "rating": 4.3,
+      "ratingCount": 6897,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:45 PM",
+      "start": 765,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Sugar Dribble Cafe",
+      "name": "சுகர் டிரிபிள் கஃபே (Sugar Dribble Cafe)",
+      "activity": "இந்த கஃபேயில் சுவையான மதிய உணவை அருந்துங்கள். அதிக ரேட்டிங் பெற்ற இடம் என்பதால் தரமான உணவு மற்றும் நல்ல சேவை கிடைக்கும். மதிய ஓய்வுக்கு இது ஏற்றது.",
+      "travel": "முந்தைய இடத்திலிருந்து 5.0 கிமீ, சுமார் 15 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹170.",
+      "dish": "வெஜ் பர்கர், காபி",
+      "price": "₹300",
+      "fee": "",
+      "tip": "இங்கு கிடைக்கும் சாக்லேட் உணவுகளை தவறவிடாதீர்கள்.",
+      "rating": 4.7,
+      "ratingCount": 2726,
+      "hr": "11 AM–9:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Doddabetta Peak",
+      "name": "தொட்டபெட்டா சிகரம் (Doddabetta Peak)",
+      "activity": "நீலகிரி மலையின் மிக உயர்ந்த சிகரமான இங்கு சென்று சுற்றியுள்ள மலைகளின் பரந்த காட்சிகளை ரசிக்கலாம். தொலைநோக்கி மூலம் காட்சிகளை தெளிவாக பார்க்கலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 5.0 கிமீ, சுமார் 15 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹170.",
+      "dish": "",
+      "price": "",
+      "fee": "₹7 (சரிபார்க்கவும்)",
+      "tip": "குளிரான காற்று வீசும் என்பதால் ஒரு ஜாக்கெட் எடுத்துச் செல்லுங்கள்.",
+      "rating": 4.4,
+      "ratingCount": 8095,
+      "hr": "8 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:10 PM",
+      "start": 910,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Ooty View point",
+      "name": "ஓட்டி பார்வை முனை (Ooty View point)",
+      "activity": "இந்த இடத்தில் இருந்து ஓட்டி நகரத்தின் அழகிய காட்சிகளை காண முடியும். காலை நேர பனிமூட்டம் மற்றும் மலர்களின் அழகை ரசிக்க இது சிறந்த இடம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 3.5 கிமீ, சுமார் 10 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹140.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "புகைப்படங்கள் எடுக்க அதிகாலை நேரம் சிறந்தது.",
+      "rating": 4.6,
+      "ratingCount": 546,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Ooty Viewpoint",
+      "name": "ஓட்டி வியூபாயிண்ட் (Ooty Viewpoint)",
+      "activity": "உயரமான புல்வெளியில் அமைந்துள்ள இந்த இடத்தில் பருவகால காட்டுப்பூக்கள் மற்றும் காலை பனிமூட்டத்தை காணலாம். இயற்கை விரும்பிகளுக்கு இது ஒரு அற்புதமான அனுபவம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 2.0 கிமீ, சுமார் 10 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹100.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "காற்று வீசும் என்பதால் பாதுகாப்பான இடத்தில் நிற்கவும்.",
+      "rating": 4.4,
+      "ratingCount": 894,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:35 PM",
+      "start": 1055,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Lakefront Home Hotel",
+      "name": "லேக்ஃபிரண்ட் ஹோம் ஹோட்டல் (Lakefront Home Hotel)",
+      "activity": "இந்த ஹோட்டலில் மாலை ஓய்வெடுங்கள். அதிக ரேட்டிங் பெற்ற இடம் என்பதால் சுத்தமான அறைகள் மற்றும் நல்ல சேவை கிடைக்கும். அடுத்த இரவு உணவிற்கு தயாராகுங்கள்.",
+      "travel": "முந்தைய இடத்திலிருந்து 5.0 கிமீ, சுமார் 15 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹170.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ஹோட்டல் வரவேற்பில் அடுத்த நாள் பயணத் திட்டத்தை கேட்டு தெரிந்து கொள்ளுங்கள்.",
+      "rating": 4.9,
+      "ratingCount": 1749,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Nilgiri Express",
+      "name": "நீலகிரி எக்ஸ்பிரஸ் (Nilgiri Express)",
+      "activity": "இந்த உணவகத்தில் இரவு உணவை சுவைத்து மகிழுங்கள். அதிக ரேட்டிங் பெற்ற இடம் என்பதால் சுவையான உள்ளூர் உணவுகள் கிடைக்கும். பயணத்தின் சோர்வை போக்க இது உதவும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 3.0 கிமீ, சுமார் 10 நிமிட டாக்ஸி அல்லது ஆட்டோ பயணம், கட்டணம் சுமார் ₹100.",
+      "dish": "சிக்கன் பிரியாணி, நான் பிரியாணி",
+      "price": "₹400",
+      "fee": "",
+      "tip": "இரவு உணவிற்கு முன்கூட்டியே மேஜை பதிவு செய்து கொள்ளுங்கள்.",
+      "rating": 4.7,
+      "ratingCount": 883,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ஓட்டி புறப்பாடு மற்றும் உள்ளூர் பயணம்",
+    "note": "ஓட்டி நகரத்திலிருந்து புறப்பட்டு சென்னை திரும்பும் பயணத்தை தொடங்கவும். சாலை பயணம் சுமார் 562 கிமீ இருப்பதால் நேரம் எடுக்கும். பாதுகாப்பாக பயணத்தை மேற்கொள்ளுங்கள்.",
+    "cost": "1000 INR",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Spice code Restaurant",
+      "name": "ஸ்பைஸ் கோட் ரெஸ்டாரன்ட் (Spice code Restaurant)",
+      "activity": "இந்த உணவகத்தில் சூடான மற்றும் சுவையான காலை உணவை சுவைக்கவும். இங்குள்ள சூழல் மிகவும் அமைதியாகவும் குடும்பத்துடன் சாப்பிட ஏற்றதாகவும் இருக்கும். உங்கள் ஓட்டி பயணத்தின் கடைசி நாளை இனிமையான சுவையுடன் தொடங்க இது ஒரு சிறந்த வழியாகும்.",
+      "travel": "",
+      "dish": "இட்லி, தோசை",
+      "price": "250 INR",
+      "fee": "",
+      "tip": "காலை உணவை முன்கூட்டியே முடித்துவிட்டு அடுத்த இடத்திற்கு செல்ல தயாராக இருங்கள்.",
+      "rating": 4.7,
+      "ratingCount": 477,
+      "hr": "8–10 AM, 12:30–4 PM, 6–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 105,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Karnataka Siri Horticulture Garden",
+      "name": "கர்நாடகா சிரி ஹார்டிகல்ச்சர் கார்டன் (Karnataka Siri Horticulture Garden)",
+      "activity": "இந்த அழகிய தோட்டத்திற்கு சென்று பல்வேறு வகையான பூக்கள் மற்றும் செடிகளை கண்டு மகிழவும். இது இயற்கையை ரசிக்க ஒரு சிறந்த இடமாகும். இங்குள்ள பசுமை மற்றும் வண்ணமயமான பூக்கள் உங்கள் மனதை அமைதிப்படுத்தும். புகைப்படங்கள் எடுக்க இது மிகவும் ஏற்றது.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.5 கிமீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லலாம். கட்டணம் சுமார் 80 INR முதல் 120 INR வரை ஆகலாம்.",
+      "dish": "",
+      "price": "",
+      "fee": "செல்லும் இடத்தில் சரிபார்க்கவும்",
+      "tip": "தோட்டத்திற்கு செல்லும் முன் நுழைவு கட்டணத்தை உள்ளூர் அளவில் சரிபார்க்கவும்.",
+      "rating": 4.5,
+      "ratingCount": 16476,
+      "hr": "7 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:20 AM",
+      "start": 680,
+      "dur": 60,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "Murugan Temple, Elk Hill",
+      "name": "முருகன் கோவில், எல்க் ஹில் (Murugan Temple, Elk Hill)",
+      "activity": "இந்த பழமையான கோவிலுக்கு சென்று சாமி தரிசனம் செய்யவும். மலையின் மேல் அமைந்துள்ளதால் சுற்றியுள்ள பகுதியின் அழகிய காட்சிகளை காணலாம். ஆன்மீக அமைதியை அனுபவிக்கவும், இயற்கையின் அமைதியை ரசிக்கவும் இது ஒரு அருமையான இடமாகும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 4.5 கிமீ, சுமார் 15 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லலாம். கட்டணம் சுமார் 150 INR முதல் 200 INR வரை ஆகலாம்.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "கோவிலில் அமைதியாக தரிசனம் செய்துவிட்டு அடுத்த இடத்திற்கு செல்லவும்.",
+      "rating": 4.7,
+      "ratingCount": 3141,
+      "hr": "8 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Blooming Garden Cafe",
+      "name": "ப்ளூமிங் கார்டன் கஃபே (Blooming Garden Cafe)",
+      "activity": "இந்த கஃபேயில் சுவையான மதிய உணவை உண்டு ஓய்வெடுக்கவும். இங்குள்ள பசுமையான சூழல் மனதிற்கு இதமாக இருக்கும். லேசான உணவுகளை சுவைத்துவிட்டு பயணத்தின் இறுதி கட்டத்திற்கு தயாராக இது ஒரு நல்ல இடமாகும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.0 கிமீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லலாம். கட்டணம் சுமார் 80 INR முதல் 120 INR வரை ஆகலாம்.",
+      "dish": "சாண்ட்விச், காபி",
+      "price": "300 INR",
+      "fee": "",
+      "tip": "மதிய உணவை சுவையாக முடித்துவிட்டு பிற்பகல் பயணத்திற்கு தயாராகுங்கள்.",
+      "rating": 4.6,
+      "ratingCount": 1600,
+      "hr": "9 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "Lakefront Home Hotel",
+      "name": "லேக்ஃபிரண்ட் ஹோம் ஹோட்டல் (Lakefront Home Hotel)",
+      "activity": "இந்த ஹோட்டலில் இருந்து செக் அவுட் செய்துவிட்டு ஓட்டி நகரத்திலிருந்து உங்கள் ஊருக்கு திரும்பும் பயணத்தை தொடங்கவும். அறையை சுத்தம் செய்துவிட்டு சாமான்களை எடுத்துக்கொண்டு புறப்படவும். இது உங்கள் பயணத்தின் இறுதி கட்டமாகும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 4.5 கிமீ, சுமார் 15 நிமிடம் டாக்ஸி அல்லது ஆட்டோ மூலம் செல்லலாம். கட்டணம் சுமார் 150 INR முதல் 200 INR வரை ஆகலாம். செக் அவுட் செய்த பிறகு ஓட்டி பேருந்து நிலையத்திற்கு சென்று சென்னை திரும்பும் பயணத்தை மேற்கொள்ளவும்.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "செக் அவுட் செய்த பிறகு சாமான்களை பாதுகாப்பாக எடுத்துக்கொண்டு பயணத்தை தொடங்குங்கள்.",
+      "rating": 4.9,
+      "ratingCount": 1749,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 20,
+     "lo": 8,
+     "mm": 1.1
+    },
+    {
+     "hi": 19,
+     "lo": 9,
+     "mm": 0
+    },
+    {
+     "hi": 19,
+     "lo": 9,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Lakefront Home Hotel",
+    "rating": 4.9,
+    "ratingCount": 1749,
+    "address": "Lake Boat House, 1/A, Woodcock Rd, opposite Ooty, Kathadimattam, Ooty, Tamil Nadu 643001, India",
+    "phone": "+91 93856 20698",
+    "website": "http://www.lakefronthomehotel.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhcU2AsXGnN71N73uHNyaBwhwbCY-Ku1CxBjQ3Z7AYfFShJog5BBuSRZJj_QXdC52__TfRMFL50MECJ06KENS2yW84-ca6e_0yA7DzeMk2rCIOWm1Wsjj-Vy_Q5nzybONVITUMMR2txwKfA",
+    "type": "Hotel"
+   },
+   {
+    "title": "Beverly villa ooty",
+    "rating": 4.8,
+    "ratingCount": 6397,
+    "address": "Beverly villa, near new era school, Pudumund, Ooty, Tamil Nadu 643001, India",
+    "phone": "+91 75985 25999",
+    "website": "http://www.beverlyvilla.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgqKkHgfNNIOS8UTC0Nf9nJ7QvgfCMoy2rzbDwr1esNBWw4h1_hOgUjQVuK-ljKki-OmEdcCaCo0ej3mRCYgSx-8ds_mqPgz71D6hHXIdckW1gdMfEW2M8rWTySWijl17cVqV1i",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Byke Select - Sunshine Grand | (Pan India Pure Veg Hotel Chain)",
+    "rating": 4.7,
+    "ratingCount": 10387,
+    "address": "162, Thalayathimund Rd, near Aavin Milk Dairy, Thalayathimund, Ooty, Tamil Nadu 643001, India",
+    "phone": "+91 75061 11728",
+    "website": "https://thebyke.com/hotels-in-ooty/the_byke_sunshine_grand",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjxtiLhgGiUBdiCMcIIt2lLwAtNMHeShZQUMrvfXqJknpw7pWzrzxZrwxQ2VGKI1Eil4k9pllzUNrRDl9659GdOE4hL_5FNml4hN5PqnKjrFcnWUBTBNtjRhj7s4Zf-sce8lsB1mVuAVrVJ",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Zostel Ooty",
+    "rating": 4.7,
+    "ratingCount": 8674,
+    "address": "Minerva House, 217, Dasaprakash Rd, opp. Nizam School, behind Mahindra Club Derby Garden, Fern Hill, Ooty, Tamil Nadu 643001, India",
+    "phone": "+91 44 4011 5836",
+    "website": "https://www.zostel.com/zostel/ooty/ooty-otyh641/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhzWxStsuXTl7YvKIwYBHQFALzkJcO4LXGt2j3wPEhWrwO49WL6_RJiGHPeiA-oozOKrxLw_1iLjYEffbZ6UYQLdom2TSauxa0hTE8Up1f-oKdYwmgcvmQEpEB5QvR20RoOhJz_1Q",
+    "type": "Hostel"
+   },
+   {
+    "title": "Meraki Maison",
+    "rating": 4.8,
+    "ratingCount": 868,
+    "address": "Sylks Rd, near Taj savoy, hilbunk, Ooty, Tamil Nadu 643001, India",
+    "phone": "+91 81100 13121",
+    "website": "https://www.merakimaison.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjZiETl1wOmdNWKjVoARvZtT8tLJv9sKMGlLIEiaxzG1-kC3RX2psqNaQJoZv_g1evtF-qjxViOYEBChS7YdkAmU6BpyuSpoBqlm1wNcCN8fZ1WPjJRAdpU7L_6QS_-Ve3NsnsUVLgkcnQI",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Chennai To Ooty Trains | Book From 13 Trains, Timetable, ...",
+    "https://www.makemytrip.com/railways/chennai-ooty-train-tickets.html"
+   ],
+   [
+    "Chennai to Ooty Trains | 30 Trains with Timings, Price and ...",
+    "https://www.redbus.in/train-tickets/chennai-to-ooty-trains"
+   ],
+   [
+    "Flight tickets from Chennai to Ooty - Skyscanner",
+    "https://www.skyscanner.co.in/routes/maa/32582137/chennai-to-ooty.html"
+   ],
+   [
+    "Chennai to Ooty - Multiple Options To Reach By Cab, Bus, ...",
+    "https://www.makemytrip.com/routeplanner/chennai-ooty.html"
+   ],
+   [
+    "Chennai to Ooty Bus – Book from 23 Buses ...",
+    "https://www.redbus.in/bus-tickets/chennai-to-ooty"
+   ],
+   [
+    "Chennai to Ooty Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/chennai-ooty-bus-ticket-booking.html"
+   ],
+   [
+    "Ooty Local Taxi Tariff",
+    "http://www.ootycabservice.com/ooty-local-taxi-tariff/"
+   ],
+   [
+    "Taxi Services In Ooty Near You | New Cabs & On-Time ...",
+    "https://www.makemytrip.com/car-rental/ooty-city-cabs.html"
+   ],
+   [
+    "Best time to visit Ooty: Weather, festivals and places to visit",
+    "https://www.skyscanner.co.in/destinations/advice/the-best-time-to-visit-ooty"
+   ],
+   [
+    "Events & Festivals | The Nilgiris District, Tamilnadu | India",
+    "https://nilgiris.nic.in/tourism/events-festivals/"
+   ],
+   [
+    "Ooty Tourist Places: Top 15 with Timings, Entry Fees ...",
+    "https://www.travel2ooty.com/ooty-tourist-places.aspx"
+   ],
+   [
+    "1 Day \"Ooty Town Tour\" | Local Sightseeing Itinerary & Price",
+    "https://ootytours.in/1-day-ooty-town-tour"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 562
+ }
+}

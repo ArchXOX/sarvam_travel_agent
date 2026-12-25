@@ -1,0 +1,391 @@
+{
+ "case": "Srinagar to Gulmarg 1d Urdu",
+ "version": "v3.0",
+ "at": "2026-12-25T22:04:14",
+ "ok": true,
+ "seconds": 6.2,
+ "retries": 1,
+ "errors": [
+  "day:6_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 1,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"The Khyber Himalayan Resort & Spa\", \"29RP+R2, Hotel Khyber Rd, Forest Block, Jammu and Kashmir 193403\", \"Upscale ski-in/ski-out hotel with dining & views of the Himalayas, plus a luxe spa & an indoor pool.\"], [\"Hotel Royal Castle | 4 Star Hotel in Gulmarg Kashmir\", \"Gulmarg Road, Gulmarg, Nagbal, Jammu and Kashmir 193403\", \"\"], [\"THE VINTAGE GULMARG\", \"2739, Circular Road, Gulmarg, Jammu and Kashmir 193403\", \"Stylish rooms & suites in a contemporary venue featuring a spa, a restaurant & a cafe.\"], [\"Shaw Inn by Stay Pattern - Gulmarg\", \"Resort Road, next to Gondola, Gulmarg, Jammu and Kashmir 193403\", \"Simply furnished rooms in a laid-back mountain hotel with a game room, a lounge & a restaurant.\"], [\"Hotel Pine Spring Gulmarg\", \"next to Gondola, Gulmarg, Jammu and Kashmir 193403\", \"Unassuming quarters with balconies in an informal mountain hotel offering a restaurant.\"], [\"Hotel Heevan Retreat\", \"Heevan Retreats Rd, Gulmarg, Jammu and Kashmir 193403\", \"Woodsy-chic hotel featuring warm quarters & a restaurant, plus a garden with mountain views.\"], [\"Hotel Pine Palace Platinum Gulmarg\", \"Resort Road, near Gondala, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Gulmarg Ski Hill Resort\", \"next to Gondola, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Villa Test GMB\", \"Villa No 11C, Besides Sheraz Villa Hajibal Khaipora, Road, near Camp, Tangmarg, Ziran, Jammu and Kashmir 193402\", \"\"], [\"Roseland Cottage Gulmarg\", \"Ski Institute Rd, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"The Gulmarg Palace\", \"Tangmarg, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Sunset View Gulmarg\", \"Forest Check Post, Near, Hard Madam, Tangmarg, Jammu and Kashmir 193121\", \"\"], [\"GULMARG SERENITY\", \"Tangmarg, Druroo, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Max Villa Guest House Gulmarg road Tangmarg\", \"Gulmarg Road, Iqbal Colony Rd, Tangmarg, Jammu and Kashmir 193402\", \"\"], [\"Cliffside cottage\", \"Tangmarg, Qazipora, Jammu and Kashmir 193402\", \"\"], [\"Sarwa Cottage Gulmarg\", \"Drung Rd, Mohyen, Baramulla, Jammu and Kashmir 193402\", \"\"], [\"The Cherry Woods.\", \"3CR9+GH7, Baddipora, Warpora, Jammu and Kashmir 193402\", \"\"], [\"Yaarana Himalayan Nest\", \"3CHM+PCW, Tangmarg, Sawan, Jammu and Kashmir 193402\", \"\"], [\"The Himalayan Inn Homestay\", \"Devedrager, opposite Devedrager Main road, near jio tower, Gulmarg, Tangmarg, Jammu and Kashmir 193121\", \"\"], [\"Hotel ID Villa\", \"3C8V+WFM, Srinagar - Gulmarg Rd, Iqbal Colony, Tangmarg, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"The Khyber Himalayan Resort & Spa\", \"29RP+R2, Hotel Khyber Rd, Forest Block, Jammu and Kashmir 193403\", \"Upscale ski-in/ski-out hotel with dining & views of the Himalayas, plus a luxe spa & an indoor pool.\"], [\"THE VINTAGE GULMARG\", \"2739, Circular Road, Gulmarg, Jammu and Kashmir 193403\", \"Stylish rooms & suites in a contemporary venue featuring a spa, a restaurant & a cafe.\"], [\"Shaw Inn by Stay Pattern - Gulmarg\", \"Resort Road, next to Gondola, Gulmarg, Jammu and Kashmir 193403\", \"Simply furnished rooms in a laid-back mountain hotel with a game room, a lounge & a restaurant.\"], [\"Hotel Pine Spring Gulmarg\", \"next to Gondola, Gulmarg, Jammu and Kashmir 193403\", \"Unassuming quarters with balconies in an informal mountain hotel offering a restaurant.\"], [\"Hotel Heevan Retreat\", \"Heevan Retreats Rd, Gulmarg, Jammu and Kashmir 193403\", \"Woodsy-chic hotel featuring warm quarters & a restaurant, plus a garden with mountain views.\"], [\"Hotel Pine Palace Platinum Gulmarg\", \"Resort Road, near Gondala, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"The Gulmarg Palace\", \"Tangmarg, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Hotel ID Villa\", \"3C8V+WFM, Srinagar - Gulmarg Rd, Iqbal Colony, Tangmarg, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"WANI GUEST HOUSE\", \"3F2M+GM4, Chandil, Jammu and Kashmir 193404\", \"\"], [\"MUNSHI'S - Hotel and Restaurant\", \"Srinagar - Gulmarg Rd, near J&K BANK, Tangmarg, Jammu and Kashmir 193402\", \"\"], [\"GULMARG WOODS\", \"29XP+FJX Helipad, Outer Gulmarg Rd, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Rosewood Hut/Hotel\", \"Reservoir Path, Gulmarg, Jammu and Kashmir 193403\", \"Warm quarters in a down-to-earth ski-in/ski-out hotel with mountain views, dining & a tea lounge.\"], [\"HOTEL GULMARG HILLS\", \"near Helipad, Gondola, Gulmarg, Forest Block, Jammu and Kashmir 190034\", \"\"], [\"Highlands Park\", \"Church Road, Gulmarg, Jammu and Kashmir 193403\", \"Laid-back hotel featuring a bar, a restaurant & a lounge, as well as valley views.\"], [\"The FrozenFall Resort - Gulmarg\", \"2CQ5+5MV, Drung, Jammu and Kashmir 193403\", \"\"], [\"Kolahoi Green Heights\", \"Gandola Road, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"Laid-back hotel offering a lounge, a garden & mountain views, as well as breakfast.\"], [\"Gulmarg peak view\", \"Gulmarg Gulmarg Road , Wahipora, Tangmarg, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Lupin Gulmarg\", \"Outer Circular Road, Gulmarg, Nagbal, Jammu and Kashmir 193403\", \"\"], [\"Hotel Hilltop\", \"Gandola Rd, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Pride Resort\", \"Himalayan Guest House, near Hotel Rosewood, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"The Gulmarg Cafeteria Cafe and Resturant\", \"Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"1860 Restaurant\", \"First Floor, 2739, Circular Road, Gulmarg, Nagbal, Jammu and Kashmir 193403\", \"\"], [\"New lala restaurant\", \"393X+7G6, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Miasa Cafe\", \"29WQ+C2C, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Hill Point Fast Food\", \"Gulmarg main market, near exchange, Srinagar, Jammu and Kashmir 193403\", \"\"], [\"SALAM E WAZWAN Gulmarg\", \"Gulmarg Road, Gokhama Rd, Kunzer, Gulmarg, Jammu and Kashmir 193404\", \"\"], [\"Northwind Cafe, Gulmarg\", \"Gulmarg Rd, No 3, Main Market, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Bakshi Restaurant & Cafe\", \"near Police Station, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"White Mountain Cafe\", \"Shop no 05, Sahara market, opposite Hotel Yemberzal, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gareeb Nawaz Restaurant Gulmarg\", \"Main Market, Gulmarg Road, near J&K Bank, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"The Khyber Himalayan Resort & Spa\", \"29RP+R2, Hotel Khyber Rd, Forest Block, Jammu and Kashmir 193403\", \"Upscale ski-in/ski-out hotel with dining & views of the Himalayas, plus a luxe spa & an indoor pool.\"], [\"Pandit Brothers Vegetarian Dhaba\", \"near New Police Station, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg coffee House\", \"alambal road, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Punjabi Rasoi Veg And Jain Foods\", \"near Pine View Resort And Restaurant In, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Old Punjabi Dhaba - Gulmarg\", \"Shop no.1, near Yamberzal hotel, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Royal vaishno Dhaba\", \"Main Market, near BAKSHI RESTAURANT, Gulmarg, Forest Block, Jammu and Kashmir 193401\", \"\"], [\"SNOWLEAF RESTAURANT\", \"Main Market, Gulmarg, Forest Block, Jammu and Kashmir 193402\", \"\"], [\"Zaffran Restaurant ( Multi-Cuisine Restaurant)\", \"Magam, Chichilora, Gulmarg-Tangmarg Highway, Jammu and Kashmir 193401\", \"\"], [\"BRAVA\", \"29VM+7XQ Khyber, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Punjabi pine valley restaurant Gulmarg\", \"Main Market, near public toilet nd gareeb nawaz resturant, Gulmarg, Forest Block, Jammu and Kashmir 193101\", \"\"], [\"The Gulmarg Cafeteria Cafe and Resturant\", \"Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"White Mountain Cafe\", \"Shop no 05, Sahara market, opposite Hotel Yemberzal, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Miasa Cafe\", \"29WQ+C2C, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Northwind Cafe, Gulmarg\", \"Gulmarg Rd, No 3, Main Market, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Bakshi Restaurant & Cafe\", \"near Police Station, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg coffee House\", \"alambal road, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Hill Point Fast Food\", \"Gulmarg main market, near exchange, Srinagar, Jammu and Kashmir 193403\", \"\"], [\"Cafe Gulmarg Third Pole Gulmarg\", \"Main Market, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"New lala restaurant\", \"393X+7G6, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Igloo Cafe Gulmarg\", \"Kolahoi Green, Heights Lawn, opposite Ice Rink, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Beans and Buns gulmarg\", \"Gulmarg Wildlife Sanctuary, Main Market, Gulmarg, Forest Block, Jammu and Kashmir 193402\", \"\"], [\"1860 Restaurant\", \"First Floor, 2739, Circular Road, Gulmarg, Nagbal, Jammu and Kashmir 193403\", \"\"], [\"Gareeb Nawaz Restaurant Gulmarg\", \"Main Market, Gulmarg Road, near J&K Bank, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg Road House Cafe & Restaurant\", \"Kunzer, Jammu and Kashmir 193404\", \"\"], [\"Dana Pani\", \"29XJ+86V, Gulmarg, 193403\", \"\"], [\"Eleven Miles The Cafe and Grill\", \"NH Gulmarg Road Chandilora, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Kolahoi Panorama Café & Restaurant\", \"1, Gandola 2 Phase Path, Gulmarg, 193403\", \"\"], [\"Chinar Dhaba and Cafe Gulmarg\", \"near Shiv Mandir - Parking Lot, Gulmarg, Forest Block, Jammu and Kashmir 193402\", \"\"], [\"Jammu and Kashmir - Gulmarg Club\", \"392M+G77, Outer Gulmarg Rd, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"ALPINE RESTAURANT and cafe\", \"Gulmarg, Forest Block, 193403\", \"\"], [\"Gulmarg Tourist Spot\", \"393X+574, Gulmarg Road, Gulmarg, Forest Block, 193403\", \"\"], [\"Kashmir gulmarg\", \"29XJ+5C6, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"ROYALSKIERGULMARG\", \"Srinagar, Gulmarg, Jammu and Kashmir 193402\", \"\"], [\"Strawberry Valley\", \"399F+H97, Alva Farm Road, Strawberry Valley, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Little Gulmarg\", \"Strawberry valley, near children's Park, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Buta Pathri\", \"396H+CH9, Bota Pathri Rd, Gulmarg, 193403\", \"\"], [\"Kongdori\", \"29WM+7PQ, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Apharwat Gondola\", \"29J8+PRP, Gulmarg, Forest Block, 193403\", \"\"], [\"Gulmarg Wildlife Sanctuary\", \"38JW+RR2, District Baramulla, Gulmarg, Jammu and Kashmir 193403\", \"Musk deer inhabit this scenic area known as a popular destination for skiing & other winter sports.\"], [\"Gulmarg Ski Point\", \"Gulmarg Road, near Police Station, Forest Block, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg Ski Point\", \"29WJ+2CR, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg\", \"392W+8CP, Gulmarg, Forest Block, 193403\", \"\"], [\"Drung Waterfall\", \"Drung, Jammu and Kashmir 193402\", \"\"], [\"Gulmarg Park\", \"393X+VQG, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Kongdoori Phase 1\", \"Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"Mountain recreation area featuring a panoramic gondola & skiing & snowboarding in winter.\"], [\"View point gulmarg\", \"29WX+HRF, Gulmarg Road, Gulmarg, Forest Block, 193403\", \"\"], [\"Shiv Mandir\", \"29XJ+85X, Gulmarg, 193403\", \"\"], [\"Gulmarg View Point\", \"29XQ+MM9, Forest Block, 193403\", \"\"], [\"Gandola Ride Centre\", \"29XR+494, Gulmarg Road, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Kashmir Heli\", \"Ski shop, road, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg Tourist Spot\", \"393X+574, Gulmarg Road, Gulmarg, Forest Block, 193403\", \"\"], [\"Gulmarg Ski Point\", \"Gulmarg Road, near Police Station, Forest Block, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Gulmarg Wildlife Sanctuary\", \"38JW+RR2, District Baramulla, Gulmarg, Jammu and Kashmir 193403\", \"Musk deer inhabit this scenic area known as a popular destination for skiing & other winter sports.\"], [\"Gulmarg Gondola\", \"Alambal Road, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"The world's second longest & second highest cable car 14,000 above sea level with picturesque views.\"], [\"Kongdoori Phase 1\", \"Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"Mountain recreation area featuring a panoramic gondola & skiing & snowboarding in winter.\"], [\"Kashmir gulmarg\", \"29XJ+5C6, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Strawberry Valley\", \"399F+H97, Alva Farm Road, Strawberry Valley, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Shiv Mandir\", \"29XJ+85X, Gulmarg, 193403\", \"\"], [\"Kongdori\", \"29WM+7PQ, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"Drung Waterfall\", \"Drung, Jammu and Kashmir 193402\", \"\"], [\"Buta Pathri\", \"396H+CH9, Bota Pathri Rd, Gulmarg, 193403\", \"\"], [\"Gulmarg View Point\", \"29XQ+MM9, Forest Block, 193403\", \"\"], [\"Gul- A - Seum (Gulmarg army museum)\", \"29XJ+86V, Gulmarg, Jammu and Kashmir 193403\", \"\"], [\"Apharwat Gondola\", \"29J8+PRP, Gulmarg, Forest Block, 193403\", \"\"], [\"Explore gulmarg\", \"gondola, Gulmarg, Forest Block, Jammu and Kashmir 193403\", \"\"], [\"View point gulmarg\", \"29WX+HRF, Gulmarg Road, Gulmarg, Forest Block, 193403\", \"\"], [\"Gulmarg\", \"392W+8CP, Gulmarg, Forest Block, 193403\", \"\"], [\"Gulmarg Army Museum\", \"3C52+78G, Nagbal, Jammu and Kashmir 193403\", \"\"], [\"Gandola 2nd Phase Afarwat Station\", \"Apharwat, Gulmarg, Jammu and Kashmir\", \"\"], [\"Vare-Kanoul Nag /Frozen Lake 2/Alpathar Lake\", \"28CC+6CP, Apharwat, Gulmarg, Jammu and Kashmir 193403\", \"\"]], [{\"searchParameters\": {\"q\": \"Srinagar to Gulmarg train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Srinagar to Gulmarg - Reach By Cab\", \"link\": \"https://www.makemytrip.com/routeplanner/srinagar-gulmarg.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › srinagar-...\", \"snippet\": \"Gulmarg is approximately 50+ kms from Srinagar. How long does it take to reach Gulmarg from Srinagar? It takes approximately 2 hours to reach Gulmarg from ...\", \"position\": 1}, {\"title\": \"Srinagar to Gulmarg -> Distance, Car, Road, Train, Flight ...\", \"link\": \"https://www.holidify.com/places/gulmarg/how-to-reach/srinagar-to-gulmarg-2112.html\", \"displayedLink\": \"https://www.holidify.com › gulmarg › how-to-reach › s...\", \"snippet\": \"Srinagar to Gulmarg Travel Time, 1h 31min. How to reach Gulmarg from ... As of now, there is no direct train connectivity from Srinagar to Gulmarg. 5 ...\", \"position\": 2}, {\"title\": \"Srīnagar to Gulmarg - 7 ways to travel via train, taxi, plane, ...\", \"link\": \"https://www.rome2rio.com/s/Sr%C4%ABnagar/Gulmarg\", \"displayedLink\": \"https://www.rome2rio.com › Srīnagar › Gulmarg\", \"snippet\": \"The best way to get from Srīnagar to Gulmarg without a car is to taxi and train which takes 19h 53m and costs ₹3,700 - ₹9,000. ... How long does it take to get ...\", \"position\": 3}, {\"title\": \"Srinagar To Gulmarg Full Information By MSVlogger EP 9\", \"link\": \"https://www.youtube.com/watch?v=YDFrfiuwxpg\", \"displayedLink\": \"6L+ views  ·  5 years ago\", \"snippet\": \"Srinagar To Gulmarg Full Information By MSVlogger EP 9 • MS Vlogger Instagram : https://www.instagram.... • MS Vlogger Facebook Page ...\", \"date\": \"5 years ago\", \"position\": 4}, {\"title\": \"Srinagar to Gulmarg Distance: 52.9 Km, Time and Taxi Fare\", \"link\": \"https://www.dreamvalleytravels.com/blog/srinagar-to-gulmarg-distance\", \"displayedLink\": \"https://www.dreamvalleytravels.com › Travel Journal\", \"snippet\": \"Srinagar to Gulmarg Distance Is 52.9 Km, About 1 Hour 47 Minutes by Road. Get Taxi Fares, Winter Road Tips, Travel Options and Where to ...\", \"date\": \"8 Dec 2026\", \"position\": 5}, {\"title\": \"Srinagar – Sonmarg – Gulmarg – Pahalgam (EHA028Y)\", \"link\": \"https://www.irctctourism.com/pacakage_description?packageCode=EHA028Y\", \"displayedLink\": \"https://www.irctctourism.com › pacakage_description\", \"snippet\": \"Duration. 5 Nights/ 6 Days ; Destination Covered. Srinagar – Sonmarg – Gulmarg – Pahalgam ; Date of Journey. 12.04.2026 (Sunday) - 17.04.2026 (Friday) ; Hotel ...\", \"position\": 6}, {\"title\": \"Srinagar to Gul Trains - 1 Trains Ticket Price, Time Table, ...\", \"link\": \"https://www.ixigo.com/by-train-rail/srinagar-to-gul-by-train\", \"displayedLink\": \"https://www.ixigo.com › srinagar-to-gul-by-train\", \"snippet\": \"The first train from Srinagar to Gul is 14688 BDGM SVDK EXP. This train takes about 03:59 to reach Gul. It leaves Srinagar SINA at 07:35 and reaches Gul SWKE at ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 7}, {\"title\": \"Distance Between Srinagar to Gulmarg\", \"link\": \"https://www.yatra.com/distance-between/distance-from-srinagar-to-gulmarg.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Srinagar to Gulmarg by Flight is, 39 Kms ; Travel Time from Srinagar to Gulmarg by Road is, 1:50 hrs ; Nearest Airport in Srinagar, Srinagar ...\", \"position\": 8}, {\"title\": \"Srinagar to Mandal Garh train tickets\", \"link\": \"https://www.redbus.in/train-tickets/srinagar-to-mandal-garh-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"The first train from Srinagar to Mandal Garh is MEWAR EXPRESS (12963) departing at 01:30 from Bundi (BUDI). The last train from Srinagar to Mandal Garh is KOTA ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Srinagar to Gulmarg flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight Tickets to Gulmarg - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/flights-to/32695320/cheap-flights-to-gulmarg.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Jammu and Kashmir\", \"snippet\": \"Fly into: Srinagar Airport ; Distance to Gulmarg: 36.0 km ; Average flight time: 1 hr, 55 mins ; Most popular airline: IndiGo ; Cheapest flight found: ₹ 5,719.\", \"position\": 1}, {\"title\": \"Srinagar to Gulmarg -> Distance, Car, Road, Train, Flight ...\", \"link\": \"https://www.holidify.com/places/gulmarg/how-to-reach/srinagar-to-gulmarg-2112.html\", \"displayedLink\": \"https://www.holidify.com › gulmarg › how-to-reach › s...\", \"snippet\": \"Srinagar to Gulmarg by Flight Gulmarg does not have its own airport, and the nearest major airport is Sheikh ul-Alam International Airport in Srinagar.\", \"position\": 2}, {\"title\": \"Srīnagar to Gulmarg - 7 ways to travel via train, taxi, plane, ...\", \"link\": \"https://www.rome2rio.com/s/Sr%C4%ABnagar/Gulmarg\", \"displayedLink\": \"https://www.rome2rio.com › Srīnagar › Gulmarg\", \"snippet\": \"The cheapest way to get from Srīnagar to Gulmarg costs only $53, and the quickest way takes just 7¾ hours. fly which takes 7h 50m and costs ₹11,000 - ₹23,000. ...\", \"position\": 3}, {\"title\": \"Srinagar To Gulbarga Flights\", \"link\": \"https://www.easemytrip.com/flights/srinagar-sxr-to-gulbarga-gbi/\", \"displayedLink\": \"https://www.easemytrip.com › Flights › Flights\", \"snippet\": \"Things to Know Before Booking Srinagar to Gulbarga Flights. 1. Best time to book: Fares tend to be lowest when booked roughly 3 to 6 weeks ahead of departure.\", \"position\": 4}, {\"title\": \"Srinagar To Gulbarga Flights\", \"link\": \"https://www.yatra.com/flight-schedule/srinagar-to-gulbarga-flights.html\", \"displayedLink\": \"https://www.yatra.com › Flights › Flight Schedule\", \"snippet\": \"One-way Srinagar to Gulbarga flight fare typically ranges from ₹3,900 to ₹12,000, while round-trip fares fall between ₹11,500 and ₹22,000 ...\", \"date\": \"13 Dec 2026\", \"position\": 5}, {\"title\": \"Srinagar Airport to Gulmarg Distance: Route, Time & Fare\", \"link\": \"https://www.hotelgulmarghouse.com/blog/srinagar-airport-to-gulmarg-distance\", \"displayedLink\": \"https://www.hotelgulmarghouse.com › Blog\", \"snippet\": \"Srinagar airport to Gulmarg distance is about 56 to 60 km, a 2 to 2.5 hour drive. See route stages, taxi fares, snow rules and flight timing\", \"date\": \"9 Dec 2026\", \"position\": 6}, {\"title\": \"Distance Between Srinagar to Gulmarg\", \"link\": \"https://www.yatra.com/distance-between/distance-from-srinagar-to-gulmarg.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Srinagar to Gulmarg by Flight is, 39 Kms ; Travel Time from Srinagar to Gulmarg by Road is, 1:50 hrs ; Nearest Airport in Srinagar, Srinagar ...\", \"position\": 7}, {\"title\": \"Srinagar to Bagdogra Flights, Fares ...\", \"link\": \"https://www.makemytrip.com/flights/srinagar-bagdogra-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Flights from Srinagar to Bagdogra take approximately 4h 30m on non-stop services. One-way fares on MakeMyTrip start at ₹9394 for travel on 12 Jan 2027. Booking ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 8}, {\"title\": \"Srinagar Airport to Sonmarg Gulmarg\", \"link\": \"https://www.air.irctc.co.in/srinagar-airport-to-gulmarg\", \"displayedLink\": \"https://www.air.irctc.co.in › srinagar-airport-to-gulmarg\", \"snippet\": \"A: It takes about 1.2 hours to reach Gulmarg from the nearest airport that is the Srinagar International Airport (SXR). This distance via road is roughly 56 km.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Srinagar to Gulmarg bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Srinagar to Gulmarg -> Distance, Car, Road, Train, Flight ...\", \"link\": \"https://www.holidify.com/places/gulmarg/how-to-reach/srinagar-to-gulmarg-2112.html\", \"displayedLink\": \"https://www.holidify.com › gulmarg › how-to-reach › s...\", \"snippet\": \"This 50-kilometer road trip takes around 2 hours, ₹12,500/person. Around 1.5 to 2 hours. Price: INR 2000-2500. This entire bus journey takes approximately 5 to ...\", \"position\": 1}, {\"title\": \"Srinagar to Gulmarg - Reach By Cab\", \"link\": \"https://www.makemytrip.com/routeplanner/srinagar-gulmarg.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › srinagar-...\", \"snippet\": \"approximately 2 hours, Starting at ₹5,388/N … approximately 50+ kms from Srinagar. It takes approximately 2 hours to reach Gulmarg from Srinagar by Cab.\", \"position\": 2}, {\"title\": \"Srinagar to Gulmarg bus service | EtourismKashmir.com\", \"link\": \"https://etourismkashmir.com/srinagar-to-gulmarg-bus-service/\", \"displayedLink\": \"https://etourismkashmir.com › Articles\", \"snippet\": \"A: Expect roughly ₹180–₹420 one-way per person: ₹80–₹120 for the bus to Tangmarg and ₹100–₹300 for the shared cab to Gulmarg, higher during heavy snowfall ...\", \"position\": 3}, {\"title\": \"Srinagar to Gulmarg Distance: 52.9 Km, Time and Taxi Fare\", \"link\": \"https://www.dreamvalleytravels.com/blog/srinagar-to-gulmarg-distance\", \"displayedLink\": \"https://www.dreamvalleytravels.com › Travel Journal\", \"snippet\": \"Srinagar to Gulmarg Distance Is 52.9 Km, About 1 Hour 47 Minutes by Road. plan for 2 to 2.5 hours, Drive time About 1 h 47 min in clear. Read ...\", \"date\": \"8 Dec 2026\", \"position\": 4}, {\"title\": \"Passenger Services\", \"link\": \"https://www.jksrtc.co.in/passenger.php\", \"displayedLink\": \"https://www.jksrtc.co.in › passenger\", \"snippet\": \"Jammu Srinagar Non-AC Seating ₹ 675 ₹ 675 ₹ 550 ₹ 397 2. Srinagar Sonmarg Non-AC Seating. Sonmarg Srinagar Non-AC Seating ₹ 496. Phone: 0191-2476290,\", \"position\": 5}, {\"title\": \"Srinagar to Gulmarg: Distance, Taxi Price & Things to Do (2026)\", \"link\": \"https://mirhatourandtravels.com/blog/srinagar-to-gulmarg\", \"displayedLink\": \"https://mirhatourandtravels.com › Blog\", \"snippet\": \"Gulmarg is about 50 km from Srinagar, a drive of 1.5 to 2 hours. A taxi for the day trip costs roughly ₹3,000–3,500 in a sedan or ...\", \"date\": \"9 Oct 2026\", \"position\": 6}, {\"title\": \"Srinagar to Gulmarg Distance, Drive Time & Winter Road ...\", \"link\": \"https://viakashmir.in/blog/srinagar-to-gulmarg-drive-stops-2026\", \"displayedLink\": \"https://viakashmir.in › Kashmir Pulse\", \"snippet\": \"Srinagar to Gulmarg distance is 50 to 56 km, 1.5 to 2 hours. ₹15,000 per person. One fixed price per person, a private cab and sightseeing. ...\", \"date\": \"7 hours ago\", \"position\": 7}, {\"title\": \"Srinagar to Gulmarg, Pahalgam and Sonmarg: Distance, ...\", \"link\": \"https://suzutravels.com/srinagar-to-gulmarg-pahalgam-sonmarg-distance/?srsltid=AY6E962mPyw41ikHlBi-7yeJOOkbGg6XAwlhQ-HpElHCy6SZq0btZSIT\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"From Srinagar, Gulmarg is about 50 km (1.5–2 hours) a one-way drop at ₹2,499 … ~50 km, 1.5–2 hrs. one-way from ₹2,499 / ₹3,299 / ₹4,499. a one- ...\", \"date\": \"5 Nov 2026\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gulmarg local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Srinagar To Gulmarg Cab at ₹1415 and Get Upto 500 Off*\", \"link\": \"https://www.makemytrip.com/car-rental/srinagar-gulmarg-cab-services.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Prices start at just ₹1415, with premium rides available up to ₹4040. Use promo code CABTRIP to save up to ₹500.\", \"rating\": 4.3, \"ratingCount\": 172855, \"position\": 1}, {\"title\": \"Gulmarg Fixed Rates for Tourists: Vehicle ₹2430 in Kashmir\", \"link\": \"https://www.facebook.com/triconholidays/posts/-gulmarg-introduces-fixed-rates-for-tourists-%EF%B8%8F-vehicle-2500-snow-boots-120%EF%B8%8F-suv-/1145828464879905/\", \"displayedLink\": \"4 reactions  ·  1 week ago\", \"snippet\": \"Gulmarg introduces fixed rates for tourists! ❄️ Vehicle: ₹2500 Snow boots: ₹120 ⛓️ SUV chains: ₹600 ⛓️ Small vehicle chains: ...\", \"date\": \"1 week ago\", \"position\": 2}, {\"title\": \"Gulmarg Local Sightseeing Taxi Rates\", \"link\": \"https://vargiskhan.com/log/gulmarg-taxi-rates-gulmarg-local-sightseeing-taxi-rates/\", \"displayedLink\": \"https://vargiskhan.com › Home › Jammu & Kashmir\", \"snippet\": \"If you booked a tempo traveler for Gulmarg, it will cost you about Rs. 3500 for a same-day return trip and Rs. 6000 for a 2-day trip. Taxi Fares ...\", \"date\": \"16 Jun 2024\", \"position\": 3}, {\"title\": \"Top Bike On Rent Indian in Gulmarg\", \"link\": \"https://www.justdial.com/Gulmarg/Bike-On-Rent-Indian-in-Gulmarg/nct-11664380\", \"displayedLink\": \"https://www.justdial.com › ... › Bike On Rent in Gulmarg\", \"snippet\": \"Renting a bike is generally much cheaper than hiring a taxi or taking public transportation. You can save a lot of money on transportation costs, hailing a ...\", \"position\": 4}, {\"title\": \"Gulmarg union taxi stand rates\", \"link\": \"https://travelmykashmir.com/gulmarg-union-taxi-stand-rates/\", \"displayedLink\": \"https://travelmykashmir.com › gulmarg-union-taxi-stan...\", \"snippet\": \"Gulmarg Union Taxi Rates (Updated 2027) ; Drung Waterfall (Return), ₹3,000, ₹3,800 ; Gulmarg Local Points (Outer Circuit), ₹1,500, ₹2,000 ; Gulmarg to ...\", \"position\": 5}, {\"title\": \"Taxi Service in Gulmarg\", \"link\": \"https://www.trivenicabs.in/gulmarg\", \"displayedLink\": \"https://www.trivenicabs.in › gulmarg\", \"snippet\": \"local 4 hr/40 km ₹2200. Rate ₹11/km Vehicles. Book instantly by calling +91-7668570551 or WhatsApp — no advance payment required.\", \"date\": \"26 Nov 2026\", \"position\": 6}, {\"title\": \"Srinagar car rental 2026 - 2027 - BOOK YOUR TAXI\", \"link\": \"https://www.srutitravels.com/jammu-and-kashmir-tours/srinagar-taxi-rates/\", \"displayedLink\": \"https://www.srutitravels.com › jammu-and-kashmir-tours\", \"snippet\": \"Srinagar Taxi Rates 2026-2027 ; Srinagar to gulmarg, 2 days, Rs. 4400/- ; Sonamarg day trip, Same day, Rs. 2200/- ; Srinagar to Yusmarg, Same day, Rs. 2200/- ...\", \"position\": 7}, {\"title\": \"Gulmarg Union Taxi Stand Rates 2027 - Kashmir cab service\", \"link\": \"https://kashmircab.services/gulmarg-union-taxi-stand-rates/\", \"displayedLink\": \"https://kashmircab.services › gulmarg-union-taxi-stand-...\", \"snippet\": \"Gulmarg internal sightseeing typically costs ₹3,500–₹4,000 per vehicle (Sumo/Tavera) for a full-day circuit. Sedans and hatchbacks cost around ₹2,800–₹3,200.\", \"position\": 8}, {\"title\": \"No taxi union issues, No fixed time schedules, No “yeh allowed ...\", \"link\": \"https://www.instagram.com/reel/DXE7JpyMtC8/\", \"displayedLink\": \"140+ likes  ·  8 months ago\", \"snippet\": \"Regular Kashmir Taxi Charges (Per Day) • Sedan: ₹2,500 • Innova: ₹3,500 • Innova Crysta: ₹4,000 • Tempo Traveller: ₹6,000 ❄️ Gulmarg ...\", \"date\": \"8 months ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gulmarg festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Kashmir Honeymoon in March 2027: Snow & Itinerary\", \"link\": \"https://travelcoffee.in/blog/kashmir-honeymoon-in-march\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Gulmarg Weather in March Gulmarg stays colder because it sits much higher, which is why it holds snow longer, with slush at the base and better ...\", \"date\": \"9 Dec 2026\", \"position\": 1}, {\"title\": \"Gulmarg in March 2027: Last Snow, Skiing and Spring\", \"link\": \"https://viakashmir.in/blog/gulmarg-in-march-guide\", \"displayedLink\": \"https://viakashmir.in › Kashmir Pulse\", \"snippet\": \"Gulmarg in March: weather and snow ; Day high, About 4°C ; Night low, About -3°C ; Coldest night recorded, About -18°C ; Fresh snow in the month ...\", \"date\": \"15 Dec 2026\", \"position\": 2}, {\"title\": \"Kashmir in March 2027: Weather, Places and Travel Guide\", \"link\": \"https://pandatoursandtravels.com/kashmir-in-march-2027/\", \"displayedLink\": \"https://pandatoursandtravels.com › kashmir-in-march-2...\", \"snippet\": \"Srinagar averages about 15.5°C by day and 4.3°C at night. Gulmarg still has snow, almond blossoms appear in early to mid March, and a more ...\", \"date\": \"20 Jul 2026\", \"position\": 3}, {\"title\": \"Gulmarg, Jammu and Kashmir, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/gulmarg/359277/march-weather/359277\", \"displayedLink\": \"https://www.accuweather.com › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 70°. 35°. 2. 71°. 36°. 3. 72° ... Temperatures giving a complete picture of how March weather will actually feel in Gulmarg ...\", \"position\": 4}, {\"title\": \"Best Time to Visit in Gulmarg - MakeMyTrip\", \"link\": \"https://www.makemytrip.com/tripideas/gulmarg/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Gulmarg\", \"snippet\": \"The temperature during these months usually ranges between 10-25 degrees, between 18-28 degrees. Gulmarg in Winters (October to March) temperatures range ...\", \"position\": 5}, {\"title\": \"Kashmir in March 2027: Weather, Snow, Tulips & 5-Day Plan\", \"link\": \"https://suzutravels.com/kashmir-in-march/?srsltid=AY6E960XosFI5H8r1O2xUwJBP5gEqIxH3m10-vIIn4eqV9hbNgwUQc-2\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Gulmarg averages about 5.4°C by day and -2.7°C at night. late March 2027 has a good chance of tulips. two nights in Gulmarg for snow,\", \"date\": \"5 Nov 2026\", \"position\": 6}, {\"title\": \"Kashmir in March 2027: Snow, Spring & 5-Night Plan\", \"link\": \"https://vertexkashmirholidays.com/blog/kashmir-in-march\", \"displayedLink\": \"https://vertexkashmirholidays.com › Blog\", \"snippet\": \"Early March still has snow in Gulmarg and cold nights; Expect about 15°C by day and 4°C at night in Srinagar, and some rain: it is the wettest ...\", \"date\": \"3 days ago\", \"position\": 7}, {\"title\": \"Kashmir in March 2027: Weather, Snowfall, Places to Visit ...\", \"link\": \"https://www.facebook.com/ahmad.ji.633115/posts/kashmir-in-march-2027-weather-snowfall-places-to-visit-and-complete-travel-guide/122229238358351560/\", \"displayedLink\": \"2 reactions  ·  2 months ago\", \"snippet\": \"Srinagar daytime temperatures average around 15.5°C, while nights drop to 4.3°C. Gulmarg remains a snowy wonderland, ➡️Gulmarg: 0–8°C (Day)\", \"date\": \"2 months ago\", \"position\": 8}, {\"title\": \"Kashmir in March 2027: Weather, Snow & Things to Do\", \"link\": \"https://ladakhkashmirexpress.com/kashmir-in-march/\", \"displayedLink\": \"https://ladakhkashmirexpress.com › kashmir-in-march\", \"snippet\": \"Average daytime highs and night lows in Srinagar. In Mar highs are about 14°C and lows about 4°C. Gulmarg and Sonamarg are 6–10°C colder.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gulmarg attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Gulmarg (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g317095-Activities-Gulmarg_Baramulla_District_Kashmir_Jammu_and_Kashmir.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Gulmarg\", \"snippet\": \"Places to Visit in Gulmarg. Check out must-see sights and activities: Apharwat Peak, Outer Circle Walk, Multi-day Tours, Ski & Snowboard Areas.\", \"position\": 1}, {\"title\": \"Gulmarg Gondola Ride | Gulmarg - What to Expect | Timings\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/gulmarg-gondola-ride\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › attractions › g...\", \"snippet\": \"Mon-Sun • 10:00 AM - 4:00 PM Overview. Timings 10:00 am to 5:00 pm (subject to weather conditions) Entry Fee Phase 1 - INR 700 per person;\", \"position\": 2}, {\"title\": \"Gulmarg | Official website of District Baramulla | India\", \"link\": \"https://baramulla.nic.in/tourist-place/gulmarg/\", \"displayedLink\": \"https://baramulla.nic.in › tourist-place › gulmarg\", \"snippet\": \"Gulmarg literally means “Meadow of flowers”. Gulmarg is located 60 KMs away from Srinagar which is an hour and half journey by car.\", \"date\": \"15 Nov 2018\", \"position\": 3}, {\"title\": \"Gulmarg Without Gondola 2026-27: What to Do\", \"link\": \"https://travelcoffee.in/blog/gulmarg-without-gondola\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Entry rules and opening hours may vary by season, so check locally before visiting. This is a paid experience, and gear and lesson rates vary, ...\", \"date\": \"28 Oct 2026\", \"position\": 4}, {\"title\": \"Top 10 Places to Visit in Gulmarg in 2026\", \"link\": \"https://www.easemytrip.com/blog/places-to-visit-in-gulmarg\", \"displayedLink\": \"https://www.easemytrip.com › Blog\", \"snippet\": \"Places to Visit in Gulmarg in 2 Days, Day 1: Gulmarg Gondola Ride, Maharani Temple, St. Mary's Church, Gulmarg Biosphere Reserve. Day 2: ...\", \"date\": \"27 Aug 2026\", \"position\": 5}, {\"title\": \"J&K Tourism Deptt Revises Gulmarg Gondola Boarding ...\", \"link\": \"https://www.facebook.com/kashmirobserver/posts/jk-tourism-deptt-revises-gulmarg-gondola-boarding-hours/1839444898186697/\", \"displayedLink\": \"1 reaction  ·  3 weeks ago\", \"snippet\": \"This initiative allows tourists to purchase cabin tickets directly at the Main Waiting Hall between 8:00 AM and 9:00 AM,\", \"date\": \"3 weeks ago\", \"position\": 6}, {\"title\": \"Places to Visit in Gulmarg\", \"link\": \"https://www.thomascook.in/india-tourism/gulmarg-tourism/places-to-visit-in-gulmarg\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"usually remains open every day of the week, with operating hours from 7 AM to 7 PM. operational from 9:30 AM to 5:30 PM. Entry Fees/ Prices of Gulmarg Gondola\", \"position\": 7}, {\"title\": \"12 Things to Know Before Booking the Gulmarg Gondola\", \"link\": \"https://www.facebook.com/chakar.world/posts/dont-want-to-spend-34-hours-standing-in-a-queue-save-these-12-tips-before-visiti/122334329588232295/\", \"displayedLink\": \"110+ reactions  ·  4 weeks ago\", \"snippet\": \"The Gulmarg Gondola is scheduled to remain closed on the 2nd and 4th Monday of every month for maintenance. Always check the official schedule\", \"date\": \"4 weeks ago\", \"position\": 8}, {\"title\": \"Gulmarg Tourist Destination Tickets [2026]\", \"link\": \"https://ph.trip.com/travel-guide/attraction/baramulla/gulmarg-tourist-destination-144628157/\", \"displayedLink\": \"https://ph.trip.com › ... › Gulmarg Tourist Destination\", \"snippet\": \"Book Gulmarg Tourist Destination tickets online with Trip.com. Check ticket prices, discover deals, read real visitor reviews, view updated opening hours, ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Jammu and Kashmir",
+   "city": "Srinagar",
+   "dest": "Gulmarg",
+   "lang": "Urdu",
+   "d1": "2027-03-14",
+   "d2": "2027-03-14",
+   "n": 1,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "سری نگر سے گلمرگ کا ایک روزہ سفر",
+   "summary": "یہ ایک روزہ سفر سری نگر سے گلمرگ تک کا ہے۔ آپ 14 مارچ 2027 کو یہاں پہنچیں گے۔ اس سفر میں آپ گولڈن چوٹی اور کانگڈوری فیز 1 دیکھیں گے۔ موسم سرد اور برفانی ہے۔ یہ منصوبہ آپ کو گلمرگ کی خوبصورتی کا تجربہ فراہم کرے گا، جس میں ہوٹل اور مقامی سیر شامل ہے۔",
+   "why_visit": "گلمرگ اپنی خوبصورت برف پوش پہاڑیوں اور گنڈولا کے لیے مشہور ہے۔ مارچ میں یہاں تازہ برف اور بادام کے پھول نظر آتے ہیں۔ یہ جگہ سکیئنگ اور فطرت کے مناظر کے لیے بہترین ہے۔",
+   "weather": "مارچ میں گلمرگ کا درجہ حرارت دن میں 4 ڈگری سینٹی گریڈ اور رات میں -3 ڈگری سینٹی گریڈ رہتا ہے۔ بارش تقریباً 9.9 ملی میٹر ہوتی ہے۔ یہ اعداد و شمار پچھلے سال کے ہیں۔ گرم کپڑے پہنیں جیسے تھرمل اور جیکٹ۔",
+   "packing": [
+    "گرم تھرمل تاکہ رات کی سردی سے بچا جا سکے",
+    "واٹر پروف جیکٹ بارش اور برف کے لیے",
+    "سکی بوٹس یا مضبوط جوتے برف پر چلنے کے لیے",
+    "دستانے اور ٹوپی سردی سے تحفظ کے لیے",
+    "سن گلاس برف کی چمک کم کرنے کے لیے",
+    "چھوٹی بیک پیک روزمرہ کی چیزیں رکھنے کے لیے",
+    "ادویات سرد موسم کی تکلیف کے لیے"
+   ],
+   "getting_there": [
+    {
+     "mode": "ٹرین",
+     "option": "ٹرین اور پھر ٹیکسی",
+     "from": "سری نگر",
+     "to": "گلمرگ",
+     "duration": "تقریباً 2 گھنٹے",
+     "fare": "₹3000 سے ₹4500 فی شخص",
+     "how": "سب سے پہلے سری نگر سے ٹرین کے ذریعے قریب ترین ریلوے اسٹیشن جائیں۔ وہاں سے ٹیکسی لے کر گلمرگ پہنچیں۔ ٹیکسی کا آخری مرحلہ پہاڑی راستے پر تقریباً 1 سے 2 گھنٹے کا ہوتا ہے۔"
+    },
+    {
+     "mode": "فلائٹ",
+     "option": "فلائٹ اور پھر ٹیکسی",
+     "from": "سری نگر",
+     "to": "گلمرگ",
+     "duration": "تقریباً 2 گھنٹے",
+     "fare": "₹5719 سے ₹11000 فی شخص",
+     "how": "شیخ العالم انٹرنیشنل ایئرپورٹ پر فلائٹ اتریں۔ وہاں سے ٹیکسی لے کر گلمرگ جائیں۔ ایئرپورٹ سے گلمرگ کا فاصلہ تقریباً 36 کلومیٹر ہے اور ڈرائیو میں 2 سے 2.5 گھنٹے لگتے ہیں۔"
+    }
+   ],
+   "recommended_mode": "بس اور مشترکہ ٹیکسی سب سے بہتر ہے۔ اس سے آپ کا خرچ کم ہوتا ہے اور راستے کے مناظر بھی دیکھنے کو ملتے ہیں۔",
+   "return_trip": "واپسی پر بھی وہی راستہ اختیار کریں۔ ٹیکسی یا بس کے ذریعے سری نگر واپس جائیں۔ واپسی کا سفر بھی تقریباً 2 گھنٹے کا ہوتا ہے۔",
+   "hotel_reason": "لپون گلمرگ ایک بہترین ہوٹل ہے جس کا ریٹنگ 4.7 ہے۔ یہ گلمرگ میں واقع ہے اور برف باری کے دوران گرمائش فراہم کرتا ہے۔",
+   "local_transport": [
+    {
+     "mode": "ٹیکسی",
+     "best_for": "مقامی سیر اور گنڈولا تک جانا",
+     "cost": "₹1500 سے ₹3000 فی سفر"
+    },
+    {
+     "mode": "بائیک رینٹ",
+     "best_for": "آزادی سے گھومنا اور سستا سفر",
+     "cost": "₹800 سے ₹1500 روزانہ"
+    },
+    {
+     "mode": "ٹیمپو ٹریولر",
+     "best_for": "گروپ کے ساتھ ایک دن کی سیر",
+     "cost": "₹3500 فی دن"
+    }
+   ],
+   "costs": [
+    {
+     "item": "سفر دونوں طرف",
+     "amount": 4000
+    },
+    {
+     "item": "رہائش",
+     "amount": 5000
+    },
+    {
+     "item": "خوراک",
+     "amount": 1500
+    },
+    {
+     "item": "مقامی ٹرانسپورٹ",
+     "amount": 2000
+    },
+    {
+     "item": "اندراج فیس",
+     "amount": 500
+    }
+   ],
+   "festivals": "مارچ میں گلمرگ میں بادام کے پھول کھلتے ہیں اور برف باری کا موسم عروج پر ہوتا ہے۔ یہاں مقامی ثقافت اور موسم کا لطف اٹھایا جا سکتا ہے۔",
+   "tips": [
+    "گلمرگ گنڈولا کی ٹکٹ پہلے سے بک کر لیں کیونکہ سردیوں میں لائن لمبی ہوتی ہے۔",
+    "برف باری کے دوران گاڑیوں میں چینز لگانا لازمی ہے۔",
+    "مقامی ٹیکسی کے مقررہ نرخوں پر عمل کریں تاکہ زیادہ پیسے نہ دینے پڑیں۔",
+    "رات کے وقت درجہ حرارت -18 ڈگری تک گر سکتا ہے، اس لیے ہوٹل میں ہیٹر چیک کریں۔",
+    "سردی سے بچنے کے لیے گرم مشروبات ساتھ رکھیں۔",
+    "پہلے سے موسم کی رپورٹ چیک کر لیں تاکہ راستے میں برفانی طوفان سے بچا جا سکے۔"
+   ]
+  },
+  "days": [
+   {
+    "title": "گلمرگ کی خوبصورت سیر",
+    "note": "شام کو ہوٹل واپسی کے بعد سری نگر کے لیے روانگی کی تیاری کریں۔ مقامی ٹیکسی کے مقررہ ریٹس کا خیال رکھیں۔",
+    "cost": "تقریباً ₹3000 سے ₹5000",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 45,
+      "leg": null,
+      "en": "Lupin Gulmarg",
+      "name": "لوپن گل مرگ (Lupin Gulmarg)",
+      "activity": "آپ صبح 8:15 بجے یہاں پہنچیں گے اور ہوٹل میں چیک ان کریں گے۔ یہ ایک بہترین ہوٹل ہے جہاں آپ آرام کر سکتے ہیں۔ یہاں کا ماحول بہت پرسکون ہے اور یہ آپ کے سفر کے لیے ایک بہترین آغاز ثابت ہوگا۔",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک ان کے وقت اپنا شناختی کارڈ ضرور ساتھ رکھیں۔",
+      "rating": 4.7,
+      "ratingCount": 1204,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Gareeb Nawaz Restaurant Gulmarg",
+      "name": "غریب نواز ریسٹورنٹ گل مرگ (Gareeb Nawaz Restaurant Gulmarg)",
+      "activity": "دوپہر 12:10 بجے آپ یہاں دوپہر کا کھانا کھائیں گے۔ یہ ریسٹورنٹ اپنے لذیذ کھانوں کے لیے مشہور ہے۔ یہاں کا مقامی ماحول آپ کے کھانے کے تجربے کو مزید خوشگوار بنا دے گا۔",
+      "travel": "پچھلے اسٹاپ سے 1.5 کلومیٹر دور، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے۔",
+      "dish": [
+       "روغن جوش (نان ویج)",
+       "دھما پلاؤ (ویج)"
+      ],
+      "price": "تقریباً ₹300 سے ₹500",
+      "fee": "",
+      "tip": "دوپہر کے رش سے بچنے کے لیے تھوڑا جلدی پہنچنے کی کوشش کریں۔",
+      "rating": 5,
+      "ratingCount": 453,
+      "hr": "7 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Gulmarg Gondola",
+      "name": "گل مرگ گنڈولا (Gulmarg Gondola)",
+      "activity": "دوپہر 1:20 بجے آپ یہاں جائیں گے۔ یہ دنیا کی دوسری سب سے لمبی اور اونچی کیبل کار ہے جو 14,000 فٹ کی بلندی پر ہے۔ یہاں سے برف پوش پہاڑوں کے خوبصورت نظارے دیکھنے کو ملتے ہیں۔",
+      "travel": "پچھلے اسٹاپ سے 2.0 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے۔",
+      "dish": "",
+      "price": "",
+      "fee": "فی شخص ₹700",
+      "tip": "صبح 8 سے 9 بجے کے درمیان ٹکٹ خریدنے سے قطار میں انتظار کم ہو سکتا ہے۔",
+      "rating": 4.4,
+      "ratingCount": 8486,
+      "hr": "8:30 AM–5:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Kongdoori Phase 1",
+      "name": "کونگڈوری فیز 1 (Kongdoori Phase 1)",
+      "activity": "دوپہر 2:30 بجے آپ اس سیاحتی مقام پر جائیں گے۔ یہ پہاڑی تفریحی علاقہ ہے جہاں سے گنڈولا کا دلکش نظارہ ملتا ہے۔ سردیوں میں یہاں اسکیئنگ اور سنو بورڈنگ کا لطف بھی اٹھایا جا سکتا ہے۔",
+      "travel": "پچھلے اسٹاپ سے 3.5 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "یہاں کھلی ہوا میں وقت گزارنے کے لیے گرم کپڑے ساتھ رکھیں۔",
+      "rating": 4.6,
+      "ratingCount": 11015,
+      "hr": "10 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:40 PM",
+      "start": 940,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "ROYALSKIERGULMARG",
+      "name": "رائل اسکی گل مرگ (ROYALSKIERGULMARG)",
+      "activity": "سہ پہر 3:40 بجے آپ اس مقام پر جائیں گے۔ یہ ایک بہترین سیاحتی مقام ہے جہاں آپ خوبصورت مناظر کا لطف اٹھا سکتے ہیں۔ یہاں کا قدرتی حسن آپ کے دل کو موہ لے گا۔",
+      "travel": "پچھلے اسٹاپ سے 3.0 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "تصویریں کھینچنے کے لیے بہترین جگہ ہے، اپنا کیمرہ ضرور ساتھ رکھیں۔",
+      "rating": 4.9,
+      "ratingCount": 148,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 30,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Lupin Gulmarg",
+      "name": "لوپن گل مرگ (Lupin Gulmarg)",
+      "activity": "شام 5:30 بجے آپ یہاں سے روانہ ہوں گے اور ہوٹل میں چیک آؤٹ کریں گے۔ اس کے بعد آپ سری نگر واپسی کا سفر شروع کریں گے۔ واپسی کا یہ سفر آپ کے ایک دن کے سفر کا اختتام ہوگا۔",
+      "travel": "پچھلے اسٹاپ سے 3.5 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے، واپسی کا سفر 30 منٹ لیتا ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک آؤٹ سے پہلے اپنا سامان پیک کر لیں اور بل کا حساب رکھیں۔",
+      "rating": 4.7,
+      "ratingCount": 1204,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 3,
+     "lo": -2,
+     "mm": 9.9
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Lupin Gulmarg",
+    "rating": 4.7,
+    "ratingCount": 1204,
+    "address": "Outer Circular Road, Gulmarg, Nagbal, Jammu and Kashmir 193403",
+    "phone": "+91 1954 294 677",
+    "website": "http://www.voyagehotels.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCOh4NJfhWropsxDYdy3hxMCX1Hzrb_lC76ub2LYruosG3ix8-csKpGXaIHGuCwRWeyWWjgK5VcO4FJgVj1zRdLwdJd_Av9AJNhh56qWp4eI2EiWuQ8TOVzr3qIbm6GDzhiSKZ",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Khyber Himalayan Resort & Spa",
+    "rating": 4.6,
+    "ratingCount": 5605,
+    "address": "29RP+R2, Hotel Khyber Rd, Forest Block, Jammu and Kashmir 193403",
+    "phone": "+91 194 350 3222",
+    "website": "https://khyberhotels.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhE9gAd9kc-Jr4-4OhlN4-CADsD0aVUhhUFv7cYP7sE146Yh-FuiWy4qXr5b0RpKbO6fKb74284rmno9Ir4FaroUTTDNtNacT9bF9GMMu7WvARaFFutrSDXq9CtV4C-fGLr-sjRPw",
+    "type": "Hotel"
+   },
+   {
+    "title": "Shaw Inn by Stay Pattern - Gulmarg",
+    "rating": 4.6,
+    "ratingCount": 1819,
+    "address": "Resort Road, next to Gondola, Gulmarg, Jammu and Kashmir 193403",
+    "phone": "+91 99067 89505",
+    "website": "https://www.staypattern.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiIx79mmuIh7q6Dwq2tCsnS78eBjH-N9InYjOCJPkXRUQ0vA8E5CZsGwZDvQskQgPsStQ9yKrZlK3NgOkX4MpxYzmANIRrsGUpFoaoFli9gz0cpeIhRB0LC7ApaLad4QZZCNXqBAg",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Gulmarg Palace",
+    "rating": 4.7,
+    "ratingCount": 554,
+    "address": "Tangmarg, Gulmarg, Jammu and Kashmir 193402",
+    "phone": "+91 70065 15787",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglcC6Vu2UlzI3d-ubxyQllaGyzh5jra6Xb4YJ_kbexNiphTX8WKbACTj7H2Qoe9Eqi_dPD39GvYybEcr5Jjykt7e_aEaQsrrO12AkEjEJwqCcCaQAoYK-OrmjXpQpq1nZW4rfVBV8Mvi6m",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Max Villa Guest House Gulmarg road Tangmarg",
+    "rating": 5,
+    "ratingCount": 185,
+    "address": "Gulmarg Road, Iqbal Colony Rd, Tangmarg, Jammu and Kashmir 193402",
+    "phone": "+91 78895 97943",
+    "website": "https://www.maxvillaguesthousetangmarg.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgXVK2Sa1CB3LQUXb1O1d1JZLnFUhVjlfzpxNt-ClXMStDYrdInxJ4IScYqpTCHMU9LR-gW6Rs0H2FavxwJDtVeGttZmGtmD6x8goFvMa1FeL0MiN44_RpAE2tL_fIc37zngJGkqoTkjljS",
+    "type": "Guest house"
+   }
+  ],
+  "src": [
+   [
+    "Srinagar to Gulmarg - Reach By Cab",
+    "https://www.makemytrip.com/routeplanner/srinagar-gulmarg.html"
+   ],
+   [
+    "Srinagar to Gulmarg -> Distance, Car, Road, Train, Flight ...",
+    "https://www.holidify.com/places/gulmarg/how-to-reach/srinagar-to-gulmarg-2112.html"
+   ],
+   [
+    "Flight Tickets to Gulmarg - Skyscanner",
+    "https://www.skyscanner.co.in/flights-to/32695320/cheap-flights-to-gulmarg.html"
+   ],
+   [
+    "Srinagar to Gulmarg -> Distance, Car, Road, Train, Flight ...",
+    "https://www.holidify.com/places/gulmarg/how-to-reach/srinagar-to-gulmarg-2112.html"
+   ],
+   [
+    "Srinagar to Gulmarg -> Distance, Car, Road, Train, Flight ...",
+    "https://www.holidify.com/places/gulmarg/how-to-reach/srinagar-to-gulmarg-2112.html"
+   ],
+   [
+    "Srinagar to Gulmarg - Reach By Cab",
+    "https://www.makemytrip.com/routeplanner/srinagar-gulmarg.html"
+   ],
+   [
+    "Srinagar To Gulmarg Cab at ₹1415 and Get Upto 500 Off*",
+    "https://www.makemytrip.com/car-rental/srinagar-gulmarg-cab-services.html"
+   ],
+   [
+    "Gulmarg Fixed Rates for Tourists: Vehicle ₹2430 in Kashmir",
+    "https://www.facebook.com/triconholidays/posts/-gulmarg-introduces-fixed-rates-for-tourists-%EF%B8%8F-vehicle-2500-snow-boots-120%EF%B8%8F-suv-/1145828464879905/"
+   ],
+   [
+    "Kashmir Honeymoon in March 2027: Snow & Itinerary",
+    "https://travelcoffee.in/blog/kashmir-honeymoon-in-march"
+   ],
+   [
+    "Gulmarg in March 2027: Last Snow, Skiing and Spring",
+    "https://viakashmir.in/blog/gulmarg-in-march-guide"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Gulmarg (2026)",
+    "https://www.tripadvisor.in/Attractions-g317095-Activities-Gulmarg_Baramulla_District_Kashmir_Jammu_and_Kashmir.html"
+   ],
+   [
+    "Gulmarg Gondola Ride | Gulmarg - What to Expect | Timings",
+    "https://www.makemytrip.com/tripideas/attractions/gulmarg-gondola-ride"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 48
+ }
+}

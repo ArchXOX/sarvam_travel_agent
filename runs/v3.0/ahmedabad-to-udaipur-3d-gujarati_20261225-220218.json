@@ -1,0 +1,757 @@
+{
+ "case": "Ahmedabad to Udaipur 3d Gujarati",
+ "version": "v3.0",
+ "at": "2026-12-25T22:02:18",
+ "ok": true,
+ "seconds": 4.9,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 76.5,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 1,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Taj Lake Palace, Udaipur\", \"Lake Pichola, Pichola, Udaipur, Rajasthan 313004, India\", \"Regal hotel on a lake offering lavish quarters with butler service, plus a spa & fine dining.\"], [\"The Oberoi Udaivilas, Udaipur\", \"HMGC+VVV, Badi-Gorela-Mulla Talai Rd, Haridas Ji Ki Magri, Pichola, Udaipur, Rajasthan 313004, India\", \"Regal hotel offering lake views, 2 upscale restaurants & a bar, plus a spa & an outdoor pool.\"], [\"The Leela Palace Udaipur : Udaipur's Only Modern Palace Hotel By Lake Pichola\", \"Naga Nagari, Lake 88, Outside Chandpole, Pichola, Udaipur, Rajasthan 313001, India\", \"Elegant rooms & suites in an upscale lakefront lodging with 2 refined restaurants, a spa & a gym.\"], [\"Taj Fateh Prakash Palace\", \"The City Palace Complex, Lake, City Palace Rd, near Zenana Mahal, Old City, Pichola, Udaipur, Rajasthan 313004, India\", \"Refined palace hotel offering regal quarters, plus a spa, a pool & posh dining with lake views.\"], [\"The LaLiT Laxmi Vilas Palace Udaipur\", \"Fateh Sagar Rd, Near Zinc, Fateh Sagar Lake, Udaipur, Rajasthan 313004, India\", \"High-end hotel in a former palace offering a restaurant, a gym & a spa, plus free Wi-Fi.\"], [\"Radisson Hotel Udaipur\", \"Lakecity Mall, Ashok Nagar Main Rd, Udaipur, Rajasthan 313001, India\", \"Upscale hotel with warm rooms & an outdoor pool, plus 2 restaurants for Indian & international fare.\"], [\"Parallel Hotel Udaipur, a member of Radisson Individuals\", \"11, Saheli Marg, New Fatehpura, Panchwati, Udaipur, Udaipur (M Corp.) (Part), Rajasthan 313001, India\", \"\"], [\"Hotel Lakend\", \"Fatehsagar Lake Shore, Alkapuri, Ambamata, Udaipur, Rajasthan 313004, India\", \"Upscale lakefront hotel with 2 restaurants & an outdoor pool, plus a spa & sightseeing activities.\"], [\"SWAROOP VILAS - LAKE FACING BOUTIQUE HOTEL\", \"No 6 Ambavgarh, opposite Lake Swaroop Sagar, Udaipur, Rajasthan 313004, India\", \"Elegant property offering a restaurant, an outdoor pool & a spa, plus gardens & lake views.\"], [\"Ramada by Wyndham Udaipur Resort and Spa\", \"Rampura Circle, Kodiyat Main Rd, Eklavya Colony, Sisarma, Rajasthan 313031, India\", \"Refined hillside spa hotel featuring a terraced courtyard with a pool, as well as a chic restaurant.\"], [\"Brahma Niwas - Luxury Lake View Hotel with Infinity Pool, Udaipur\", \"7, opposite Swaroop Sagar Lake, Udaipur, Rajasthan 313004, India\", \"Airy rooms in an ornate hotel featuring a restaurant with a terrace overlooking a lake.\"], [\"jüSTa Sajjangarh Resort & Spa\", \"Main Gate, Biological Park, Sajjangarh Rd, Eklavya Colony, Udaipur, Sisarma, Rajasthan 313031, India\", \"Colourful rooms in a high-end hotel offering a restaurant, a spa & an outdoor pool.\"], [\"Moustache Udaipur Luxuria\", \"Plot No.25, 26, near City Palace Road, Navghat, Silawatwari, Udaipur, Rajasthan 313004, India\", \"Simply decorated rooms & suites with lake views in a refined hotel featuring a furnished terrace.\"], [\"Villas in udaipur\", \"Ayad, Shakti Nagar, Udaipur, Rajasthan 313002, India\", \"\"], [\"jüSTa Rajputana Resort and Convention Centre, Udaipur\", \"Sector 11, Hiran Magri, near Savina Main Road, Math, Udaipur, Rajasthan 313002, India\", \"Elegant rooms & private villas in a posh resort offering a spa, an outdoor pool & free breakfast.\"], [\"Jhadol Vijay Vilas\", \"6, Haridas Ji Ki Magri, Trident Road Near Oberoi Udai Vilas, Subhash Chauraha, Malla Talai, Udaipur, Rajasthan 313004, India\", \"\"], [\"Hotel Amar Kothi Udaipur | Boutique Hotel Udaipur\", \"5-C, Trident-Udaivilas Road, Malla Talai, Udaipur, Rajasthan 313004, India\", \"Low-key rooms & suites in a relaxed hotel featuring lake views, a cafe & a rooftop restaurant.\"], [\"Aranya Vilas by Mertia Hospitality\", \"Doodh Talai Road, Samore Bagh, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"D' Fortune Park Hotel\", \"Chandra Shekhar Ajad Marg, Nokha, Azad Nagar, Central Area, Udaipur, Rajasthan 313002, India\", \"\"], [\"Bloom Boutique | Lake Pichola\", \"23, Brahmpol Rd, near Mahalaxmi Handicrafts, Outside Chandpole, Ambamata, Udaipur, Rajasthan 313004, India\", \"Relaxed hotel in a mansion featuring a rooftop bar & terrace with lake views, plus a restaurant.\"], [\"The Oberoi Udaivilas, Udaipur\", \"HMGC+VVV, Badi-Gorela-Mulla Talai Rd, Haridas Ji Ki Magri, Pichola, Udaipur, Rajasthan 313004, India\", \"Regal hotel offering lake views, 2 upscale restaurants & a bar, plus a spa & an outdoor pool.\"], [\"Radisson Blu Palace Resort & Spa, Udaipur\", \"B-1, Ambamata Scheme - A Rd, opp. Aravali Hospital, Malla Talai, Udaipur, Rajasthan 313001, India\", \"Upscale quarters & 3 restaurants, plus an outdoor pool, a spa & landscaped gardens\"], [\"The Experience Resort\", \"Jada Ganesh Ji Chowk, Salera Bagh, near Chandpole, Ambamata, Udaipur, Rajasthan 313004, India\", \"\"], [\"Aranya Vilas by Mertia Hospitality\", \"Doodh Talai Road, Samore Bagh, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"Villas in udaipur\", \"Ayad, Shakti Nagar, Udaipur, Rajasthan 313002, India\", \"\"], [\"Radisson Hotel Udaipur\", \"Lakecity Mall, Ashok Nagar Main Rd, Udaipur, Rajasthan 313001, India\", \"Upscale hotel with warm rooms & an outdoor pool, plus 2 restaurants for Indian & international fare.\"], [\"The Neem Tree Udaipur\", \"HMHP+F84, Mira Park Ke Gati, Bhattiyani Chouhtta, near Laxmi Mandir, Udaipur, Rajasthan 313001, India\", \"\"], [\"AAJ HAVELI\", \"NAGA NAGRI, near LEELA PALACE, Ambamata, Udaipur, Rajasthan 313004, India\", \"Traditionally decorated rooms in an informal hotel with a rooftop restaurant, lake views & a pool.\"], [\"Manuscript-Jhilwara Haveli\", \"104, near City Palace Road, Bhatiyani Chohatta, Silawatwari, Udaipur, Rajasthan 313001, India\", \"\"], [\"D' Fortune Park Hotel\", \"Chandra Shekhar Ajad Marg, Nokha, Azad Nagar, Central Area, Udaipur, Rajasthan 313002, India\", \"\"], [\"The Jagat Hotel And Spa Udaipur - 4 Star Luxury City Center Hotel\", \"opp, BN College Rd, Govindpura, Subhash Nagar, Udaipur, Rajasthan 313002, India\", \"Relaxed hotel offering a bar, a coffee shop & a restaurant, plus a rooftop terrace with a pool.\"], [\"Aatmanam Udai Resort & Villa\", \"near Goverdhan Sagar Lake, Sector 14, Hiran Magri, Udaipur, Dewah (Devali), Rajasthan 313001, India\", \"\"], [\"Dé glance\", \"Wakal Mata Rd, Gayariawas, Central Area, Udaipur, Rajasthan 313002, India\", \"\"], [\"Hotel Boheda Palace by Amazing Hospitality\", \"9, Lake Palace Rd, Old City, Kalaji Goraji, Udaipur, Rajasthan 313001, India\", \"Basic rooms in a relaxed budget hotel offering cooking classes & a rooftop restaurant.\"], [\"The Fern Residency Udaipur, Series by Marriott\", \"Near, Plot No 1, Madhu Nursery Compound, Shewashram Rd, Flyover, Sector 3, Hiran Magri, Udaipur, Rajasthan 313002, India\", \"Unpretentious quarters in a casual hotel with a buffet restaurant, a garden & free breakfast.\"], [\"Historia Royal\", \"1, 100 Feet Rd, New Bhupalpura, Kharakua, Udaipur, Rajasthan 313001, India\", \"Refined hotel offering a spa & a rooftop pool, plus 2 restaurants, a cafe & event space.\"], [\"Hotel Devi Palace Resort & Spa\", \"Rampura Chouraha, Kodiyat Main Rd, Udaipur, Gourela, Rajasthan 313031, India\", \"\"], [\"Janak Vilas- A Heritage Boutique Hotel\", \"14B, Lake Palace Rd, opposite Rang Niwas, Old City, Kalaji Goraji, Udaipur, Rajasthan 313001, India\", \"\"], [\"The Eco Boutique Satva Udaipur\", \"Plot No 54E, Girwa, near Marvel Water Park, Sajjan Nagar, Gordhan Vilas Rural, Udaipur, Rajasthan 313001, India\", \"\"], [\"Hotel Mukund Villas\", \"16, Gulab Bagh Rd, near hariyali restaurant, Old City, Brahmpuri, Udaipur, Rajasthan 313001, India\", \"\"], [\"The Sky Lounge Udaipur\", \"Hotel Pichola Haveli Bagore Ki Haveli Museum, near Gangaur Ghat Marg, Udaipur, Rajasthan 313004, India\", \"\"], [\"1559 AD\", \"Near, P P Singhal Marg, Fateh Sagar Lake, Udaipur, Rajasthan 313004, India\", \"Diners sit in the garden of this old world villa and enjoy views over the lake with Indian meals.\"], [\"Sheesh Mahal\", \"Naga Nagari, Lake 88, nearby Chandpole, Outside Chandpole, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"Yummy Yoga rooftop restaurant\", \"25 Bheem Parmeshwar Marg, near Hanuman ghat, Outside Chandpole, Ambamata, Udaipur, Rajasthan 313004, India\", \"Vegetarian Indian food, pizza & smoothies served in a casual space with outdoor seats & lake views.\"], [\"Verandah by the Lake\", \"8, Jethiyon Ka Akhara, Near, Chandpole Bridge, Ambamata, Udaipur, Rajasthan 313004, India\", \"\"], [\"GHATI PE\", \"Radaji choraha, Hotel Darbargarh, near by Ayurvedic College, ambavgarh, Ambamata, Udaipur, Rajasthan 313004, India\", \"\"], [\"Jajmaan Lakeview Restaurant\", \"55-D, Hotel Natural Marg, Swaroop Sagar, Ambamata, Udaipur, Rajasthan 313004, India\", \"\"], [\"Millets Of Mewar Restaurant\", \"Badhu Ji ka Darwaja, 51, City Palace Rd, Near Jagdish Temple, Udaipur, Rajasthan 313001, India\", \"This restaurant uses local, raw, vegan, gluten-free, and organic ingredients in its global dishes.\"], [\"Khamma Ghani A Pure Veg & Bar\", \"Rooftop Restaurant of Khamma Ghani Hotel, krishna complex, E 21, Trident Rd, Haridas Ji Ki Magri, Shavri Colony, Udaipur, Rajasthan 313004, India\", \"\"], [\"Restaurant Harigarh\", \"Ambrai Rd, Outside Chandpole, Hanuman Ghat, Ambamata, Udaipur, Rajasthan 313004, India\", \"Traditional Indian & global dishes served in a relaxed, open-air dining room by the water.\"], [\"Jaajam Restaurant-Best/Top/Non-Veg/Roof Top/Rajasthani Food/Bar/Restaurant in Udaipur\", \"Lake Palace Rd, opposite rangnivas palace, Udaipur, Rajasthan 313001, India\", \"Soup, sandwiches & salads in a laid-back eatery featuring a rooftop terrace with city views.\"], [\"Nyoto - Interpretive Indian Cuisine\", \"On, Udai Kothi HMMJ+24R, Chand Pole Road, Hanuman Ghat Marg, opp. Chand Pole, Chand Pole, Pichola, Udaipur, Rajasthan 313004, India\", \"\"], [\"Udaipur View Restaurant\", \"F-18, above Hotel Kalika Palace, near Fateh Sagar Lake, Zinc Park, Udaipur, Rajasthan 313004, India\", \"\"], [\"Poppy by Royal Repast | Heritage Kitchen & Bar\", \"Bedla house, chetak marg, opp Sbi bank, near chetak circle, opposite sandal jwellers, Udaipur, Rajasthan 313004, India\", \"Classic Rajasthani dishes served with Continental fare in a vintage ambiance with outdoor seating.\"], [\"Khamma Ghani Restaurant\", \"Rang Sagar, 53, Near, Hotel Natural Marg, Ambamata, Udaipur, Rajasthan 313004, India\", \"This upscale Indian restaurant provides diners with spectacular views over surrounding lakes.\"], [\"Sun N Moon Cafe & Restaurant\", \"84, Level, 5, Gangaur Ghat Marg, above Hotel Udai Niwas, Near Jagdish Temple, Silawatwari, Udaipur, Rajasthan 313004, India\", \"Indian, Continental & Chinese fare served in a rooftop space with outdoor seating & lake views.\"], [\"Syah Udaipur - Fine dining restaurant in Udaipur\", \"Kasotia Ji Farm, Main, Kodiyat Main Rd, near Ananta Resort, Bujra, Udaipur, Rajasthan 313031, India\", \"\"], [\"Raaj Bagh Restaurant by Fateh Collection\", \"Alkapuri, 5-B, Fateh Sagar Rd, Fateh Sagar Lake, Udaipur, Rajasthan 313004, India\", \"Upscale destination presenting Indian cuisine in a lakefront garden with canopy-shaded tables.\"], [\"UPRI MANZIL ROOFTOP RESTAURANT BY STORICA STAYS\", \"Out Side, Hanuman Ghat, 47,Punch Devri Marg, Ambrai Rd, Chand Pole, Udaipur, Rajasthan 313004, India\", \"\"], [\"La Marina Bistro\", \"Level 3, Hotel Natural Marg, Swaroop Sagar, Ambamata, Udaipur, Rajasthan 313001, India\", \"All-day international dining in a casual hotel fixture with open-air seating & water views.\"], [\"The Village Cafe & Restaurant - Best Food In Udaipur\", \"shop number 1, Gadiya Devra Marg, Old City, Udaipur, Rajasthan 313004, India\", \"\"], [\"Sun N Moon Cafe & Restaurant\", \"84, Level, 5, Gangaur Ghat Marg, above Hotel Udai Niwas, Near Jagdish Temple, Silawatwari, Udaipur, Rajasthan 313004, India\", \"Indian, Continental & Chinese fare served in a rooftop space with outdoor seating & lake views.\"], [\"Kurja Cafe & Restaurant\", \"House No. 1, Jethiyo Ka Akhada Lakeside, Outside Chandpole, Pichola, Udaipur, Rajasthan 313004, India\", \"\"], [\"The Oven Project Cafe\", \"The Oven Project,Shop no.6,Phoenix Lifestyle, Sukhadia Cir, Udaipur (M Corp.) (Part), Rajasthan 313004, India\", \"\"], [\"Aosa Cafe - Bakehouse & Roastery\", \"42/A, near UIT Circle, Fatehpura, Panchwati, Udaipur, Rajasthan 313004, India\", \"\"], [\"Cafe Edelweiss\", \"71 Gangaur Ghat, Rajasthan 313004, India\", \"Long established coffee shop and bakery with a terrace offering complimentary Wi-Fi.\"], [\"Namaste Cafe & Restaurant\", \"339, Gangaur Ghat Marg, near Baghore Ki Haveli, Hotel Gangaur Palace, Udaipur, Rajasthan 313004, India\", \"Bohemian style French cafe baking fresh croissants and breads at a heritage hotel.\"], [\"Green Grotto By Pichola\", \"near Gangaur Ghat, Outside Chandpole, Pichola, Udaipur, Rajasthan 313004, India\", \"\"], [\"Yummy Yoga rooftop restaurant\", \"25 Bheem Parmeshwar Marg, near Hanuman ghat, Outside Chandpole, Ambamata, Udaipur, Rajasthan 313004, India\", \"Vegetarian Indian food, pizza & smoothies served in a casual space with outdoor seats & lake views.\"], [\"Brew Villa - Cafe & Restro\", \"28, Gangaur Ghat Marg, Chand Pole, Udaipur, Rajasthan 313004, India\", \"\"], [\"Jheel’s Ginger Coffee Bar & Bakery\", \"Hotel Jheel 52 56, Gangaur Ghat Marg, Old City, Udaipur, Rajasthan 313004, India\", \"Basic cafe & bakery with confectionaries on the banks of Lake Pichola.\"], [\"Restaurant Harigarh\", \"Ambrai Rd, Outside Chandpole, Hanuman Ghat, Ambamata, Udaipur, Rajasthan 313004, India\", \"Traditional Indian & global dishes served in a relaxed, open-air dining room by the water.\"], [\"Coffeeville Udaipur\", \"A-56, Sukhadia Cir, near Jockey, New Fatehpura, main road, Udaipur, Rajasthan 313004, India\", \"\"], [\"Footra Stay & Cafe\", \"Amba Pole, near Bridge, Outside Chandpole, Ambamata, Udaipur, Rajasthan 313004, India\", \"\"], [\"Cafe Grasswood Lakeside restaurant\", \"emli ghat, opp. zostel, near bunkyard hostel, Old City, Silawatwari, Udaipur, Rajasthan 313004, India\", \"\"], [\"Clouds cafe & restaurant\", \"Laal ghat, opp. charcoal jagdish mandir ke piche, Old City, Udaipur, Rajasthan 313004, India\", \"\"], [\"Qalaa - Art Bar & Coffeehouse\", \"Ward number 12, Outside Brahmpole gate, Brahmpole Haveli, 2nd floor, Hotel Bloom, Udaipur, Rajasthan 313004, India\", \"\"], [\"Lucky rooftop restaurant udaipur\", \"89, Gangaur Ghat Marg, near sai baba temple, Near Jagdish Temple, Udaipur, Rajasthan 313001, India\", \"\"], [\"Verandah by the Lake\", \"8, Jethiyon Ka Akhara, Near, Chandpole Bridge, Ambamata, Udaipur, Rajasthan 313004, India\", \"\"], [\"The Peacock Cafe and Restaurant\", \"10, Lal Ghat Road, behind jagdish temple, Old City, Silawatwari, Udaipur, Rajasthan 313004, India\", \"\"], [\"Saheliyon ki bari\", \"Panchwati, Udaipur, Udaipur (M Corp.) (Part), Rajasthan 313001, India\", \"\"], [\"Jagdish Temple\", \"Old City, Udaipur, Rajasthan 313001, India\", \"Landmark Hindu temple featuring detailed carvings on the facade, plus statues & other art.\"], [\"City Palace\", \"Old City, Udaipur, Rajasthan 313001, India\", \"The palaces of 11 separate rulers sit together in this sprawling complex that was started in 1559.\"], [\"Gangaur Ghat\", \"4, opp. Jethiyo ka Akhada, Outside Chandpole, Pichola, Udaipur, Rajasthan 313004, India\", \"Well-known ghat on the edge of Lake Pichola & endpoint for many cultural & religious processions.\"], [\"Monsoon Palace\", \"Udaipur, Gourela, Rajasthan 313031, India\", \"Hilltop white marble palace surrounded by a wildlife sanctuary & offering panoramic city views.\"], [\"Ambrai Ghat\", \"Chandpole Maji, Ka Mandir corner of Lake, Cheerwa, Pichola, Udaipur, Rajasthan 313004, India\", \"Promenade, bathing steps & sunset spot offering views of palaces & hotels around Lake Pichola.\"], [\"Under The Sun Aquarium, Udaipur\", \"Fateh Sagar Overflow, Fateh Sagar Lake, Udaipur (M Corp.) (Part), Rajasthan 313004, India\", \"\"], [\"Bagore Ki Haveli\", \"HMHJ+WV5, Old City, Pichola, Udaipur, Rajasthan 313004, India\", \"Ornate 1700s palace home to a museum with traditional costumes, puppets & folk dance performances.\"], [\"Sunset Point Park Udaipur\", \"Zinc Park, Udaipur, Rajasthan 313004, India\", \"\"], [\"Rameshwar Ghat\", \"69, Parsvnath colony sec 9, Udaipur, Rajasthan 313004, India\", \"\"], [\"मंशापूर्ण करनी माता रोपवे उदयपुर\", \"Deen Dayal Park, Doodh Talai, Rajasthan 313001, India\", \"\"], [\"Pichola Lake, Udaipur\", \"HMCM+Q98, Pichola, Udaipur, Rajasthan 313004, India\", \"Scenic lake housing 2 islands & along whose shore lies the Udaipur City Palace.\"], [\"Lake Pichola Views\", \"HMFG+3P, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"Shaharkot - Udaipur City Wall\", \"HM7Q+JQJ, Karni Mata Temple, Central Area, Rajasthan 313001, India\", \"\"], [\"FatehSagar Lake Udaipur\", \"Fateh sagar Lake FS, Udaipur (M Corp.) (Part), Rajasthan 313004, India\", \"\"], [\"Navlakha Mahal Wax Museum\", \"Satyarth Prakash Nyas, Navlakha Mahal, Gulab Bagh Rd, Udaipur, Rajasthan 313001, India\", \"Ornate, historic palace where Maharishi Dayanand wrote the Satyarth Prakash in the 19th century.\"], [\"Fateh Sagar Pal\", \"Fateh Sagar Lake, Udaipur, Rajasthan 313004, India\", \"\"], [\"Jagmandir Gul Mahal\", \"HM9H+2H2, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"Maharana Pratap Smarak Samiti Moti Magri\", \"Fateh Sagar Rd, Malla Talai, Udaipur, Rajasthan 313004, India\", \"Hilltop site commemorating a 16th-century battle, with statues, an evening light show & a museum.\"], [\"Doodh Talai | दुध तलाई\", \"HM9M+GX, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"Jagmandir Island Palace\", \"Pichola, Udaipur, Rajasthan 313001, India\", \"Upscale hotel in a 17th century island palace with stylish dining, lake views, a spa & a museum.\"], [\"City Palace\", \"Old City, Udaipur, Rajasthan 313001, India\", \"The palaces of 11 separate rulers sit together in this sprawling complex that was started in 1559.\"], [\"Pichola Lake, Udaipur\", \"HMCM+Q98, Pichola, Udaipur, Rajasthan 313004, India\", \"Scenic lake housing 2 islands & along whose shore lies the Udaipur City Palace.\"], [\"Monsoon Palace\", \"Udaipur, Gourela, Rajasthan 313031, India\", \"Hilltop white marble palace surrounded by a wildlife sanctuary & offering panoramic city views.\"], [\"Bagore Ki Haveli\", \"HMHJ+WV5, Old City, Pichola, Udaipur, Rajasthan 313004, India\", \"Ornate 1700s palace home to a museum with traditional costumes, puppets & folk dance performances.\"], [\"Ambrai Ghat\", \"Chandpole Maji, Ka Mandir corner of Lake, Cheerwa, Pichola, Udaipur, Rajasthan 313004, India\", \"Promenade, bathing steps & sunset spot offering views of palaces & hotels around Lake Pichola.\"], [\"Gangaur Ghat\", \"4, opp. Jethiyo ka Akhada, Outside Chandpole, Pichola, Udaipur, Rajasthan 313004, India\", \"Well-known ghat on the edge of Lake Pichola & endpoint for many cultural & religious processions.\"], [\"Jagdish Temple\", \"Old City, Udaipur, Rajasthan 313001, India\", \"Landmark Hindu temple featuring detailed carvings on the facade, plus statues & other art.\"], [\"Mahakaleshwar Temple\", \"Rani Rd, Ambamata, Udaipur, Rajasthan 313004, India\", \"The central altar of this sprawling lakeshore temple has an abstract image of Shiva in black stone.\"], [\"Under The Sun Aquarium, Udaipur\", \"Fateh Sagar Overflow, Fateh Sagar Lake, Udaipur (M Corp.) (Part), Rajasthan 313004, India\", \"\"], [\"Navlakha Mahal Wax Museum\", \"Satyarth Prakash Nyas, Navlakha Mahal, Gulab Bagh Rd, Udaipur, Rajasthan 313001, India\", \"Ornate, historic palace where Maharishi Dayanand wrote the Satyarth Prakash in the 19th century.\"], [\"Pratap Gaurav Kendra Udaipur\", \"near Badgoan, Tiger Hills, Manoharpura, Udaipur, Udaipur (M Corp.) (Part), Rajasthan 313011, India\", \"\"], [\"Saheliyon ki bari\", \"Panchwati, Udaipur, Udaipur (M Corp.) (Part), Rajasthan 313001, India\", \"\"], [\"Maharana Pratap Smarak Samiti Moti Magri\", \"Fateh Sagar Rd, Malla Talai, Udaipur, Rajasthan 313004, India\", \"Hilltop site commemorating a 16th-century battle, with statues, an evening light show & a museum.\"], [\"Wax Museum Udaipur\", \"mishra marg, 10 Gogunda House Daitya, Moti Magri Rd, Udaipur, Rajasthan 313004, India\", \"Entertainment venue offering an interactive wax museum, mirror maze, 9D cinema & horror show.\"], [\"Sunset Point Karni Mata\", \"HM8Q+GJX, Pichola, Udaipur, Rajasthan 313001, India\", \"\"], [\"Karni Mata Mandir, Udaipur\", \"HM8Q+9M8, Jawahar Nagar, Pichola, Udaipur, Rajasthan 313001, India\", \"Hillside Hindu temple featuring a courtyard & a stone idol of Karni Mata, plus sweeping views.\"], [\"Prabhav Celebrity Wax Museum Udaipur\", \"R Kay Mall, 42, road, near Upkar store, Panchwati, Udaipur, Rajasthan 313004, India\", \"\"], [\"Ahar Museum\", \"Main Rd, Ayad, Ganapati Nagar, Udaipur, Rajasthan 313001, India\", \"Small museum with sculptures & artifacts dating to the 10th century, plus cenotaphs of royal rulers.\"], [\"Sunset Point Park Udaipur\", \"Zinc Park, Udaipur, Rajasthan 313004, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Ahmedabad to Udaipur train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Ahmedabad To Udaipur Trains | Book From 4 ...\", \"link\": \"https://www.makemytrip.com/railways/ahmedabad-udaipur-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"ASV departs from Ahmedabad at 06:40 and reaches Udaipur by 12:30 in approximately 05:50hrs. Departs at 20:00 hrs\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"AHMEDABAD JN (ADI) to UDAIPUR CITY (UDZ) Trains\", \"link\": \"https://www.railyatri.in/ahmedabad-jn-to-udaipur-city-trains\", \"displayedLink\": \"https://www.railyatri.in › ahmedabad-jn-to-udaipur-city...\", \"snippet\": \"The fastest train from Ahmedabad Jn to Udaipur City is the Surat - Udaipur City Vande Bharat Express which covers a distance of 296 kilometres in approximately ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Ahmedabad to Udaipur Train — Timings, Ticket Price, ...\", \"link\": \"https://www.redbus.in/train-tickets/ahmedabad-to-udaipur-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"The fastest is ASV JP SF EXP (12982) and the cheapest is 19316 (VIRBHUMI EXP). Fares run from 205.0 to 1255.0. Ahmedabad to Udaipur Train Route Overview. The ...\", \"position\": 3}, {\"title\": \"Ahmedabad to Udaipur Trains - 6 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/ahmedabad-to-udaipur-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › ahmedabad-to-...\", \"snippet\": \"The name of the slowest train that runs on Ahmedabad to Udaipur route is 19821 ASV KOTA EXPRESS. It departs from Ahmedabad at 08:45 and reaches Udaipur at 15:05 ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 4}, {\"title\": \"Ahmedabad to Udaipur train 20988 timings and fare\", \"link\": \"https://www.facebook.com/pdc3110/posts/planning-a-trip-from-ahmedabad-to-udaipur-train-no-20988-asv-udz-sf-exp-offers-a/1488478756764711/\", \"displayedLink\": \"120+ reactions  ·  2 weeks ago\", \"snippet\": \"20988 (ASV UDZ SF EXP) offers a convenient early- morning direct connection from Asarva, Ahmedabad, to Udaipur City. Check the departure time, ...\", \"date\": \"2 weeks ago\", \"position\": 5}, {\"title\": \"Ahmedabad Mg to Udaipur City Trains\", \"link\": \"https://erail.in/trains-between-stations/ahmedabad-mg-ADIJ/udaipur-city-UDZ\", \"displayedLink\": \"https://erail.in › trains-between-stations › udaipur-city-...\", \"snippet\": \"Ahmedabad Mg to Udaipur City Trains ; 20988ASV UDZ SF EXP · 06:40 · 05:30 hr · 12:10 ; 26903UDZ VANDE BHARAT · 09:30 · 04:10 hr · 13:40 ; 69243ASV-COR MEMU · 09:50 · 07:15 ...\", \"position\": 6}, {\"title\": \"Ahmedabad to Udaipur City Trains\", \"link\": \"https://www.cleartrip.com/trains/ahmedabad-to-udaipur-city-train-tickets\", \"displayedLink\": \"https://www.cleartrip.com › Trains\", \"snippet\": \"duration 5Total trains 3Daily trains 06:40First departure. Kwp Sf Exp (12982) First Train from AhmedabadAsv Udz Sf Exp (20988) at 06:40 2. Fares depend on the ...\", \"position\": 7}, {\"title\": \"Trains from Ahmedabad to Udaipur\", \"link\": \"https://www.confirmtkt.com/trains/ahmedabad-to-udaipur-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › ahmedabad-to-uda...\", \"snippet\": \"Ahmedabad to Udaipur distance by train is covered in about 5:30 hours. The fastest train between these cities takes approximately 4:20 hours. Daily 06:40 12:10 ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 8}, {\"title\": \"Ahmedabad to Udaipur Trains | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Train/Ahmedabad/Udaipur\", \"displayedLink\": \"https://www.rome2rio.com › Train › Udaipur\", \"snippet\": \"Trains run 3 times a day between Ahmedabad and Udaipur. The earliest departure is at 8:55 AM in the morning, and the last departure from Ahmedabad is at 7:55 PM ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Ahmedabad to Udaipur flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight tickets from Ahmedabad (AMD) to Udaipur (UDR) ...\", \"link\": \"https://www.skyscanner.co.in/routes/amd/udr/ahmedabad-to-udaipur.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Ahmedabad\", \"snippet\": \"The average flight time from Ahmedabad to Udaipur is around 1h 15min nonstop, but there are very few direct flights. Travellers can read up about the city of ...\", \"position\": 1}, {\"title\": \"Ahmedabad to Udaipur Flights, Fares ...\", \"link\": \"https://www.makemytrip.com/flights/ahmedabad-udaipur-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"starting from ₹ 9952, take approximately 3h 55m on non-stop services. One-way fares on MakeMyTrip start at ₹10005 … 3h 55m.\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 2}, {\"title\": \"Ahmedabad to Udaipur Distance - 215 km, Flight, Road\", \"link\": \"https://www.ixigo.com/flights/ahmedabad-amd-to-udaipur-udr-distance\", \"displayedLink\": \"https://www.ixigo.com › Flights\", \"snippet\": \"Flight fares start as low as ₹11,537, Direct flights from Ahmedabad to Udaipur typically take around 5h 10m. Ahmedabad to Udaipur flight fares start from as ...\", \"rating\": 4.8, \"ratingCount\": 168413, \"position\": 3}, {\"title\": \"Ahmedabad to Udaipur Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/ahmedabad-to-udaipur-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Flight Overview for Ahmedabad to Udaipur ; Ahmedabad to Udaipur flight duration ;. 3h 55m (for direct flights) ; Ahmedabad to Udaipur flights : 18 (*flight ...\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 4}, {\"title\": \"Ahmedabad to Udaipur Air Distance: Km & Miles - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-ahmedabad-amd-to-udaipur-udr/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Ahmedabad to Udaipur flights typically take around 11:18 hours to complete the journey. However, travel time may vary depending on factors like air traffic.\", \"position\": 5}, {\"title\": \"Cheap Flights from Ahmedabad (AMD) to Udaipur (UDR)\", \"link\": \"https://www.skyscanner.net/routes/amd/udr/ahmedabad-to-udaipur.html\", \"displayedLink\": \"https://www.skyscanner.net › ... › Gujarat › Ahmedabad\", \"snippet\": \"Udaipur Airport to the centre of Udaipur has a drive time of around 35 minutes. It's approximately 23 kms (14 miles) away. · If you're taking public transport, ...\", \"position\": 6}, {\"title\": \"Ahmedabad to Udaipur Distance\", \"link\": \"https://www.goibibo.com/flights/ahmedabad-to-udaipur-distance/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The lowest flight fare for Ahmedabad To Udaipur flights can be as low as 9952 if booking is made in advance atleast 3 weeks before the actual departure.\", \"position\": 7}, {\"title\": \"Ahmedabad to Udaipur Flights, Fares @₹10005 + ...\", \"link\": \"https://www.cleartrip.com/flight-schedule/ahmedabad-udaipur-flights.html\", \"displayedLink\": \"https://www.cleartrip.com › ... › Flights from Ahmedabad\", \"snippet\": \"Ahmedabad to Udaipur flights on Cleartrip start from @₹11209, covering a 214 KM route in around 4h 30m to 17h 15m. Book now with coupon code 'CTDOM' for up to ...\", \"position\": 8}, {\"title\": \"Ahmedabad to Udaipur Flight Ticket Price\", \"link\": \"https://www.happyfares.in/flights/ahmedabad-to-udaipur-flight-ticket-price\", \"displayedLink\": \"https://www.happyfares.in › Ahmedabad to Udaipur\", \"snippet\": \"Compare Ahmedabad to Udaipur fares across all airlines and book on HappyFares. 214 km Distance. You're viewing the ticket price page. Looking to book Ahmedabad ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Ahmedabad to Udaipur bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Ahmedabad to Udaipur Bus Booking Online\", \"link\": \"https://www.railyatri.in/bus-booking/ahmedabad-to-udaipur-buses\", \"displayedLink\": \"https://www.railyatri.in › Bus Tickets\", \"snippet\": \"Q) How far is Udaipur from Ahmedabad by Bus? A) Ahmedabad to Udaipur distance by bus is approximately 884 (km). The distance can be covered within 4hrs 30mins.\", \"position\": 1}, {\"title\": \"Jai Shree Ganesh Travels - Bus Ticket\", \"link\": \"https://www.makemytrip.com/bus-tickets/jai-shree-ganesh-travels-from-ahmedabad_gujarat-to-udaipur_rajasthan-online-bus-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Fares generally start from INR 600, with premium services priced slightly higher. You can compare different fare options directly on MakeMyTrip before ...\", \"rating\": 4.9, \"ratingCount\": 4359, \"position\": 2}, {\"title\": \"Ahmedabad to Udaipur Ravina Travels Bus Tickets Booking\", \"link\": \"https://www.makemytrip.com/bus-tickets/ravina-travels-from-ahmedabad_gujarat-to-udaipur-online-bus-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"The Ravina Travels bus fares from Ahmedabad to Udaipur varies depending on bus type, seating class, and distance covered. Fares generally start from INR 0, with ...\", \"rating\": 4.9, \"ratingCount\": 4017, \"position\": 3}, {\"title\": \"Ahmedabad to Trident Udaipur Buses | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Bus/Ahmedabad/Trident-Udaipur\", \"displayedLink\": \"https://www.rome2rio.com › Bus › Trident-Udaipur\", \"snippet\": \"Bus tickets from Ahmedabad to Trident Udaipur start at ₹1473, and the quickest route takes just 5h 27m. Check timetables and book your tickets with ...\", \"position\": 4}, {\"title\": \"Ahmedabad to Udaipur Semi-Sleeper Bus\", \"link\": \"https://www.goibibo.com/bus/ahmedabad-to-udaipur-semi-sleeper-bus-ticket-booking/\", \"displayedLink\": \"https://www.goibibo.com › bus › ahmedabad-to-udaipu...\", \"snippet\": \"Book Semi-Sleeper buses from Ahmedabad to Udaipur on Goibibo with fares starting from 262. This route covers about 209 km and usually takes 3h 44m. With 1+ ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Ahmedabad to Udaipur - 9 ways to travel via train, taxi, bus ...\", \"link\": \"https://www.rome2rio.com/s/Ahmedabad/Udaipur-Rajasthan-India\", \"displayedLink\": \"https://www.rome2rio.com › Udaipur-Rajasthan-India\", \"snippet\": \"The cheapest way to get from Ahmedabad to Udaipur costs only $25, and the quickest way takes just 7 hours. Find the travel option that best suits you.\", \"position\": 6}, {\"title\": \"Jain Travels Regd. ABD Ahmedabad to Udaipur(Rajasthan ...\", \"link\": \"https://www.makemytrip.com/bus-tickets/jain-travels-regd.-abd-from-ahmedabad_gujarat-to-udaipur_rajasthan-online-bus-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"A non-AC seater bus of Rishabh Travels would charge a ticket fare of about INR180 (starting fare) for a trip from Udaipur to Kota while the same type of bus ...\", \"rating\": 4.8, \"ratingCount\": 4371, \"position\": 7}, {\"title\": \"Ahmedabad to Udaipur Bus: Timings, Fares & Booking ...\", \"link\": \"https://www.facebook.com/fb-answers/ahmedabad-to-udaipur-bus/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › ahmedabad-t...\", \"snippet\": \"Private and GSRTC buses run daily from Ahmedabad to Udaipur, with fares starting around ₹300-₹699 for a 5-6 hour journey. For budget travelers, there's...\", \"position\": 8}, {\"title\": \"Ahmedabad to Udaipur: Travel Cost, Taxi, Bus & Train\", \"link\": \"https://www.trypdeals.com/route/ahmedabad-to-udaipur/\", \"displayedLink\": \"https://www.trypdeals.com › Routes\", \"snippet\": \"The distance from Ahmedabad to Udaipur is about 258 km by road, roughly 5 hours (estimated). Udaipur is easily accessible via major roads from every major ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Udaipur local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Our Udaipur Taxi fare rate chart. from Rajputana Cabs®\", \"link\": \"https://rajputanacabs.in/udaipur/cab-rates/\", \"displayedLink\": \"https://rajputanacabs.in › Udaipur taxi service\", \"snippet\": \"Vehicle Local Udaipur, Sedan Taxi ₹ 2000 ₹ 10-11 Rs 300 Innova Taxi ₹ 2500-3000 ₹ 15-16 Rs 300 Crysta Taxi ₹ 3000-3500 ₹ 18 Rs 300 Fortuner ...\", \"date\": \"26 Oct 2023\", \"position\": 1}, {\"title\": \"Udaipur Local Transport Guide 2027: Cabs, Autos & More\", \"link\": \"https://travelcoffee.in/blog/udaipur-local-transport-guide\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Udaipur Bike Rental lists a Honda Activa and Jupiter at ₹300 per day. Udaipur Bike Rental lists Activa and Jupiter at ₹300 per day, with the ...\", \"date\": \"3 Sept 2026\", \"position\": 2}, {\"title\": \"Car Rental Tariff - Udaipur Taxi Service\", \"link\": \"https://udaipurtaxiservice.com/car-rental-tariff/\", \"displayedLink\": \"https://udaipurtaxiservice.com › car-rental-tariff\", \"snippet\": \"City Tours. Sajjan Garh ( 2 Hrs ), 950, 1000, 1300. 04 Hours / 40 Kms, 1250, 1350, 1950. Sajjan Garh is not included. 08 Hours / 80 kms, 2150, 2250, 2650.\", \"position\": 3}, {\"title\": \"Vehicle Fare Rate List - Transport Department, Rajasthan\", \"link\": \"https://transport.rajasthan.gov.in/content/transportportal/en/transport-portal/fare-feesAndTax/vehiclefareratelist.html\", \"displayedLink\": \"https://transport.rajasthan.gov.in › fare-feesAndTax › ve...\", \"position\": 4}, {\"title\": \"Bike Taxi, Auto, Cab & Parcel Delivery in Udaipur - RideShare\", \"link\": \"https://rideshareapp.in/cities/udaipur\", \"displayedLink\": \"https://rideshareapp.in › Cities\", \"snippet\": \"Book a bike taxi from ₹12, an auto from ₹12 or a cab from ₹12 in Udaipur, A 5 km trip of about 15 minutes by day costs around ₹110. Rides between 10 PM and 6 ...\", \"position\": 5}, {\"title\": \"Taxi Fare in Udaipur | ₹11/km | Fare Calculator 2026\", \"link\": \"https://www.trivenicabs.in/taxi-fare/udaipur\", \"displayedLink\": \"https://www.trivenicabs.in › Taxi Fare\", \"snippet\": \"Taxi rates in Udaipur start at ₹11/km for a sedan, ₹15/km for an SUV and ₹24/km for a Tempo Traveller. The minimum fare and surcharges below ...\", \"date\": \"11 Sept 2026\", \"position\": 6}, {\"title\": \"Book Bike Taxi in Udaipur\", \"link\": \"https://localtaxi.in/book-bike-taxi-in-udaipur/\", \"displayedLink\": \"https://localtaxi.in › Blog\", \"snippet\": \"Call +91 8219797182. The price depends on the route and trip type. Live one-way and round-trip Local Taxi rates are shown above when published.\", \"position\": 7}, {\"title\": \"Udaipur Taxi Fare | Taxi in Udaipur With Price\", \"link\": \"https://atithicabs.com/udaipur-taxi-fare/\", \"displayedLink\": \"https://atithicabs.com › udaipur-taxi-fare\", \"snippet\": \"Local Udaipur (1 day) Rs 1800-2500 Rs 10-11 per km Ertiga Rs 1500-3000 Rs 13-14 per km Toyota Innova Rs 2500-3500 Rs. Phone Number +91 9680060920\", \"position\": 8}, {\"title\": \"Bike Rentals in Udaipur, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/udaipur\", \"displayedLink\": \"https://www.sulekha.com › Udaipur › Vehicle Rentals\", \"snippet\": \"30 Bike Rentals in Udaipur - Hire two wheeler rent in Udaipur with Zero Deposit ・ budgeted rates, comfort, and. Call & radio taxi rentals ・ available 24x7. ...\", \"rating\": 4.9, \"ratingCount\": 49, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Udaipur festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit Udaipur: Month-by-Month Weather, ...\", \"link\": \"https://www.devendragarh.com/blogs/best-time-to-visit-udaipur-seasons\", \"displayedLink\": \"https://www.devendragarh.com › Blogs\", \"snippet\": \"February. Warmer, around 28°C, and still comfortable. The Udaipur World Music Festival is held in February, The hottest month, averaging 40°C ...\", \"date\": \"12 Aug 2026\", \"position\": 1}, {\"title\": \"Udaipur, Uttar Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/udaipur/3285868/february-weather/3285868?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Udaipur's February 2027 forecast shows daily high temperatures ranging from 70° to 89°, with overnight lows between 47° and 60°. The average high for February ...\", \"position\": 2}, {\"title\": \"India in February 2027: Weather, Festivals & Where to Go\", \"link\": \"https://www.itinerarydiary.com/journal/india-in-february-2027/\", \"displayedLink\": \"https://www.itinerarydiary.com › ... › Destination Guides\", \"snippet\": \"Jaisalmer Desert Festival and the Taj Mahotsav in Agra. Desert Festival: expected around 18–20 February, Udaipur for a gentler. The Goa ...\", \"date\": \"26 Nov 2026\", \"position\": 3}, {\"title\": \"Udaipur Weather in January 2027: Temperature, Events, Tips\", \"link\": \"https://insideudaipur.com/udaipur-in-january/\", \"displayedLink\": \"https://insideudaipur.com › Blog\", \"snippet\": \"Udaipur in January 2027: weather (about 21 to 25°C by day, 7 to 10°C at night), Udaipur Tales, Makar Sankranti kites, Bird Festival, ...\", \"date\": \"2 Dec 2026\", \"position\": 4}, {\"title\": \"Best Time to Visit in Udaipur | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/udaipur/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Udaipur\", \"snippet\": \"You will like, lakes and cultural festivals Temperature ranging from 12-28 degree Celsius. The weather is warm with occasional rain. Temperature ranging from ...\", \"position\": 5}, {\"title\": \"Best Time to Visit Udaipur 2027: Month-Wise Weather Guide\", \"link\": \"https://yatravibetravel.com/best-time-to-visit-udaipur/\", \"displayedLink\": \"https://yatravibetravel.com › ... › Udaipur Guide\", \"snippet\": \"This month-by-month guide explains the weather, crowds, festivals. Hariyali Amavasya fair, a local monsoon celebration\", \"date\": \"5 Dec 2026\", \"position\": 6}, {\"title\": \"Udaipur Events & Things to Do in February 2027\", \"link\": \"https://www.tripsapien.com/things-to-do/udaipur-in/february-2027\", \"displayedLink\": \"https://www.tripsapien.com › things-to-do › february-2...\", \"snippet\": \"February in Udaipur averages 28°C / 82°F highs, 10°C / 51°F nights, and about 0 rainy days. Expect 28°C/82°F days and about 0 rainy ones in February. ...\", \"position\": 7}, {\"title\": \"Best Time to Visit Udaipur | A Guide to Every Season\", \"link\": \"https://www.gogundapalace.com/blogs/best-time-to-visit-udaipur\", \"displayedLink\": \"https://www.gogundapalace.com › blogs › best-time-to-v...\", \"snippet\": \"Month-by-Month Weather Guide ; February, 13°C - 28°C · Dry, Holi preparations begin in the old city towards month's end. ; March, 18°C - 33°C · Dry, Holi and ...\", \"position\": 8}, {\"title\": \"Udaipur in Winter: December–February Weather & Plans\", \"link\": \"https://shadesofudaipur.com/guides/udaipur-in-winter.html\", \"displayedLink\": \"https://shadesofudaipur.com › ... › Trip guides\", \"snippet\": \"Winter is Udaipur's best season: from November to February, days are 24–30°C and nights drop to about 8–13°C, coldest in January. It is peak ...\", \"date\": \"21 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Udaipur attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Udaipur Itinerary for 1 Day 2027: Route, Timings, Cost\", \"link\": \"https://travelcoffee.in/blog/udaipur-itinerary-for-1-day\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Entry is free. Entry is free. Published timings vary between sources, lists 4:30 AM to 1:00 PM and again 5:00 PM to 8:00 PM. short trips run ...\", \"date\": \"18 Aug 2026\", \"position\": 1}, {\"title\": \"Add this in your Udaipur Itinerary now The City Palace ...\", \"link\": \"https://www.instagram.com/reel/DC6XAkzM7AP/?hl=en\", \"displayedLink\": \"41.6K+ likes  ·  2 years ago\", \"snippet\": \"The City Palace in Udaipur, Rajasthan is open every day from 9:30 AM to 5:30 PM. The entry fee is INR 400 for adults, INR 100 for children, and ...\", \"date\": \"2 years ago\", \"position\": 2}, {\"title\": \"Udaipur Monuments Entry Fee & Timings 2026\", \"link\": \"https://www.rajasthantourdriver.com/udaipur/udaipur-monuments-entrance-fees-and-timings/\", \"displayedLink\": \"https://www.rajasthantourdriver.com › udaipur › udaip...\", \"snippet\": \"09:00 AM to 09:00 PM ・ 09:30 AM to 05:30 PM ・ 09:00 AM to 06:00 PM. Same operating hours (last entry before closing) fees and hours can change when ...\", \"position\": 3}, {\"title\": \"City Palace Ticket Price, Timings & Light Show - Udaipur ...\", \"link\": \"https://udaipurtourism.co.in/city-palace-udaipur\", \"displayedLink\": \"https://udaipurtourism.co.in › city-palace-udaipur\", \"snippet\": \"There is no entry fee for children below 5 years of age. City Palace museum is open from 9:00 am to 9:00 pm on all days of the week. Guides at City Palace.\", \"rating\": 4, \"ratingCount\": 95, \"position\": 4}, {\"title\": \"City Palace Museum Udaipur\", \"link\": \"https://citypalacemuseum.org/\", \"displayedLink\": \"https://citypalacemuseum.org\", \"snippet\": \"City Palace Museum has an eye-catching collection of sculptures, curios, antiques, and inscriptions . This sprawling museum includes the Mardana Mahal and ...\", \"position\": 5}, {\"title\": \"Udaipur Tourist Places: Timings, Tickets, Sunset - Travelsa\", \"link\": \"https://travelsa.ai/destinations/udaipur/things-to-do/udaipur-tourist-places\", \"displayedLink\": \"https://travelsa.ai › Destinations › Udaipur › Things to do\", \"snippet\": \"Entry is free. It is open in two sessions, 4:30 am to 1 pm and 5 pm to 8 pm, The ticket is ₹400 for every adult, The official hours are 9 am to ...\", \"date\": \"10 Nov 2026\", \"position\": 6}, {\"title\": \"THE 30 BEST Places to Visit in Udaipur (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297672-Activities-Udaipur_Udaipur_District_Rajasthan.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Udaipur\", \"snippet\": \"This ghaat is the most popular one in Udaipur. The entry fee is free here. from ₹6,500 per group … 8+places with Entrances fees. City Palace, Lake Pichola, and ...\", \"position\": 7}, {\"title\": \"Udaipur Museums Ticket Price & Timings\", \"link\": \"https://www.makemytrip.com/tripideas/museums-udaipur\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › Udaipur\", \"snippet\": \"Entry fee: INR 400 for adults, INR 100 for children. Open: Daily, 9:30 am to 9:00 pm. Open: Daily, 9:30 am-5:30 pm; 6:30 pm-8:00 pm. Open: Daily, 10 am to 4:30 ...\", \"position\": 8}, {\"title\": \"Udaipur entry fees and timings 2026\", \"link\": \"https://shadesofudaipur.com/services/essentials/entry-fees-and-timings.html\", \"displayedLink\": \"https://shadesofudaipur.com › ... › Essentials\", \"snippet\": \"All 37 places: fee, hours and time needed ; Sajjangarh Biological Park, Ticketed · closed Tuesdays, 9 am – 5 pm, 2 hours, Winter mornings, when ...\", \"date\": \"3 days ago\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Gujarat",
+   "city": "Ahmedabad",
+   "dest": "Udaipur",
+   "lang": "Gujarati",
+   "d1": "2027-02-19",
+   "d2": "2027-02-21",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "અમદાવાદથી ઉદયપુરનો 3 દિવસનો પ્રવાસ",
+   "summary": "આ યોજનામાં તમે અમદાવાદથી ઉદયપુર જશો અને ત્યાં તાજ લેક પેલેસ (Taj Lake Palace) માં રોકાશો. તમે અમબ્રાઈ ઘાટ, સિટી પેલેસ, કર્ણી માતા મંદિર, વૅક્સ મ્યુઝિયમ, ફતેહ સાગર તળાવ અને જગદીશ મંદિર જેવા સુંદર સ્થળો જોશો. આ 3 દિવસની સફર રોમંટાઈક અને સાંસ્કૃતિક અનુભવોથી ભરેલી રહેશે.",
+   "why_visit": "ઉદયપુર તેના સુંદર તળાવો, ઐતિહાસિક મહેલો અને રાજપૂત સંસ્કૃતિ માટે જાણીતું છે. ફેબ્રુઆરીમાં અહીંનું હવામાન ખૂબ જ સુખદ હોય છે. તમે અહીંના શાંત વાતાવરણ અને રાજસ્થાનની કલાનો આનંદ માણી શકો છો.",
+   "weather": "ફેબ્રુઆરીમાં ઉદયપુરનું તાપમાન 15°C થી 30°C ની વચ્ચે રહે છે. રાત્રે ઠંડી અને દિવસે હૂંફાળું હવામાન હોય છે. વરસાદ લગભગ શૂન્ય મિલીમીટર છે. આ આંકડા ગયા વર્ષના છે. હળવા ગરમ કપડાં અને શિયાળાના લેયર્સ પહેરવા સારા રહેશે.",
+   "packing": [
+    "રાત્રિની ઠંડી માટે હળવા ગરમ કપડાં",
+    "તળાવ કિનારે ફરવા માટે આરામદાયક પગરખાં",
+    "સૂર્યપ્રકાશથી બચવા માટે સનગ્લાસ અને ટોપી",
+    "ઐતિહાસિક સ્થળો જોવા માટે કેમેરો",
+    "દવા અને પર્સનલ કેર માટેની નાની બેગ",
+    "તળાવ કિનારે સાંજ માટે હળવું જેકેટ",
+    "પાણીની બોટલ અને નાસ્તો"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "ASV UDZ SF EXP (20988)",
+     "from": "અમદાવાદ",
+     "to": "ઉદયપુર",
+     "duration": "05:50 hrs",
+     "fare": 205,
+     "how": "સૌપ્રથમ અમદાવાદ સ્ટેશન પર પહોંચીને ટ્રેન પકડો. ટ્રેન સવારે 06:40 વાગ્યે ઉપડશે અને લગભગ 05:50 કલાકની મુસાફરી પછી ઉદયપુર પહોંચશે. આ ટ્રેન સીધી ઉદયપુર સિટી સ્ટેશન પર ઉતરે છે."
+    },
+    {
+     "mode": "flight",
+     "option": "direct flight",
+     "from": "અમદાવાદ",
+     "to": "ઉદયપુર",
+     "duration": "3h 55m",
+     "fare": 11537,
+     "how": "અમદાવાદ એરપોર્ટ પર પહોંચીને ઉદયપુર માટે ફ્લાઇટ લો. ફ્લાઇટનો સમય લગભગ 3 કલાક 55 મિનિટનો છે. ઉતરાણ પછી ઉદયપુર એરપોર્ટથી શહેરના કેન્દ્ર સુધી પહોંચવા માટે આશરે 35 મિનિટનો રોડ પ્રવાસ કરવો પડશે."
+    }
+   ],
+   "recommended_mode": "ટ્રેન દ્વારા મુસાફરી કરવી સૌથી સારી રહેશે કારણ કે તે સસ્તી છે અને રાત્રે સૂઈને સવારે સીધા ઉદયપુર પહોંચાડે છે. ફ્લાઇટ મોંઘી છે અને એરપોર્ટથી શહેર દૂર છે.",
+   "return_trip": "21 ફેબ્રુઆરીએ ઉદયપુરથી પાછા ફરવા માટે તમે ટ્રેન અથવા બસ લઈ શકો છો. મુસાફરીનો સમય લગભગ 5 થી 6 કલાકનો રહેશે. રાત્રે પરત ફરવાથી તમે બીજા દિવસે સવારે અમદાવાદ પહોંચી શકો છો.",
+   "hotel_reason": "તાજ લેક પેલેસ (Taj Lake Palace) તળાવની વચ્ચે આવેલું એક ભવ્ય હોટેલ છે. અહીં તમને બટલર સેવા, સ્પા અને ઉત્તમ ભોજન મળે છે. આ રોમંટાઈક અનુભવ માટે આ શ્રેષ્ઠ વિકલ્પ છે.",
+   "local_transport": [
+    {
+     "mode": "auto",
+     "best_for": "ટૂંકી મુસાફરી અને સ્થાનિક બજાર",
+     "cost": 12
+    },
+    {
+     "mode": "taxi",
+     "best_for": "સિટી ટૂર અને દૂરના મંદિરો",
+     "cost": 2000
+    },
+    {
+     "mode": "bike",
+     "best_for": "સ્વતંત્ર રીતે ફરવા માટે",
+     "cost": 300
+    }
+   ],
+   "costs": [
+    {
+     "item": "ટ્રેન",
+     "amount": 103
+    },
+    {
+     "item": "ફ્લાઇટ",
+     "amount": 11537
+    },
+    {
+     "item": "હોટેલ",
+     "amount": 15000
+    },
+    {
+     "item": "ખોરાક",
+     "amount": 3000
+    },
+    {
+     "item": "સ્થાનિક પરિવહન",
+     "amount": 2000
+    }
+   ],
+   "festivals": "ફેબ્રુઆરીમાં ઉદયપુર વર્લ્ડ મ્યુઝિક ફેસ્ટિવલ યોજાય છે. આ સમયે હવામાન ખૂબ જ સુખદ હોય છે અને સાંસ્કૃતિક કાર્યક્રમોનો આનંદ માણી શકાય છે.",
+   "tips": [
+    "તાજ લેક પેલેસ (Taj Lake Palace) માં બુકિંગ અગાઉથી કરાવો કારણ કે તે લોકપ્રિય છે.",
+    "અમબ્રાઈ ઘાટ પર સાંજની નજારો જોવા માટે વહેલા પહોંચો.",
+    "ફતેહ સાગર તળાવ પાસે ચાલવા માટે આરામદાયક પગરખાં પહેરો.",
+    "વૅક્સ મ્યુઝિયમ ઉદયપુર જવા માટે સ્થાનિક ઓટો અથવા કેબ બુક કરો.",
+    "મંદિરોમાં પ્રવેશતા પહેલા પગરખાં બહાર કાઢવા ફરજિયાત છે.",
+    "ફેબ્રુઆરીમાં રાત્રે તાપમાન નીચું જાય છે તેથી શિયાળાના કપડાં સાથે રાખો."
+   ]
+  },
+  "days": [
+   {
+    "title": "ઉદયપુરમાં આગમન અને સરોવરની મુલાકાત",
+    "note": "આજે તમે ઉદયપુરના સુંદર સરોવર અને મહેલોની મુલાકાત લીધી. આવતીકાલે શહેરના અન્ય આકર્ષણો જોવા માટે તૈયાર રહો અને સ્થાનિક બજારની મુલાકાત લેવાનું ભૂલશો નહીં.",
+    "cost": "આશરે ₹1500 થી ₹2000",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Taj Lake Palace, Udaipur",
+      "name": "તાજ લેક પેલેસ (Taj Lake Palace)",
+      "activity": "આ ભવ્ય હોટેલમાં ચેક ઇન કરો અને તેના વૈભવી રૂમો, બટલર સેવા, સ્પા અને ઉત્તમ ભોજનનો આનંદ માણો. આ ઐતિહાસિક સરોવર કિનારાની હોટેલ તમારી યાત્રાને અત્યંત આરામદાયક અને યાદગાર બનાવશે.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "હોટેલમાં ચેક ઇન કર્યા પછી આરામ કરો અને સાંજે સરોવરનો નજારો માણવા માટે છત પર જાઓ.",
+      "rating": 4.8,
+      "ratingCount": 7792,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "GHATI PE",
+      "name": "ઘાટી પી (Ghati Pe)",
+      "activity": "અહીં રાજસ્થાની સંસ્કૃતિનો સ્વાદ માણો. આ રેસ્ટોરન્ટ તેના અધિકૃત સ્થાનિક ભોજન અને ઉત્તમ વાતાવરણ માટે જાણીતી છે, જે તમને રાજસ્થાનની પરંપરાનો સીધો અનુભવ કરાવશે.",
+      "travel": "અગાઉના સ્થળથી 2.0 કિમીનું અંતર છે, જેમાં ટેક્સી અથવા ઓટો દ્વારા આશરે 10 મિનિટ લાગશે.",
+      "dish": "દાળ બાટી ચુर्मा (શાકાહારી), કઢી કચોરી (શાકાહારી)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "અહીંનું સ્થાનિક રાજસ્થાની ભોજન ખૂબ જ પ્રખ્યાત છે, તેથી તેને ચોક્કસ ચાખજો.",
+      "rating": 4.8,
+      "ratingCount": 4267,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Ambrai Ghat",
+      "name": "અમ્બરાઈ ઘાટ (Ambrai Ghat)",
+      "activity": "આ ઘાટ પર લટાર મારો અને પિકોલ સરોવરના સુંદર નજારા જુઓ. અહીંથી આસપાસના મહેલો અને હોટેલોનો સૂર્યાસ્તનો નજારો અત્યંત મનમોહક લાગે છે, જે ફોટોગ્રાફી માટે ઉત્તમ સ્થળ છે.",
+      "travel": "અગાઉના સ્થળથી 2.0 કિમીનું અંતર છે, જેમાં ટેક્સી અથવા ઓટો દ્વારા આશરે 10 મિનિટ લાગશે.",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "સાંજના સમયે અહીંની મુલાકાત લેવી શ્રેષ્ઠ છે, જેથી સૂર્યાસ્તનો સુંદર નજારો માણી શકાય.",
+      "rating": 4.7,
+      "ratingCount": 13136,
+      "hr": "5 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:45 PM",
+      "start": 945,
+      "dur": 105,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "City Palace",
+      "name": "સિટી પેલેસ (City Palace)",
+      "activity": "આ વિશાળ મહેલ સંકુલની મુલાકાત લો જ્યાં 11 અલગ-અલગ શાસકોના મહેલો આવેલા છે. 1559 માં શરૂ થયેલા આ મહેલમાં શિલ્પો અને પ્રાચીન વસ્તુઓનો અદભૂત સંગ્રહ છે, જે રાજપૂત ઇતિહાસની ઝલક આપે છે.",
+      "travel": "અગાઉના સ્થળથી 0.5 કિમીનું અંતર છે, જેમાં ટેક્સી અથવા ઓટો દ્વારા આશરે 10 મિનિટ લાગશે.",
+      "dish": "",
+      "price": "",
+      "fee": "₹400",
+      "tip": "અહીં માર્ગદર્શક સાથે ફરવાથી ઇતિહાસની વધુ સારી જાણકારી મળશે, તેથી માર્ગદર્શક રાખવો સારો રહેશે.",
+      "rating": 4.5,
+      "ratingCount": 109550,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Karni Mata Mandir, Udaipur",
+      "name": "કરણી માતા મંદિર, ઉદયપુર (Karni Mata Mandir, Udaipur)",
+      "activity": "આ પહાડી પર આવેલા હિન્દુ મંદિરમાં જાઓ અને કરણી માતાની પથ્થરની મૂર્તિના દર્શન કરો. અહીંથી સમગ્ર શહેરનો સુંદર નજારો જોવા મળે છે, જે મનને શાંતિ આપે છે.",
+      "travel": "અગાઉના સ્થળથી 2.0 કિમીનું અંતર છે, જેમાં ટેક્સી અથવા ઓટો દ્વારા આશરે 10 મિનિટ લાગશે.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "અહીંથી સૂર્યાસ્તનો નજારો ખૂબ જ સુંદર દેખાય છે, તેથી સમય કાઢીને અહીં રોકાજો.",
+      "rating": 4.6,
+      "ratingCount": 10369,
+      "hr": "4 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "The Oven Project Cafe",
+      "name": "ધ ઓવન પ્રોજેક્ટ કાફે (The Oven Project Cafe)",
+      "activity": "રાત્રિભોજન માટે આ કાફેમાં જાઓ. આ સ્થળ તેના ઉત્તમ વાતાવરણ અને સ્વાદિષ્ટ ભોજન માટે જાણીતું છે, જે દિવસભરની મુસાફરી પછી આરામ કરવા માટે યોગ્ય જગ્યા છે.",
+      "travel": "અગાઉના સ્થળથી 6.0 કિમીનું અંતર છે, જેમાં ટેક્સી અથવા ઓટો દ્વારા આશરે 20 મિનિટ લાગશે.",
+      "dish": "વુડ ફાયર્ડ પિઝા (શાકાહારી/નોન-વેજ), ગાર્લિક બ્રેડ (શાકાહારી)",
+      "price": "₹500",
+      "fee": "",
+      "tip": "અહીંની બેકરીની વાનગીઓ ખૂબ જ લોકપ્રિય છે, તેથી તેને ચોક્કસ ટ્રાય કરજો.",
+      "rating": 4.9,
+      "ratingCount": 2498,
+      "hr": "12–10:15 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ઉદયપુરના મહેલો અને સરોવરોની સફર",
+    "note": "સાંજે તમે તાજ લેક પેલેસમાં આરામ કરી શકો છો અને ત્યારબાદ યમ્મી યોગામાં રાત્રિભોજન માણી શકો છો. આ દિવસ ઉદયપુરની સંસ્કૃતિ અને સુંદરતાનો ઉત્તમ અનુભવ આપશે.",
+    "cost": "₹3000",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Verandah by the Lake",
+      "name": "વર્ંડાહ બાય ધ લેક (Verandah by the Lake)",
+      "activity": "અહીં તમે સવારનો નાસ્તો માણી શકો છો. આ રેસ્ટોરન્ટની વાતાવરણ ખૂબ જ સુંદર છે અને તે 4.7 રેટિંગ ધરાવે છે, જે તમારા દિવસની શરૂઆતને યાદગાર બનાવશે.",
+      "travel": "",
+      "dish": "વેજિટેરિયન થાળી",
+      "price": "₹800",
+      "fee": "",
+      "tip": "રેસ્ટોરન્ટની બહારના સુંદર બગીચામાં બેસીને સવારની ચા માણવી સારી રહેશે.",
+      "rating": 4.7,
+      "ratingCount": 2783,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 80,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Wax Museum Udaipur",
+      "name": "વેક્સ મ્યુઝિયમ ઉદયપુર (Wax Museum Udaipur)",
+      "activity": "આ મ્યુઝિયમમાં તમે ઇન્ટરેક્ટિવ વેક્સ મ્યુઝિયમ, મિરર મેઝ, 9D સિનેમા અને હોરર શોનો આનંદ માણી શકો છો. 47142 રિવ્યુઝ સાથે 4.7 રેટિંગ ધરાવતું આ સ્થળ મનોરંજન માટે ખૂબ જ યોગ્ય છે.",
+      "travel": "અગાઉના સ્થળથી 2.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "",
+      "price": "",
+      "fee": "ચેક એટ ધ ગેટ",
+      "tip": "9D સિનેમાના શો માટે વધારાનો ચાર્જ હોઈ શકે છે, તેથી ત્યાં પહોંચતા પહેલા પૂછપરછ કરી લેવી.",
+      "rating": 4.7,
+      "ratingCount": 47142,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:50 AM",
+      "start": 650,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Fateh Sagar Pal",
+      "name": "ફતેહ સાગર પાલ (Fateh Sagar Pal)",
+      "activity": "આ એક લોકપ્રિય પ્રવાસી આકર્ષણ છે જે 4.7 રેટિંગ ધરાવે છે. અહીં તમે સરોવરની સુંદરતા અને શાંતિનો આનંદ માણી શકો છો, જે ફોટોગ્રાફી માટે શ્રેષ્ઠ સ્થળ છે.",
+      "travel": "અગાઉના સ્થળથી 1.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "સરોવરની આસપાસ ચાલવા માટે આરામદાયક પગરખાં પહેરવા.",
+      "rating": 4.7,
+      "ratingCount": 14028,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Mahakaleshwar Temple",
+      "name": "મહાદેવ મહાદેવ મંદિર (Mahakaleshwar Temple)",
+      "activity": "આ હિન્દુ મંદિર સરોવરના કિનારે આવેલું છે અને 3298 રિવ્યુઝ સાથે 4.8 રેટિંગ ધરાવે છે. અહીં કાળી પથ્થરમાં શિવની અમૂર્ત છબી ધરાવતું મુખ્ય વેદી છે, જે આધ્યાત્મિક શાંતિ આપે છે.",
+      "travel": "અગાઉના સ્થળથી 2.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "મંદિરમાં પ્રવેશ મફત છે, પરંતુ દાન આપવાનો વિકલ્પ ઉપલબ્ધ છે.",
+      "rating": 4.8,
+      "ratingCount": 3298,
+      "hr": "5 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Nyoto - Interpretive Indian Cuisine",
+      "name": "ન્યોતો - ઇન્ટરપ્રિટિવ ઇન્ડિયન ક્વિઝીન (Nyoto - Interpretive Indian Cuisine)",
+      "activity": "આ મોડર્ન ઇન્ડિયન રેસ્ટોરન્ટ 4.9 રેટિંગ ધરાવે છે. અહીં તમે આધુનિક ભારતીય વાનગીઓનો સ્વાદ માણી શકો છો. અગાઉના સ્થળથી 1.5 કિમી દૂર આવેલી આ રેસ્ટોરન્ટમાં 60 મિનિટનો સમય પસાર કરી શકાય છે.",
+      "travel": "અગાઉના સ્થળથી 1.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "વેજિટેરિયન દાળ બાટી",
+      "price": "₹1200",
+      "fee": "",
+      "tip": "બહારના સીટિંગમાં બેસીને ભોજન લેવું વધુ સારું રહેશે.",
+      "rating": 4.9,
+      "ratingCount": 794,
+      "hr": "12:30–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 80,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Pratap Gaurav Kendra Udaipur",
+      "name": "પ્રતાપ ગૌરવ કેન્દ્ર ઉદયપુર (Pratap Gaurav Kendra Udaipur)",
+      "activity": "આ ઐતિહાસિક સ્થળ સંગ્રહાલય 4.8 રેટિંગ ધરાવે છે. અહીં તમે રાજપૂત ઇતિહાસ અને સંસ્કૃતિ વિશે જાણી શકો છો. અગાઉના સ્થળથી 8.0 કિમી દૂર આવેલું આ સ્થળ 80 મિનિટ માટે મુલાકાત લેવા યોગ્ય છે.",
+      "travel": "અગાઉના સ્થળથી 8.0 કિમી, લગભગ 25 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "",
+      "price": "",
+      "fee": "ચેક એટ ધ ગેટ",
+      "tip": "ઐતિહાસિક પ્રદર્શનો જોવા માટે પૂરતો સમય ફાળવવો.",
+      "rating": 4.8,
+      "ratingCount": 7456,
+      "hr": "9:30 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:10 PM",
+      "start": 970,
+      "dur": 105,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "FatehSagar Lake Udaipur",
+      "name": "ફતેહસાગર લેક ઉદયપુર (FatehSagar Lake Udaipur)",
+      "activity": "આ પ્રવાસી આકર્ષણ 4.7 રેટિંગ ધરાવે છે. અહીં તમે સરોવરની સુંદરતા અને શાંત વાતાવરણનો આનંદ માણી શકો છો. અગાઉના સ્થળથી 4.5 કિમી દૂર આવેલું આ સ્થળ 105 મિનિટ માટે મુલાકાત લેવા યોગ્ય છે.",
+      "travel": "અગાઉના સ્થળથી 4.5 કિમી, લગભગ 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "સાંજે સરોવર કિનારે બેસીને સૂર્યાસ્ત જોવો ખૂબ જ સુંદર અનુભવ રહેશે.",
+      "rating": 4.7,
+      "ratingCount": 3147,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:10 PM",
+      "start": 1090,
+      "dur": 60,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "Taj Lake Palace, Udaipur",
+      "name": "તાજ લેક પેલેસ, ઉદયપુર (Taj Lake Palace, Udaipur)",
+      "activity": "આ ભવ્ય હોટેલ સરોવર પર આવેલી છે અને 7792 રિવ્યુઝ સાથે 4.8 રેટિંગ ધરાવે છે. અહીં તમને લક્ઝરી રૂમ, બટલર સેવા, સ્પા અને ફાઇન ડાઇનિંગનો અનુભવ મળશે. અગાઉના સ્થળથી 4.5 કિમી દૂર આવેલી આ હોટેલમાં 60 મિનિટનો સમય પસાર કરી શકાય છે.",
+      "travel": "અગાઉના સ્થળથી 4.5 કિમી, લગભગ 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "હોટેલના સ્પામાં મસાજ કરાવવો એ આરામદાયક રહેશે.",
+      "rating": 4.8,
+      "ratingCount": 7792,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Yummy Yoga rooftop restaurant",
+      "name": "યમ્મી યોગા રૂફટોપ રેસ્ટોરન્ટ (Yummy Yoga rooftop restaurant)",
+      "activity": "આ રેસ્ટોરન્ટ 4.7 રેટિંગ ધરાવે છે. અહીં તમે શાકાહારી ભારતીય ભોજન, પિઝા અને સ્મૂધીનો આનંદ માણી શકો છો. બહારની બેઠકો અને સરોવરનો નજારો અહીંની વિશેષતા છે. અગાઉના સ્થળથી 1.0 કિમી દૂર આવેલી આ રેસ્ટોરન્ટમાં 60 મિનિટનો સમય પસાર કરી શકાય છે.",
+      "travel": "અગાઉના સ્થળથી 1.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા",
+      "dish": "વેજિટેરિયન પિઝા",
+      "price": "₹1000",
+      "fee": "",
+      "tip": "સરોવરના નજારા સાથે રાત્રિભોજન લેવું એ યાદગાર અનુભવ રહેશે.",
+      "rating": 4.7,
+      "ratingCount": 4801,
+      "hr": "9:30 AM–11:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ઉદયપુરમાં અંતિમ દિવસ અને વિદાય",
+    "note": "તાજ લેક પલેસમાંથી ચેક આઉટ કરીને અમદાવાદ પાછા ફરવાની મુસાફરી શરૂ કરો. રસ્તામાં આરામ કરો અને ઉદયપુરની યાદોને તાજી કરો.",
+    "cost": "આશરે ₹1500 પ્રતિ વ્યક્તિ",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Khamma Ghani A Pure Veg & Bar",
+      "name": "ખમ્મા ઘાની એ પ્યોર વેજ એન્ડ બાર (Khamma Ghani A Pure Veg & Bar)",
+      "activity": "આ રેસ્ટોરન્ટમાં શાંત વાતાવરણમાં બેસીને તાજું શાકાહારી ભોજન લો. સ્થાનિક સ્વાદ માણવા અને દિવસની શરૂઆત સકારાત્મક રીતે કરવા માટે આ સ્થળ ખૂબ જ સુંદર છે.",
+      "travel": "હોટેલથી 2.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "શાકાહારી થાળી અને દાળ બાટી",
+      "price": "₹300",
+      "fee": "",
+      "tip": "સવારના નાસ્તા માટે અહીં વહેલા પહોંચવું સારું રહેશે જેથી સારી બેઠક મળી શકે.",
+      "rating": 4.7,
+      "ratingCount": 4102,
+      "hr": "7:30 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Jagdish Temple",
+      "name": "જગદીશ મંદિર (Jagdish Temple)",
+      "activity": "આ ઐતિહાસિક હિન્દુ મંદિર તેની સુંદર કોતરણી અને શિલ્પો માટે જાણીતું છે. અહીંની કલા અને શાંતિનો અનુભવ કરવો એ એક યાદગાર ક્ષણ રહેશે.",
+      "travel": "રેસ્ટોરન્ટથી 2.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "પ્રવેશ મફત છે",
+      "tip": "મંદિરની બહારની કોતરણી અને મૂર્તિઓ જોવાનું ચૂકશો નહીં.",
+      "rating": 4.7,
+      "ratingCount": 21428,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 80,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Navlakha Mahal Wax Museum",
+      "name": "નવલખા મહેલ વેક્સ મ્યુઝિયમ (Navlakha Mahal Wax Museum)",
+      "activity": "આ ઐતિહાસિક મહેલમાં મહારાષિ દયાનંદ સરસ્વતીએ સત્યાર્થ પ્રકાશ લખ્યો હતો. અહીંના મીણના પૂતળાઓ અને ઐતિહાસિક વાતાવરણ ઇતિહાસ પ્રેમીઓ માટે ખૂબ જ રસપ્રદ છે.",
+      "travel": "મંદિરથી 2.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "ચેક કરો",
+      "tip": "અહીં ફોટા પાડવાની મજા આવે છે, તેથી કેમેરા સાથે રાખવો.",
+      "rating": 4.9,
+      "ratingCount": 10196,
+      "hr": "10 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 105,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Pichola Lake, Udaipur",
+      "name": "પિછોલા લેક, ઉદયપુર (Pichola Lake, Udaipur)",
+      "activity": "આ સુંદર સરોવરમાં બે ટાપુઓ આવેલા છે અને કિનારે સિટી પેલેસ છે. અહીંની કુદરતી સુંદરતા અને શાંતિ મનમોહક છે, જે ફોટોગ્રાફી માટે ઉત્તમ છે.",
+      "travel": "મ્યુઝિયમથી 1.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "પ્રવેશ મફત છે",
+      "tip": "સરોવરના કિનારે બેસીને સૂર્યાસ્ત જોવાની મજા માણો.",
+      "rating": 4.7,
+      "ratingCount": 3484,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:55 PM",
+      "start": 835,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Green Grotto By Pichola",
+      "name": "ગ્રીન ગ્રોટો બાય પિછોલા (Green Grotto By Pichola)",
+      "activity": "સરોવર કિનારે આવેલી આ કાફેમાં બેસીને ભોજનની મજા લો. અહીંનું વાતાવરણ અને સ્વાદિષ્ટ ભોજન દિવસભરના પ્રવાસ પછી આરામ આપવા માટે ઉત્તમ છે.",
+      "travel": "સરોવરથી 1.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "વેજ સેન્ડવિચ અને કોફી",
+      "price": "₹400",
+      "fee": "",
+      "tip": "",
+      "rating": 4.8,
+      "ratingCount": 912,
+      "hr": "8:30 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:05 PM",
+      "start": 905,
+      "dur": 30,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Taj Lake Palace, Udaipur",
+      "name": "તાજ લેક પલેસ, ઉદયપુર (Taj Lake Palace, Udaipur)",
+      "activity": "તળાવ વચ્ચે આવેલો આ ભવ્ય હોટેલ તેના વૈભવી રૂમ અને બટલર સેવા માટે પ્રખ્યાત છે. અહીંથી વિદાય લેવી એ એક રોયલ અનુભવ સમાન છે.",
+      "travel": "કાફેથી 1.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "હોટેલમાંથી ચેક આઉટ કરીને સામાન સાથે ટેક્સીમાં અમદાવાદ પાછા ફરવાની તૈયારી કરો.",
+      "rating": 4.8,
+      "ratingCount": 7792,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 25,
+     "lo": 15,
+     "mm": 0
+    },
+    {
+     "hi": 28,
+     "lo": 14,
+     "mm": 0
+    },
+    {
+     "hi": 30,
+     "lo": 16,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Taj Lake Palace, Udaipur",
+    "rating": 4.8,
+    "ratingCount": 7792,
+    "address": "Lake Pichola, Pichola, Udaipur, Rajasthan 313004, India",
+    "phone": "+91 294 242 8800",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-lake-palace-udaipur?utm_medium=local&utm-source=google&utm-campaign=taj-lake-palace-udaipur",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgHac4Jva0n4QJiBBK9SCp2DZcDeVvgzqAUUwxWUH8JJOZTlwcvxltpLi-1Xf2kx8jPKtZAEa6w9qIccAKYIK0CquCv3EN0bUpZru9vUNj9nOxM3d_eUXRBgEHcXJlFUk-8_DzHCmTGnhQ",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Oberoi Udaivilas, Udaipur",
+    "rating": 4.8,
+    "ratingCount": 7599,
+    "address": "HMGC+VVV, Badi-Gorela-Mulla Talai Rd, Haridas Ji Ki Magri, Pichola, Udaipur, Rajasthan 313004, India",
+    "phone": "+91 294 243 3300",
+    "website": "https://www.oberoihotels.com/hotels-in-udaipur-udaivilas-resort/?utm_source=GMBlisting&utm_medium=organic",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjVfj96U4WI3p3b6qFK6Q3yQitzv_LErziaqd3G4dJQlMGn3Xdc2RwQ1kr00l7i6M0iRlxgUj_fB2g4o9uRwZ5owWfGL7pdKGuEjMuwdqHC6p8BfZTJeQqVJasalwA_oHg5rSidEBq8Xrn-",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Parallel Hotel Udaipur, a member of Radisson Individuals",
+    "rating": 4.8,
+    "ratingCount": 1750,
+    "address": "11, Saheli Marg, New Fatehpura, Panchwati, Udaipur, Udaipur (M Corp.) (Part), Rajasthan 313001, India",
+    "phone": "+91 294 247 1123",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-individuals-parallel-udaipur?cid=a:se+b:gmb+c:apac+i:local+e:ri+d:ind+h:INRJUDRAAB",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj1831YSoUntQDJhAXxt2X1wN-5ydIbMbc7L3CQLvLE5aXBT4s0jcokk768sFcRdTd3Gs9LTpZLmTLNGfhrOQlP9Xcnm9g3NeayvVyeARJNF-nSRGC9n66_DKj_mD8EMvUr31827hoVP3lN",
+    "type": "Hotel"
+   },
+   {
+    "title": "Radisson Hotel Udaipur",
+    "rating": 4.7,
+    "ratingCount": 9019,
+    "address": "Lakecity Mall, Ashok Nagar Main Rd, Udaipur, Rajasthan 313001, India",
+    "phone": "+91 294 660 3333",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-udaipur?cid=a:se+b:gmb+c:apac+i:local+e:rad+d:ind+h:INRJUDP1",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjiySV11IShHHY6Rl8r3o41AMPG_-itN7JeZdUJ4HpOnUwTAbUECETQHA_O8PLUBC2Gv4J4_l-zSslsjoTDinvmcQEMAjXIO-sxrICgKTJIrlinkvxOU-l7QLbJCmrvelKtyIE9KyTXyv5R",
+    "type": "Hotel"
+   },
+   {
+    "title": "D' Fortune Park Hotel",
+    "rating": 4.8,
+    "ratingCount": 744,
+    "address": "Chandra Shekhar Ajad Marg, Nokha, Azad Nagar, Central Area, Udaipur, Rajasthan 313002, India",
+    "phone": "+91 92569 61981",
+    "website": "http://dfortunepark.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wixq5j8sjpRCNKV9zOc4_qjYmJ3RNDXHs3yFuf7mY3vS2dcSZ410eabIdNI5QxeRxJ_jNHzQ-Brhy4fl_pXKOAA54lMScue7k0p2DtyxFpwDGBkL92rUhpVpFxcP76APeZDmTmbyQ",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Ahmedabad To Udaipur Trains | Book From 4 ...",
+    "https://www.makemytrip.com/railways/ahmedabad-udaipur-train-tickets.html"
+   ],
+   [
+    "AHMEDABAD JN (ADI) to UDAIPUR CITY (UDZ) Trains",
+    "https://www.railyatri.in/ahmedabad-jn-to-udaipur-city-trains"
+   ],
+   [
+    "Flight tickets from Ahmedabad (AMD) to Udaipur (UDR) ...",
+    "https://www.skyscanner.co.in/routes/amd/udr/ahmedabad-to-udaipur.html"
+   ],
+   [
+    "Ahmedabad to Udaipur Flights, Fares ...",
+    "https://www.makemytrip.com/flights/ahmedabad-udaipur-cheap-airtickets.html"
+   ],
+   [
+    "Ahmedabad to Udaipur Bus Booking Online",
+    "https://www.railyatri.in/bus-booking/ahmedabad-to-udaipur-buses"
+   ],
+   [
+    "Jai Shree Ganesh Travels - Bus Ticket",
+    "https://www.makemytrip.com/bus-tickets/jai-shree-ganesh-travels-from-ahmedabad_gujarat-to-udaipur_rajasthan-online-bus-tickets.html"
+   ],
+   [
+    "Our Udaipur Taxi fare rate chart. from Rajputana Cabs®",
+    "https://rajputanacabs.in/udaipur/cab-rates/"
+   ],
+   [
+    "Udaipur Local Transport Guide 2027: Cabs, Autos & More",
+    "https://travelcoffee.in/blog/udaipur-local-transport-guide"
+   ],
+   [
+    "Best Time to Visit Udaipur: Month-by-Month Weather, ...",
+    "https://www.devendragarh.com/blogs/best-time-to-visit-udaipur-seasons"
+   ],
+   [
+    "Udaipur, Uttar Pradesh, India Monthly Weather",
+    "https://www.accuweather.com/en/in/udaipur/3285868/february-weather/3285868?year=2027"
+   ],
+   [
+    "Udaipur Itinerary for 1 Day 2027: Route, Timings, Cost",
+    "https://travelcoffee.in/blog/udaipur-itinerary-for-1-day"
+   ],
+   [
+    "Add this in your Udaipur Itinerary now The City Palace ...",
+    "https://www.instagram.com/reel/DC6XAkzM7AP/?hl=en"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "47142"
+   ]
+  },
+  "road_km": 267
+ }
+}

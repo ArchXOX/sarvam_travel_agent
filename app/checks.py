@@ -1,4 +1,4 @@
-"""Checks on model replies, and the scores used to compare versions."""
+"""Checks on model replies. The scores used to compare versions are in scoring.py."""
 import json
 import re
 
@@ -65,26 +65,3 @@ def valid_item(item: dict, language: str) -> bool:
 def unsupported_train_numbers(value, facts: str) -> list[str]:
     """Five-digit numbers in the plan that never appeared in the search results."""
     return sorted(set(TRAIN_NUMBER.findall(all_text(value))) - set(re.findall(r"\d{5}", facts)))
-
-
-def score_plan(plan: dict) -> dict:
-    """Scores computed by code, stored with every saved run."""
-    language = plan["q"]["lang"]
-    slots = [s for d in plan["days"] for s in d["slots"]]
-    visits = [s["en"] for s in slots if s["kind"] == "visit"]
-    overlaps = 0
-    for d in plan["days"]:
-        for a, b in zip(d["slots"], d["slots"][1:]):
-            travel = b["leg"]["min"] if b["leg"] else 0
-            overlaps += b["start"] < a["start"] + a["dur"] + travel
-    texts = [s["activity"] for s in slots if s["written"]]
-    return {
-        "stops": len(slots),
-        "stops_written_pct": round(100 * sum(s["written"] for s in slots) / len(slots), 1),
-        "in_language_pct": round(100 * sum(in_language(t, language) for t in texts) / max(len(texts), 1), 1),
-        "avg_activity_chars": round(sum(map(len, texts)) / max(len(texts), 1)),
-        "repeated_sights": len(visits) - len(set(visits)),
-        "overlaps": overlaps,
-        "visits_outside_hours": sum(not s["open"] for s in slots if s["kind"] == "visit"),
-        "unsupported_train_numbers": len(plan["warnings"]["train_numbers"]),
-    }

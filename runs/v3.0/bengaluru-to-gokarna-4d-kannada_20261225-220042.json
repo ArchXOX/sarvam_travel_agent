@@ -1,0 +1,914 @@
+{
+ "case": "Bengaluru to Gokarna 4d Kannada",
+ "version": "v3.0",
+ "at": "2026-12-25T22:00:42",
+ "ok": true,
+ "seconds": 8.3,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 63.2,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Stone Wood Premier Gokarna\", \"890/1, Om Beach Rd, Village, Gokarna, Karnataka 581326, India\", \"\"], [\"Golak by Denissons\", \"Kumta - Aghanashini Rd, Baad, Kumta, Karnataka 581351, India\", \"\"], [\"GOKARNA SAMUDRA BEACH RESORT\", \"Belehittal Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Tune of Ocean Beach Stay and Cafe | Best in Gokarna\", \"Tune of Ocean @Gokarna Pristine Beach, bhavikodla beach road, Dubbanashashi, gokarna, Gokarna, Karnataka 581319, India\", \"\"], [\"Siesta Beach Stay\", \"Kariappa katte, Gokarna, Karnataka 581326, India\", \"\"], [\"The Pearl Shine\", \"G8XC+7X2, Ganjigadde, Melinkeri, Gokarna, Karnataka 581326, India\", \"\"], [\"Èden Ember Castle\", \"Hanehalli, Gokarna, Hanehalli, Karnataka 581319, India\", \"\"], [\"HOTEL VISARA GRAND\", \"NWKRTC BUS STOP, Gokarna, Karnataka 581326, India\", \"\"], [\"Namaste Nirvana\", \"Nirvana Beach Road Kagal Birkodi, Kumta, Karnataka 581351, India\", \"\"], [\"The Godavari Gokarna\", \"Hotel The Godavari, 1020, Om Beach Rd, Cross, Gokarna, Karnataka 581326, India\", \"\"], [\"prakruti cottages gokarna\", \"H859+2M7, Gokarna, Karnataka 581326, India\", \"\"], [\"Panchabhuta Retreat Homestay\", \"435, Kagal, Beerkodi, Kagal, Post, Kumta, Karnataka 581351, India\", \"\"], [\"The Hosteller Gokarna\", \"1345/1, Kudle Beach, Gokarna, Karnataka 581326, India\", \"Bright dorms & private rooms in a laid-back adults-only hostel featuring a cafe & an outdoor pool.\"], [\"Namaste Yoga Farm\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"Serene, simple jungle hotel offering breakfast, massages & seasonal yoga classes.\"], [\"Golden IB'S Gokarna\", \"Om Beach Rd, beside Golden Wines, near by Banglegudda, Gokarna, Karnataka 581326, India\", \"\"], [\"Aarunya resort\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Eco Haven gokarna\", \"Belehittal Rd, near kariyappa katte, Gokarna, Karnataka 581326, India\", \"\"], [\"Livin Waves Beach Resort Gokarna\", \"Livin Waves Beach stay and cafe, Bhavikodla, near Agnya Beach, Dubbansasi, Gokarna, Karnataka 581319, India\", \"\"], [\"Shree katyayani palace\", \"bhadrakali college op, Near, Om Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Vibes and Tides Beach Resort By Enlightened vagabonds\", \"Rudrapad Temple Road, Gokarna, Karnataka 581326, India\", \"\"], [\"Stone Wood Premier Gokarna\", \"890/1, Om Beach Rd, Village, Gokarna, Karnataka 581326, India\", \"\"], [\"GOKARNA SAMUDRA BEACH RESORT\", \"Belehittal Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Siesta Beach Stay\", \"Kariappa katte, Gokarna, Karnataka 581326, India\", \"\"], [\"Èden Ember Castle\", \"Hanehalli, Gokarna, Hanehalli, Karnataka 581319, India\", \"\"], [\"Ale Beach Resort\", \"College road, Hubbangeri, Karnataka 581351, India\", \"\"], [\"Aarunya resort\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Livin Waves Beach Resort Gokarna\", \"Livin Waves Beach stay and cafe, Bhavikodla, near Agnya Beach, Dubbansasi, Gokarna, Karnataka 581319, India\", \"\"], [\"Prarthana Beach Stay (ಪ್ರಾರ್ಥನಾ ಬೀಚ್ ಸ್ಟೇ)\", \"beach kagal, Nirvana Beach Road, Hubbangeri - Birkodi Rd, Kumta, Karnataka 581351, India\", \"\"], [\"Prakruti Resort\", \"Nirvana beach road kagal, Kumta, Karnataka 581351, India\", \"\"], [\"Vibes and Tides Beach Resort By Enlightened vagabonds\", \"Rudrapad Temple Road, Gokarna, Karnataka 581326, India\", \"\"], [\"Silver Sand Beach Resort\", \"Opposite To Panchayat Office Road, Hubbangeri, Bada, Kumta, Karnataka 581351, India\", \"\"], [\"Lakshika Beach Resort\", \"H8C3+JFG, Dubbansasi, Bhavikodla, Karnataka 581319, India\", \"\"], [\"prakruti cottages gokarna\", \"H859+2M7, Gokarna, Karnataka 581326, India\", \"\"], [\"The Pearl Shine\", \"G8XC+7X2, Ganjigadde, Melinkeri, Gokarna, Karnataka 581326, India\", \"\"], [\"Hill Garden\", \"Choudgeri, Gokarna, Karnataka 581326, India\", \"\"], [\"Namaste Yoga Farm\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"Serene, simple jungle hotel offering breakfast, massages & seasonal yoga classes.\"], [\"Sands Stone Resorts, Kumta\", \"Baad Beach Rd 4, Baad, Karnataka 581351, India\", \"\"], [\"The Godavari Gokarna\", \"Hotel The Godavari, 1020, Om Beach Rd, Cross, Gokarna, Karnataka 581326, India\", \"\"], [\"Shree katyayani palace\", \"bhadrakali college op, Near, Om Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Deva Samudra Beach Stay\", \"Main Beach, Belehittal Rd, near Kariyappa Katte, Bijjur, Gokarna, Karnataka 581326, India\", \"\"], [\"The Coco Leaf\", \"Main Beach, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Marine - Uana Cafe, Dorm & Lounge, Gokarna\", \"Marine Uana Cafe, Gogarbha Cricket Ground, Kudle Beach Rd, near Prema Hilltop hotel, Gokarna, Karnataka 581326, India\", \"\"], [\"Mantra Cafe\", \"Zostel, Kudle Beach Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"Fast food served alongside Indian & Chinese fare in a hilltop terrace setting with beach views.\"], [\"Sunset Cafe Beach Stay\", \"Main Beach, near Kariyappa Temple, Gokarna, Karnataka 581326, India\", \"\"], [\"Halfway Home Gokarna\", \"Kudle Beach Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Lazy Beach Cafe Gokarna\", \"Belekan Beach Road, near Lighthouse, Belekan, Gokarna, Karnataka 581326, India\", \"\"], [\"Coastal sea food\", \"Fish Market Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Giri's Cafe Gokarna\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"The French cafe Gokarna\", \"Main Beach, Gokarna, Karnataka 581326, India\", \"French cafe on the beach serving wood oven–baked bread & pastries, plus cheese platters & beer.\"], [\"The 90's Resto Cafe\", \"Sannabijjur, Aladhkeri, Gangavali Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"JAALI Beachfront-Restaurant & Stay\", \"Main beach road, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Cafe Ocean View\", \"Kariappa Katte Main Beach, Gokarna, Karnataka 581326, India\", \"\"], [\"Coastal ruchi gokaran\", \"Melinkeri, Gokarna, Karnataka 581326, India\", \"\"], [\"The Pandit Palette\", \"Car St, Car Street, Gokarna, Karnataka 581326, India\", \"\"], [\"Om Ds Cafe (51) & Beach Stay\", \"Beach Facing Cafe, Kudle Bch Trl, Gokarna, Karnataka 581326, India\", \"\"], [\"Cafe varsha gokarna\", \"near kariyappa katte, Gokarna, Karnataka 581326, India\", \"\"], [\"The Secret Sector - Cafe and Cottages\", \"Rudrapad, Road Main Beach, Gokarna, Bhavikodla, Karnataka 581326, India\", \"\"], [\"Aangan by Gokarma Living, Gokarna\", \"Kudle hilltop, Gokarna, Karnataka 581326, India\", \"\"], [\"Nikko Inn Restaurant\", \"gananjaya hotel, opposite Gokarna, Gokarna, Karnataka 581326, India\", \"\"], [\"Open House Fish Land\", \"punyashrama Road, behind UK Hopcoms, Gokarna, Karnataka 581326, India\", \"Basic spot specialising in crab, prawns & other types of seafood served in a simple atmosphere.\"], [\"Marine - Uana Cafe, Dorm & Lounge, Gokarna\", \"Marine Uana Cafe, Gogarbha Cricket Ground, Kudle Beach Rd, near Prema Hilltop hotel, Gokarna, Karnataka 581326, India\", \"\"], [\"The Coco Leaf\", \"Main Beach, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Mantra Cafe\", \"Zostel, Kudle Beach Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"Fast food served alongside Indian & Chinese fare in a hilltop terrace setting with beach views.\"], [\"Sunset Cafe Beach Stay\", \"Main Beach, near Kariyappa Temple, Gokarna, Karnataka 581326, India\", \"\"], [\"Lazy Beach Cafe Gokarna\", \"Belekan Beach Road, near Lighthouse, Belekan, Gokarna, Karnataka 581326, India\", \"\"], [\"The French cafe Gokarna\", \"Main Beach, Gokarna, Karnataka 581326, India\", \"French cafe on the beach serving wood oven–baked bread & pastries, plus cheese platters & beer.\"], [\"Street Cafe Gokarna\", \"Belehittal Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Sea Shore Cafe\", \"Ramateertha Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"Relaxed beachfront operation with a terrace serving wood-fired pizza & seafood dishes.\"], [\"Om Ds Cafe (51) & Beach Stay\", \"Beach Facing Cafe, Kudle Bch Trl, Gokarna, Karnataka 581326, India\", \"\"], [\"Shree Shakti Cafe\", \"Car Street, Gokarna, Karnataka 581326, India\", \"\"], [\"Namaste Cafe\", \"Om Beach, Gokarna, Karnataka 581326, India\", \"Basic rooms, some with shared facilities, in a modest hotel offering a restaurant with sea views.\"], [\"The Secret Sector - Cafe and Cottages\", \"Rudrapad, Road Main Beach, Gokarna, Bhavikodla, Karnataka 581326, India\", \"\"], [\"Halfway Home Gokarna\", \"Kudle Beach Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Om D.s Cafe (55) Kudle hilltop 581325\", \"Kudle Bch Trl, Gokarna, Karnataka 581326, India\", \"\"], [\"Kariyappa B Cafe\", \"Kariappa Katta Temple Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"The Friends Cafe\", \"H867+C86, Kumta, Harumaskeri, Gokarna, Karnataka 581319, India\", \"\"], [\"Namaskaram Cafe\", \"3, Kariyapa Katte, Middle Beach, Belehittal Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"The Pandit Palette\", \"Car St, Car Street, Gokarna, Karnataka 581326, India\", \"\"], [\"Coastal sea food\", \"Fish Market Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"The Rock Namaste Cafe\", \"Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna beach\", \"G89F+M6R, Gokarna, 581326, India\", \"\"], [\"Shri Mahabaleshwara Temple, Gokarna\", \"Koti Teertha Road, Kotiteertha, Dandebagh, Gokarna, Karnataka 581326, India\", \"Monumental, centuries-old Hindu temple complex featuring multiple shrines & a central tower.\"], [\"Jatayu Teertha\", \"Hilltop, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Bijjur Middle beach Gokarna\", \"Gokarna, Karnataka 581319, India\", \"\"], [\"Gogarbha Shiva Cave\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"Hillside cave offering views of the surrounding area & a population of resident bats.\"], [\"Paradise Beach, Gokarna\", \"Paradise Beach Trail, Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna beach traking Akhilesh\", \"Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Om Beach Birdview Point\", \"Unnamed Road, 581326, Gokarna, Karnataka, India\", \"\"], [\"Gokarna Water Activities.\", \"G9G3+HP4, Tadadi Port, Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna Main Beach\", \"15, Belehittal Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"Popular with locals & pilgrims, this long sandy beach near a prominent temple has sunset views.\"], [\"Kudle Beach view point\", \"G8JC+7XH, Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna Kudle Beach\", \"15, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Om Beach\", \"Karnataka, India\", \"Sand-&-rock beach with road access amid forested hills draws both party people & religious pilgrims.\"], [\"Riverscape Adventures Gokarna - Water Sports Activities and Boat Ride.\", \"Tadri - Gokarna Rd, Kelaginstala, Gokarna, Karnataka 581326, India\", \"\"], [\"North Coast Adventures\", \"Mangrove forest Kumta, Aghanashini, Gokarna, Karnataka 581351, India\", \"\"], [\"Ocean Aira Adventures\", \"opposite Union Bank, Tadadi Port, Gokarna, Karnataka 581326, India\", \"\"], [\"Tripper's lake\", \"G8RP+F9, Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna Central Beach\", \"H864+MR5, Gokarna, Karnataka, India\", \"\"], [\"Shri Mahabaleshwara Temple, Gokarna\", \"Koti Teertha Road, Kotiteertha, Dandebagh, Gokarna, Karnataka 581326, India\", \"Monumental, centuries-old Hindu temple complex featuring multiple shrines & a central tower.\"], [\"Om Beach Birdview Point\", \"Unnamed Road, 581326, Gokarna, Karnataka, India\", \"\"], [\"Gogarbha Shiva Cave\", \"Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"Hillside cave offering views of the surrounding area & a population of resident bats.\"], [\"Gokarna Main Beach\", \"15, Belehittal Rd, Dandebagh, Gokarna, Karnataka 581326, India\", \"Popular with locals & pilgrims, this long sandy beach near a prominent temple has sunset views.\"], [\"Gokarna beach\", \"G89F+M6R, Gokarna, 581326, India\", \"\"], [\"Gokarna Shiva Athmalinga\", \"G8V8+CJQ, Koti Teertha Rd, Kotiteertha, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Mirjan Fort\", \"FCQ9+P2P, Mirjan Fort Road, talluk, Kodkani, Karnataka 581440, India\", \"Centuries-old stone ruins with many water wells, covered in bright-green moss in monsoon season.\"], [\"Jatayu Teertha\", \"Hilltop, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna Water Activities.\", \"G9G3+HP4, Tadadi Port, Gokarna, Karnataka 581326, India\", \"\"], [\"Shri Maha Ganapati Temple, Gokarna\", \"G8V8+9W7 Ratha Beedi, Car Street, Dandebagh, Gokarna, Karnataka 581326, India\", \"\"], [\"Kudle Beach view point\", \"G8JC+7XH, Kudle Beach Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Paradise Beach, Gokarna\", \"Paradise Beach Trail, Gokarna, Karnataka 581326, India\", \"\"], [\"Ocean Aira Adventures\", \"opposite Union Bank, Tadadi Port, Gokarna, Karnataka 581326, India\", \"\"], [\"Bijjur Middle beach Gokarna\", \"Gokarna, Karnataka 581319, India\", \"\"], [\"Gokarna Rudragaya Temple\", \"Rudragaya Temple, Rudragaya Temple Road, Rudragaya Beach, Gokarna, Karnataka 581326, India\", \"\"], [\"Shri Bhadrakali Ammana Temple\", \"G8XF+MF8, Main Rd, Gokarna, Karnataka 581326, India\", \"\"], [\"Gokarna Water Activities and Boat Ride : Monster Water Sports\", \"G9J3+29, Tadri - Gokarna Rd, Kelaginstala, Gokarna, Karnataka 581326, India\", \"\"], [\"Water Sports and Activities by Gokarna Ocean Adventures\", \"Tadadi Port, Aghanashini FerryLine, Gokarna, Kelaginstala, Karnataka 581326, India\", \"\"], [\"Gokarna Tourist Boats And Gokarna Dolphin Ride\", \"near Aghanashini, Tarigoli, Aghanashini, Karnataka 581351, India\", \"\"], [\"North Coast Adventures\", \"Mangrove forest Kumta, Aghanashini, Gokarna, Karnataka 581351, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Bengaluru to Gokarna train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Bangalore to Gokarna train name number departure time duration fare\"}, \"organic\": [{\"title\": \"Bangalore To Gokarna Trains | Book From 3 ...\", \"link\": \"https://www.makemytrip.com/railways/bangalore-gokarna-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"KARWAR EXPRESS (16515) , which leaves around 07:00. Travel time by train between Bangalore to Gokarna is 12h 07m. The train journey between Bangalore to ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"KSR BENGALURU (SBC) to GOKARNA ROAD (GOK) Trains\", \"link\": \"https://www.railyatri.in/ksr-bengaluru-to-gokarna-road-trains\", \"displayedLink\": \"https://www.railyatri.in › ksr-bengaluru-to-gokarna-roa...\", \"snippet\": \"The fastest train from Ksr Bengaluru to Gokarna Road is the MAO VANDEBHARAT which covers a distance of 711 kilometres in approximately 11 Hours 25 Minutes.\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Bangalore to Gokarna Train — Timetable, Ticket Price, ...\", \"link\": \"https://www.redbus.in/train-tickets/bengaluru-to-gokarna-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"The fastest is PANCHAGANGA EXP (16595) and the cheapest is 16585 (SMVB MRDW EXP). Fares run from 420.0 to 2595.0. Bangalore to Gokarna Train Route Overview. The ...\", \"position\": 3}, {\"title\": \"Bangalore to Gokarna Trains - Book from 3 Trains\", \"link\": \"https://www.goibibo.com/trains/bangalore-to-gokarna-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 16595 - PANCHAGANGA EXP is the quickest option, taking just 12 hrs 7 mins ; it departs from Bangalore City Junction(SBC) at 06:50 PM. For early travelers, ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Bengaluru to Gokarna Trains - 2 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/bengaluru-to-gokarna-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › bengaluru-to-g...\", \"snippet\": \"The name of the slowest train that runs on Bengaluru to Gokarna route is 16595 PANCHAGANGA EXP. It departs from Bengaluru at 19:02 and reaches Gokarna at 06:57.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 5}, {\"title\": \"Bengaluru to Gokarna Trains - Time Table, Fares & Seat ...\", \"link\": \"https://paytmtravel.com/trains/bengaluru-to-gokarna-trains\", \"displayedLink\": \"https://paytmtravel.com › Train Tickets\", \"snippet\": \"The first train on this route is KARWAR EXPRESS and leaves Yesvantpur Jn (Bangalore) at 07:11, and the last train from Bengaluru to Gokarna is ...\", \"date\": \"5 days ago\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 6}, {\"title\": \"Trains from Bengaluru to Gokarna Road\", \"link\": \"https://www.confirmtkt.com/trains/bengaluru-to-gokarna-road-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › bengaluru-to-goka...\", \"snippet\": \"by train is covered in about 11:25 hours. A total of 1 trains run daily. EXP (16595) Daily 19:02 06:57 Bangalore Yesvantpur Junction Gokarna Road 11:55 hrs ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 7}, {\"title\": \"Bengaluru to Gokarna Trains - Book from 3 Trains\", \"link\": \"https://www.goibibo.com/trains/bengaluru-to-gokarna-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 16595 - PANCHAGANGA EXP is the quickest option, taking just 11 hrs 55 mins ; it departs from Bangalore Yesvantpur Junction(YPR) at 07:02 PM. For early ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 8}, {\"title\": \"Yesvantpur Jn Bangalore to Gokarna Trains\", \"link\": \"https://tickets.paytm.com/trains/yesvantpur%20jn%20(bangalore)-to-gokarna-trains\", \"displayedLink\": \"https://tickets.paytm.com › Train Tickets\", \"snippet\": \"The first train on this route is KARWAR EXPRESS and leaves Yesvantpur Jn (Bangalore) at 07:11, and the last train from Yesvantpur Jn Bangalore to Gokarna is YPR ...\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bengaluru to Gokarna flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight tickets from Bengaluru to Gokarn - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/routes/blr/45291305/bengaluru-to-gokarn.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Bengaluru\", \"snippet\": \"Bengaluru Airport to Gokarn flight deals ; ₹ 3,132 per passenger.Departing Mon, 4 Jan. · From ₹ 3,132, select. ; ₹ 3,132 per passenger.Departing Sun, 21 Feb.\", \"position\": 1}, {\"title\": \"Bengaluru Airport (BLR) to Gokarna - 11 ways to travel via ...\", \"link\": \"https://www.rome2rio.com/s/Bengaluru-Airport-BLR/Gokarna\", \"displayedLink\": \"https://www.rome2rio.com › Bengaluru-Airport-BLR\", \"snippet\": \"The cheapest way to get from Bengaluru Airport (BLR) to Gokarna costs only $17, and the quickest way takes just 5½ hours. Duration: 3h 51m. Tickets cost ₹330–2 ...\", \"position\": 2}, {\"title\": \"Bangalore to Gokarna - Multiple Options To Reach By Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/bangalore-gokarna.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › bangalore...\", \"snippet\": \"The journey takes approximately 5 hours, depending on traffic, road conditions. Time4hr 44min Bangalore Goa. Time9hr 9min Bangalore. Time7hr 5min Bangalore\", \"position\": 3}, {\"title\": \"Distance Between Bengaluru to Gokarna Is 490 Kms ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-bengaluru-to-gokarna.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Bengaluru to Gokarna by Flight is 395 Kms Travel Time from Bengaluru to Gokarna by Road is 10:13 hrs\", \"position\": 4}, {\"title\": \"Cheap Flights to Gokarna - Book your flight tickets to Gokarna\", \"link\": \"https://www.expedia.co.in/Cheap-Flights-To-Gokarna.d6197678.Travel-Guide-Flights\", \"displayedLink\": \"https://www.expedia.co.in › ... › Karnataka › Kumta\", \"snippet\": \"From Bengaluru it's around 1 hour and 16 minutes away. booking your flight to Gokarna until the very last minute.\", \"position\": 5}, {\"title\": \"Gokarna Travel Guide\", \"link\": \"https://www.kayak.co.in/Gokarna.64252.guide\", \"displayedLink\": \"https://www.kayak.co.in › Gokarna.64252.guide\", \"snippet\": \"The shortest domestic flight to Gokarna departs from Bengaluru and takes around 1h 10m. Airports near Gokarna. GOIVasco da Gama Goa Intl. GOXPernem Mopa Intl.\", \"position\": 6}, {\"title\": \"Bangalore to Gokarna Flights\", \"link\": \"https://www.facebook.com/fb-answers/bangalore-to-gokarna-flights/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › bangalore-to...\", \"snippet\": \"There are no direct flights from Bangalore to Gokarna — the nearest airport is Dabolim (GOI) Fare starts at ₹2890/-* Same Aircraft | 1 h 20 min Layover | Daily\", \"position\": 7}, {\"title\": \"Bangalore airport to Gokarna Cab\", \"link\": \"https://www.makemytrip.com/car-rental/airport-cabs-from-kempegowda_international_airport-to-gokarna.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Bengaluru to Gokarna is now more affordable than ever with fares starting from ₹ 8954. The distance covered by the airport cab is 508 kms.\", \"rating\": 4.5, \"ratingCount\": 182230, \"position\": 8}, {\"title\": \"Escape to a laid-back beach vacation to Gokarna\", \"link\": \"https://www.goindigo.in/get-inspired/gokarna-beach-vacation.html\", \"displayedLink\": \"https://www.goindigo.in › Get Inspired\", \"snippet\": \"By air: There are two nearest airport to Gokarna, one is Goa International Airport located approximately 140 kilometres away. · By train: The ...\", \"date\": \"16 Apr 2024\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Bengaluru to Gokarna bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Bangalore to Gokarna bus and road distance duration fare\"}, \"organic\": [{\"title\": \"Bangalore to Gokarna Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/bangalore-gokarna-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"The approximate distance from Bangalore to Gokarna is 513 km. The road journey via Bangalore to Gokarna bus takes around 8 hours and 50 minutes.\", \"rating\": 3.9, \"ratingCount\": 1604, \"position\": 1}, {\"title\": \"Bengaluru to Gokarna(Karnataka) Bus - Book from 44 ...\", \"link\": \"https://www.redbus.in/bus-tickets/bangalore-to-gokarna\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The Bengaluru to Gokarna(Karnataka) bus covers about 485 kms and takes around 10 hrs 29 mins. Ticket prices start at INR 610 and go up to INR 6999.00, The road ...\", \"position\": 2}, {\"title\": \"Bangalore to Gokarna Bus – 36+ Buses, Fare Starts @ ₹848\", \"link\": \"https://www.abhibus.com/buses/521/Bangalore-Gokarna\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"Last Bus. 23:30. No of Buses. 36. Starting Fare. ₹848. Distance Between Bangalore to Gokarna by Road. Distance. 393Km. Time Taken ...\", \"position\": 3}, {\"title\": \"Bangalore to Gokarna-Karnataka Bus Tickets Booking Online\", \"link\": \"https://www.cleartrip.com/bus/bangalore-to-gokarna-karnataka-bus-tickets\", \"displayedLink\": \"https://www.cleartrip.com › Bus\", \"snippet\": \"Book Bangalore to Gokarna-Karnataka bus tickets online. 7+ daily buses, AC & sleeper options, instant e-ticket. Starts at ₹1099 Get upto ₹50 off.\", \"position\": 4}, {\"title\": \"Bangalore to Gokarna - Multiple Options To Reach By Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/bangalore-gokarna.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › bangalore...\", \"snippet\": \"Gokarna is approximately 450+ km from Bangalore, The journey takes approximately 5 hours, depending on traffic, road conditions and the time of travel. Gokarna ...\", \"position\": 5}, {\"title\": \"Bangalore (Bengaluru) to Gokarna Bus Ticket Booking ...\", \"link\": \"https://www.intrcity.com/bus-booking/bangalore-to-gokarna-buses\", \"displayedLink\": \"https://www.intrcity.com › Bus Tickets\", \"snippet\": \"Book Bangalore (Bengaluru) to Gokarna bus tickets online with IntrCity SmartBus. Choose AC, sleeper, and Volvo buses with onboard washrooms, live tracking, ...\", \"rating\": 4.6, \"ratingCount\": 116000, \"position\": 6}, {\"title\": \"Bengaluru to Gokarna Bus: 45 + Buses from ₹999\", \"link\": \"https://www.easemytrip.com/bus/bengaluru-to-gokarna-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"45 buses available, fares from ₹999 to ₹1999. 395 Km 10h 17m 18:00 20:30. The average Bengaluru to Gokarna bus ticket price starts from INR 999 per passenger.\", \"position\": 7}, {\"title\": \"Bengaluru to Gokarna bus ticket booking\", \"link\": \"https://www.flixbus.in/bus-routes/in-in/bengaluru-gokarna\", \"displayedLink\": \"https://www.flixbus.in › Bus Routes › India › Bengaluru\", \"snippet\": \"Bus tickets from Bengaluru to Gokarna start from ₹3,161. Fares vary by date and demand so booking early or travelling midweek usually gets you the best price.\", \"position\": 8}, {\"title\": \"Bus Bangalore to Gokarna from $27 | Refundable Tickets\", \"link\": \"https://www.busbud.com/en/bus-bangalore-gokarna/r/tdr1vf-tdsfg0\", \"displayedLink\": \"https://www.busbud.com › ... › Bangalore › Gokarna\", \"snippet\": \"The journey takes about 11 hours 10 minutes and with fares starting at just $20, it presents an excellent value for a comfortable ride. 5 ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gokarna local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vehicle Rental Price List of Near Me Bike Rentals & Taxi ...\", \"link\": \"https://www.justdial.com/Gokarna/Near-Me-Bike-Rentals-Taxi-Services-Near-Om-Beach-Road-Gokarna/9999P8382-8382-231122122858-X6B3_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Gokarna › service-catalog-ve...\", \"snippet\": \"Taxi Services in Gokarna, Premium Two-Wheeler Rental Service, Daily & Weekly Hire, Fleet Management ₹500 onwards / day … ₹2500 onwards / day. We provide 24 7 ...\", \"rating\": 5, \"ratingCount\": 681, \"position\": 1}, {\"title\": \"Self Drive Car Rental in Gokarna\", \"link\": \"https://gowheelo.com/in/gokarna/car-rentals\", \"displayedLink\": \"https://gowheelo.com › gokarna › car-rentals\", \"snippet\": \"Hire self drive cars in Gokarna for group travel and nearby coastal trips. Clean vehicles, transparent pricing and easy reservations.\", \"position\": 2}, {\"title\": \"Bike Rental in Gokarna from ₹450/day\", \"link\": \"https://sukuto.com/bike-rental-in-gokarna/\", \"displayedLink\": \"https://sukuto.com › bike-rental-in-gokarna\", \"snippet\": \"Bike and scooty rental in Gokarna from ₹450/day. Activa 6G, Dio, Access 125 and more. Refundable deposit; collect from the partner pickup point.\", \"position\": 3}, {\"title\": \"Vehicle Rental in Gokarna | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/gokarna\", \"displayedLink\": \"https://transrentals.in › gokarna\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Gokarna. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 4}, {\"title\": \"Gokarna Auto Rickshaw Rental Guide\", \"link\": \"https://www.facebook.com/fb-answers/gokarna-auto-rickshaw-rental/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › gokarna-auto...\", \"snippet\": \"scooters rent for around ₹400 per day and auto-rickshaws are used for local transport. Rent bikes and taxi service 8722281999. Rates start at about ₹400 per ...\", \"position\": 5}, {\"title\": \"Adventure Gokarna Rent Bikes And Taxi Service\", \"link\": \"https://adventuregokarna.com/\", \"displayedLink\": \"https://adventuregokarna.com\", \"snippet\": \"We offer a diversified and exceptional range of two-wheelers Bikes and Cars on rent. Competitive Pricing your rental rates competitively,\", \"position\": 6}, {\"title\": \"Rally Bike Rental Gokarna — Royal Enfield Hunter 350 ...\", \"link\": \"https://rallybikerentalgokarna.in/\", \"displayedLink\": \"https://rallybikerentalgokarna.in\", \"snippet\": \"Rent bikes in Gokarna from ₹399/day. Book bikes, stays, taxis, and adventures all. Gokarna Taxi Service Airport, railway pickups, local sightseeing & ...\", \"position\": 7}, {\"title\": \"Cabs in Gokarna — Book Bike, Auto & Cab\", \"link\": \"https://19cabs.com/cities/gokarna/\", \"displayedLink\": \"https://19cabs.com › Cities\", \"snippet\": \"Book cabs in Gokarna on 19Cabs — bike, auto & cab in Karnataka. Upfront fares, live GPS & verified drivers. Gokarna City Centre & popular areas covered.\", \"position\": 8}, {\"title\": \"Taxi Services In Gokarna Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/gokarna-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Gokarna Rental Cabs Prices. Vehicle Type, Model, Per Km Rate, Fare, Included. HATCHBACK, Indica, Swift or similar, ₹17.5, ₹700, 50 KMs, View Details. SEDAN ...\", \"rating\": 4.5, \"ratingCount\": 148071, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gokarna festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Gokarna weather in March: temperature and rain - India GO\", \"link\": \"https://indiago.app/en/gokarna/weather/march/\", \"displayedLink\": \"https://indiago.app › gokarna › weather › march\", \"snippet\": \"In March days reach about 34°C: warm, hot by midday. Nights drop to 23°C: Festivals in March Maha Shivaratri Rathotsava, Gokarna 6–9 March 2027. On average 34° ...\", \"position\": 1}, {\"title\": \"Gokarna Weather in March 2026 - Temperature & Climate\", \"link\": \"https://www.makemytrip.com/tripideas/gokarna/gokarna-weather-in-march\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › gokarna-weat...\", \"snippet\": \"March marks the onset of summer with temperatures ranging from 23°C to 35°C. The weather remains dry, though humidity begins to rise.\", \"position\": 2}, {\"title\": \"Gokarna Crowd Calendar 2026-27\", \"link\": \"https://www.travelmetry.com/destinations/gokarna/crowd-calendar\", \"displayedLink\": \"https://www.travelmetry.com › Destinations › Gokarna\", \"snippet\": \"45In season Warm, about 27°C, dryGood-weather season March 2027 Busy … 2 long weekends: Holi, Good Friday⚑ Holi (20-23 Mar, 1 leave day)⚑ Good Friday (26-28 ...\", \"position\": 3}, {\"title\": \"30-day weather forecast for Gokarna\", \"link\": \"https://www.meteospace.in/en/ind/karnataka/gokarna/month/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Gokarna\", \"snippet\": \"Monthly forecast (30 days) · 1 January 2027 Fri. +31°. Overcast. Night +24° · 2 January 2027 Sat. +30°. Overcast. Night +24° · 3 January 2027 Sun. +31°. Overcast.\", \"position\": 4}, {\"title\": \"Gokarna Khal, Odisha, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/gokarna-khal/2918383/march-weather/2918383?year=2027\", \"displayedLink\": \"https://www.accuweather.com › march-weather › year=...\", \"snippet\": \"Gokarna Khal's March 2027 forecast shows daily high temperatures ranging from ° to °, with overnight lows between ° and °. The average high for March is ...\", \"position\": 5}, {\"title\": \"Weather Gokarna in March 2027: Temperature & Climate\", \"link\": \"https://en.climate-data.org/asia/india/karnataka/gokarna-172162/t/march-3/\", \"displayedLink\": \"https://en.climate-data.org › ... › Gokarna › March\", \"snippet\": \"The average warmest day in Gokarna during March is 31.03, with a high of 28.7°C | 83.7°F. The coldest day is 02.03, where the temperature drops to 25.3°C | 77. ...\", \"position\": 6}, {\"title\": \"Gokarna Guide: Beaches, Temple and Beach Trek\", \"link\": \"https://travloger.in/blog/ultimate-guide-to-exploring-gokarna-beaches-temples-and-more\", \"displayedLink\": \"https://travloger.in › blog › ultimate-guide-to-exploring...\", \"snippet\": \"Daytime temperatures hover around 20-30°C, Summer (March to June): Summers in Gokarna can be quite hot and humid, with temperatures ranging between 25-40°C. ...\", \"position\": 7}, {\"title\": \"Best Time to Visit Gokarna | Weather & Season Guide\", \"link\": \"https://www.trypdeals.com/destination/gokarna/best-time-to-visit-gokarna/\", \"displayedLink\": \"https://www.trypdeals.com › destination › best-time-to-...\", \"snippet\": \"March Temperature: 24°C to 33°C Weather: Hot and dry, with occasional pre-monsoon showers later in the month. Temperature 22°C to 34°C. Opportunity to witness ...\", \"position\": 8}, {\"title\": \"Best Time to Visit Gokarna: Nov to Feb\", \"link\": \"https://vibrant.holiday/best-time-to-visit-gokarna\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"Gokarna month by month ; February, 32°C · Dry, a little warmer, All open, Excellent; quieter than January ; March, 33°C · Hot by 10 am; humid, All open; walk early.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Gokarna attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Gokarna - Beaches, Temples & Adventures\", \"link\": \"https://karnatakatourism.org/en/destinations/gokarna/\", \"displayedLink\": \"https://karnatakatourism.org › destinations › gokarna\", \"snippet\": \"A: The Mahabaleshwar Temple in Gokarna is open from 6:00 AM to 12:30 PM and again from 5:00 PM to 8:00 PM, every day of the week. There is no entry fee. Q: What ...\", \"position\": 1}, {\"title\": \"THE 30 BEST Places to Visit in Gokarna (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g651646-Activities-Gokarna_Uttara_Kannada_District_Karnataka.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Gokarna\", \"snippet\": \"Highlights of Gokarna (Guided Half-Day City Sightseeing Tour by Car). 4.5. 4.5 of 5 bubbles. (2) · ₹6,759. per group (up to 3) ; Gokarna Nature Walk (3 Hours ...\", \"position\": 2}, {\"title\": \"Gokarna Main Beach - Attraction tickets\", \"link\": \"https://www.trip.com/travel-guide/attraction/gokarn/gokarna-main-beach-23505804/\", \"displayedLink\": \"https://www.trip.com › ... › Uttara Kannada › Gokarn\", \"snippet\": \"What are the business hours of Gokarna Main Beach? Open tomorrow at 7:00 AM–7:00 PM. What are some recommended stores near Gokarna Main Beach?\", \"rating\": 5, \"ratingCount\": 1, \"position\": 3}, {\"title\": \"Top 7 Things to do in Gokarna\", \"link\": \"https://www.makemytrip.com/activities/things-to-do-in-gokarna-india.html\", \"displayedLink\": \"https://www.makemytrip.com › activities › things-to-do-i...\", \"snippet\": \"Things to do in Gokarna ; 3-Hour Gokarna Group Nature Walk & Coastal Trek with Local Trek Guide · You save 7% · ₹1,200 ; 2-Hour Gokarna Heritage & Cultural Group ...\", \"position\": 4}, {\"title\": \"Places to Visit in Gokarna in 3 Days: Complete Itinerary ...\", \"link\": \"https://thewanderingcore.com/places-to-visit-gokarna-3-days/\", \"displayedLink\": \"https://thewanderingcore.com › gokarna\", \"snippet\": \"Places to visit in Gokarna with itinerary for 3 days — beaches, temple visits, where to stay, and how to beach-hop without wasting time.\", \"date\": \"6 days ago\", \"position\": 5}, {\"title\": \"Tourist Attraction Spots in Gokarna, Gokarna\", \"link\": \"https://www.justdial.com/Gokarna/Tourist-Attraction/nct-10596038\", \"displayedLink\": \"https://www.justdial.com › ... › 26+ Listings\", \"snippet\": \"Tourist Attraction In Gokarna: Entry Fee Guide ; Fort Or Palace Monument, 2–4 hours, Rs. 25–600 per person ; Zoo Or Wildlife Park, 2–5 hours, Rs. 50–500 per ...\", \"position\": 6}, {\"title\": \"Gokarna Travel Guide, Attractions & Tour Packages\", \"link\": \"https://godavarihotel.com/things-to-do-in-gokarna/\", \"displayedLink\": \"https://godavarihotel.com › things-to-do-in-gokarna\", \"snippet\": \"Explore Gokarna beaches, temples, waterfalls, and attractions. Discover travel tips, day trips, and exclusive tour packages from The Godavari.\", \"position\": 7}, {\"title\": \"Jog Falls Timings, Entry Fee & How to Reach - Gokarna Tourism\", \"link\": \"https://gokarnatourism.co.in/jog-falls-gokarna\", \"displayedLink\": \"https://gokarnatourism.co.in › jog-falls-gokarna\", \"snippet\": \"The waterfall is open from 7.30 AM to 9.30 PM every day. The falls are accessible throughout the year. The entry to the base, though, is restricted many times.\", \"position\": 8}, {\"title\": \"25 Things to do in Gokarna\", \"link\": \"https://www.incredibleindia.gov.in/en/karnataka/gokarna/25-things-to-do-in-gokarna\", \"displayedLink\": \"https://www.incredibleindia.gov.in › karnataka › 25-thi...\", \"snippet\": \"A few holy spots in the town include The Mahabaleshwar Temple, Bhadrakali Temple, and Maha Ganapati Temple. These are known for their religious significance in ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "dest": "Gokarna",
+   "lang": "Kannada",
+   "d1": "2027-03-04",
+   "d2": "2027-03-07",
+   "n": 4,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ಬೆಂಗಳೂರಿನಿಂದ ಗೋಕರ್ಣಕ್ಕೆ 4 ದಿನಗಳ ಪ್ರವಾಸ",
+   "summary": "ಈ ಯೋಜನೆಯು 4 ದಿನಗಳ ಗೋಕರ್ಣ ಪ್ರವಾಸವನ್ನು ವಿವರಿಸುತ್ತದೆ. ನೀವು Siesta Beach Stay (Siesta Beach Stay) ನಲ್ಲಿ ತಂಗುವಿರಿ. ಗೋಕರ್ಣ ಮುಖ್ಯ ಬೀಚ್, ಶಿವ ಆತ್ಮಲಿಂಗ, ಜಟಾಯು ತೀರ್ಥ, ರುದ್ರಗಾಳಿ ದೇವಾಲಯ ಮತ್ತು ಓಮ್ ಬೀಚ್ Birdview Point (Om Beach Birdview Point) ನಂತಹ ಸುಂದರ ಸ್ಥಳಗಳನ್ನು ಭೇಟಿ ಮಾಡಬಹುದು. ಕಡಲತೀರದಲ್ಲಿ ವಾಟರ್ ಆಕ್ಟಿವಿಟೀಸ್ ಆನಂದಿಸಲು ಇದು ಉತ್ತಮ ಅವಕಾಶ. 2 ಪ್ರಯಾಣಿಕರಿಗೆ ಇದು ಅದ್ಭುತ ಅನುಭವ ನೀಡುತ್ತದೆ.",
+   "why_visit": "ಗೋಕರ್ಣವು ತನ್ನ ಸುಂದರ ಕಡಲತೀರಗಳು ಮತ್ತು ಶಾಂತ ವಾತಾವರಣಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಮಾರ್ಚ್ ತಿಂಗಳಲ್ಲಿ ಮಹಾ ಶಿವರಾತ್ರಿ ರಥೋತ್ಸವ ನಡೆಯುವುದರಿಂದ ಇಲ್ಲಿನ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಉತ್ಸವಗಳನ್ನು ಕಣ್ತುಂಬಿಕೊಳ್ಳಬಹುದು. ಪ್ರಕೃತಿ ಸೌಂದರ್ಯ ಮತ್ತು ಆಧ್ಯಾತ್ಮಿಕ ತಾಣಗಳನ್ನು ಒಟ್ಟಿಗೆ ಅನ್ವೇಷಿಸಲು ಇದು ಅತ್ಯುತ್ತಮ ಸ್ಥಳವಾಗಿದೆ.",
+   "weather": "ಮಾರ್ಚ್ ತಿಂಗಳಲ್ಲಿ ಗೋಕರ್ಣದಲ್ಲಿ ಹಗಲು 34°C ವರೆಗೆ ಮತ್ತು ರಾತ್ರಿ 23°C ವರೆಗೆ ತಾಪಮಾನವಿರುತ್ತದೆ. ಕಳೆದ ವರ್ಷದ ಅಂಕಿಅಂಶಗಳ ಪ್ರಕಾರ 0mm ಮಳೆಯಾಗಿದೆ. ಹವಾಮಾನ ಒಣಗಿದ್ದು ಸ್ವಲ್ಪ ಸೆಖೆ ಇರುತ್ತದೆ. ಹಗುರವಾದ ಹತ್ತಿ ಬಟ್ಟೆಗಳನ್ನು ಧರಿಸುವುದು ಸೂಕ್ತ. ಈ ತಾಪಮಾನದ ವಿವರಗಳು ಕಳೆದ ವರ್ಷದದ್ದಾಗಿದೆ.",
+   "packing": [
+    "ಬೆಚ್ಚಗಿನ ರಾತ್ರಿಗಳಿಗೆ ಹಗುರವಾದ ಸ್ವೆಟರ್ ಅಥವಾ ಶರ್ಟ್",
+    "ಬೀಚ್ ಮತ್ತು ವಾಟರ್ ಆಕ್ಟಿವಿಟೀಸ್ ಗಾಗಿ ಸ್ವಿಮ್ಮಿಂಗ್ ಕಾಸ್ಟ್ಯೂಮ್",
+    "ಸೂರ್ಯನಿಂದ ರಕ್ಷಣೆ ಪಡೆಯಲು ಸನ್ ಗ್ಲಾಸ್ ಮತ್ತು ಟೋಪಿ",
+    "ನಡೆಯಲು ಅನುಕೂಲವಾಗುವ ಕಂಫರ್ಟಬಲ್ ಸ್ಯಾಂಡಲ್ಸ್",
+    "ದೇವಾಲಯಗಳಿಗೆ ಭೇಟಿ ನೀಡಲು ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಪುಗಳು",
+    "ಕ್ಯಾಮೆರಾ ಮತ್ತು ಪವರ್ ಬ್ಯಾಂಕ್",
+    "ಮಳೆ ಬಂದರೆ ಬಳಸಲು ಸಣ್ಣ ಛತ್ರಿ"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "KARWAR EXPRESS (16515) ಅಥವಾ train to Gokarna Road",
+     "from": "ಬೆಂಗಳೂರು",
+     "to": "ಗೋಕರ್ಣ",
+     "duration": "11h 25m to 12h 07m",
+     "fare": "420.0 to 2595.0 INR per person",
+     "how": "ಮೊದಲು ಬೆಂಗಳೂರಿನ Yesvantpur Junction ಅಥವಾ SBC ನಿಲ್ದಾಣಕ್ಕೆ ಹೋಗಿ. ಅಲ್ಲಿಂದ Gokarna Road ಗೆ train ಹತ್ತಿಕೊಳ್ಳಿ. ರೈಲು ಪ್ರಯಾಣ ಸುಮಾರು 11 ರಿಂದ 12 ಗಂಟೆಗಳಿರುತ್ತದೆ. Gokarna Road ನಿಲ್ದಾಣ ತಲುಪಿದ ನಂತರ, ಅಲ್ಲಿಂದ ಗೋಕರ್ಣ ನಗರಕ್ಕೆ ರಸ್ತೆ ಮಾರ್ಗವಾಗಿ ಕ್ಯಾಬ್ ಅಥವಾ ಬಸ್ ಮೂಲಕ ಕೊನೆಯ ಪ್ರಯಾಣ ಮಾಡಿ."
+    },
+    {
+     "mode": "flight",
+     "option": "flight to nearest airport",
+     "from": "ಬೆಂಗಳೂರು",
+     "to": "ಗೋಕರ್ಣ",
+     "duration": "1h 10m flight + 3h 51m road",
+     "fare": "3132.0 INR per passenger",
+     "how": "ಮೊದಲು ಬೆಂಗಳೂರು ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ತಲುಪಿ. ಅಲ್ಲಿಂದ ಗೋಕರ್ಣಕ್ಕೆ flight ತೆಗೆದುಕೊಳ್ಳಿ. ವಿಮಾನ ನಿಲ್ದಾಣದಿಂದ ಗೋಕರ್ಣಕ್ಕೆ ರಸ್ತೆ ಮಾರ್ಗವಾಗಿ ಸುಮಾರು 3 ಗಂಟೆ 51 ನಿಮಿಷಗಳ ಪ್ರಯಾಣ ಮಾಡಬೇಕಾಗುತ್ತದೆ. ಕೊನೆಯ ಹಂತದಲ್ಲಿ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಬಸ್ ಮೂಲಕ ಗೋಕರ್ಣ ನಗರವನ್ನು ತಲುಪಿ."
+    },
+    {
+     "mode": "bus",
+     "option": "bus",
+     "from": "ಬೆಂಗಳೂರು",
+     "to": "ಗೋಕರ್ಣ",
+     "duration": "8h 50m to 10h 29m",
+     "fare": "610.0 to 1999.0 INR per passenger",
+     "how": "ಬೆಂಗಳೂರಿನಿಂದ ಗೋಕರ್ಣಕ್ಕೆ ನೇರ ಬಸ್ ಲಭ್ಯವಿದೆ. ಬಸ್ ಪ್ರಯಾಣ ಸುಮಾರು 8 ರಿಂದ 10 ಗಂಟೆಗಳಿರುತ್ತದೆ. ರಾತ್ರಿ ಪ್ರಯಾಣದ sleeper ಬಸ್ ಆಯ್ಕೆ ಮಾಡಬಹುದು. ಬಸ್ ನಿಲ್ದಾಣ ತಲುಪಿದ ನಂತರ ಗೋಕರ್ಣದ ಹೋಟೆಲ್ ಗೆ ಹೋಗಲು ಆಟೋ ಅಥವಾ ಟ್ಯಾಕ್ಸಿ ಹಿಡಿಯಿರಿ."
+    }
+   ],
+   "recommended_mode": "ಬಸ್ ಅಥವಾ ರೈಲು ಪ್ರಯಾಣ ಉತ್ತಮ ಆಯ್ಕೆಯಾಗಿದೆ. ಏಕೆಂದರೆ ಇದು ಕೈಗೆಟುಕುವ ದರದಲ್ಲಿರುತ್ತದೆ ಮತ್ತು ಗೋಕರ್ಣದ ಸುಂದರ ಪ್ರಕೃತಿಯನ್ನು ಆನಂದಿಸುತ್ತಾ ಪ್ರಯಾಣಿಸಲು ಅವಕಾಶ ನೀಡುತ್ತದೆ. ವಿಮಾನ ಪ್ರಯಾಣ ದುಬಾರಿಯಾಗಿದ್ದು ರಸ್ತೆ ಪ್ರಯಾಣ ಹೆಚ್ಚು ಸಮಯ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ.",
+   "return_trip": "ಪ್ರವಾಸದ ಕೊನೆಯಲ್ಲಿ ಗೋಕರ್ಣದಿಂದ ಬೆಂಗಳೂರಿಗೆ ಹಿಂತಿರುಗಲು ರೈಲು ಅಥವಾ ಬಸ್ ಉತ್ತಮ. ರೈಲು ಪ್ರಯಾಣವು ಆರಾಮದಾಯಕವಾಗಿರುತ್ತದೆ. ಬಸ್ ಗಳು ನೇರ ಸಂಪರ್ಕವನ್ನು ಒದಗಿಸುತ್ತವೆ. ಕೊನೆಯ ದಿನ ಗೋಕರ್ಣದ ಬೀಚ್ ಗಳನ್ನು ನೋಡಿ ಸಂಜೆ ಬೆಂಗಳೂರಿಗೆ ಪ್ರಯಾಣ ಆರಂಭಿಸಿ.",
+   "hotel_reason": "Siesta Beach Stay (Siesta Beach Stay) ಕಡಲತೀರದ ಸಮೀಪದಲ್ಲಿದೆ. ಇದು 4.7 ರೇಟಿಂಗ್ ಹೊಂದಿದೆ. ಇಲ್ಲಿನ ಸೌಲಭ್ಯಗಳು ಮತ್ತು ಶಾಂತ ವಾತಾವರಣವು ನಿಮ್ಮ 4 ದಿನಗಳ ಪ್ರವಾಸಕ್ಕೆ ಸೂಕ್ತವಾದ ವಿಶ್ರಾಂತಿಯನ್ನು ನೀಡುತ್ತದೆ. ಬೀಚ್ ನೋಟವನ್ನು ಆನಂದಿಸಬಹುದು.",
+   "local_transport": [
+    {
+     "mode": "bike",
+     "best_for": "ಸ್ವಂತವಾಗಿ ಬೀಚ್ ಗಳನ್ನು ಸುತ್ತಲು",
+     "cost": "450.0 INR per day"
+    },
+    {
+     "mode": "auto",
+     "best_for": "ಸ್ಥಳೀಯ ಪ್ರಯಾಣ ಮತ್ತು ಕಡಿಮೆ ದೂರಕ್ಕೆ",
+     "cost": "400.0 INR per day"
+    },
+    {
+     "mode": "taxi",
+     "best_for": "ಗುಂಪು ಪ್ರಯಾಣ ಮತ್ತು ದೂರದ ಸ್ಥಳಗಳಿಗೆ",
+     "cost": "500.0 INR per day"
+    }
+   ],
+   "costs": [
+    {
+     "item": "travel both ways",
+     "amount": 2500
+    },
+    {
+     "item": "stay",
+     "amount": 4000
+    },
+    {
+     "item": "food",
+     "amount": 3000
+    },
+    {
+     "item": "local transport",
+     "amount": 1200
+    },
+    {
+     "item": "entry fees",
+     "amount": 500
+    }
+   ],
+   "festivals": "ಮಾರ್ಚ್ 6 ರಿಂದ 9 ರವರೆಗೆ ಗೋಕರ್ಣದಲ್ಲಿ ಮಹಾ ಶಿವರಾತ್ರಿ ರಥೋತ್ಸವ ನಡೆಯುತ್ತದೆ. ಇದು ಸ್ಥಳೀಯ ಸಂಸ್ಕೃತಿಯನ್ನು ಅನುಭವಿಸಲು ಉತ್ತಮ ಸಮಯ. ಹೋಳಿ ಮತ್ತು ಗುಡ್ ಫ್ರೈಡೇ ರಜಾದಿನಗಳು ಕೂಡ ಇರುವುದರಿಂದ ಸ್ವಲ್ಪ ಜನಜಂಗುಳಿ ಇರಬಹುದು.",
+   "tips": [
+    "ಗೋಕರ್ಣದ ದೇವಾಲಯಗಳಿಗೆ ಭೇಟಿ ನೀಡುವಾಗ ಸಾಂಪ್ರದಾಯಿಕ ಉಡುಪುಗಳನ್ನು ಧರಿಸುವುದು ಕಡ್ಡಾಯ.",
+    "ಪ್ಯಾರಡೈಸ್ ಬೀಚ್ ಗೆ ಹೋಗಲು ದೋಣಿ ಅಥವಾ ಟ್ರೆಕ್ಕಿಂಗ್ ಅಗತ್ಯವಿದೆ, ಅದಕ್ಕೆ ತಕ್ಕಂತೆ ಯೋಜನೆ ಮಾಡಿ.",
+    "ಸೂರ್ಯಾಸ್ತದ ಸಮಯದಲ್ಲಿ ಓಮ್ ಬೀಚ್ Birdview Point (Om Beach Birdview Point) ಗೆ ಭೇಟಿ ನೀಡುವುದು ಮರೆಯಬೇಡಿ.",
+    "ಸ್ಥಳೀಯ ಆಟೋ ಚಾಲಕರೊಂದಿಗೆ ದರವನ್ನು ಮೊದಲೇ ಮಾತನಾಡಿ ಖಚಿತಪಡಿಸಿಕೊಳ್ಳಿ.",
+    "ಬೀಚ್ ಗಳಲ್ಲಿ ಪ್ಲಾಸ್ಟಿಕ್ ಬಳಸುವುದನ್ನು ತಪ್ಪಿಸಿ ಮತ್ತು ಪರಿಸರವನ್ನು ಸ್ವಚ್ಛವಾಗಿಡಿ.",
+    "Siesta Beach Stay (Siesta Beach Stay) ನಲ್ಲಿ ಮುಂಚಿತವಾಗಿ ರೂಮ್ ಬುಕ್ ಮಾಡಿ ಏಕೆಂದರೆ ಮಾರ್ಚ್ ನಲ್ಲಿ ಜನಜಂಗುಳಿ ಇರುತ್ತದೆ."
+   ]
+  },
+  "days": [
+   {
+    "title": "ಗೋಕರ್ಣದ ಆಗಮನ ಮತ್ತು ಕಡಲತೀರಗಳ ಪರಿಶೋಧನೆ",
+    "note": "ಸಂಜೆ ಗೋಕರ್ಣದ ಬೀಚ್ ಗಳಲ್ಲಿ ತಂಪಾದ ಗಾಳಿಯನ್ನು ಆನಂದಿಸಿ. ಮರುದಿನ ಬೆಳಿಗ್ಗೆ ಮಹಾಬಲೇಶ್ವರ ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡಲು ಸಿದ್ಧರಾಗಿ.",
+    "cost": "ಒಟ್ಟು ಅಂದಾಜು ವೆಚ್ಚ ಪ್ರತಿ ವ್ಯಕ್ತಿಗೆ ₹2500 ರಿಂದ ₹3500 ರ ವರೆಗೆ ಇರುತ್ತದೆ.",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Siesta Beach Stay",
+      "name": "ಸೀಸ್ಟಾ ಬೀಚ್ ಸ್ಟೇ (Siesta Beach Stay)",
+      "activity": "ಬೆಂಗಳೂರಿನಿಂದ 515 ಕಿ.ಮೀ ಪ್ರಯಾಣದ ನಂತರ ಗೋಕರ್ಣಕ್ಕೆ ಬಂದು ಈ ರೆಸಾರ್ಟ್ ನಲ್ಲಿ ಚೆಕ್ ಇನ್ ಮಾಡಿ. 45 ನಿಮಿಷಗಳ ಕಾಲ ಕೊಠಡಿಗೆ ವಿಶ್ರಾಂತಿ ಪಡೆದು, ನಂತರ ಬೀಚ್ ನ ಪಕ್ಕದಲ್ಲಿರುವ ಸುಂದರವಾದ ವಾತಾವರಣವನ್ನು ಆನಂದಿಸಿ. ಇದು 4.7 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಅತ್ಯುತ್ತಮ ರೆಸಾರ್ಟ್ ಆಗಿದೆ.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ಚೆಕ್ ಇನ್ ಮಾಡುವಾಗ ನಿಮ್ಮ ಐಡಿ ಕಾರ್ಡ್ ಮತ್ತು ಬುಕಿಂಗ್ ದೃಢೀಕರಣವನ್ನು ಸಿದ್ಧವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+      "rating": 4.7,
+      "ratingCount": 543,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Aangan by Gokarma Living, Gokarna",
+      "name": "ಆಂಗನ್ ಬೈ ಗೋಕರ್ಮಾ ಲಿವಿಂಗ್ (Aangan by Gokarma Living)",
+      "activity": "ಹಿಂದಿನ ರೆಸಾರ್ಟ್ ನಿಂದ 3.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರುವ ಈ ರೆಸ್ಟೋರೆಂಟ್ ಗೆ ಹೋಗಿ. ಇಲ್ಲಿ ಸ್ಥಳೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಖಾದ್ಯಗಳನ್ನು ಸವಿಯಿರಿ. 4.9 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಇದು ಉತ್ತಮ ಊಟದ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ. ಸ್ಥಳೀಯ ಪಾಕಪದ್ಧತಿಯನ್ನು ರುಚಿ ನೋಡಲು ಇದು ಸೂಕ್ತ ಸ್ಥಳ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಟಾಪ್ ನಿಂದ 3.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷಗಳ ಕಾಲ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಪ್ರಯಾಣಿಸಿ. ದರ ಸುಮಾರು ₹150 ರಿಂದ ₹300.",
+      "dish": "ಸಸ್ಯಾಹಾರಿ: ಪನೀರ್ ಬಟರ್ ಮಸಾಲ, ನಾನ್ ವೆಜ್: ಚಿಕನ್ ಬಿರಿಯಾನಿ",
+      "price": "₹600",
+      "fee": "",
+      "tip": "ಮಧ್ಯಾಹ್ನದ ಊಟದ ಸಮಯದಲ್ಲಿ ರೆಸ್ಟೋರೆಂಟ್ ನಲ್ಲಿ ಸ್ವಲ್ಪ ಜನಸಂದಣಿ ಇರಬಹುದು, ಆದ್ದರಿಂದ ಮುಂಚಿತವಾಗಿ ಕಾಯ್ದಿರಿಸುವುದು ಒಳ್ಳೆಯದು.",
+      "rating": 4.9,
+      "ratingCount": 383,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 105,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Gokarna Main Beach",
+      "name": "ಗೋಕರ್ಣ ಮೇನ್ ಬೀಚ್ (Gokarna Main Beach)",
+      "activity": "ಈ ಪ್ರಸಿದ್ಧ ಕಡಲತೀರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇದು ಸ್ಥಳೀಯರು ಮತ್ತು ಯಾತ್ರಿಕರಲ್ಲಿ ಬಹಳ ಜನಪ್ರಿಯವಾಗಿದ್ದು, ಪ್ರಮುಖ ದೇವಾಲಯದ ಸಮೀಪದಲ್ಲಿದೆ. ಇಲ್ಲಿ ಸುಂದರವಾದ ಸೂರ್ಯಾಸ್ತದ ದೃಶ್ಯಗಳನ್ನು ವೀಕ್ಷಿಸಬಹುದು. 4.4 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಈ ಬೀಚ್ ನಲ್ಲಿ 105 ನಿಮಿಷಗಳ ಕಾಲ ಕಾಲ ಕಳೆಯಿರಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಟಾಪ್ ನಿಂದ 1.0 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷಗಳ ಕಾಲ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಪ್ರಯಾಣಿಸಿ. ದರ ಸುಮಾರು ₹50 ರಿಂದ ₹100.",
+      "dish": "",
+      "price": "",
+      "fee": "ಬೀಚ್ ಪ್ರವೇಶಕ್ಕೆ ಯಾವುದೇ ಪ್ರವೇಶ ಶುಲ್ಕವಿಲ್ಲ, ದಯವಿಟ್ಟು ಗೇಟ್ ಬಳಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ಸೂರ್ಯಾಸ್ತದ ಸಮಯದಲ್ಲಿ ಬೀಚ್ ನಲ್ಲಿ ಜನಸಂದಣಿ ಹೆಚ್ಚಿರುತ್ತದೆ, ಆದ್ದರಿಂದ ಬೇಗನೆ ಬಂದು ಸ್ಥಳವನ್ನು ಕಾಯ್ದಿರಿಸಿಕೊಳ್ಳಿ.",
+      "rating": 4.4,
+      "ratingCount": 36179,
+      "hr": "7 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:00 PM",
+      "start": 1020,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Gokarna Shiva Athmalinga",
+      "name": "ಗೋಕರ್ಣ ಶಿವ ಆತ್ಮಲಿಂಗ (Gokarna Shiva Athmalinga)",
+      "activity": "ಈ ಪವಿತ್ರ ಹಿಂದೂ ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇದು 4.8 ರೇಟಿಂಗ್ ಹೊಂದಿದ್ದು, ಆಧ್ಯಾತ್ಮಿಕ ಪ್ರಾಮುಖ್ಯತೆಯನ್ನು ಹೊಂದಿದೆ. ಹಿಂದಿನ ಬೀಚ್ ನಿಂದ ಕೇವಲ 0.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರುವ ಈ ದೇವಾಲಯದಲ್ಲಿ 60 ನಿಮಿಷಗಳ ಕಾಲ ಪ್ರಾರ್ಥನೆ ಸಲ್ಲಿಸಿ. ಇದು ಸ್ಥಳೀಯ ಸಂಸ್ಕೃತಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಉತ್ತಮ ಅವಕಾಶ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಟಾಪ್ ನಿಂದ 0.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷಗಳ ಕಾಲ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಪ್ರಯಾಣಿಸಿ. ದರ ಸುಮಾರು ₹30 ರಿಂದ ₹50.",
+      "dish": "",
+      "price": "",
+      "fee": "ದೇವಾಲಯಕ್ಕೆ ಪ್ರವೇಶ ಉಚಿತವಾಗಿದೆ, ಯಾವುದೇ ಶುಲ್ಕವಿಲ್ಲ.",
+      "tip": "ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡುವಾಗ ಸಾಧಾರಣ ಉಡುಪುಗಳನ್ನು ಧರಿಸುವುದು ಮತ್ತು ನಿಯಮಗಳನ್ನು ಪಾಲಿಸುವುದು ಕಡ್ಡಾಯವಾಗಿದೆ.",
+      "rating": 4.8,
+      "ratingCount": 2738,
+      "hr": "6:30 AM–12:30 PM, 5–8:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:10 PM",
+      "start": 1090,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Siesta Beach Stay",
+      "name": "ಸೀಸ್ಟಾ ಬೀಚ್ ಸ್ಟೇ (Siesta Beach Stay)",
+      "activity": "ದೇವಾಲಯದಿಂದ ಹಿಂತಿರುಗಿ ಈ ರೆಸಾರ್ಟ್ ಗೆ ಬಂದು 60 ನಿಮಿಷಗಳ ಕಾಲ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ. ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 2.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರುವ ಈ ರೆಸಾರ್ಟ್ ನಲ್ಲಿ ಸಂಜೆಯ ತಂಪಾದ ಗಾಳಿಯನ್ನು ಆನಂದಿಸಿ. ಇದು ದಿನದ ಆಯಾಸವನ್ನು ನಿವಾರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಟಾಪ್ ನಿಂದ 2.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷಗಳ ಕಾಲ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಪ್ರಯಾಣಿಸಿ. ದರ ಸುಮಾರು ₹100 ರಿಂದ ₹200.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ವಿಶ್ರಾಂತಿ ಪಡೆಯುವಾಗ ರೆಸಾರ್ಟ್ ನ ಪೂಲ್ ಅಥವಾ ಉದ್ಯಾನವನವನ್ನು ಬಳಸಲು ಮರೆಯದಿರಿ.",
+      "rating": 4.7,
+      "ratingCount": 543,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Sunset Cafe Beach Stay",
+      "name": "ಸನ್‌ಸೆಟ್ ಕೆಫೆ ಬೀಚ್ ಸ್ಟೇ (Sunset Cafe Beach Stay)",
+      "activity": "ರಾತ್ರಿ ಊಟಕ್ಕಾಗಿ ಈ ರೆಸ್ಟೋರೆಂಟ್ ಗೆ ಭೇಟಿ ನೀಡಿ. 4.5 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಇಲ್ಲಿ ಬೀಚ್ ನ ಪಕ್ಕದಲ್ಲಿಯೇ ಊಟ ಮಾಡಬಹುದು. ಹಿಂದಿನ ಸ್ಟಾಪ್ ನಿಂದ 0.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರುವ ಇಲ್ಲಿ 60 ನಿಮಿಷಗಳ ಕಾಲ ಊಟ ಮಾಡಿ. ಸಮುದ್ರದ ಅಲೆಗಳ ಶಬ್ದದೊಂದಿಗೆ ಊಟ ಮಾಡುವುದು ವಿಶೇಷ ಅನುಭವ ನೀಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಟಾಪ್ ನಿಂದ 0.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷಗಳ ಕಾಲ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಪ್ರಯಾಣಿಸಿ. ದರ ಸುಮಾರು ₹30 ರಿಂದ ₹50.",
+      "dish": "ಸಸ್ಯಾಹಾರಿ: ಮಸಾಲ ದೋಸೆ, ನಾನ್ ವೆಜ್: ಫಿಶ್ ಫ್ರೈ",
+      "price": "₹500",
+      "fee": "",
+      "tip": "ರಾತ್ರಿಯ ಊಟದ ಸಮಯದಲ್ಲಿ ಬೀಚ್ ನ ದೃಶ್ಯಗಳನ್ನು ಆನಂದಿಸಲು ಕಿಟಕಿ ಹತ್ತಿರದ ಟೇಬಲ್ ಆಯ್ಕೆ ಮಾಡಿ.",
+      "rating": 4.5,
+      "ratingCount": 1707,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ಗೊಕರ್ಣದ ಕಡಲತೀರಗಳು ಮತ್ತು ದೇವಾಲಯಗಳು",
+    "note": "ಸಂಜೆ ಕಡಲತೀರದಲ್ಲಿ ಸೂರ್ಯಾಸ್ತವನ್ನು ನೋಡಿ ಆನಂದಿಸಿ. ನಂತರ ಹೋಟೆಲ್‌ಗೆ ಹಿಂತಿರುಗಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ. ಮರುದಿನ ಬೆಳಗಿನ ಪ್ರಯಾಣಕ್ಕೆ ಸಿದ್ಧರಾಗಿ.",
+    "cost": "₹1200",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Kariyappa B Cafe",
+      "name": "ಕರಿಯಪ್ಪ ಬಿ ಕೆಫೆ (Kariyappa B Cafe)",
+      "activity": "ಬೆಳಗಿನ ಉಪಾಹಾರಕ್ಕಾಗಿ ಈ ಪ್ರಸಿದ್ಧ ಕೆಫೆಗೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ಸ್ಥಳೀಯ ಮತ್ತು ರುಚಿಕರವಾದ ಆಹಾರವನ್ನು ಸವಿಯುತ್ತಾ ದಿನದ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ. ಇದು ಉತ್ತಮ ವಿಮರ್ಶೆಗಳನ್ನು ಹೊಂದಿದ್ದು, ಪ್ರಯಾಣಿಕರಿಗೆ ನೆಮ್ಮದಿಯ ವಾತಾವರಣವನ್ನು ಒದಗಿಸುತ್ತದೆ.",
+      "travel": "",
+      "dish": "ಇಡ್ಲಿ, ವಡೆ",
+      "price": "₹150",
+      "fee": "",
+      "tip": "ಬೆಳಗಿನ ಉಪಾಹಾರವನ್ನು ಬೇಗನೆ ಮುಗಿಸಿ ಮುಂದಿನ ಸ್ಥಳಕ್ಕೆ ಹೊರಡಿ.",
+      "rating": 4.7,
+      "ratingCount": 261,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Jatayu Teertha",
+      "name": "ಜಟಾಯು ತೀರ್ಥ (Jatayu Teertha)",
+      "activity": "ಈ ಸುಂದರವಾದ ಪ್ರವಾಸಿ ತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಪ್ರಕೃತಿಯ ಮಡಿಲಲ್ಲಿರುವ ಈ ಸ್ಥಳವು ಶಾಂತ ವಾತಾವರಣವನ್ನು ಹೊಂದಿದ್ದು, ಫೋಟೋ ತೆಗೆಯಲು ಮತ್ತು ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಅತ್ಯುತ್ತಮವಾಗಿದೆ. ಸ್ಥಳೀಯ ಸಂಸ್ಕೃತಿಯನ್ನು ಹತ್ತಿರದಿಂದ ನೋಡಲು ಇದು ಸೂಕ್ತ ಸ್ಥಳ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹100 ರಿಂದ ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "ತೋಟಕ್ಕೆ ಪ್ರವೇಶ ಶುಲ್ಕ ಸುಮಾರು ₹50 ರಿಂದ ₹100 ಇರಬಹುದು, ಗೇಟ್ ಬಳಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ತೋಟದ ಒಳಗೆ ನಡೆಯಲು ಆರಾಮದಾಯಕವಾದ ಚಪ್ಪಲಿಗಳನ್ನು ಧರಿಸಿ.",
+      "rating": 4.7,
+      "ratingCount": 1018,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Gokarna Rudragaya Temple",
+      "name": "ಗೊಕರ್ಣ ರುದ್ರಗಾಯ ದೇವಾಲಯ (Gokarna Rudragaya Temple)",
+      "activity": "ಈ ಪ್ರಾಚೀನ ಹಿಂದೂ ದೇವಾಲಯಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ವಾಸ್ತುಶಿಲ್ಪ ಮತ್ತು ಧಾರ್ಮಿಕ ಮಹತ್ವವು ಅದ್ಭುತವಾಗಿದೆ. ಭಕ್ತರು ಮತ್ತು ಪ್ರವಾಸಿಗರು ಇಲ್ಲಿನ ಶಾಂತ ವಾತಾವರಣದಲ್ಲಿ ಪ್ರಾರ್ಥನೆ ಸಲ್ಲಿಸಲು ಬರುತ್ತಾರೆ, ಇದು ಆಧ್ಯಾತ್ಮಿಕ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 1.0 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹50 ರಿಂದ ₹100.",
+      "dish": "",
+      "price": "",
+      "fee": "ದೇವಾಲಯಕ್ಕೆ ಪ್ರವೇಶ ಉಚಿತವಾಗಿದೆ.",
+      "tip": "ದೇವಾಲಯದ ಒಳಗೆ ಹೋಗುವಾಗ ತಲೆ ಮುಚ್ಚಿಕೊಳ್ಳುವುದು ಮತ್ತು ಶಾಂತವಾಗಿರುವುದು ಒಳ್ಳೆಯದು.",
+      "rating": 4.8,
+      "ratingCount": 249,
+      "hr": "6 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:45 AM",
+      "start": 705,
+      "dur": 105,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Gokarna beach",
+      "name": "ಗೊಕರ್ಣ ಕಡಲತೀರ (Gokarna beach)",
+      "activity": "ಮುಖ್ಯ ಕಡಲತೀರದಲ್ಲಿ ಸಮಯ ಕಳೆಯಿರಿ. ಇಲ್ಲಿನ ಸ್ವಚ್ಛವಾದ ಮರಳು ಮತ್ತು ಅಲೆಗಳು ವಿಶ್ರಾಂತಿಗೆ ಹೇಳಿಮಾಡಿದಂತಿವೆ. ಈಜಲು ಮತ್ತು ಸೂರ್ಯಾಸ್ತದ ದೃಶ್ಯವನ್ನು ಆನಂದಿಸಲು ಇದು ಅತ್ಯುತ್ತಮ ಸ್ಥಳವಾಗಿದೆ. ಪ್ರವಾಸಿಗರ ನೆಚ್ಚಿನ ತಾಣ ಇದಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 4.0 ಕಿ.ಮೀ, ಸುಮಾರು 15 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹150 ರಿಂದ ₹200.",
+      "dish": "",
+      "price": "",
+      "fee": "ಬೀಚ್ ಪ್ರವೇಶ ಉಚಿತವಾಗಿದೆ.",
+      "tip": "ಸಾಗರದ ಬಳಿ ಹೋಗುವಾಗ ನಿಮ್ಮ ವಸ್ತುಗಳನ್ನು ಸುರಕ್ಷಿತವಾಗಿಟ್ಟುಕೊಳ್ಳಿ.",
+      "rating": 4.6,
+      "ratingCount": 1086,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:45 PM",
+      "start": 825,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Shree Shakti Cafe",
+      "name": "ಶ್ರೀ ಶಕ್ತಿ ಕೆಫೆ (Shree Shakti Cafe)",
+      "activity": "ಮಧ್ಯಾಹ್ನದ ಊಟಕ್ಕಾಗಿ ಈ ಜನಪ್ರಿಯ ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ಸ್ಥಳೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಖಾದ್ಯಗಳು ಪ್ರವಾಸಿಗರಿಗೆ ಇಷ್ಟವಾಗುತ್ತವೆ. ರುಚಿಕರವಾದ ಊಟದೊಂದಿಗೆ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ ಮತ್ತು ಮುಂದಿನ ಚಟುವಟಿಕೆಗಳಿಗೆ ಶಕ್ತಿ ತುಂಬಿಕೊಳ್ಳಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 4.0 ಕಿ.ಮೀ, ಸುಮಾರು 15 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹150 ರಿಂದ ₹200.",
+      "dish": "ಪಲಾವ್, ಬಿರಿಯಾನಿ",
+      "price": "₹300",
+      "fee": "",
+      "tip": "ಮಧ್ಯಾಹ್ನದ ಊಟದ ನಂತರ ಸ್ವಲ್ಪ ಹೊತ್ತು ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
+      "rating": 4.6,
+      "ratingCount": 1121,
+      "hr": "8:30 AM–3:30 PM, 6–9:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 105,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Om Beach Birdview Point",
+      "name": "ಓಂ ಬೀಚ್ ಬರ್ಡ್‌ವ್ಯೂ ಪಾಯಿಂಟ್ (Om Beach Birdview Point)",
+      "activity": "ಈ ಸುಂದರ ಪ್ರವಾಸಿ ತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿಂದ ಕಾಣುವ ಪಕ್ಷಿಗಳ ನೋಟ ಮತ್ತು ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯವು ಅದ್ಭುತವಾಗಿದೆ. ಫೋಟೋಗ್ರಫಿ ಮತ್ತು ಪ್ರಕೃತಿ ವೀಕ್ಷಣೆಗೆ ಇದು ಅತ್ಯುತ್ತಮ ಸ್ಥಳವಾಗಿದ್ದು, ಮನಸ್ಸಿಗೆ ಶಾಂತಿ ನೀಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 5.0 ಕಿ.ಮೀ, ಸುಮಾರು 15 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹200 ರಿಂದ ₹250.",
+      "dish": "",
+      "price": "",
+      "fee": "ಪ್ರವೇಶ ಶುಲ್ಕ ಸುಮಾರು ₹20 ರಿಂದ ₹50 ಇರಬಹುದು, ಗೇಟ್ ಬಳಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ಕ್ಯಾಮೆರಾ ತಂದು ಸುಂದರ ದೃಶ್ಯಗಳನ್ನು ಸೆರೆಹಿಡಿಯಿರಿ.",
+      "rating": 4.6,
+      "ratingCount": 1102,
+      "hr": "5 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:10 PM",
+      "start": 1030,
+      "dur": 105,
+      "leg": {
+       "km": 7.5,
+       "min": 25
+      },
+      "en": "Bijjur Middle beach Gokarna",
+      "name": "ಬಿಜ್ಜುರ್ ಮಿಡಲ್ ಬೀಚ್ ಗೊಕರ್ಣ (Bijjur Middle beach Gokarna)",
+      "activity": "ಈ ಪ್ರಶಾಂತವಾದ ಕಡಲತೀರಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಜನಸಂದಣಿ ಕಡಿಮೆ ಇರುವ ಈ ಸ್ಥಳವು ವಿಶ್ರಾಂತಿಗೆ ಹೇಳಿಮಾಡಿದಂತಿದೆ. ಅಲೆಗಳ ಸದ್ದು ಮತ್ತು ಮರಳಿನ ಮೇಲೆ ನಡೆಯುವುದು ಪ್ರವಾಸದ ಅತ್ಯುತ್ತಮ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 7.5 ಕಿ.ಮೀ, ಸುಮಾರು 25 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹300 ರಿಂದ ₹400.",
+      "dish": "",
+      "price": "",
+      "fee": "ಬೀಚ್ ಪ್ರವೇಶ ಉಚಿತವಾಗಿದೆ.",
+      "tip": "ಸೂರ್ಯಾಸ್ತದ ಸಮಯವನ್ನು ಆನಂದಿಸಲು ಬೇಗನೆ ತಲುಪಿ.",
+      "rating": 4.5,
+      "ratingCount": 128,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Halfway Home Gokarna",
+      "name": "ಹಾಫ್‌ವೇ ಹೋಮ್ ಗೊಕರ್ಣ (Halfway Home Gokarna)",
+      "activity": "ರಾತ್ರಿಯ ಊಟಕ್ಕಾಗಿ ಈ ಸಸ್ಯಾಹಾರಿ ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ಶುದ್ಧವಾದ ವಾತಾವರಣ ಮತ್ತು ರುಚಿಕರವಾದ ಸಸ್ಯಾಹಾರಿ ಖಾದ್ಯಗಳು ನಿಮ್ಮ ದಿನದ ಪ್ರಯಾಣವನ್ನು ಮುಕ್ತಾಯಗೊಳಿಸಲು ಉತ್ತಮ ಆಯ್ಕೆಯಾಗಿದೆ. ಸ್ಥಳೀಯ ಪಾಕಪದ್ಧತಿಯನ್ನು ಸವಿಯಿರಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಬಾಡಿಗೆ ಸುಮಾರು ₹100 ರಿಂದ ₹150.",
+      "dish": "ದೋಸೆ, ಉಪ್ಪಿನಕಾಯಿ",
+      "price": "₹250",
+      "fee": "",
+      "tip": "ರಾತ್ರಿಯ ಊಟದ ನಂತರ ಹೋಟೆಲ್‌ಗೆ ಹಿಂತಿರುಗಲು ಸಿದ್ಧರಾಗಿ.",
+      "rating": 4.6,
+      "ratingCount": 1322,
+      "hr": "6–9 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ಗೋಕರ್ಣದ ಕಡಲತೀರಗಳು ಮತ್ತು ಸಾಹಸ",
+    "note": "ಈ ದಿನವು ಕಡಲತೀರಗಳು ಮತ್ತು ಸಾಹಸ ಚಟುವಟಿಕೆಗಳಿಂದ ಕೂಡಿದೆ. ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಮರೆಯದಿರಿ ಮತ್ತು ರಾತ್ರಿಯ ಊಟವನ್ನು ಆನಂದಿಸಿ.",
+    "cost": "₹2,350 ರಿಂದ ₹4,500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Marine - Uana Cafe, Dorm & Lounge, Gokarna",
+      "name": "ಸಮುದ್ರ - ಊನಾ ಕೆಫೆ, ಡಾರ್ಮ್ & ಲೌಂಜ್ (Marine - Uana Cafe, Dorm & Lounge)",
+      "activity": "ಬೆಳಗಿನ ಉಪಹಾರವನ್ನು ಆನಂದಿಸಿ. ಈ ಸ್ಥಳವು ಉತ್ತಮ ವಾತಾವರಣವನ್ನು ಹೊಂದಿದೆ ಮತ್ತು ದಿನದ ಆರಂಭಕ್ಕೆ ಸೂಕ್ತವಾಗಿದೆ. ಇಲ್ಲಿನ ರುಚಿಕರವಾದ ಆಹಾರವು ನಿಮ್ಮ ಪ್ರಯಾಣಕ್ಕೆ ಶಕ್ತಿ ನೀಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹150 ರಿಂದ ₹250.",
+      "dish": "ಇಡ್ಲಿ, ವಡಾ, ಫಿಲ್ಟರ್ ಕಾಫಿ",
+      "price": "₹200",
+      "fee": "",
+      "tip": "ಬೆಳಗಿನ ಉಪಹಾರವನ್ನು ಬೇಗನೆ ಮುಗಿಸಿ ಮುಂದಿನ ಕಡಲತೀರಗಳಿಗೆ ಹೊರಡಿ.",
+      "rating": 4.6,
+      "ratingCount": 621,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 105,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Kudle Beach view point",
+      "name": "ಕುಡ್ಲೆ ಬೀಚ್ ವ್ಯೂ ಪಾಯಿಂಟ್ (Kudle Beach view point)",
+      "activity": "ಈ ಸುಂದರವಾದ ವ್ಯೂ ಪಾಯಿಂಟ್‌ನಿಂದ ಕುಡ್ಲೆ ಕಡಲತೀರವನ್ನು ನೋಡಿ. ಇಲ್ಲಿನ ನೈಸರ್ಗಿಕ ಸೌಂದರ್ಯವು ಅದ್ಭುತವಾಗಿದೆ ಮತ್ತು ಫೋಟೋ ತೆಗೆಯಲು ಇದು ಅತ್ಯುತ್ತಮ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 1.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹100 ರಿಂದ ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "ಪ್ರವೇಶ ಶುಲ್ಕವನ್ನು ಗೇಟ್ ಬಳಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ಸೂರ್ಯೋದಯದ ದೃಶ್ಯಗಳನ್ನು ಕ್ಯಾಮೆರಾದಲ್ಲಿ ಸೆರೆಹಿಡಿಯಲು ಮರೆಯದಿರಿ.",
+      "rating": 4.6,
+      "ratingCount": 443,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:15 AM",
+      "start": 675,
+      "dur": 105,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Paradise Beach, Gokarna",
+      "name": "ಪ್ಯಾರಡೈಸ್ ಬೀಚ್, ಗೋಕರ್ಣ (Paradise Beach, Gokarna)",
+      "activity": "ಪ್ಯಾರಡೈಸ್ ಬೀಚ್‌ಗೆ ಭೇಟಿ ನೀಡಿ. ಇದು ಶಾಂತವಾದ ವಾತಾವರಣವನ್ನು ಹೊಂದಿದ್ದು, ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಮತ್ತು ಪ್ರಕೃತಿಯನ್ನು ಆನಂದಿಸಲು ಉತ್ತಮ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.0 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹150 ರಿಂದ ₹250.",
+      "dish": "",
+      "price": "",
+      "fee": "ಪ್ರವೇಶ ಶುಲ್ಕವನ್ನು ಗೇಟ್ ಬಳಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ಬೀಚ್‌ಗೆ ಹೋಗಲು ದೋಣಿಯ ಅಗತ್ಯವಿದೆ ಎಂಬುದನ್ನು ನೆನಪಿನಲ್ಲಿಡಿ.",
+      "rating": 4.6,
+      "ratingCount": 414,
+      "hr": "7 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Lazy Beach Cafe Gokarna",
+      "name": "ಲೇಜಿ ಬೀಚ್ ಕೆಫೆ ಗೋಕರ್ಣ (Lazy Beach Cafe Gokarna)",
+      "activity": "ಮಧ್ಯಾಹ್ನದ ಊಟವನ್ನು ಈ ಕೆಫೆಯಲ್ಲಿ ಸವಿಯಿರಿ. ಇಲ್ಲಿನ ಶಾಂತ ವಾತಾವರಣವು ಊಟಕ್ಕೆ ಸೂಕ್ತವಾಗಿದೆ ಮತ್ತು ಸ್ಥಳೀಯ ರುಚಿಯನ್ನು ಆನಂದಿಸಬಹುದು.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 1.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹100 ರಿಂದ ₹150.",
+      "dish": "ಪನೀರ್ ಬಟರ್ ಮಸಾಲ, ನಾನ್",
+      "price": "₹400",
+      "fee": "",
+      "tip": "ಮಧ್ಯಾಹ್ನದ ಬಿಸಿಲಿನಲ್ಲಿ ಊಟವನ್ನು ನಿಧಾನವಾಗಿ ಆನಂದಿಸಿ.",
+      "rating": 4.6,
+      "ratingCount": 349,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:25 PM",
+      "start": 865,
+      "dur": 150,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "North Coast Adventures",
+      "name": "ನಾರ್ತ್ ಕೋಸ್ಟ್ ಅಡ್ವೆಂಚರ್ಸ್ (North Coast Adventures)",
+      "activity": "ಸಾಹಸ ಚಟುವಟಿಕೆಗಳನ್ನು ಆನಂದಿಸಿ. ಇಲ್ಲಿನ ಪ್ರವಾಸವು ರೋಮಾಂಚಕ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ ಮತ್ತು ಗೋಕರ್ಣದ ಕರಾವಳಿಯನ್ನು ಹೊಸ ದೃಷ್ಟಿಕೋನದಿಂದ ನೋಡಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 5.5 ಕಿ.ಮೀ, ಸುಮಾರು 15 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹250 ರಿಂದ ₹350.",
+      "dish": "",
+      "price": "",
+      "fee": "₹1,200 ರಿಂದ ₹6,759 ರವರೆಗೆ ಇರಬಹುದು, ಗುಂಪಿನ ಗಾತ್ರವನ್ನು ಅವಲಂಬಿಸಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ಸಾಹಸ ಚಟುವಟಿಕೆಗಳಿಗೆ ಸೂಕ್ತವಾದ ಬಟ್ಟೆಗಳನ್ನು ಧರಿಸಿ.",
+      "rating": 4.9,
+      "ratingCount": 263,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 60,
+      "leg": {
+       "km": 13.0,
+       "min": 35
+      },
+      "en": "Siesta Beach Stay",
+      "name": "ಸಿಯೆಸ್ಟಾ ಬೀಚ್ ಸ್ಟೇ (Siesta Beach Stay)",
+      "activity": "ವಿಶ್ರಾಂತಿಗಾಗಿ ಈ ರೆಸಾರ್ಟ್‌ಗೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ಶಾಂತ ವಾತಾವರಣವು ದಿನದ ಆಯಾಸವನ್ನು ನಿವಾರಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 13.0 ಕಿ.ಮೀ, ಸುಮಾರು 35 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹500 ರಿಂದ ₹700.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ವಿಶ್ರಾಂತಿ ಪಡೆಯುವಾಗ ಮೊಬೈಲ್ ದೂರವಿಡಿ ಮತ್ತು ಪ್ರಕೃತಿಯನ್ನು ಆನಂದಿಸಿ.",
+      "rating": 4.7,
+      "ratingCount": 543,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "The Friends Cafe",
+      "name": "ದಿ ಫ್ರೆಂಡ್ಸ್ ಕೆಫೆ (The Friends Cafe)",
+      "activity": "ರಾತ್ರಿಯ ಊಟವನ್ನು ಈ ಕೆಫೆಯಲ್ಲಿ ಸವಿಯಿರಿ. ಇಲ್ಲಿನ ಉತ್ತಮ ವಾತಾವರಣ ಮತ್ತು ರುಚಿಕರವಾದ ಆಹಾರವು ದಿನದ ಅಂತ್ಯವನ್ನು ಸುಂದರವಾಗಿಸುತ್ತದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 1.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋದಲ್ಲಿ. ಅಂದಾಜು ದರ ₹100 ರಿಂದ ₹150.",
+      "dish": "ಚಿಕನ್ ಬಿರಿಯಾನಿ, ಐಸ್ ಕ್ರೀಮ್",
+      "price": "₹500",
+      "fee": "",
+      "tip": "ರಾತ್ರಿಯ ಊಟದ ನಂತರ ನಿಧಾನವಾಗಿ ನಡೆದುಕೊಂಡು ಬನ್ನಿ.",
+      "rating": 4.8,
+      "ratingCount": 149,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ಗೋಕರ್ಣದಲ್ಲಿ ಅಂತಿಮ ದಿನ",
+    "note": "ಈ ದಿನ ಗೋಕರ್ಣದ ಪ್ರಮುಖ ದೇವಸ್ಥಾನಗಳು ಮತ್ತು ಬೀಚ್‌ಗಳನ್ನು ವೀಕ್ಷಿಸಿ. ಮಧ್ಯಾಹ್ನದ ಊಟದ ನಂತರ ರೆಸಾರ್ಟ್‌ನಿಂದ ಚೆಕ್ ಔಟ್ ಮಾಡಿ ಬೆಂಗಳೂರಿಗೆ ಪ್ರಯಾಣ ಬೆಳೆಸುತ್ತೀರಿ.",
+    "cost": "ಸುಮಾರು ₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "The Secret Sector - Cafe and Cottages",
+      "name": "ದಿ ಸೀಕ್ರೆಟ್ ಸೆಕ್ಟರ್ - ಕೆಫೆ ಅಂಡ್ ಕಾಟೇಜಸ್ (The Secret Sector - Cafe and Cottages)",
+      "activity": "ಬೆಳಗಿನ ಉಪಹಾರವನ್ನು ಸವಿಯುತ್ತಾ ದಿನದ ಆರಂಭ ಮಾಡಿ. ಈ ಸುಂದರವಾದ ಕೆಫೆ ಮತ್ತು ಕಾಟೇಜಸ್ ಶಾಂತ ವಾತಾವರಣವನ್ನು ಹೊಂದಿದೆ. ಇಲ್ಲಿನ ಸ್ಥಳೀಯ ಖಾದ್ಯಗಳು ನಿಮ್ಮ ಪ್ರವಾಸಕ್ಕೆ ಉತ್ತಮ ಆರಂಭವನ್ನು ನೀಡುತ್ತವೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 1.0 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ.",
+      "dish": "ಇಡ್ಲಿ ಮತ್ತು ಚಹಾ",
+      "price": "ಸುಮಾರು ₹150",
+      "fee": "",
+      "tip": "ಬೆಳಗಿನ ಉಪಹಾರವನ್ನು ಬೇಗನೆ ಮುಗಿಸಿ ಮುಂದಿನ ದೇವಸ್ಥಾನಗಳ ಭೇಟಿಗಾಗಿ ಸಿದ್ಧರಾಗಿ.",
+      "rating": 4.7,
+      "ratingCount": 126,
+      "hr": "7:30 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Shri Maha Ganapati Temple, Gokarna",
+      "name": "ಶ್ರೀ ಮಹಾ ಗಣಪತಿ ದೇವಸ್ಥಾನ, ಗೋಕರ್ಣ (Shri Maha Ganapati Temple, Gokarna)",
+      "activity": "ಈ ಪ್ರಸಿದ್ಧ ಹಿಂದೂ ದೇವಸ್ಥಾನಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇದು ಗೋಕರ್ಣದ ಪ್ರಮುಖ ಧಾರ್ಮಿಕ ಸ್ಥಳಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ ಮತ್ತು ಭಕ್ತರಿಗೆ ಹಾಗೂ ಪ್ರವಾಸಿಗರಿಗೆ ಆಧ್ಯಾತ್ಮಿಕ ಶಾಂತಿಯನ್ನು ನೀಡುತ್ತದೆ. ದೇವರ ದರ್ಶನ ಪಡೆದು ಆಶೀರ್ವಾದ ಪಡೆಯಿರಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ.",
+      "dish": "",
+      "price": "",
+      "fee": "ಯಾವುದೇ ಪ್ರವೇಶ ಶುಲ್ಕವಿಲ್ಲ.",
+      "tip": "ದೇವಸ್ಥಾನದ ಒಳಗೆ ಹೋಗುವಾಗ ಗೌರವಯುತವಾಗಿ ನಡೆದುಕೊಳ್ಳಿ ಮತ್ತು ಸೂಕ್ತ ಉಡುಗೆಯನ್ನು ಧರಿಸಿ.",
+      "rating": 4.7,
+      "ratingCount": 1418,
+      "hr": "6 AM–12:30 PM, 5–8:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Shri Bhadrakali Ammana Temple",
+      "name": "ಶ್ರೀ ಭದ್ರಕಾಳಿ ಅಮ್ಮನ ದೇವಸ್ಥಾನ (Shri Bhadrakali Ammana Temple)",
+      "activity": "ಎರಡನೆಯದಾಗಿ ಭದ್ರಕಾಳಿ ದೇವಸ್ಥಾನಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇದು ಗೋಕರ್ಣದ ಮತ್ತೊಂದು ಪ್ರಮುಖ ದೇವಸ್ಥಾನವಾಗಿದ್ದು, ಸ್ಥಳೀಯ ಸಂಸ್ಕೃತಿ ಮತ್ತು ಧಾರ್ಮಿಕ ನಂಬಿಕೆಗಳ ಬಗ್ಗೆ ತಿಳಿಯಲು ಉತ್ತಮ ಸ್ಥಳವಾಗಿದೆ. ಇಲ್ಲಿನ ವಾಸ್ತುಶಿಲ್ಪವು ಆಕರ್ಷಕವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 1.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ.",
+      "dish": "",
+      "price": "",
+      "fee": "ಯಾವುದೇ ಪ್ರವೇಶ ಶುಲ್ಕವಿಲ್ಲ.",
+      "tip": "ದೇವಸ್ಥಾನದ ಆವರಣದಲ್ಲಿ ಫೋಟೋ ತೆಗೆಯುವಾಗ ಇತರ ಭಕ್ತರಿಗೆ ತೊಂದರೆ ಆಗದಂತೆ ಎಚ್ಚರವಹಿಸಿ.",
+      "rating": 4.7,
+      "ratingCount": 558,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:50 AM",
+      "start": 710,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Gokarna Water Activities.",
+      "name": "ಗೋಕರ್ಣ ವಾಟರ್ ಆಕ್ಟಿವಿಟೀಸ್ (Gokarna Water Activities)",
+      "activity": "ಸಾಗರದ ಅಲೆಗಳೊಂದಿಗೆ ಆಟವಾಡಿ ಮತ್ತು ಜಲ ಚಟುವಟಿಕೆಗಳನ್ನು ಆನಂದಿಸಿ. ಇದು ಪ್ರವಾಸಿಗರಿಗೆ ರೋಮಾಂಚಕ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ. ಬೀಚ್‌ನ ಸೌಂದರ್ಯವನ್ನು ಸವಿಯುತ್ತಾ ನೀರಿನ ಆಟಗಳಲ್ಲಿ ಪಾಲ್ಗೊಳ್ಳುವುದು ಈ ದಿನದ ಪ್ರಮುಖ ಆಕರ್ಷಣೆಯಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 6.0 ಕಿ.ಮೀ, ಸುಮಾರು 20 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ.",
+      "dish": "",
+      "price": "",
+      "fee": "ಸುಮಾರು ₹500 ರಿಂದ ₹1500 ವರೆಗೆ ಇರಬಹುದು, ದಯವಿಟ್ಟು ಗೇಟ್ ಬಳಿ ಪರಿಶೀಲಿಸಿ.",
+      "tip": "ನೀರಿನ ಚಟುವಟಿಕೆಗಳಿಗಾಗಿ ಸ್ವಿಮ್ಮಿಂಗ್ ಕಾಸ್ಟ್ಯೂಮ್ ಮತ್ತು ಟವೆಲ್ ಅನ್ನು ಜೊತೆಯಲ್ಲಿ ಇಟ್ಟುಕೊಳ್ಳಿ.",
+      "rating": 4.9,
+      "ratingCount": 135,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 6.5,
+       "min": 20
+      },
+      "en": "Giri's Cafe Gokarna",
+      "name": "ಗಿರಿಸ್ ಕೆಫೆ ಗೋಕರ್ಣ (Giri's Cafe Gokarna)",
+      "activity": "ಮಧ್ಯಾಹ್ನದ ಊಟಕ್ಕಾಗಿ ಈ ಪ್ರಸಿದ್ಧ ಕೆಫೆಗೆ ಭೇಟಿ ನೀಡಿ. ಇದು ಉತ್ತಮ ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಸ್ಥಳವಾಗಿದ್ದು, ಸ್ಥಳೀಯ ಮತ್ತು ಅಂತರರಾಷ್ಟ್ರೀಯ ಖಾದ್ಯಗಳನ್ನು ಬಡಿಸುತ್ತದೆ. ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಮತ್ತು ರುಚಿಕರವಾದ ಊಟ ಸವಿಯಲು ಇದು ಸೂಕ್ತ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 6.5 ಕಿ.ಮೀ, ಸುಮಾರು 20 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ.",
+      "dish": "ಪನೀರ್ ಬಟರ್ ಮಸಾಲಾ (ವೆಜ್), ಚಿಕನ್ ಬಿರಿಯಾನಿ (ನಾನ್-ವೆಜ್)",
+      "price": "ಸುಮಾರು ₹400",
+      "fee": "",
+      "tip": "ಊಟದ ನಂತರ ಬಿಲ್ ಪಾವತಿಸಲು ನಗದು ಅಥವಾ ಡಿಜಿಟಲ್ ಪಾವತಿ ಸಿದ್ಧವಾಗಿರಲಿ.",
+      "rating": 4.9,
+      "ratingCount": 173,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Siesta Beach Stay",
+      "name": "ಸಿಯೆಸ್ಟಾ ಬೀಚ್ ಸ್ಟೇ (Siesta Beach Stay)",
+      "activity": "ಮಧ್ಯಾಹ್ನದ ನಂತರ ಈ ರೆಸಾರ್ಟ್ ಹೋಟೆಲ್‌ಗೆ ತೆರಳಿ. ಇಲ್ಲಿ ಚೆಕ್ ಔಟ್ ಮಾಡಿ ಮತ್ತು ಮನೆಗೆ ಹಿಂದಿರುಗುವ ಪ್ರಯಾಣವನ್ನು ಪ್ರಾರಂಭಿಸಿ. ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಮತ್ತು ಪ್ರವಾಸದ ನೆನಪುಗಳನ್ನು ಮೆಲುಕು ಹಾಕಲು ಇದು ಉತ್ತಮ ಸಮಯ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.5 ಕಿ.ಮೀ, ಸುಮಾರು 10 ನಿಮಿಷ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ಚೆಕ್ ಔಟ್ ಪ್ರಕ್ರಿಯೆಯನ್ನು ಬೇಗನೆ ಮುಗಿಸಿ ಟ್ರಾಫಿಕ್ ತಪ್ಪಿಸಲು ಸಮಯಕ್ಕೆ ಸರಿಯಾಗಿ ಹೊರಡಿ.",
+      "rating": 4.7,
+      "ratingCount": 543,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 33,
+     "lo": 23,
+     "mm": 0
+    },
+    {
+     "hi": 33,
+     "lo": 24,
+     "mm": 0
+    },
+    {
+     "hi": 32,
+     "lo": 25,
+     "mm": 0
+    },
+    {
+     "hi": 32,
+     "lo": 23,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Siesta Beach Stay",
+    "rating": 4.7,
+    "ratingCount": 543,
+    "address": "Kariappa katte, Gokarna, Karnataka 581326, India",
+    "phone": "+91 91415 98912",
+    "website": "https://siestabeachstay.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg-a1wzthRBUrbdY0xpk6aqDazjyauhcvSl_8yOMJu7iNf7Votp6WKwqt9xtj34z3v_zHIv1OPK-If04BmMNj38j2mDlSQ7OUbuCuoVovMpvYWXHle9ePqnocj8P7wMAYd_UGc_Dw",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "The Pearl Shine",
+    "rating": 4.6,
+    "ratingCount": 828,
+    "address": "G8XC+7X2, Ganjigadde, Melinkeri, Gokarna, Karnataka 581326, India",
+    "phone": "+91 86699 54180",
+    "website": "http://www.thepearlshine.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiPT7wK4D0cGiPc-g8FNJvkAbhB7IKkikqCzvADraio6BW6A54nEP5_Jy9Ng5ahfsf8WThAbaiLyFo78vKW5hS6OZ93DrR2zgyAChQ16mSYg9NuGBf_5V0qhoFgz8xEe3EGSti75jPGbpK5",
+    "type": "Hotel"
+   },
+   {
+    "title": "Stone Wood Premier Gokarna",
+    "rating": 4.5,
+    "ratingCount": 3363,
+    "address": "890/1, Om Beach Rd, Village, Gokarna, Karnataka 581326, India",
+    "phone": "+91 80101 24124",
+    "website": "https://www.stonewoodresorts.com/nature-resort-gokarna/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhixcwKZeA6_KJlBtbaFFjpz_svXX9_refcYiGgBdlo8Nu9fv1aCfthvgS1cdbClxJc6nyKgRkCZ4Sn-oZQPyo-y0bvGubPdJQWScVNIHvvhxd1ZPc6HKiKAH3WPc8IgSPZPyjqwQ",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "The Hosteller Gokarna",
+    "rating": 4.5,
+    "ratingCount": 3008,
+    "address": "1345/1, Kudle Beach, Gokarna, Karnataka 581326, India",
+    "phone": "",
+    "website": "https://www.thehosteller.com/hostels/the-hosteller-gokarna",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUAdgHnnUhoae2rQeN27KSeiqASFXfavOERu3NxDsWxd7aUIgr-P78CvZ0CogkktRyUYeFsv52xEPl1XG8U5jKehsn9KHnnMT7UQvDSDNVDua-URT7qCwoWJfp8tHZaWbgVSxcEQ",
+    "type": "Hostel"
+   },
+   {
+    "title": "Tune of Ocean Beach Stay and Cafe | Best in Gokarna",
+    "rating": 4.5,
+    "ratingCount": 1510,
+    "address": "Tune of Ocean @Gokarna Pristine Beach, bhavikodla beach road, Dubbanashashi, gokarna, Gokarna, Karnataka 581319, India",
+    "phone": "+91 95383 00543",
+    "website": "http://tuneofocean.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhWgAnduM2PHdmZClXHBHu-fCn2UtfRBzcac7etvV4RaBicsOC-YzLjol-Ql_gZIaFjdDGCtUEW9toaNC-JVSv4lBkLo9QeeCdrssvmWd0NmArBZUiypYJ3CLbixDsgWEA889C1fg",
+    "type": "Homestay"
+   }
+  ],
+  "src": [
+   [
+    "Bangalore To Gokarna Trains | Book From 3 ...",
+    "https://www.makemytrip.com/railways/bangalore-gokarna-train-tickets.html"
+   ],
+   [
+    "KSR BENGALURU (SBC) to GOKARNA ROAD (GOK) Trains",
+    "https://www.railyatri.in/ksr-bengaluru-to-gokarna-road-trains"
+   ],
+   [
+    "Flight tickets from Bengaluru to Gokarn - Skyscanner",
+    "https://www.skyscanner.co.in/routes/blr/45291305/bengaluru-to-gokarn.html"
+   ],
+   [
+    "Bengaluru Airport (BLR) to Gokarna - 11 ways to travel via ...",
+    "https://www.rome2rio.com/s/Bengaluru-Airport-BLR/Gokarna"
+   ],
+   [
+    "Bangalore to Gokarna Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/bangalore-gokarna-bus-ticket-booking.html"
+   ],
+   [
+    "Bengaluru to Gokarna(Karnataka) Bus - Book from 44 ...",
+    "https://www.redbus.in/bus-tickets/bangalore-to-gokarna"
+   ],
+   [
+    "Vehicle Rental Price List of Near Me Bike Rentals & Taxi ...",
+    "https://www.justdial.com/Gokarna/Near-Me-Bike-Rentals-Taxi-Services-Near-Om-Beach-Road-Gokarna/9999P8382-8382-231122122858-X6B3_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Self Drive Car Rental in Gokarna",
+    "https://gowheelo.com/in/gokarna/car-rentals"
+   ],
+   [
+    "Gokarna weather in March: temperature and rain - India GO",
+    "https://indiago.app/en/gokarna/weather/march/"
+   ],
+   [
+    "Gokarna Weather in March 2026 - Temperature & Climate",
+    "https://www.makemytrip.com/tripideas/gokarna/gokarna-weather-in-march"
+   ],
+   [
+    "Gokarna - Beaches, Temples & Adventures",
+    "https://karnatakatourism.org/en/destinations/gokarna/"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Gokarna (2026)",
+    "https://www.tripadvisor.in/Attractions-g651646-Activities-Gokarna_Uttara_Kannada_District_Karnataka.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 515
+ }
+}

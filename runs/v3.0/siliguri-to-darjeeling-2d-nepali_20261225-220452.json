@@ -1,0 +1,607 @@
+{
+ "case": "Siliguri to Darjeeling 2d Nepali",
+ "version": "v3.0",
+ "at": "2026-12-25T22:04:52",
+ "ok": true,
+ "seconds": 4.8,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 66.7,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"MAYFAIR Hill Resort\", \"The Mall, opposite Governor House, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Sophisticated hotel in the mountains featuring dining & a bar, plus a gym & a game room.\"], [\"The Elgin, Darjeeling - Heritage Resort & Spa (Since 1887)\", \"18, HD Lama Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Upmarket hotel in a stately 19th-century venue offering a restaurant, a bar & a spa.\"], [\"Udaan Hotels | Dekeling Resort\", \"Lal Kothi Rd, Jalapahar, Darjeeling, West Bengal 734103, India\", \"Elegant rooms & suites, some with fireplaces, in a relaxed hotel offering gardens & casual dining.\"], [\"Windamere Hotel - A Colonial Heritage\", \"Observatory Hill, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Venerable 1880s hotel offering vintage-style rooms, suites & cottages, plus a bar & a spa.\"], [\"Sterling Darjeeling\", \"265W+7XC, No: B1, Ghoom Monastery Rd, Ghoom, Darjeeling, West Bengal 734102, India\", \"Contemporary quarters in a refined hilltop hotel with a restaurant, plus free breakfast & Wi-Fi.\"], [\"Udaan Hotels | Himalayan Suites & Spa\", \"Hill Cart Rd, Kakjhora, Darjeeling, West Bengal 734101, India\", \"Unassuming rooms, some with Kanchenjunga views, in a casual hotel featuring a vegetarian restaurant.\"], [\"Hotel Viceroy Darjeeling\", \"17, Gandhi Rd, near Clock Tower, Limbugaon, Darjeeling, West Bengal 734101, India\", \"Warm rooms with mountain views in a polished hotel offering a restaurant, a spa & 2 free meals.\"], [\"Cedar Inn\", \"Dr Zakir Hussain Rd, below saint poly school, Jalapahar, Darjeeling, West Bengal 734103, India\", \"Down-to-earth lodging offering warm rooms, a restaurant & a bar, plus a library & a terrace cafe.\"], [\"Crescent Resort\", \"below Gorkha Rangamanch Bhawan, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Casual hotel offering relaxed rooms with mountain views, plus 2 restaurants & free Wi-Fi.\"], [\"Summit Grace Boutique Hotel and Spa, Darjeeling\", \"Dr Zakir Hussain Rd, near St.Paul School, Jalapahar, Darjeeling, West Bengal 734103, India\", \"Classic rooms & suites in a warm hotel with free breakfast, an eatery & a spa, plus mountain views.\"], [\"Rare Himalayas Meridian - Hotel Mapham\", \"82/2, Gandhi Rd, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Valmere Lungta Boutique Hotel & Spa\", \"Hill Cart Rd, Jorebungalow, Rajahata Basti, Ghoom, Senchal Forest, West Bengal 734102, India\", \"Relaxed hotel offering cosy quarters with mountain views, plus a spa & an international restaurant.\"], [\"Summit Hotels and Resorts Swiss Heritage Resort & Spa\", \"15/9A, Gandhi Rd, near Circuit House, Limbugaon, Darjeeling, West Bengal 734101, India\", \"Informal, Colonial-style hotel offering Himalayan & valley views, plus a restaurant & a garden.\"], [\"Sher Bengal Darjeeling\", \"83, Dr Zakir Hussain Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Hotel Tenzing Glory - 4 star hotel in Darjeeling\", \"AJC Bose Road, 1 Lal Kothi Road, Gandhi Rd, opposite to Principal Secretary House, Darjeeling, West Bengal 734101, India\", \"\"], [\"Summit Oakden Resort & Spa, Darjeeling\", \"Mall Road, Chowrasta, beside Raj Bhavan, Darjeeling, West Bengal 734101, India\", \"Cosy rooms, some with mountain views, in a laid-back hotel featuring a spa & a restaurant.\"], [\"YASHSHREE MALL ROAD DARJEELING\", \"HD Lama Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Warm rooms & suites in a polished hotel offering free Wi-Fi, plus a restaurant/bar & a spa.\"], [\"Zone by The Park Darjeeling\", \"NCC Road, Mall Rd, near Bhanu Bhawan, Chowrasta, Darjeeling, West Bengal 734101, India\", \"\"], [\"Sinclairs Darjeeling\", \"18/1, Gandhi Rd, Limbugaon, Darjeeling, West Bengal 734101, India\", \"Polished hotel featuring a sundeck with mountain views, plus 2 restaurants, a bar & a gym.\"], [\"Summit West Gate Posada\", \"WARD NO 11, Gandhi Road Gandhi Gram Gandhi Gram, near Railway Guest House, INA BYPASS, West Bengal 734101, India\", \"\"], [\"MAYFAIR Hill Resort\", \"The Mall, opposite Governor House, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Sophisticated hotel in the mountains featuring dining & a bar, plus a gym & a game room.\"], [\"The Elgin, Darjeeling - Heritage Resort & Spa (Since 1887)\", \"18, HD Lama Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Upmarket hotel in a stately 19th-century venue offering a restaurant, a bar & a spa.\"], [\"Udaan Hotels | Dekeling Resort\", \"Lal Kothi Rd, Jalapahar, Darjeeling, West Bengal 734103, India\", \"Elegant rooms & suites, some with fireplaces, in a relaxed hotel offering gardens & casual dining.\"], [\"Udaan Hotels | Nirvana Resort, Darjeeling\", \"The Mall, C.R. Das Road, below Chowrasta, Darjeeling, West Bengal 734101, India\", \"Warm rooms with balconies & Himalaya views in a casual hotel offering a restaurant/bar.\"], [\"Sterling Darjeeling\", \"265W+7XC, No: B1, Ghoom Monastery Rd, Ghoom, Darjeeling, West Bengal 734102, India\", \"Contemporary quarters in a refined hilltop hotel with a restaurant, plus free breakfast & Wi-Fi.\"], [\"Windamere Hotel - A Colonial Heritage\", \"Observatory Hill, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Venerable 1880s hotel offering vintage-style rooms, suites & cottages, plus a bar & a spa.\"], [\"Sanderling Resort and Spa\", \"The Mall, opp. Darjeeling Gymkhana Club, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Canopy Boutique by SMARTLuth\", \"Nehru Road, Mall Rd, opposite to the Das Studio, Darjeeling, West Bengal 734101, India\", \"\"], [\"Summit Hotels and Resorts Swiss Heritage Resort & Spa\", \"15/9A, Gandhi Rd, near Circuit House, Limbugaon, Darjeeling, West Bengal 734101, India\", \"Informal, Colonial-style hotel offering Himalayan & valley views, plus a restaurant & a garden.\"], [\"Crescent Resort\", \"below Gorkha Rangamanch Bhawan, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Casual hotel offering relaxed rooms with mountain views, plus 2 restaurants & free Wi-Fi.\"], [\"Rani Kothi Heritage Residency\", \"Burdwan Raj Palace, Udai Chand Rd, Rajbari, Darjeeling, West Bengal 734101, India\", \"\"], [\"Voyage Rodhi Resort\", \"Building No 1, Gandhi Rd, near Jor Bangalow, Jalapahar, Darjeeling, West Bengal 734102, India\", \"\"], [\"Udaan Hotels | Himalayan Suites & Spa\", \"Hill Cart Rd, Kakjhora, Darjeeling, West Bengal 734101, India\", \"Unassuming rooms, some with Kanchenjunga views, in a casual hotel featuring a vegetarian restaurant.\"], [\"Sher Bengal Darjeeling\", \"83, Dr Zakir Hussain Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Rare Himalayas Meridian - Hotel Mapham\", \"82/2, Gandhi Rd, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Valmere Lungta Boutique Hotel & Spa\", \"Hill Cart Rd, Jorebungalow, Rajahata Basti, Ghoom, Senchal Forest, West Bengal 734102, India\", \"Relaxed hotel offering cosy quarters with mountain views, plus a spa & an international restaurant.\"], [\"Arcadia Heritage Resort\", \"West Point, Darjeeling, West Bengal 734101, India\", \"\"], [\"Summit Oakden Resort & Spa, Darjeeling\", \"Mall Road, Chowrasta, beside Raj Bhavan, Darjeeling, West Bengal 734101, India\", \"Cosy rooms, some with mountain views, in a laid-back hotel featuring a spa & a restaurant.\"], [\"Cedar Inn\", \"Dr Zakir Hussain Rd, below saint poly school, Jalapahar, Darjeeling, West Bengal 734103, India\", \"Down-to-earth lodging offering warm rooms, a restaurant & a bar, plus a library & a terrace cafe.\"], [\"Summit West Gate Posada\", \"WARD NO 11, Gandhi Road Gandhi Gram Gandhi Gram, near Railway Guest House, INA BYPASS, West Bengal 734101, India\", \"\"], [\"Noryang Tibetan Kitchen\", \"2nd floor, Infront of Capital Clock, Orchid Residancy, Rockville Rd, behind Ramada, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Grains Pure Veg by Udaan Nirvana, Darjeeling\", \"The Mall, CR Das Rd, below Chowrasta, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Santa Banta Dhaba (Restaurant)\", \"1-5, NH110, West Point, Darjeeling, West Bengal 734102, India\", \"\"], [\"Grains Pure Veg by Udaan Himalayan, Darjeeling\", \"Hill Cart Rd, Kakjhora, Darjeeling, West Bengal 734101, India\", \"\"], [\"Grains Pure Veg by Udaan Dekeling, Darjeeling\", \"Lal Kothi Rd, Jalapahar, Darjeeling, West Bengal 734103, India\", \"\"], [\"Wuthering Bites - Restaurant & BAR\", \"Observatory hill view point, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Glenary's— Bakery, Resturant & Pub\", \"Nehru Rd, near Clock Tower, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Indian, Chinese & Continental fare served in a vintage rooftop setting with city views.\"], [\"Keventer's\", \"Shop No. 1, Club Side, Nehru Rd, Darjeeling, West Bengal 734101, India\", \"\"], [\"Al - Umami Restaurant\", \"Jama Masjid, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Kunga Restaurant\", \"51, Gandhi Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Shangri-La Fine Dine Restaurant\", \"Nehru Rd, Chowrasta, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Warmly decorated rooms in a down-to-earth hotel offering free breakfast & mountain views.\"], [\"Foodaholic Cafe\", \"3, Dr. SM Das Rd, near Big Bazar, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Dekevas Restaurant\", \"51, Gandhi Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Gurung Homestay Aarya's homestay\", \"Ajc Bose road lalkhoti Ajc Bose road, Lal Kothi Rd, Darjeeling, West Bengal 734103, India\", \"\"], [\"Food House Darjeeling\", \"Chowrasta Toong Soong Road, near Horse Stable, Darjeeling, West Bengal 734101, India\", \"\"], [\"Sonam's Kitchen\", \"27V9+249, Dr Zakir Hussain Rd, Chaurasta, Darjeeling, West Bengal 734101, India\", \"\"], [\"CHOP CHOP RESTAURANT\", \"Shop No. 8, Mahakal Market Complex, Laden la Rd, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"SA-RANG-HAE CAFE SIP OF LOVE ❤️\", \"HD Lama Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Dew Drop Himalayan Restaurant\", \"kcd building, NB Singh road, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Kanung Bhansa\", \"1st Floor, Dr Zakir Hussain Rd, above Taj Bakery, near Chowrasta - 734101, Chauk Bazaar, Darjeeling, Pandam Tea Garden, West Bengal 734101, India\", \"\"], [\"Keventer's\", \"Shop No. 1, Club Side, Nehru Rd, Darjeeling, West Bengal 734101, India\", \"\"], [\"SuzAm's Cafe n Kitchen\", \"Lebong Cart Rd, Chauk Bazaar, Darjeeling, Pattabong Tea Garden, West Bengal 734104, India\", \"\"], [\"Himalayan Coffee\", \"Nehru Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Glenary's— Bakery, Resturant & Pub\", \"Nehru Rd, near Clock Tower, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Indian, Chinese & Continental fare served in a vintage rooftop setting with city views.\"], [\"SOL Café\", \"SOL Café and Studio, Gandhi Rd, near Hotel Vceroy, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Tom & Jerry Cafe’s\", \"Dr Zakir Hussain Rd, Tungsung Basti, Darjeeling, Pandam Tea Garden, West Bengal 734101, India\", \"\"], [\"Foodaholic Cafe\", \"3, Dr. SM Das Rd, near Big Bazar, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Sonam's Kitchen\", \"27V9+249, Dr Zakir Hussain Rd, Chaurasta, Darjeeling, West Bengal 734101, India\", \"\"], [\"The Sundeck - Rooftop Café\", \"R. J. Resorts Ltd, The Mall, C/o, opposite Governors Palace, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Machhan Tea Bar | Cafe\", \"Gandhi Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Pizza, sandwiches & other bar bites, plus tea & coffee in a rooftop haunt with mountain views.\"], [\"SA-RANG-HAE CAFE SIP OF LOVE ❤️\", \"HD Lama Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Hot Stimulating Cafe\", \"3736+226, Lebong Cart Rd, Richmond Hill, Darjeeling, West Bengal 734101, India\", \"\"], [\"Grains Pure Veg by Udaan Nirvana, Darjeeling\", \"The Mall, CR Das Rd, below Chowrasta, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"The OG Cafe & Restro\", \"Dr Zakir Hussain Road, Manbari Busty, Chowrasta, Darjeeling, West Bengal 734101, India\", \"\"], [\"Cafe Chowtari\", \"Dr Zakir Hussain Rd, Tungsung Basti, Darjeeling, Pandam Tea Garden, West Bengal 734101, India\", \"\"], [\"Noryang Tibetan Kitchen\", \"2nd floor, Infront of Capital Clock, Orchid Residancy, Rockville Rd, behind Ramada, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Wuthering Bites - Restaurant & BAR\", \"Observatory hill view point, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Yu Cafe\", \"New building, Chawrasta, Darjeeling, West Bengal 734101, India\", \"\"], [\"Dekevas Restaurant\", \"51, Gandhi Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Grains Pure Veg by Udaan Himalayan, Darjeeling\", \"Hill Cart Rd, Kakjhora, Darjeeling, West Bengal 734101, India\", \"\"], [\"Observatory Hill View Point\", \"27X8+XC2, Naya Basti, Darjeeling, West Bengal 734101, India\", \"Hilltop overlook with sweeping views of valleys & snowy peaks, including Mount Kanchenjunga.\"], [\"Darjeeling Clock Tower\", \"5, Laden la Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Batasia Loop Darjeeling\", \"Batasiya View Point, West Point, Ghoom, Darjeeling, West Bengal 734102, India\", \"\"], [\"Kanchenjunga-View Point\", \"3737+2H7, Naya Basti, Darjeeling, Rungneet Tea Garden, West Bengal 734104, India\", \"\"], [\"Yiga Choeling Monastery\", \"Ghoom Monastery Rd, Darjeeling, Ghoom, West Bengal 734102, India\", \"Elevated 19th-century Tibetan Buddhist monastery featuring a 15-ft. Buddha statue & sacred texts.\"], [\"I Love D.H.R\", \"27Q7+88M, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Shrubbery Nightingale Park\", \"3736+F28, Richmond Hill, Darjeeling, West Bengal 734101, India\", \"Peaceful green space with landscaped gardens, sheltered benches & a large state of Lord Shiva.\"], [\"Peace Pagoda, Darjeeling\", \"27H5+2HQ, West Point, Darjeeling, West Bengal 734101, India\", \"Serene Buddhist temple with a domed roof, gilded statues, ornate carvings & valley views.\"], [\"Dumping chute of Darjeeling\", \"27R5+3R2, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Lovers point Darjeeling\", \"3737+2H7, Naya Basti, Darjeeling, Rungneet Tea Garden, West Bengal 734104, India\", \"\"], [\"Darjeeling Ropeway\", \"3763+HJ6, Jawahar Parbat, Darjeeling, Pattabong Tea Garden, West Bengal 734104, India\", \"\"], [\"Chittaranjan Das Memorial (Step Aside)\", \"27W9+MHJ, 5, Mall Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Final home of Deshbandhu Chittaranjan Das, a prominent Indian patriot who passed away in 1925.\"], [\"Darjeeling Hills Tourism\", \"The Mall, Darjeeling Gorkha Hill Council Silver Fir Building, road, Darjeeling, West Bengal 734101, India\", \"\"], [\"Rock garden\", \"Rock Garden Rd, Darjeeling, Bloomfield Tea Garden, West Bengal 734102, India\", \"\"], [\"Darjeeling Station, DHR\", \"27Q7+465, Hill Cart Rd, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Darjeeling Mall\", \"27V9+W3X, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"Darjeeling Mall road\", \"27Q7+MHC, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"MALL Water Fountain\", \"27V9+M3Q, Nehru Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"\"], [\"High Mast Indian National Flag\", \"27P7+W4R, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Darjeeling Steam Loco Shed\", \"27P7+V4H, Limbugaon, Darjeeling, West Bengal 734101, India\", \"\"], [\"Mahakal temple viewpoint\", \"27X9+GQ6, Upper Bhutia Busty, Darjeeling, West Bengal 734101, India\", \"\"], [\"Observatory Hill View Point\", \"27X8+XC2, Naya Basti, Darjeeling, West Bengal 734101, India\", \"Hilltop overlook with sweeping views of valleys & snowy peaks, including Mount Kanchenjunga.\"], [\"Peace Pagoda, Darjeeling\", \"27H5+2HQ, West Point, Darjeeling, West Bengal 734101, India\", \"Serene Buddhist temple with a domed roof, gilded statues, ornate carvings & valley views.\"], [\"Tiger Hill Observatory | Sunrise Viewpoint\", \"Senchal Rd, Senchal Forest, West Bengal 734102, India\", \"Popular hilltop attraction offering sweeping sunrise views against the Himalayan Mountains.\"], [\"Dali Monastery\", \"27F3+FVX, Dali Monastery or Dali Gomba is also known as the Druk Thupten Sangag Choeling Monastery, India, Darjeeling, West Bengal 734101, India\", \"Ornate, colorful Buddhist monastery with art & sculpture, including a giant Buddha figure.\"], [\"Peace Pagoda, Darjeeling\", \"27H5+9R2, Rajbari, Darjeeling, West Bengal 734101, India\", \"Traditional Japanese-style Buddhist temple & multi-level pagoda offering commanding mountain views.\"], [\"Batasia Loop Darjeeling\", \"Batasiya View Point, West Point, Ghoom, Darjeeling, West Bengal 734102, India\", \"\"], [\"Gumbadara Viewpoint\", \"Tinchuley Lopchu Rd, Takdah, Peshok Tea Garden, West Bengal 734222, India\", \"\"], [\"Himalayan Tibet Museum\", \"12, Gandhi Rd, near Bethany School, Limbugaon, Darjeeling, West Bengal 734101, India\", \"Tibetan history & culture museum with artifacts & exhibits, including a 3-D model of the Himalayas.\"], [\"Rock garden\", \"Rock Garden Rd, Darjeeling, Bloomfield Tea Garden, West Bengal 734102, India\", \"\"], [\"Darjeeling Hills Tourism\", \"The Mall, Darjeeling Gorkha Hill Council Silver Fir Building, road, Darjeeling, West Bengal 734101, India\", \"\"], [\"Kanchenjunga-View Point\", \"3737+2H7, Naya Basti, Darjeeling, Rungneet Tea Garden, West Bengal 734104, India\", \"\"], [\"Bengal Natural History Museum\", \"Padmaja Naidu, Himalayan Zoological Park, Jawahar Parbat, Darjeeling, West Bengal 734101, India\", \"Natural history museum with dioramas, taxidermy & lepidopteral & entomological specimens.\"], [\"Ghoom Monastery\", \"2762+M49, Hill Cart Rd, Ghoom, West Bengal 734102, India\", \"Mountainside Buddhist monastery from the 1850s featuring a statue of Maitreya Buddha.\"], [\"Padmaja Naidu Himalayan Zoological Park Darjeeling\", \"Padmaja naidu, Himalayan zoological park, Jawahar Parbat, Darjeeling, West Bengal 734101, India\", \"\"], [\"Lloyd Botanical Garden\", \"Chauk Bazaar, Darjeeling, West Bengal 734101, India\", \"Nature preserve with walking paths & a range of flowers & plants, including many succulent species.\"], [\"Yiga Choeling Monastery\", \"Ghoom Monastery Rd, Darjeeling, Ghoom, West Bengal 734102, India\", \"Elevated 19th-century Tibetan Buddhist monastery featuring a 15-ft. Buddha statue & sacred texts.\"], [\"Darjeeling Ropeway\", \"3763+HJ6, Jawahar Parbat, Darjeeling, Pattabong Tea Garden, West Bengal 734104, India\", \"\"], [\"Shrubbery Nightingale Park\", \"3736+F28, Richmond Hill, Darjeeling, West Bengal 734101, India\", \"Peaceful green space with landscaped gardens, sheltered benches & a large state of Lord Shiva.\"], [\"Batasia Eco Garden\", \"268W+98P, West Point, Darjeeling, West Bengal 734102, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Siliguri to Darjeeling train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Siliguri To Darjeeling Trains | Book From 13 ...\", \"link\": \"https://www.makemytrip.com/railways/siliguri-darjeeling-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Typical entries include trains like KOAA NJP SPL, departing at 08:59 and arriving at 10:10 on Friday with a travel time of around 01:11hrs.\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Siliguri to Darjeeling Trains - 2 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/siliguri-to-darjeeling-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › siliguri-to-darje...\", \"snippet\": \"52539 NJP DJ AC PASS leaves Siliguri NJP at 10:00 and reaches Darjeeling DJ at 18:26. The price of NJP DJ AC PASS ticket is 1300 INR. The train operates on Mon, ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 2}, {\"title\": \"Siliguri Jn to Darjeeling Trains\", \"link\": \"https://erail.in/trains-between-stations/siliguri-jn-SGUJ/darjeeling-DJ\", \"displayedLink\": \"https://erail.in › siliguri-jn-SGUJ › darjeeling-DJ\", \"snippet\": \"The fastest train from Siliguri Jn to Darjeeling is New Jalpaiguri Darjeeling PASSENGER (52541) departs at 10.00 and train runs daily. It covers the distance of ...\", \"position\": 3}, {\"title\": \"Trains from Siliguri to Darjeeling\", \"link\": \"https://www.confirmtkt.com/trains/siliguri-to-darjeeling-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › siliguri-to-darjeeli...\", \"snippet\": \"52541 NJP DJ PASSENGER departs Siliguri at 10:00 and reaches Darjeeling at 17:30 Running days: Sun Mon Tue Wed Thu Fri Sat. How do I book Siliguri to Darjeeling ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 4}, {\"title\": \"Siliguri to Darjeeling Trains - Book from 78 Trains\", \"link\": \"https://www.goibibo.com/trains/siliguri-to-darjeeling-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 15483 - SIKKIMMAHANANDA is the quickest option, taking just 23 hrs 37 mins ; it departs from Siliguri Railway Station(SGUJ) at 02:50 PM. For early travelers ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"SILIGURI JN (SGUJ) to DARJEELING (DJ) Trains\", \"link\": \"https://www.railyatri.in/siliguri-jn-to-darjeeling-trains\", \"displayedLink\": \"https://www.railyatri.in › siliguri-jn-to-darjeeling-trains\", \"snippet\": \"Prices start from Rs 9999. Time Table Train No./Name Departure Arrival Train Status Duration sold out seat\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 6}, {\"title\": \"Siliguri to Darjeeling Trains | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Train/Siliguri/Darjeeling\", \"displayedLink\": \"https://www.rome2rio.com › Train › Siliguri › Darjeeling\", \"snippet\": \"Train tickets from Siliguri to Darjeeling start at ₹150, and the quickest route takes just 7h. The service departs Siliguri at 10:30 AM in the morning, take on ...\", \"position\": 7}, {\"title\": \"Siliguri Jn to Darjeeling Trains - Time Table, Fares & Seat ...\", \"link\": \"https://tickets.paytm.com/trains/siliguri-jn-to-darjeeling-trains\", \"displayedLink\": \"https://tickets.paytm.com › Train Tickets\", \"snippet\": \"There are 2 weekly trains and 1 daily trains that run from Siliguri Jn to Darjeeling, covering the shortest distance of about 88 km by NJP DJ PASSENGER(52541).\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 8}, {\"title\": \"Siliguri to Darjeeling Trains | Book From 9 Trains\", \"link\": \"https://www.easemytrip.com/railways/siliguri-to-darjeeling-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Railways\", \"snippet\": \"About 9 trains run between Siliguri To Darjeeling. Shatabdi Exp is one of the trains amongst them, which covers the travel distance 07:31 minutes. All travelers ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Siliguri to Darjeeling flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight Tickets to Darjeeling - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/flights-to/idai/cheap-flights-to-darjeeling.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › India › West Bengal\", \"snippet\": \"Fly into: Bagdogra Airport ; Distance to Darjeeling: 39.7 km ; Average flight time: 2 hrs, 13 mins ; Most popular airline: IndiGo ; Cheapest flight found: ₹ 4,567.\", \"position\": 1}, {\"title\": \"Delhi to Darjeeling Flights\", \"link\": \"https://www.goibibo.com/flights/delhi-to-darjeeling-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The fastest flight takes around 1h 45m, with flights available from 06:15 to 17:05. You can compare fares across upcoming dates, including ₹9515 in the next 7 ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 2}, {\"title\": \"Siliguri to Darjeeling - Multiple Options To Reach By Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/siliguri-darjeeling.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › siliguri-d...\", \"snippet\": \"Darjeeling is approximately 30+ kms from Siliguri. How long does it take to reach Darjeeling from Siliguri? It takes approximately 3 hours to reach Darjeeling ...\", \"position\": 3}, {\"title\": \"Know the Best Way to Reach Darjeeling\", \"link\": \"https://www.thomascook.in/india-tourism/darjeeling-tourism/how-to-reach-darjeeling\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"Darjeeling does not have its own airport. The nearest airport to Darjeeling is Bagdogra, close to Siliguri. Bagdogra is approximately two and a half hours ...\", \"position\": 4}, {\"title\": \"How To Reach Darjeeling?\", \"link\": \"https://etripto.in/news/how-to-reach-darjeeling\", \"displayedLink\": \"https://etripto.in › Blogs\", \"snippet\": \"Duration: Approximately 3 hours. By Flight Nearest Airport: Bagdogra Airport in Siliguri, 43 km from Darjeeling. No direct flights to Darjeeling; Duration: 3-4 ...\", \"position\": 5}, {\"title\": \"Siliguri to Darjeeling Flight Distance\", \"link\": \"https://www.facebook.com/fb-answers/siliguri-to-darjeeling-distance-by-flight/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › siliguri-to-da...\", \"snippet\": \"There is no direct flight between Siliguri and Darjeeling. Airport near Siliguri serving as the nearest air gateway and a 2.5–3 hour drive to Darjeeling. the ...\", \"position\": 6}, {\"title\": \"Distance Between Siliguri to Darjeeling Is 78 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-siliguri-to-darjeeling.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Flight is 37 Kms Travel Time from Siliguri to Darjeeling by Road is 1:49 hrs Nearest Airport in Siliguri Bagdogra Airport (26.73, 88.4)\", \"position\": 7}, {\"title\": \"What is the distance from Darjeeling to the nearest airport ...\", \"link\": \"https://www.quora.com/What-is-the-distance-from-Darjeeling-to-the-nearest-airport-and-how-much-does-it-cost-to-travel-there-by-bus-or-car\", \"displayedLink\": \"30+ answers  ·  3 years ago\", \"snippet\": \"- 2.5 hrs to 3 hrs. Now for flight cost will be approx 12k return … will be approx Rs. 150–200 per seat.\", \"date\": \"3 years ago\", \"position\": 8}, {\"title\": \"Siliguri to Darjeeling - 4 ways to travel via train, plane, taxi ...\", \"link\": \"https://www.rome2rio.com/s/Siliguri-Assam-India/Darjeeling\", \"displayedLink\": \"https://www.rome2rio.com › Siliguri-Assam-India › Da...\", \"snippet\": \"Lokpriya Gopinath Bordoloi International Airport (GAU) to Bagdogra Airport (IXB) flights. 7Weekly Planes. 1h 5mAverage Duration. ₹2,961Cheapest Price. See ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Siliguri to Darjeeling bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Siliguri to Darjeeling Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/siliguri-darjeeling-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 36 Km. The journey typically takes around 3h. Fares start at Rs. 105. ratings, departure times, and seat types—all\", \"rating\": 3.8, \"ratingCount\": 537, \"position\": 1}, {\"title\": \"Siliguri to Darjeeling Bus – Book from 3 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/siliguri-to-darjeeling\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 63 kms, in around 3 hrs 0 mins. starting from INR 106 - INR 500.00. INR 106 - INR 500.00. The distance between Siliguri and ...\", \"position\": 2}, {\"title\": \"Siliguri to Darjeeling - 4 ways to travel via train, bus, car, ...\", \"link\": \"https://www.rome2rio.com/s/Siliguri/Darjeeling\", \"displayedLink\": \"https://www.rome2rio.com › Siliguri › Darjeeling\", \"snippet\": \"The distance between Siliguri and Darjeeling is 63 km. The road distance is 63.3 km. bus which takes 3h and costs ₹90 - ₹130. driving distance between Siliguri ...\", \"position\": 3}, {\"title\": \"Siliguri to Darjeeling Bus Service\", \"link\": \"https://www.darjeeling-tourism.com/darj_000254.htm\", \"displayedLink\": \"https://www.darjeeling-tourism.com › darj_000254\", \"snippet\": \"The bus fare (Non-AC) between Siliguri and Darjeeling is Rs. 105/-. (Fare updated: March 2023).\", \"position\": 4}, {\"title\": \"Siliguri to Darjeeling bus & Siliguri to Darjeeling distance\", \"link\": \"https://www.siliguritravels.com/blog/siliguri-to-darjeeling-bus-siliguri-to-darjeeling-distance\", \"displayedLink\": \"https://www.siliguritravels.com › blog › siliguri-to-darje...\", \"snippet\": \"Darjeeling bus for a reasonable price of between Rs.103 and Rs.120. is about 3 hours to cover 75 kilometer. While a share vehicle will cost you ...\", \"date\": \"12 Jan 2023\", \"position\": 5}, {\"title\": \"Siliguri to Darjeeling Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/siliguri-to-darjeeling-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Buses ₹105 Onwards First Bus : 07:00 AM Last Bus : 08:00 AM Duration : 3Hrs 0Mins. Distance 36 Km Avg. Bus Duration 3h. Bus 07:00 AM Last Bus 07:15 AM\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 6}, {\"title\": \"Siliguri to Darjeeling - Multiple Options To Reach By Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/siliguri-darjeeling.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › siliguri-d...\", \"snippet\": \"The recommended way to reach Darjeeling from Siliguri is by Bus which would take approximately 4 hours. Starting at ₹1,878/N … approximately 30+ kms from ...\", \"position\": 7}, {\"title\": \"Siliguri to Darjeeling in NBSTC Bus | Cheapest way to visit\", \"link\": \"https://www.youtube.com/watch?v=yWwm5Pox8Q8\", \"displayedLink\": \"2.2L+ views  ·  3 years ago\", \"snippet\": \"This bus leaves Tenzing Norgay Bus Terminus and takes 3 hour time for Darjeeling. Fare-105/- For any enquires mail me to travelwithsb2021 ...\", \"date\": \"3 years ago\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Darjeeling local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Taxi Services In Darjeeling Near You - Cabs\", \"link\": \"https://www.makemytrip.com/car-rental/darjeeling-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Darjeeling Rental Cabs Prices. Vehicle Type, Model, Per Km Rate, Fare, Included. HATCHBACK, Indica, Swift or similar, ₹17.5, ₹700, 50 KMs, View Details. SEDAN ...\", \"rating\": 4.5, \"ratingCount\": 43472, \"position\": 1}, {\"title\": \"Vehicle Rental in Darjeeling | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/darjeeling\", \"displayedLink\": \"https://transrentals.in › darjeeling\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Darjeeling. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 2}, {\"title\": \"Price List of Vehicle on Rent Msr Bike and Scooty Rental ...\", \"link\": \"https://www.justdial.com/Darjeeling/Msr-Bike-and-Scooty-Rental-Darjeeling-Near-Reliance-Mart-Drc-Car-Parking-Darjeeling-Court/9999PX354-X354-240826230955-C9E5_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Darjeeling › service-catalog-v...\", \"snippet\": \"Cost of Vehicle on Rent by Msr Bike and Scooty Rental Darjeeling. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent. With transparent service prices and no ...\", \"rating\": 4.8, \"ratingCount\": 524, \"position\": 3}, {\"title\": \"Darjeeling Bike Rental Price\", \"link\": \"https://www.facebook.com/fb-answers/darjeeling-bike-rental-price/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › darjeeling-bi...\", \"snippet\": \"isn&#39;t a single fixed rate for bike rentals in Darjeeling, Starting @1400/- per day … a local bike taxi for ₹2,500. Auto to Changrabandha junction. Rs. 1400 ...\", \"position\": 4}, {\"title\": \"Darjeeling Taxis, Buses, Toy Trains & Fares\", \"link\": \"https://www.darjeeling-tourism.com/darj_00008d.htm\", \"displayedLink\": \"https://www.darjeeling-tourism.com › ...\", \"snippet\": \"Rate: Rs. 3,000/- for a small car. Rate: Rs. 400/- per person, up to 10 persons. Reserved taxis are also available. Rate: Rs. 150 - 200/- per person, up to 10 ...\", \"position\": 5}, {\"title\": \"Darjeeling Cab Service for Sightseeing | Taxi Rates\", \"link\": \"https://www.darjeelingtaxi.com/sightseeing/\", \"displayedLink\": \"https://www.darjeelingtaxi.com › sightseeing\", \"snippet\": \"See sightseeing taxi rates and call 8670550722 to book your trip. 1,800 Rs. 3,500 Rs. 4,000 Rs. 4,500. Half day, 7 points (4 hrs) 4,000 Rs. 4,500 Rs. rates may ...\", \"position\": 6}, {\"title\": \"Best Car Rentals in Darjeeling\", \"link\": \"https://www.safarcabby.com/darjeeling/car-rental-in-darjeeling\", \"displayedLink\": \"https://www.safarcabby.com › darjeeling › car-rental-in...\", \"snippet\": \"Car Rental Rates in Darjeeling at the Best Price ; Maruti Baleno, Rs 2000-3500 (24 hrs) Rs 200/ extra hour ; Maruti Suzuki Swift, Rs 2400-3000 (24 hrs), Rs 300/ ...\", \"position\": 7}, {\"title\": \"Bike & Car Rental in Darjeeling | Scooty & Self Drive ...\", \"link\": \"https://gowheelo.com/in/darjeeling\", \"displayedLink\": \"https://gowheelo.com › darjeeling\", \"snippet\": \"Book bike and car rental in Darjeeling. Transparent daily, weekly and monthly rates for bike and car rentals. No surprise fees, and full deposit returns.\", \"position\": 8}, {\"title\": \"Cabs in Darjeeling — Book Bike, Auto & Cab\", \"link\": \"https://19cabs.com/cities/darjeeling/\", \"displayedLink\": \"https://19cabs.com › Cities\", \"snippet\": \"Your complete guide to booking Darjeeling rides on 19Cabs — upfront fares before you confirm, live GPS tracking, auto, bike and cab in one app, plus popular ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Darjeeling festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit Darjeeling (2027): Month-by- ...\", \"link\": \"https://breeziah.com/best-time-to-visit-darjeeling\", \"displayedLink\": \"https://breeziah.com › best-time-to-visit-darjeeling\", \"snippet\": \"March to May is warm and green with rhododendrons and the first-flush tea. Festivals Losar (Tibetan. Year)February–March Durga ・ usually ...\", \"date\": \"10 Nov 2026\", \"position\": 1}, {\"title\": \"Best Time to Visit Darjeeling in 2027: Month-by-Month Guide\", \"link\": \"https://avsglobaltours.com/best-time-to-visit-darjeeling/\", \"displayedLink\": \"https://avsglobaltours.com › Darjeeling\", \"snippet\": \"Pleasant daytime weather, Mar–May, Oct, Daytime highs of about 16–19°C ; Tea gardens in action, Mar–Jun and Oct–Nov, Harvests run roughly Mar–Apr ...\", \"date\": \"1 Oct 2026\", \"position\": 2}, {\"title\": \"What is Sikkim and Darjeeling's weather like in March?\", \"link\": \"https://www.facebook.com/groups/BangalirBerano/posts/2776479939283227/\", \"displayedLink\": \"3 comments  ·  5 years ago\", \"snippet\": \"For Sikkim and Darjeeling in March, you should pack warm and layered clothing as it can be quite chilly, especially in the mornings and evenings ...\", \"date\": \"5 years ago\", \"position\": 3}, {\"title\": \"Darjeeling in March & April 2027: Weather, Tea & Flowers\", \"link\": \"https://tripontrail.in/blog/darjeeling-in-march-april-weather\", \"displayedLink\": \"https://tripontrail.in › Destinations\", \"snippet\": \"March: days about 14–15°C, nights about 6–7°C; some showers; views fair to good · April: days about 17–18°C, nights about 9–10°C; more haze and ...\", \"date\": \"28 Nov 2026\", \"position\": 4}, {\"title\": \"Darjeeling Weather in March\", \"link\": \"https://www.worldweatheronline.com/darjeeling-weather-averages-march/west-bengal/in.aspx\", \"displayedLink\": \"https://www.worldweatheronline.com › west-bengal\", \"snippet\": \"In March, Darjeeling typically sees overnight lows around 11°C, rising to daytime highs of around 19°C. sees an average of 249mm of rain, spread across around ...\", \"position\": 5}, {\"title\": \"Meghalaya in March 2027: Weather, Places to Visit & Tips\", \"link\": \"https://www.tourmeghalaya.com/guide/meghalaya-in-march\", \"displayedLink\": \"https://www.tourmeghalaya.com › Travel Guides\", \"snippet\": \"Meghalaya weather in March: about 11–21°C in Shillong (21°C days, 11°C nights), light rain, no snow. One of the best months to visit.\", \"date\": \"18 Oct 2026\", \"position\": 6}, {\"title\": \"Best Time to Visit Darjeeling: Month-by-Month Guide 2027\", \"link\": \"https://suzutravels.com/best-time-to-visit-darjeeling/?srsltid=AY6E962XbaLy4uZ8vFpI4GN_M0OXsdhOz8FsceMkklx3SVsf5YH5a6vt\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"March to May is the second-best window for flowers, first-flush tea and mild days. to mid-May — 16–19 °C by day, Festivals and busy periods to plan around ...\", \"position\": 7}, {\"title\": \"Special 2027, The Darjeeling Spring Fest ! Need Event ...\", \"link\": \"https://www.instagram.com/p/DhK2BURiNIk/\", \"displayedLink\": \"9 likes  ·  5 days ago\", \"snippet\": \"Special 2027, The Darjeeling Spring Fest ! brings five days of music, adventure, tea culture and Himalayan vibes. adventure, sports, culture ...\", \"date\": \"5 days ago\", \"position\": 8}, {\"title\": \"Darjeeling, West Bengal, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/darjeeling/3169481/march-weather/3169481\", \"displayedLink\": \"https://www.accuweather.com › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 63°. 49°. 2. 65°. 49°. 3. 69° ... Temperatures giving a complete picture of how March weather will actually feel in ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Darjeeling attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Darjeeling Sightseeing: 7 Best Places to Visit\", \"link\": \"https://hotelvillaeverest.com/darjeeling-sightseeing/\", \"displayedLink\": \"https://hotelvillaeverest.com › Darjeeling Guide\", \"snippet\": \"Opening times and entry fees ; Peace Pagoda, 4:30am–7pm daily. Drums 4:30–6am and 4:30–6:30pm, Free ; Happy Valley, 8am–4:30pm, closed Sunday and Monday, Guided ...\", \"position\": 1}, {\"title\": \"THE 30 BEST Places to Visit in Darjeeling (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g304557-Activities-Darjeeling_Darjeeling_District_West_Bengal.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Darjeeling\", \"snippet\": \"Top Attractions in Darjeeling Map 3. Tiger Hill 4.0. Lookouts Mahesh Puri ・ 4. Padmaja Naidu Himalayan Zoological Park. Museum, the Conservation. Barbotey ...\", \"position\": 2}, {\"title\": \"Darjeeling tourist places and ticket prices guide 2026\", \"link\": \"https://www.facebook.com/groups/darjeelingsikkimtourism/posts/29614314661520515/\", \"displayedLink\": \"1 month ago\", \"snippet\": \"The post provides detailed information on the entry fees for various locations, such as the Tiger Hill and Darjeeling ropeway, and lists ...\", \"position\": 3}, {\"title\": \"10 Places To Visit in Darjeeling  1. Tiger Hill for Sunrise  * ...\", \"link\": \"https://www.instagram.com/reel/DFhRg4tyhgQ/?hl=en\", \"displayedLink\": \"12.6K+ likes  ·  1 year ago\", \"snippet\": \"2. Japanese Peace Pagoda⛩️ * Timings: Open from early morning until evening. * No entry fee. 3. Toy Train Ride from Batasia Loop * ...\", \"date\": \"1 year ago\", \"position\": 4}, {\"title\": \"Darjeeling Ticket Price Guide: Attractions, Tea Gardens & More\", \"link\": \"https://www.facebook.com/sidhu3456/videos/everything-you-should-know-before-you-visit-darjeeling/2182223989173187/\", \"displayedLink\": \"830+ reactions  ·  3 months ago\", \"snippet\": \"entry fees in Indian Rupees for numerous tourist spots: Rope way (₹250), Tiger Hill (₹20), Tea Testing (₹100), Batasia Loop (₹50), Dali Tibetan ...\", \"date\": \"3 months ago\", \"position\": 5}, {\"title\": \"10 Places to Visit in Darjeeling (2027): Tourist Spots, ...\", \"link\": \"https://breeziah.com/places-to-visit-in-darjeeling\", \"displayedLink\": \"https://breeziah.com › Attractions\", \"snippet\": \"10 Places to Visit in Darjeeling (2027): Tourist Spots, Timings & Entry Fees · 1.Tiger Hill · 2.Batasia Loop · 3.Darjeeling Ropeway · 4.Peace Pagoda.\", \"date\": \"10 Dec 2026\", \"position\": 6}, {\"title\": \"Top 18 Things to do in Darjeeling\", \"link\": \"https://www.makemytrip.com/activities/things-to-do-in-darjeeling-india.html\", \"displayedLink\": \"https://www.makemytrip.com › activities › things-to-do-i...\", \"snippet\": \"Things to do in Darjeeling · Tiger Hill 3-Hour Guided Trek, Darjeeling · 2-Hour Heritage and Cultural Group Walking Tour of Darjeeling with Bilingual Guide · 2- ...\", \"position\": 7}, {\"title\": \"Darjeeling Full Day Sightseeing Tour\", \"link\": \"https://www.ashmitatrek.com/trip/darjeeling-full-day-sightseeing-tour\", \"displayedLink\": \"https://www.ashmitatrek.com › trip › darjeeling-full-da...\", \"snippet\": \"Take a memorable trip through Darjeeling, the queen of hill towns. This place mixes nature, mountains, and old traditions with lively culture.\", \"rating\": 5, \"ratingCount\": 7, \"position\": 8}, {\"title\": \"Darjeeling Entry Fees and Sightseeing Guide\", \"link\": \"https://tripyog.in/blog/darjeeling-entry-fees-sightseeing-guide\", \"displayedLink\": \"https://tripyog.in › blog › darjeeling-entry-fees-sightsee...\", \"snippet\": \"Indicative entry fees, what to check and practical sightseeing outings for 22 places in Darjeeling, from Tiger Hill to Mirik Lake.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "West Bengal",
+   "city": "Siliguri",
+   "dest": "Darjeeling",
+   "lang": "Nepali",
+   "d1": "2027-03-13",
+   "d2": "2027-03-14",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "सिलिगुडी देखि दार्जिलिङ २ दिने यात्रा",
+   "summary": "यो २ दिने यात्रामा सिलिगुडीबाट दार्जिलिङको सुन्दर पहाडी दृश्य, चिया बगान र स्थानीय संस्कृतिहरूको अनुभव गर्न सकिन्छ। यहाँको शान्त वातावरण, ऐतिहासिक डिएचआर र कञ्चनजङ्घा भ्यु पोइन्टले यात्रुहरूलाई मन्त्रमुग्ध पार्छ। यो छोटो तर अविस्मरणीय यात्रा हो।",
+   "why_visit": "दार्जिलिङको चिसो मौसम, चिया बगान र शान्त वातावरणले मन लोभ्याउँछ। मार्च महिनामा यहाँको हरियाली र रोदोडेन्ड्रन फूलहरूले प्राकृतिक सौन्दर्य बढाउँछ।",
+   "weather": "गत वर्षको तथ्याङ्क अनुसार दिनको तापक्रम ६ देखि १५ डिग्री सेल्सियस थियो। हल्का वर्षा भएको थियो। चिसोबाट बच्न न्यानो र तह-तह मिलाउन मिल्ने लुगा लगाउनुहोस्। यी तथ्याङ्कहरू गत वर्षका हुन्।",
+   "packing": [
+    "न्यानो ज्याकेट र स्वेटर, किनकि बिहान र बेलुका चिसो हुन्छ।",
+    "पानी नछिर्ने ज्याकेट वा छाता, किनकि हल्का वर्षा हुन सक्छ।",
+    "आरामदायी हिँड्ने जुत्ता, किनकि धेरै ठाउँ हिँडेर हेर्नुपर्छ।",
+    "घामबाट बच्ने टोपी र चस्मा।",
+    "दिनभरिको लागि पर्याप्त पानीको बोतल।",
+    "क्यामेरा र पावर बैंक, सम्झनाहरू कैद गर्न।",
+    "सानो मेडिकल किट र व्यक्तिगत औषधिहरू।"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "train to Darjeeling Station",
+     "from": "Siliguri",
+     "to": "Darjeeling",
+     "duration": "1h 31m to 7h",
+     "fare": "130 to 1300",
+     "how": "सबैभन्दा पहिले सिलिगुडी रेलवे स्टेसन पुग्नुहोस्। त्यहाँबाट दार्जिलिङ रेलवे स्टेसन (Darjeeling Station) सम्मको ट्रेन समात्नुहोस्। ट्रेन यात्रा सकिएपछि स्टेसनबाट बाहिर निस्केर आफ्नो गन्तव्यतर्फ जानुहोस्।"
+    },
+    {
+     "mode": "bus",
+     "option": "bus",
+     "from": "Siliguri",
+     "to": "Darjeeling",
+     "duration": "3h",
+     "fare": "105",
+     "how": "सिलिगुडी बसपार्कबाट दार्जिलिङ जाने बस चढ्नुहोस्। करिब ३ घण्टाको यात्रापछि दार्जिलिङ पुग्नुहोस्। बस स्टेसनबाट बाहिर निस्केर ट्याक्सी वा पैदल गन्तव्यतर्फ लाग्नुहोस्।"
+    }
+   ],
+   "recommended_mode": "बसबाट जानु सबैभन्दा राम्रो विकल्प हो किनभने यसले सडकको सुन्दर दृश्य देखाउँछ र ट्रेनको तुलनामा सस्तो र छिटो पनि छ।",
+   "return_trip": "फर्कने यात्रा पनि बस वा ट्रेनबाट गर्न सकिन्छ। दार्जिलिङबाट सिलिगुडी फर्किंदा पनि त्यही यातायातका साधन प्रयोग गरेर आरामदायी यात्रा गर्न सकिन्छ।",
+   "hotel_reason": "क्यानोपी बुटिक बाइ स्मार्टलुथ (Canopy Boutique by SMARTLuth) शान्त र केन्द्र नजिकै छ। यसको रेटिङ ४.८ छ र समीक्षाहरू राम्रा छन्।",
+   "local_transport": [
+    {
+     "mode": "taxi",
+     "best_for": "पूरा दिनको साइटसिइङ",
+     "cost": "700"
+    },
+    {
+     "mode": "auto",
+     "best_for": "छोटो दूरी",
+     "cost": "150"
+    },
+    {
+     "mode": "bike",
+     "best_for": "स्वतन्त्र घुमघाम",
+     "cost": "1400"
+    }
+   ],
+   "costs": [
+    {
+     "item": "आगमन यातायात",
+     "amount": 130,
+     "for travel both ways": 0,
+     "stay": 0,
+     "food": 0,
+     "local transport": 0,
+     "entry fees": 0
+    },
+    {
+     "item": "फर्किने यातायात",
+     "amount": 130,
+     "for travel both ways": 260,
+     "stay": 0,
+     "food": 0,
+     "local transport": 0,
+     "entry fees": 0
+    },
+    {
+     "item": "होटल",
+     "amount": 3000,
+     "for travel both ways": 0,
+     "stay": 3000,
+     "food": 0,
+     "local transport": 0,
+     "entry fees": 0
+    },
+    {
+     "item": "खाना",
+     "amount": 1500,
+     "for travel both ways": 0,
+     "stay": 0,
+     "food": 1500,
+     "local transport": 0,
+     "entry fees": 0
+    },
+    {
+     "item": "स्थानीय यातायात",
+     "amount": 850,
+     "for travel both ways": 0,
+     "stay": 0,
+     "food": 0,
+     "local transport": 850,
+     "entry fees": 0
+    }
+   ],
+   "festivals": "मार्च महिनामा लोसार पर्व मनाइन्छ। दुर्गा पूजा पनि सामान्यतया यही समयमा पर्छ। यी चाडपर्वहरूले स्थानीय संस्कृति र उत्सवको अनुभव दिन्छन्।",
+   "tips": [
+    "मौसम अचानक परिवर्तन हुन सक्ने भएकाले सधैं न्यानो लुगा साथमा राख्नुहोस्।",
+    "दार्जिलिङ माल र अन्य भ्यु पोइन्टहरूमा जान स्थानीय ट्याक्सी वा सेयर गाडी प्रयोग गर्नुहोस्।",
+    "डिएचआर (DHR) मा चढ्दा टिकट काउन्टरमा समयमै पुग्नुहोस्।",
+    "पद्मजा नायडु हिमालयन प्राणी उद्यानमा जनावरहरू हेर्न बिहानै जानु राम्रो हुन्छ।",
+    "शान्ति पगोडा पुग्न पदयात्रा गर्नुपर्छ, त्यसैले आरामदायक जुत्ता लगाउनुहोस्।",
+    "डालि गुम्बा र अन्य धार्मिक स्थलहरूमा जाँदा स्थानीय नियम र पहिरनको सम्मान गर्नुहोस्।"
+   ]
+  },
+  "days": [
+   {
+    "title": "दार्जिलिङको पहिलो दिन",
+    "note": "आज दार्जिलिङको मुख्य बजार र हिमालका सुन्दर दृश्यहरू हेर्नुभयो। साँझ होटलमा आराम गरेर तिब्बती खानाको स्वाद लिनुभयो। भोलि टाइगर हिल जाने योजना छ।",
+    "cost": "₹२५०० देखि ₹३५००",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 45,
+      "leg": null,
+      "en": "Canopy Boutique by SMARTLuth",
+      "name": "Canopy Boutique by SMARTLuth (क्यानोपी बुटिक बाइ स्मार्टलथ)",
+      "activity": "सिलिगुडीबाट करिब ५२ किलोमिटरको यात्रा गरेर दार्जिलिङ पुग्नुहोस् र होटलमा चेक-इन गर्नुहोस्। यो सुन्दर होटलबाट पहाडको मनमोहक दृश्य देखिन्छ, त्यसैले आराम गरेर स्थानीय वातावरणको अनुभव लिनुहोस्।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होटलमा चेक-इन गरेपछि आराम गर्नुहोस् र वरपरको शान्त वातावरणको आनन्द लिनुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 1130,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Grains Pure Veg by Udaan Nirvana, Darjeeling",
+      "name": "Grains Pure Veg (ग्रेन्स प्योर भेज) (उडान निर्वाण)",
+      "activity": "दिउँसोको खाना खानको लागि यो शुद्ध शाकाहारी रेस्टुरेन्टमा जानुहोस्। यहाँको स्थानीय र स्वस्थ खानाको स्वाद लिनुहोस्, जुन यात्रीहरू बीच निकै लोकप्रिय छ र यसले दिनभरिको यात्राको थकान मेटाउँछ।",
+      "travel": "अघिल्लो होटलबाट ०.५ किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "शाकाहारी थाली, मोमो (Veg)",
+      "price": "₹३०० देखि ₹५००",
+      "fee": "",
+      "tip": "यहाँको ताजा शाकाहारी खानाको स्वाद लिन नछुटाउनुहोस्।",
+      "rating": 4.9,
+      "ratingCount": 1082,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Darjeeling Mall",
+      "name": "Darjeeling Mall (दार्जिलिङ मल)",
+      "activity": "दार्जिलिङको मुख्य बजारमा घुम्नुहोस् र स्थानीय जीवनशैली हेर्नुहोस्। यहाँबाट पहाडको सुन्दर दृश्य पनि देखिन्छ, किनकि यो पर्यटकहरूको लागि मुख्य आकर्षण हो र किनमेल गर्न पनि राम्रो ठाउँ हो।",
+      "travel": "अघिल्लो रेस्टुरेन्टबाट ०.५ किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "",
+      "price": "",
+      "fee": "गेटमा चेक गर्नुहोस्",
+      "tip": "बजारमा स्थानीय हस्तकलाका सामानहरू किन्न सक्नुहुन्छ।",
+      "rating": 4.5,
+      "ratingCount": 37310,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Observatory Hill View Point",
+      "name": "Observatory Hill View Point (अब्जर्भेटरी हिल भ्यू पोइन्ट)",
+      "activity": "यहाँबाट कञ्चनजङ्घा लगायतका हिउँले ढाकेका चुचुराहरू र उपत्यकाको अद्भुत दृश्य देखिन्छ। यो ठाउँ फोटोग्राफीको लागि उत्कृष्ट छ र प्रकृतिको सुन्दरता नजिकबाट अनुभव गर्न लायक छ।",
+      "travel": "अघिल्लो ठाउँबाट १.० किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "",
+      "price": "",
+      "fee": "गेटमा चेक गर्नुहोस्",
+      "tip": "दृश्य हेर्नको लागि यो ठाउँ निकै राम्रो छ, क्यामेरा साथमा राख्नुहोस्।",
+      "rating": 4.7,
+      "ratingCount": 5411,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:40 PM",
+      "start": 940,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Darjeeling Station, DHR",
+      "name": "Darjeeling Station, DHR (दार्जिलिङ स्टेसन, डिएचआर)",
+      "activity": "विश्व सम्पदा सूचीमा परेको यो ऐतिहासिक न्यारो गेज रेल स्टेसनको भ्रमण गर्नुहोस्। यहाँबाट पुरानो रेलको आवाज र पहाडी इन्जिनको अनुभव लिनुहोस्, जुन दार्जिलिङको पहिचान हो।",
+      "travel": "अघिल्लो ठाउँबाट २.० किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "",
+      "price": "",
+      "fee": "गेटमा चेक गर्नुहोस्",
+      "tip": "ऐतिहासिक रेल स्टेसनको वास्तुकला हेर्न र फोटो खिच्न नबिर्सनुहोस्।",
+      "rating": 4.5,
+      "ratingCount": 1724,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:50 PM",
+      "start": 1010,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Kanchenjunga-View Point",
+      "name": "Kanchenjunga-View Point (कञ्चनजङ्घा-भ्यू पोइन्ट)",
+      "activity": "यहाँबाट विश्वकै तेस्रो अग्लो शिखर कञ्चनजङ्घाको स्पष्ट दृश्य देखिन्छ। सूर्यास्तको समयमा हिमालको रङ परिवर्तन भएको हेर्नु निकै रोमाञ्चक हुन्छ र यो यात्राको उत्कृष्ट क्षण बन्छ।",
+      "travel": "अघिल्लो स्टेसनबाट २.५ किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "",
+      "price": "",
+      "fee": "गेटमा चेक गर्नुहोस्",
+      "tip": "हिमालको दृश्य हेर्नको लागि यो ठाउँ उत्कृष्ट छ।",
+      "rating": 4.6,
+      "ratingCount": 678,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:00 PM",
+      "start": 1080,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Canopy Boutique by SMARTLuth",
+      "name": "Canopy Boutique by SMARTLuth (क्यानोपी बुटिक बाइ स्मार्टलथ)",
+      "activity": "साँझ होटल फर्कनुहोस् र आराम गर्नुहोस्। होटलको उच्च रेटिङ र शान्त वातावरणले दिनभरिको घुमघामपछि शरीरलाई ताजगी दिन्छ।",
+      "travel": "अघिल्लो भ्यू पोइन्टबाट १.५ किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होटलमा फर्किएर आराम गर्नुहोस् र अर्को दिनको लागि तयारी गर्नुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 1130,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Noryang Tibetan Kitchen",
+      "name": "Noryang Tibetan Kitchen (नोर्याङ तिब्बती किचन)",
+      "activity": "रात्रीको खाना खानको लागि यो लोकप्रिय रेस्टुरेन्टमा जानुहोस्। यहाँको परम्परागत तिब्बती खानाको स्वाद लिनुहोस्, जसले स्थानीय संस्कृति र स्वादको उत्कृष्ट अनुभव प्रदान गर्दछ।",
+      "travel": "होटलबाट ०.५ किलोमिटर टाढा छ, ट्याक्सी वा अटोबाट करिब १० मिनेट लाग्छ।",
+      "dish": "थुक्पा, मोमो (Non-Veg/Veg)",
+      "price": "₹४०० देखि ₹६००",
+      "fee": "",
+      "tip": "यहाँको तातो तिब्बती खानाले चिसो मौसममा न्यानोपन दिन्छ।",
+      "rating": 4.8,
+      "ratingCount": 1275,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "दारजीलिङको अन्तिम दिन",
+    "note": "आजको दिन दार्जिलिङका मुख्य आकर्षणहरू हेरेर सिलिगुडी फर्कने यात्रा सुरु गर्नुहुनेछ। मौसम चिसो हुन सक्छ, त्यसैले न्यानो कपडा बोक्नुहोला।",
+    "cost": "₹1500 देखि ₹2000 सम्म",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Wuthering Bites - Restaurant & BAR",
+      "name": "Wuthering Bites - Restaurant & BAR (वुथरिंग बाइट्स - रेस्टुरेन्ट & बार)",
+      "activity": "बिहानको तातो नास्ताको लागि यहाँ आउनुहोस्। यहाँको स्थानीय परिकारले दिनको सुरुवात ऊर्जावान बनाउँछ। यो ठाउँ शान्त वातावरण र राम्रो सेवाको लागि परिचित छ, जसले गर्दा यो बिहानको भोजनको लागि उत्तम छ।",
+      "travel": "अघिल्लो स्टपबाट 0.5 km, करिब 10 मिनेट ट्याक्सी वा अटोबाट। भाडा लगभग ₹50 देखि ₹80।",
+      "dish": "इडली, डोसा (veg)",
+      "price": "₹250",
+      "fee": "",
+      "tip": "यहाँको स्थानीय परिकार चाख्नुहोस् र बिहानको समयको आनन्द लिनुहोस्।",
+      "rating": 4.9,
+      "ratingCount": 636,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Peace Pagoda, Darjeeling",
+      "name": "Peace Pagoda, Darjeeling (पिस पगोडा, दार्जिलिङ)",
+      "activity": "यो शान्त बौद्ध मन्दिरमा जानुहोस्। यहाँ गुम्बज आकारको छाना, सुनौला मूर्तिहरू र आकर्षक बुट्टाहरू छन्। उपत्यकाको सुन्दर दृश्य हेर्न यो ठाउँ उत्कृष्ट छ।",
+      "travel": "अघिल्लो स्टपबाट 3.5 km, करिब 10 मिनेट ट्याक्सी वा अटोबाट। भाडा लगभग ₹200 देखि ₹300।",
+      "dish": "",
+      "price": "",
+      "fee": "निःशुल्क।",
+      "tip": "मन्दिरको शान्त वातावरणमा समय बिताउनुहोस् र फोटोहरू खिच्नुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 11002,
+      "hr": "4 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:35 AM",
+      "start": 635,
+      "dur": 150,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Padmaja Naidu Himalayan Zoological Park Darjeeling",
+      "name": "Padmaja Naidu Himalayan Zoological Park Darjeeling (पाद्मजा नायडु हिमालयन जुोलोजिकल पार्क दार्जिलिङ)",
+      "activity": "यो चिडियाखानामा दुर्लभ हिम चितुवा र अन्य हिमाली जीवहरू हेर्नुहोस्। संरक्षण कार्यको बारेमा जान्न यो ठाउँ महत्त्वपूर्ण छ। यहाँ धेरै समय बिताएर प्रकृति र वन्यजन्तुको अवलोकन गर्न सकिन्छ।",
+      "travel": "अघिल्लो स्टपबाट 5.0 km, करिब 15 मिनेट ट्याक्सी वा अटोबाट। भाडा लगभग ₹300 देखि ₹400।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क लगभग ₹50 देखि ₹100।",
+      "tip": "जीवजन्तु हेर्न कम्तीमा डेढ घण्टा समय निकाल्नुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 10242,
+      "hr": "8:30 AM–4 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Santa Banta Dhaba (Restaurant)",
+      "name": "Santa Banta Dhaba (Restaurant) (सान्ता बन्टा ढाबा (रेस्टुरेन्ट))",
+      "activity": "दिउँसोको खानाको लागि यो भारतीय रेस्टुरेन्टमा जानुहोस्। यहाँको स्थानीय स्वाद र परम्परागत खानाले पेट भर्छ। राम्रो समीक्षा र वातावरणले यो ठाउँ खानाको लागि उत्कृष्ट छ।",
+      "travel": "अघिल्लो स्टपबाट 7.0 km, करिब 20 मिनेट ट्याक्सी वा अटोबाट। भाडा लगभग ₹400 देखि ₹500।",
+      "dish": "दाल मखनी, नान (veg)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "यहाँको स्थानीय परिकार चाख्नुहोस् र आरामले खाना खानुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 12514,
+      "hr": "8 AM–9:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Dali Monastery",
+      "name": "Dali Monastery (डाली गुम्बा)",
+      "activity": "यो रंगीन बौद्ध गुम्बामा जानुहोस्। यहाँ कला र मूर्तिकलाका साथै विशाल बुद्धको मूर्ति छ। यसको सजावट र आध्यात्मिक वातावरणले मनलाई शान्ति दिन्छ।",
+      "travel": "अघिल्लो स्टपबाट 1.5 km, करिब 10 मिनेट ट्याक्सी वा अटोबाट। भाडा लगभग ₹100 देखि ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क लगभग ₹50 देखि ₹100।",
+      "tip": "गुम्बाको कलाकृति अवलोकन गर्नुहोस् र शान्तिको अनुभव लिनुहोस्।",
+      "rating": 4.6,
+      "ratingCount": 4259,
+      "hr": "7 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 3.5,
+       "min": 15
+      },
+      "en": "Canopy Boutique by SMARTLuth",
+      "name": "Canopy Boutique by SMARTLuth (क्यानोपी बुटिक बाइ स्मार्टलुथ)",
+      "activity": "होटलबाट चेक आउट गर्नुहोस् र घर फर्कने यात्रा सुरु गर्नुहोस्। यो होटल राम्रो सेवाको लागि चिनिन्छ। चेक आउट प्रक्रिया पूरा गरेर सिलिगुडीतर्फको यात्रा गर्नुहोस्।",
+      "travel": "अघिल्लो स्टपबाट 3.5 km, करिब 15 मिनेट ट्याक्सी वा अटोबाट। भाडा लगभग ₹200 देखि ₹300।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "सामान प्याक गर्नुहोस् र सिलिगुडी फर्कने यात्राको लागि तयार हुनुहोस्।",
+      "rating": 4.8,
+      "ratingCount": 1130,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 14,
+     "lo": 6,
+     "mm": 2.7
+    },
+    {
+     "hi": 15,
+     "lo": 6,
+     "mm": 1.1
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Canopy Boutique by SMARTLuth",
+    "rating": 4.8,
+    "ratingCount": 1130,
+    "address": "Nehru Road, Mall Rd, opposite to the Das Studio, Darjeeling, West Bengal 734101, India",
+    "phone": "",
+    "website": "https://hotelcanopy.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgVoQgSfOItPsUu6310ioCT_nOo9BQwtLQDranjpgglkovHFJ8pasOLB-2rLVakdqVKKAvIifLH8DotQbt8O9qNXXSv_H8Ew_HgAR5fBokLVUjAgO9OewRAxXfwyFd78q9XXW2BxlsmixA",
+    "type": "Hotel"
+   },
+   {
+    "title": "Sher Bengal Darjeeling",
+    "rating": 4.8,
+    "ratingCount": 534,
+    "address": "83, Dr Zakir Hussain Rd, Chauk Bazaar, Darjeeling, West Bengal 734101, India",
+    "phone": "+91 74310 10010",
+    "website": "https://www.sherbengal.com/darjeeling/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgRytcYjQRaTWvo1ZRJNkduKXKD0bNOErHtu-4dx-G9Uzlr5D3dwojF3g62QGzJ8O621OFKfhTD_URIJjFSDmReR-95fm01DFAI4h9vaSZDjZEtUwuDpuaq8cv_uKosQuhUHVFCdPad4M8m",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Rare Himalayas Meridian - Hotel Mapham",
+    "rating": 4.7,
+    "ratingCount": 883,
+    "address": "82/2, Gandhi Rd, Limbugaon, Darjeeling, West Bengal 734101, India",
+    "phone": "+91 90026 01117",
+    "website": "https://www.rarehimalayas.net/accommodations/rare-himalayas-meridian--hotel-mapham-darjeeling",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgdr5PAPrfvINOmKJ5vWwOeGnnCyvjeu4KDA2yTrcXPXcLpIDWvzdnkYR-0xoyrc3eIEYh9sv4gcJ4oSkPJSkkaOmxMGoKYRBpJidmbdVaupIL5phzX-Ph2oXZdOnFNLJSnixsL0nWc3Kbp",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Tenzing Glory - 4 star hotel in Darjeeling",
+    "rating": 4.7,
+    "ratingCount": 746,
+    "address": "AJC Bose Road, 1 Lal Kothi Road, Gandhi Rd, opposite to Principal Secretary House, Darjeeling, West Bengal 734101, India",
+    "phone": "+91 97322 15000",
+    "website": "https://www.crestorahotels.com/hotel-detail/hotel-tenzings-glory-darjeeling",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgjYv2SP6MF3mt_Pk6jk8TOxIx2Q89TY7dNbzdd0ACOcy0TqpGfwDkJflR_kzdwqANayKcM3TZeWJU6Npj5X9r4oKF3YbRRbiMzsM693wtAzpz4H9XNs80XgYK7i8QFKYig7l7PhP9rE2-C",
+    "type": "Hotel"
+   },
+   {
+    "title": "Udaan Hotels | Dekeling Resort",
+    "rating": 4.6,
+    "ratingCount": 2044,
+    "address": "Lal Kothi Rd, Jalapahar, Darjeeling, West Bengal 734103, India",
+    "phone": "+91 95550 33033",
+    "website": "https://www.udaanhotels.com/our-hotels/darjeeling/udaan-dekeling-resort-4-star-pure-veg-heritage-hotel-in-darjeeling",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhgN1RqjzaH5bIpqNpiN2owGDD2T30K-IL8VRZN7s6gqolTHl6X7Fut55x6WiY2TweGUUphi4aRUEOXklJnhAps-VH6RHs-SnNIj40b97Y0sDau_7eOyMv6foWcMIfXY3hftTPh",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Siliguri To Darjeeling Trains | Book From 13 ...",
+    "https://www.makemytrip.com/railways/siliguri-darjeeling-train-tickets.html"
+   ],
+   [
+    "Siliguri to Darjeeling Trains - 2 Trains Ticket Price, Time ...",
+    "https://www.ixigo.com/by-train-rail/siliguri-to-darjeeling-by-train"
+   ],
+   [
+    "Flight Tickets to Darjeeling - Skyscanner",
+    "https://www.skyscanner.co.in/flights-to/idai/cheap-flights-to-darjeeling.html"
+   ],
+   [
+    "Delhi to Darjeeling Flights",
+    "https://www.goibibo.com/flights/delhi-to-darjeeling-flights/"
+   ],
+   [
+    "Siliguri to Darjeeling Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/siliguri-darjeeling-bus-ticket-booking.html"
+   ],
+   [
+    "Siliguri to Darjeeling Bus – Book from 3 Buses ...",
+    "https://www.redbus.in/bus-tickets/siliguri-to-darjeeling"
+   ],
+   [
+    "Taxi Services In Darjeeling Near You - Cabs",
+    "https://www.makemytrip.com/car-rental/darjeeling-city-cabs.html"
+   ],
+   [
+    "Vehicle Rental in Darjeeling | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/darjeeling"
+   ],
+   [
+    "Best Time to Visit Darjeeling (2027): Month-by- ...",
+    "https://breeziah.com/best-time-to-visit-darjeeling"
+   ],
+   [
+    "Best Time to Visit Darjeeling in 2027: Month-by-Month Guide",
+    "https://avsglobaltours.com/best-time-to-visit-darjeeling/"
+   ],
+   [
+    "Darjeeling Sightseeing: 7 Best Places to Visit",
+    "https://hotelvillaeverest.com/darjeeling-sightseeing/"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Darjeeling (2026)",
+    "https://www.tripadvisor.in/Attractions-g304557-Activities-Darjeeling_Darjeeling_District_West_Bengal.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 52
+ }
+}

@@ -1,0 +1,559 @@
+{
+ "case": "Pune to Mahabaleshwar 2d Marathi",
+ "version": "v3.0",
+ "at": "2026-12-25T22:01:51",
+ "ok": true,
+ "seconds": 4.2,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Courtyard by Marriott Mahabaleshwar\", \"19/B Metgutad, Panchgani-Mahabaleshwar Road, Bhose - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Upmarket hotel offering an outdoor pool & a spa, plus a restaurant with hill & valley views.\"], [\"Valentia The Exotic Boutique Hotel, Mahabaleshwar - Pure Veg\", \"Panchgani - Mahabaleshwar Rd, Mala Colony, Metgutad, Maharashtra 412806, India\", \"Laid-back hotel with a lounge, a rooftop terrace & an outdoor pool, plus a vegetarian restaurant.\"], [\"Ramsukh Resorts & Spa\", \"Near Panchgana Temple, Melkat No.87, near Panchgana Temple, Old Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Fountain, Mahabaleshwar - IHCL SeleQtions\", \"Tapola Rd, opp. Koyna Valley, Mahabaleshwar, Maharashtra 412806, India\", \"Polished rooms & suites in a relaxed, rural-view lodging, plus dining, an outdoor pool & a helipad.\"], [\"Evershine Resort and Spa\", \"C.T.S, 182, Gautam Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Upmarket hotel offering casual all-day dining, a bar & an outdoor pool, plus free breakfast.\"], [\"Shambhalah resort\", \"Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Metgutad, Maharashtra 412806, India\", \"\"], [\"Ritz Valley\", \"WPC7+VR, Panchgani - Mahabaleshwar Rd, Avakali, Maharashtra 412806, India\", \"\"], [\"R R Heritage Resort\", \"SNo 79, 79A, Old Mahabaleshwar Road, near Milk Dairy, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"The Grand Legacy Resort and Spa\", \"WMGW+H9J, Panchgani - Mahabaleshwar Rd, Post, Metgutad, Mahabaleshwar, Maharashtra 412806, India\", \"Serene property offering mountain views, a spa & an outdoor pool, plus a vegetarian restaurant.\"], [\"La Serene Resort & Spa\", \"Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Valley View Beacon Resort Mahabaleshwar\", \"Valley View Rd, Near Market, Mahabaleshwar, Maharashtra 412806, India\", \"Unfussy quarters in a relaxed budget hotel with vegetarian dining, an indoor pool & mountain views.\"], [\"CooCasa Mahabaleshwar\", \"Post office lane, opp. Uday mandir, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Forest County Resort, Mahabaleshwar\", \"35 Malusarvadi Varachi, Post- Taldev, Tapola Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Secluded mountain hotel offering dining & an outdoor pool, plus Wi-Fi & breakfast.\"], [\"Khushi River Side Resort & Spa\", \"Bus Stop, WMPM+GJ9 Main Road Near Nakinda, Veena Lake Road, Mahabaleshwar, Maharashtra 412806, India\", \"Warmly decorated rooms in a laid-back hotel offering a restaurant & an outdoor pool.\"], [\"Forest Arch Resort\", \"Survey No. 7, Old Mahabaleshwar Rd, near Saba Garden, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Grand Resort\", \"Woodlawn Road, behind Madhusagar, Mahabaleshwar, Maharashtra 412806, India\", \"Relaxed resort on wooded grounds, plus an Ayurvedic spa, an outdoor pool & a gym.\"], [\"Bliss County\", \"Survey No. 27/5, Village, Nakinda- Old Mahabaleshwar Rd, near Patel Farm, Mahabaleshwar, Nakinda, Maharashtra 412806, India\", \"\"], [\"Advait Bungalow\", \"Advait Bungalow, Plot no. 29, near Kshetra Mahabaleshwar Temple, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Rahi Forest View, Mahabaleshwar\", \"Lingmala Waterfall Road, off Panchgani - Mahabaleshwar Road, Mahabaleshwar, Maharashtra 412806, India\", \"Airy rooms, some with balconies, in a relaxed hotel with dining, mountain views & an outdoor pool.\"], [\"Advait Resort\", \"Plot no. 99-103, Kshetra Mahabaleshwar, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Courtyard by Marriott Mahabaleshwar\", \"19/B Metgutad, Panchgani-Mahabaleshwar Road, Bhose - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Upmarket hotel offering an outdoor pool & a spa, plus a restaurant with hill & valley views.\"], [\"R R Heritage Resort\", \"SNo 79, 79A, Old Mahabaleshwar Road, near Milk Dairy, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Ramsukh Resorts & Spa\", \"Near Panchgana Temple, Melkat No.87, near Panchgana Temple, Old Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Evershine Resort and Spa\", \"C.T.S, 182, Gautam Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Upmarket hotel offering casual all-day dining, a bar & an outdoor pool, plus free breakfast.\"], [\"Fountain, Mahabaleshwar - IHCL SeleQtions\", \"Tapola Rd, opp. Koyna Valley, Mahabaleshwar, Maharashtra 412806, India\", \"Polished rooms & suites in a relaxed, rural-view lodging, plus dining, an outdoor pool & a helipad.\"], [\"Valentia The Exotic Boutique Hotel, Mahabaleshwar - Pure Veg\", \"Panchgani - Mahabaleshwar Rd, Mala Colony, Metgutad, Maharashtra 412806, India\", \"Laid-back hotel with a lounge, a rooftop terrace & an outdoor pool, plus a vegetarian restaurant.\"], [\"Shambhalah resort\", \"Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Metgutad, Maharashtra 412806, India\", \"\"], [\"The Grand Legacy Resort and Spa\", \"WMGW+H9J, Panchgani - Mahabaleshwar Rd, Post, Metgutad, Mahabaleshwar, Maharashtra 412806, India\", \"Serene property offering mountain views, a spa & an outdoor pool, plus a vegetarian restaurant.\"], [\"Forest County Resort, Mahabaleshwar\", \"35 Malusarvadi Varachi, Post- Taldev, Tapola Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Secluded mountain hotel offering dining & an outdoor pool, plus Wi-Fi & breakfast.\"], [\"Ritz Valley\", \"WPC7+VR, Panchgani - Mahabaleshwar Rd, Avakali, Maharashtra 412806, India\", \"\"], [\"La Serene Resort & Spa\", \"Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"CooCasa Mahabaleshwar\", \"Post office lane, opp. Uday mandir, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Khushi River Side Resort & Spa\", \"Bus Stop, WMPM+GJ9 Main Road Near Nakinda, Veena Lake Road, Mahabaleshwar, Maharashtra 412806, India\", \"Warmly decorated rooms in a laid-back hotel offering a restaurant & an outdoor pool.\"], [\"Valley View Beacon Resort Mahabaleshwar\", \"Valley View Rd, Near Market, Mahabaleshwar, Maharashtra 412806, India\", \"Unfussy quarters in a relaxed budget hotel with vegetarian dining, an indoor pool & mountain views.\"], [\"ANANTA Hill Side Resort\", \"Panchgani - Mahabaleshwar Rd, near Venna Lake, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Advait Resort\", \"Plot no. 99-103, Kshetra Mahabaleshwar, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Grand Resort\", \"Woodlawn Road, behind Madhusagar, Mahabaleshwar, Maharashtra 412806, India\", \"Relaxed resort on wooded grounds, plus an Ayurvedic spa, an outdoor pool & a gym.\"], [\"Forest Arch Resort\", \"Survey No. 7, Old Mahabaleshwar Rd, near Saba Garden, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Rahi Forest View, Mahabaleshwar\", \"Lingmala Waterfall Road, off Panchgani - Mahabaleshwar Road, Mahabaleshwar, Maharashtra 412806, India\", \"Airy rooms, some with balconies, in a relaxed hotel with dining, mountain views & an outdoor pool.\"], [\"Bliss County\", \"Survey No. 27/5, Village, Nakinda- Old Mahabaleshwar Rd, near Patel Farm, Mahabaleshwar, Nakinda, Maharashtra 412806, India\", \"\"], [\"Cafe Peter Mahabaleshwar\", \"Adurjee House, 73, Masjid Road, near Petrol Pump, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Evershine Cafe\", \"WMF8+8XH, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"A food Affair Resto Mahabaleshwar\", \"bus stop, A FOOD AFFAIRE RESTO,Panchgani Mahabaleshwar road, Lingmala Waterfall Rd, near Nakinda, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"7 Grand Restaurant, Lounge & Bar\", \"Main Market, 140, Dr Sabne Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Roots Of India - Mahabaleshwar\", \"Panchgani - Mahabaleshwar Rd, opp. Hollywood Wax Museum, next to Mapro Garden, Gureghar, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Vadaghar\", \"Main Market, Police Station Chowk, 57, Dr Sabne Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Latest Recipe\", \"Plot No 211, 212, Mahabaleshwar, Shindola, Maharashtra 412806, India\", \"\"], [\"Shivay Restaurant Mahabaleshwar\", \"Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"The Sizzler Place\", \"Willow Villa, opposite S T Bus Station, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Food Studio Pure Veg\", \"Bus Stop, Panchgani - Mahabaleshwar Rd, Nakinda, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Shivshahi Restaurant\", \"Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Garden Ice Cream Restaurant\", \"Panchgani - Mahabaleshwar Rd, Lingmala, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"The Woods\", \"Le meridian resort, Mahabaleshwar, Shindola, Maharashtra 412806, India\", \"\"], [\"Babanda Family Resto\", \"Dhanshree Garden, Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Metgutad, Maharashtra 412806, India\", \"\"], [\"Farmhouse Bistro Restaurant\", \"HOTEL DREAMLAND, behind ST Stand, Mahabaleshwar, Maharashtra 412806, India\", \"Wood-fired pizza, pasta & other vegetarian Italian fare served in an airy space with mountain views.\"], [\"ROYAL LALBAUG RESTAURANT\", \"WMMR+P5C, Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Nakinda, Maharashtra 412806, India\", \"\"], [\"Rohit Wadewale Food Mall Mahabaleshwar\", \"Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Chingari\", \"Plot No 211, 212, Mahabaleshwar, Shindola, Maharashtra 412806, India\", \"Sophisticated restaurant in Le Méridien Mahabaleshwar Resort presenting creative provisions.\"], [\"MH12 Pav Bhaji\", \"Adurjee House, 75, Masjid Road, opp. Petrol Pump, next to Cafe Peter, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Sahyadri Restaurant And Dhaba\", \"Post- Wada, Mahabaleshwar-Pratapgad road, Tal, At, Haroshi, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Cafe Peter Mahabaleshwar\", \"Adurjee House, 73, Masjid Road, near Petrol Pump, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Evershine Cafe\", \"WMF8+8XH, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"The Mahabaleshwar Cafe\", \"37, Dr Sabne Rd, near The KK Game Zone, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Food Studio Pure Veg\", \"Bus Stop, Panchgani - Mahabaleshwar Rd, Nakinda, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"A food Affair Resto Mahabaleshwar\", \"bus stop, A FOOD AFFAIRE RESTO,Panchgani Mahabaleshwar road, Lingmala Waterfall Rd, near Nakinda, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Farmhouse Bistro Restaurant\", \"HOTEL DREAMLAND, behind ST Stand, Mahabaleshwar, Maharashtra 412806, India\", \"Wood-fired pizza, pasta & other vegetarian Italian fare served in an airy space with mountain views.\"], [\"Miss Londoner Coffee House\", \"Miss Londoner Coffee House, Cloud green resort and spa, Panchgani - Mahabaleshwar Rd, Metgutad, Maharashtra 412806, India\", \"\"], [\"Garden Ice Cream Restaurant\", \"Panchgani - Mahabaleshwar Rd, Lingmala, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"7 Grand Restaurant, Lounge & Bar\", \"Main Market, 140, Dr Sabne Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Latest Recipe\", \"Plot No 211, 212, Mahabaleshwar, Shindola, Maharashtra 412806, India\", \"\"], [\"Rohit Wadewale Food Mall Mahabaleshwar\", \"Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"The Grapevine Restaurant\", \"Mahabaleshwar Jama Masjid Rd, Mahabaleshwar, Maharashtra 412806, India\", \"The lamb burger is popular at this stylish Mediterranean-style cafe with a large wine list.\"], [\"Cream Corner\", \"Near Venna Lake, Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Breezy Greens\", \"Mala's Farm, Panchgani - Mahabaleshwar Rd, opp. Saj Resort by Club Mahindra, Metgutad, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"The Sizzler Place\", \"Willow Villa, opposite S T Bus Station, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Its street coffee mahableshwar\", \"MG Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Art of Greens\", \"Panchgani - Mahabaleshwar Rd, near Venna lake boat club, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Niviso sandwich vibes\", \"WMF4+MX9, Murray Peth, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Bagicha Corner\", \"WMPG+R78, Near Veena Lake, mahabaleshwar-, Panchgani - Mahabaleshwar Rd, near Wheat Research Centre, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"MH12 Pav Bhaji\", \"Adurjee House, 75, Masjid Road, opp. Petrol Pump, next to Cafe Peter, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Dhobi Waterfall\", \"WJPW+J7Q, Dare, Maharashtra 412806, India\", \"This sizable waterfall dramatically cascading amid lush surrounds is a popular scenic destination.\"], [\"Elphinstone Point\", \"XJ7H+H35, Satara, Old Mahabaleshwar, Maharashtra 412806, India\", \"Picturesque observation point offering elevated mountain views & food from local vendors.\"], [\"Mumbai Sunset Point\", \"WJ8M+J2V, Mahabaleshwar, Maharashtra 412806, India\", \"This bustling, landmark scenic overlook offers concessions, horseback rides & sunsets.\"], [\"Sunrise point Mahabaleshwar\", \"WMCG+347, Shindola, Maharashtra 412806, India\", \"\"], [\"Connaught Peak\", \"WMXC+5F5, Connaught Peak Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Kates Point\", \"Mahabaleshwar, Golewadi, Maharashtra 412806, India\", \"Plateau on a mountain offering an observation terrace for sweeping valley & river views, plus cafes.\"], [\"Lodwick Point\", \"WJQM+QWJ, Lodwick Trail, Haroshi, Mahabaleshwar, Maharashtra 412806, India\", \"A wooded path leads to this mountain clearing popular for sunset views across hills & valleys.\"], [\"Rutba Villa\", \"Near by market 1km Near by venna lake 2km, near by Wilson point 1km, Maharashtra 412806, India\", \"Popular mountaintop vista point offering panoramic views of both sunrises & sunsets.\"], [\"Wilson point\", \"WMCG+65J, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Castle Rock Point\", \"XJGQ+2HP, Old Mahabaleshwar, Maharashtra 412806, India\", \"Mountaintop destination offering panoramic views of the surrounding valley & peaks.\"], [\"Mahabaleshwar Hill Station\", \"Mahabaleshwar Mahad Road, At, Jaoli, Maharashtra 412806, India\", \"Gateway to Lingmala waterfall, Monkey Point & Venna Lake, with vendors selling locals strawberries.\"], [\"Lingmala Waterfall Point\", \"WMFV+357, Bhekavali, Mahabaleshwar, Maharashtra 412806, India\", \"These 2 waterfalls are accessible via a hiking trail, with viewpoints, seating, parking & restrooms.\"], [\"Venna Lake & Dam\", \"WMM9+QFQ, Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Well-known lake in lush surrounds offering boating, fishing, horseback riding & food vendors.\"], [\"Krishna River Origin\", \"XM78+P5G, Jor, Old Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Venna Lake Boating\", \"Venna Lake, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Mapro Garden\", \"15/1B, Gureghar, Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Manicured landscape of colorful flowers & strawberry plants with a popular cafe & panoramic views.\"], [\"Mettale Waterfall\", \"WJCH+762, Mettale, Dudhoshi, Maharashtra 412806, India\", \"\"], [\"Dr. B. R. Ambedkar's Statue\", \"WMG4+4WX, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Needle hole point\", \"WJRJ+7Q6, Mahabaleshwar, Dare, Maharashtra 412806, India\", \"\"], [\"Tiger Spring Point Mahabalehwar\", \"XJHP+QX2, Poladpur Road, Mahabaleshwar, Karanje, Maharashtra 412806, India\", \"\"], [\"HOLLYWOOD WAX MUSEUM AND AQUARIUM\", \"At : Gureghar, Panchgani - Mahableshwar Main Road Gureghar, Mahabaleshwar, Maharashtra 412806, India\", \"Small wax museum featuring statues of celebrities, politicians & sports figures.\"], [\"Mahabaleshwar Hill Station\", \"Mahabaleshwar Mahad Road, At, Jaoli, Maharashtra 412806, India\", \"Gateway to Lingmala waterfall, Monkey Point & Venna Lake, with vendors selling locals strawberries.\"], [\"Elphinstone Point\", \"XJ7H+H35, Satara, Old Mahabaleshwar, Maharashtra 412806, India\", \"Picturesque observation point offering elevated mountain views & food from local vendors.\"], [\"Kates Point\", \"Mahabaleshwar, Golewadi, Maharashtra 412806, India\", \"Plateau on a mountain offering an observation terrace for sweeping valley & river views, plus cafes.\"], [\"Mahabaleshwar Temple\", \"XM77+Q5Q, Old Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Castle Rock Point\", \"XJGQ+2HP, Old Mahabaleshwar, Maharashtra 412806, India\", \"Mountaintop destination offering panoramic views of the surrounding valley & peaks.\"], [\"Mumbai Sunset Point\", \"WJ8M+J2V, Mahabaleshwar, Maharashtra 412806, India\", \"This bustling, landmark scenic overlook offers concessions, horseback rides & sunsets.\"], [\"Arthur's Seat\", \"Wai, Jor, Maharashtra 412806, India\", \"Lofty overlook & well-known sunset spot offering views over a dramatic mountain & river landscape.\"], [\"Needle hole point\", \"WJRJ+7Q6, Mahabaleshwar, Dare, Maharashtra 412806, India\", \"\"], [\"Marjorie Point\", \"XJ8H+6M2, Old Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Lodwick Point\", \"WJQM+QWJ, Lodwick Trail, Haroshi, Mahabaleshwar, Maharashtra 412806, India\", \"A wooded path leads to this mountain clearing popular for sunset views across hills & valleys.\"], [\"Wax Museum made by blind\", \"Kas - Mahabaleshwar Road Moleshwar, Village, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Babington Point\", \"WM54+GGR, Tapola Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Lookout point in the hills above Mahabaleshwar offering vistas of the surrounding countryside.\"], [\"Rutba Villa\", \"Near by market 1km Near by venna lake 2km, near by Wilson point 1km, Maharashtra 412806, India\", \"Popular mountaintop vista point offering panoramic views of both sunrises & sunsets.\"], [\"Sunrise point Mahabaleshwar\", \"WMCG+347, Shindola, Maharashtra 412806, India\", \"\"], [\"Connaught Peak\", \"WMXC+5F5, Connaught Peak Rd, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Echo Point\", \"XJHP+CWF, Poladpur Road, Mahabaleshwar, Maharashtra 412806, India\", \"\"], [\"Mapro Garden\", \"15/1B, Gureghar, Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India\", \"Manicured landscape of colorful flowers & strawberry plants with a popular cafe & panoramic views.\"], [\"Savitri Point\", \"XJFQ+M4R, Lahulase, Maharashtra 412806, India\", \"Elevated overlook providing sweeping vistas of the mountains & valley, reachable by walking paths.\"], [\"Shri Panchganga temple\", \"XM76+JQ6, Satara Rd, Mahabaleshwar, Old Mahabaleshwar, Maharashtra 412806, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Pune to Mahabaleshwar train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Pune to Mahabaleshwar - Multiple Options To Reach By ...\", \"link\": \"https://www.makemytrip.com/routeplanner/pune-mahabaleshwar.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › pune-ma...\", \"snippet\": \"Multiple travel modes such as cab, bus, and train serve this route with travel times around 4 hours. The best time to visit is during cooler months for ...\", \"position\": 1}, {\"title\": \"Pune to Mahabaleshwar Bus – Book from 53 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/pune-to-mahabaleshwar\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"You can book affordable bus tickets from Pune to Mahabaleshwar starting from INR 400 - INR 5000.00. The first bus departs at 01:45 while, the last bus at 23:54.\", \"position\": 2}, {\"title\": \"Pune – Mahabaleshwar: rides from ₹ 2450\", \"link\": \"https://indrive.com/en-in/intercity-rides/pune-to-mahabaleshwar\", \"displayedLink\": \"https://indrive.com › en-in › intercity-rides › pune-to-ma...\", \"snippet\": \"Pune – Mahabaleshwar with inDrive.Outstation: 120 km in 3 hours. Offer a fare or accept ₹ 2450 and choose a driver. 4583 reviews, rating 4.92/5.\", \"position\": 3}, {\"title\": \"Pune to Mahabaleshwar -> Distance, Car, Road, Train, ...\", \"link\": \"https://www.holidify.com/places/mahabaleshwar/how-to-reach/pune-to-mahabaleshwar-1841.html\", \"displayedLink\": \"https://www.holidify.com › places › how-to-reach › pu...\", \"snippet\": \"Pune to Mahabaleshwar Road Distance, 117 km ; Pune to Mahabaleshwar Aerial Distance, 70 km ; Pune to Mahabaleshwar Travel Time, 2 hours 48 mins ...\", \"position\": 4}, {\"title\": \"Pune to Mahabaleshwar by Road – Distance, Time and ...\", \"link\": \"https://www.rentrip.in/blog/travel/pune-to-mahabaleshwar-by-road-distance-time-and-useful-travel-information\", \"displayedLink\": \"https://www.rentrip.in › blog › travel › pune-to-mahaba...\", \"snippet\": \"The route is about 120 km. It takes to cover this distance almost three hours. The best way to reach Mahabaleshwar from Pune is Thane – Panvel – Mangaon – ...\", \"position\": 5}, {\"title\": \"How to Reach Mahabaleshwar | Flight, Train & Bus Route ...\", \"link\": \"https://www.trawell.in/maharashtra/mahabaleshwar/how-to-reach\", \"displayedLink\": \"https://www.trawell.in › maharashtra › how-to-reach\", \"snippet\": \"Pune - Pune Airport. Mahabaleshwar from Pune 2D/1N ₹ 5500. Mahabaleshwar & Alibaug from Pune 4D/3N ₹ 12150\", \"position\": 6}, {\"title\": \"How can I reach Mahabaleshwar from Pune?\", \"link\": \"https://www.quora.com/How-can-I-reach-Mahabaleshwar-from-Pune\", \"displayedLink\": \"40+ answers  ·  9 years ago\", \"snippet\": \"How can I reach Mahabaleshwar from Pune?\", \"date\": \"9 years ago\", \"sitelinks\": [{\"title\": \"49 answers\", \"link\": \"https://www.quora.com/How-can-I-reach-Mahabaleshwar-from-Pune?top_ans=87203457\"}], \"position\": 7}, {\"title\": \"Pune to Mahabaleshwar Temple - 10 ways to travel ...\", \"link\": \"https://www.rome2rio.com/s/Pune/Mahabaleshwar-Temple\", \"displayedLink\": \"https://www.rome2rio.com › Pune › Mahabaleshwar-Te...\", \"snippet\": \"Services depart hourly, and operate every day. The journey takes approximately 10h 30m. there is no direct train from Pune to Mahabaleshwar Temple. takes ...\", \"position\": 8}, {\"title\": \"Railway Station, Pune to Mahabaleshwar - Bus Booking\", \"link\": \"https://www.goibibo.com/bus/railway-station-pune-to-mahabaleshwar-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Route Information for Railway Station, Pune to Mahabaleshwar Bus ; Earliest Bus, 02:30 ; Last Bus, 23:54 ; Avg. Bus Duration, 6h 10m ; Cheapest Bus Ticket, Rs. 400.\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Pune to Mahabaleshwar flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Cheap Flights to Mahabaleshwar - Book your flight tickets ...\", \"link\": \"https://www.expedia.co.in/Cheap-Flights-To-Mahabaleshwar.d6126712.Travel-Guide-Flights\", \"displayedLink\": \"https://www.expedia.co.in › Flights › India › Maharashtra\", \"snippet\": \"How long is the flight to Mahabaleshwar Airport? Where you depart from ... From Delhi to Mahabaleshwar, the average flight time is 2 hours and 12 minutes.\", \"position\": 1}, {\"title\": \"Cheap Flights to Mahābaleshwar - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/flights-to/32652773/cheap-flights-to-mahabaleshwar.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › India › Maharashtra\", \"snippet\": \"Compare flights from all major airlines and travel agents to find cheap flight tickets to Mahābaleshwar at no extra cost.\", \"position\": 2}, {\"title\": \"Distance Between Pune to Mahabaleshwar Is 121 Kms , ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-pune-to-mahabaleshwar.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Pune to Mahabaleshwar by Flight is, 69 Kms ; Travel Time from Pune to Mahabaleshwar by Road is, 2:41 hrs ; Nearest Airport in Pune, Pune ...\", \"position\": 3}, {\"title\": \"Pune airport to Mahabaleshwar Cab\", \"link\": \"https://www.makemytrip.com/car-rental/airport-cabs-from-pune_airport-to-mahabaleshwar.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"₹1813. + ₹639 (Taxes & Charges). Pune Airport to Mumbai Cabs. 168 kms |5 hr 15 mins (appx.) 168 kms included. Extra fare ₹14.56/km after 168 kms.\", \"rating\": 4.5, \"ratingCount\": 166720, \"position\": 4}, {\"title\": \"How to get to Mahabaleshwar from 5 nearby airports\", \"link\": \"https://www.rome2rio.com/s/Nearby-Airports/Mahabaleshwar\", \"displayedLink\": \"https://www.rome2rio.com › Nearby-Airports › Mahab...\", \"snippet\": \"6h 54m₹2,917–5,024. Important airports for Mahabaleshwar. 25 km50 km100 kmMahabaleshwarplane PNQPune Airport69.6 km. plane Pune Airport69.6 km. Frequently ...\", \"position\": 5}, {\"title\": \"How to Reach Mahabaleshwar | Flight, Train & Bus Route ...\", \"link\": \"https://www.trawell.in/maharashtra/mahabaleshwar/how-to-reach\", \"displayedLink\": \"https://www.trawell.in › maharashtra › how-to-reach\", \"snippet\": \"Driving Directions to Mahabaleshwar. By Air. Nearest Airport: Pune - Pune Airport (132 Kms). Direct Flights to Pune. From, Dist (Kms), Freq, Duration. Mumbai ...\", \"position\": 6}, {\"title\": \"Mumbai to Mahabaleshwar Flights @Lowest Fares\", \"link\": \"https://www.cleartrip.com/flight-schedule/mumbai-mahabaleshwar-flights.html\", \"displayedLink\": \"https://www.cleartrip.com › flight-schedule › mumbai-m...\", \"snippet\": \"Option 1: Book flight from Mumbai to Pune. Pune is the nearest airport to Mahabaleshwar, 120 away. Book the cheapest flight from Mumbai to Pune on Cleartrip ...\", \"position\": 7}, {\"title\": \"How to reach Mahabaleshwar, Flights, Buses and Taxi ...\", \"link\": \"https://www.holidify.com/places/mahabaleshwar/how-to-reach.html\", \"displayedLink\": \"https://www.holidify.com › ... › Mahabaleshwar\", \"snippet\": \"How to reach Mahabaleshwar by flight. The closest airport to Mahabaleshwar is located in Pune at the distance of about one hundred and twenty kilometres.\", \"position\": 8}, {\"title\": \"Pune Airport To Mahabaleshwar Distance & Duration\", \"link\": \"https://www.clearcarrental.com/pune-airport-to-mahabaleshwar-distance\", \"displayedLink\": \"https://www.clearcarrental.com › pune-airport-to-maha...\", \"snippet\": \"The roundtrip travel fare would be Approx. Rs 4800 by Tata Indica AC and for more cars rates visit CCR 's Pune Airport To Mahabaleshwar page.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Pune to Mahabaleshwar bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Pune to Mahabaleshwar Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/pune-mahabaleshwar-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 69 Km. The journey typically takes around 3h 29m. This popular route offers over 4 daily options. The first bus departs ...\", \"rating\": 3.4, \"ratingCount\": 91, \"position\": 1}, {\"title\": \"Pune to Mahabaleshwar Bus – Book from 53 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/pune-to-mahabaleshwar\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 122 kms, in around 3 hrs 30 mins. starting from INR 400 - INR 5000.00. - INR 5000.00. The distance between Pune and ...\", \"position\": 2}, {\"title\": \"Swargate to Mahabaleshwar Bus Timetable | MSRTC ST Bus ...\", \"link\": \"https://lalparibus.in/swargate-to-mahabaleshwar-bus-timetable/\", \"displayedLink\": \"https://lalparibus.in › Routes › Swargate\", \"snippet\": \"Mahabaleshwar bus fare is ₹240 - ₹362, travel time is 3-4 hrs, Distance 120 km ⏱ Duration 3-4 hrs 🚌 … total travel time is around 3 hours,\", \"position\": 3}, {\"title\": \"Book MSRTC Pune to Mahabaleshwar Bus tickets online\", \"link\": \"https://in.via.com/bus-tickets/msrtc-buses-from-pune-to-mahabaleshwar\", \"displayedLink\": \"https://in.via.com › bus-tickets › msrtc-buses-from-pun...\", \"snippet\": \"The last bus from Pune to Mahabaleshwar leaves at 14:00. The lowest price for a Pune to Mahabaleshwar bus ticket is Rs. 132.0. It takes 2Hrs 40Min to reach ...\", \"position\": 4}, {\"title\": \"Pune to Mahabaleshwar Bus from ₹499 - Save up to ₹500\", \"link\": \"https://www.abhibus.com/buses/1055/Pune-Mahabaleshwar\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The distance by bus is approximately 71 km, and the journey takes around 03:07, Ticket prices are about INR 499. Ticket prices are about INR 499.\", \"position\": 5}, {\"title\": \"Pune to Mahabaleshwar Bus: 32 + Buses from ₹600\", \"link\": \"https://www.easemytrip.com/bus/pune-to-mahabaleshwar-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"32 buses available, fares from ₹600 to ₹1400. 70 Km 3h 6m 02:45 ・ ₹600 03h 55m – 03h ・ average Pune to Mahabaleshwar bus ticket price starts from INR 600 per ...\", \"position\": 6}, {\"title\": \"Pune to Mahabaleshwar - 3 ways to travel via bus, car, and ...\", \"link\": \"https://www.rome2rio.com/s/Pune/Mahabaleshwar\", \"displayedLink\": \"https://www.rome2rio.com › Pune › Mahabaleshwar\", \"snippet\": \"The distance between Pune and Mahabaleshwar is 145 km. The road distance is 117.4 km. bus which takes 4h 26m and costs ₹400 - ₹1,500.\", \"position\": 7}, {\"title\": \"Pune to Mahabaleshwar Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/pune-to-mahabaleshwar-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"1h 30m 08:00 seats 21 Seats ₹ 1,400 Offer (8 Single) ₹ 599. Buses for the route start at 02:30 AM daily and you can book buses until 11:54 PM for the day. It ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 8}, {\"title\": \"Welcome to MSRTC :: Maharashtra State Road Transport ...\", \"link\": \"https://msrtc.maharashtra.gov.in/\", \"displayedLink\": \"https://msrtc.maharashtra.gov.in\", \"snippet\": \"ठळक : राप महामंडळाचे आगाऊ आरक्षण मोबाईल ॲप. मोबाईल मधील QR CODE रीडर ओपन करून तुम्ही राप ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mahabaleshwar local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Taxi Services In Mahabaleshwar Near You | New Cabs & ...\", \"link\": \"https://www.makemytrip.com/car-rental/mahabaleshwar-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Mahabaleshwar Rental Cabs Prices. Vehicle Type, Model, Per Km Rate, Fare, Included. HATCHBACK, Indica, Swift or similar, ₹17.5, ₹700, 50 KMs, View Details.\", \"rating\": 4.5, \"ratingCount\": 127231, \"position\": 1}, {\"title\": \"Popular Cab Service in Mahabaleshwar At ₹9/km\", \"link\": \"https://hurryupcabs.com/cabs/mahabaleshwar\", \"displayedLink\": \"https://hurryupcabs.com › Cabs\", \"snippet\": \"just ₹9/km! Our Mahabaleshwar taxi fare starts from just ₹9 per km. is ₹1710 for a Hatchback or Sedan and ₹2700 for an SUV.\", \"position\": 2}, {\"title\": \"Bike Rentals in Mahabaleshwar, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/mahabaleshwar\", \"displayedLink\": \"https://www.sulekha.com › ... › Vehicle Rentals\", \"snippet\": \"Hire two wheeler rent in Mahabaleshwar with Zero Deposit for long drive, mountain ride, solo travel. on monthly/daily basis 4.3 rating · 50 ...\", \"date\": \"7 days ago\", \"position\": 3}, {\"title\": \"Mahabaleshwar Taxi Fare 2026\", \"link\": \"https://sunildanawale.github.io/Mahabaleshwartaxi/taxi-fare.html\", \"displayedLink\": \"https://sunildanawale.github.io › Mahabaleshwartaxi › ta...\", \"snippet\": \"Fixed rates as per the Mahabaleshwar Taxi Union. 3.5 hrs ₹1450 Full Day Mahabaleshwar 9 hrs ₹3000 2. Local up to 2 KM ₹100 - Local up to 5 KM ₹400 … rates for ...\", \"position\": 4}, {\"title\": \"Savaari rides from ₹9/km, verified drivers & clean cars\", \"link\": \"https://www.facebook.com/Savaari/posts/savaari-rides-from-9km-verified-drivers-clean-cars-perfect-for-mahabaleshwar-sav/1298372645660378/\", \"displayedLink\": \"5 reactions  ·  1 year ago\", \"snippet\": \"Here is a breakdown of the average fare for a Pune to Mahabaleshwar cab: • Sedan: ₹2000-2500 • SUV: ₹2500-3000 • Luxury car: ₹3000-3500 If ...\", \"date\": \"1 year ago\", \"position\": 5}, {\"title\": \"Car Rental in Mahabaleshwar - Hire With Driver\", \"link\": \"https://www.justdial.com/Mahabaleshwar/Car-Rental/nct-10076456\", \"displayedLink\": \"https://www.justdial.com › ... › 271+ Listings\", \"snippet\": \"Car rental near Mahabaleshwar for city rides, events and trips. Price Available Call Now ₹3,500 - ₹6,500 Call Now\", \"position\": 6}, {\"title\": \"Mahabaleshwar Taxi Rates & Packages | PDF\", \"link\": \"https://www.scribd.com/document/863005071/Mahabaleshwar-Taxi-Rates\", \"displayedLink\": \"https://www.scribd.com › document › Mahabaleshwar-...\", \"snippet\": \"Bike Rental: Rs.10/km Tempo Travellers: - 9-Seater: Rs.23/km - 12-Seater: Rs.24/km - 16-Seater: Rs.25/km - 18-Seater: Rs.27/km - 20-Seater: Rs.31/km - 26- ...\", \"position\": 7}, {\"title\": \"Tanishka Tours: Car on Rent in Mahabaleshwar\", \"link\": \"https://www.tanishkatours.com/\", \"displayedLink\": \"https://www.tanishkatours.com\", \"snippet\": \"With competitive pricing, flexible booking options, Rs 500/- applicable per Day. Charges, & Driver allowance includes. Car Passenger up to 4 Parson Only. Phone ...\", \"position\": 8}, {\"title\": \"A Guide to Getting Around in Mahabaleshwar\", \"link\": \"https://www.uber.com/global/en/r/cities/mahabaleshwar-maharashtra-in/\", \"displayedLink\": \"https://www.uber.com › mahabaleshwar-maharashtra-in\", \"snippet\": \"Make money in Mahabaleshwar on your schedule with deliveries (where available) or rides—or both. You can use your own car or choose a rental through Uber.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mahabaleshwar festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Mahabaleshwar Weather in February 2026\", \"link\": \"https://www.makemytrip.com/tripideas/mahabaleshwar/mahabaleshwar-weather-in-february\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › mahabaleshw...\", \"snippet\": \"February continues the pleasant winter charm, with temperatures between 12°C and 26°C. The weather remains dry and sunny, with comfortable humidity levels.\", \"position\": 1}, {\"title\": \"Best time to visit Mahabaleshwar\", \"link\": \"https://www.stayvista.com/blog/best-time-to-visit-mahabaleshwar/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"The best time to visit Mahabaleshwar is from November through February. It's because it has the perfect weather conditions that are not too hot ...\", \"date\": \"22 Jul 2024\", \"rating\": 5, \"ratingCount\": 1, \"position\": 2}, {\"title\": \"Best Time to Visit Mahabaleshwar: November to February\", \"link\": \"https://vibrant.holiday/best-time-to-visit-mahabaleshwar\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"Best time to visit Mahabaleshwar: November to February. Strawberry months, what shuts in the monsoon, fog and frost at the points, how to avoid weekend ...\", \"position\": 3}, {\"title\": \"Mahabaleshwar, Maharashtra, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/mahabaleshwar/189475/february-weather/189475\", \"displayedLink\": \"https://www.accuweather.com › february-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 86°. 59°. 2. 86°. 57°. 3. 87° ... Temperatures giving a complete picture of how February weather will actually feel in ...\", \"position\": 4}, {\"title\": \"Best Times to Visit Mahabaleshwar: Festivals & Seasons ...\", \"link\": \"https://www.agoda.com/travel-guides/india/mahabaleshwar/best-times-to-visit-mahabaleshwar-festivals-seasons-guide/\", \"displayedLink\": \"https://www.agoda.com › Travel Guides\", \"snippet\": \"Average temperatures hover between 10°C to 25°C, making it ideal for outdoor activities like trekking and sightseeing. This season is also the ...\", \"date\": \"27 Jan 2025\", \"position\": 5}, {\"title\": \"Mahabaleshwar Crowd Calendar 2026-27\", \"link\": \"https://www.travelmetry.com/destinations/mahabaleshwar/crowd-calendar\", \"displayedLink\": \"https://www.travelmetry.com › ... › Mahabaleshwar\", \"snippet\": \"February 2027: peak rush (80/100), pleasant, about 19°C. Mahabaleshwar is quietest in good weather in February 2027 (crowd score 80/100). by a ...\", \"date\": \"4 days ago\", \"position\": 6}, {\"title\": \"Best Time To Visit Mahabaleshwar\", \"link\": \"https://www.thomascook.in/india-tourism/mahabaleshwar-tourism/best-time-to-visit-mahabaleshwar\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"February 10-32 degrees Dry, windy and cooler. Avg. of 35 degrees high to 15 degrees low. The temperature and weather is perfect for outdoor activities such as ...\", \"position\": 7}, {\"title\": \"Best Time To Visit Mahabaleshwar: Complete Season Guide\", \"link\": \"https://www.cosmicstays.com/explore/mahabaleshwar/best-time-to-visit?srsltid=AY6E9606tMwJO6h-rtSYahivm0-JT03AVXIv-upApElDb_LZbcYJC_0_\", \"displayedLink\": \"https://www.cosmicstays.com › ... › Mahabaleshwar\", \"snippet\": \"Month-by-Month: Best Time To Visit Mahabaleshwar ; February, Cool, 12-26°C, dry, Strawberry season, clear views, horse riding ; March, Warm, 18-30°C, dry ...\", \"position\": 8}, {\"title\": \"Climate & Weather Averages in Mahabaleshwar, ...\", \"link\": \"https://www.timeanddate.com/weather/@12501201/climate\", \"displayedLink\": \"https://www.timeanddate.com › Weather › Mahabaleshwar\", \"snippet\": \"Calendar 2027 · Monthly Calendar · Printable Calendar (PDF) · Add Your Own ... February Climate & Weather Averages in Mahabaleshwar. High Temp: 89 °F. Low Temp ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mahabaleshwar attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Elphinstone Point Timings\", \"link\": \"https://mahabaleshwartourism.in/elphinstone-point-mahabaleshwar\", \"displayedLink\": \"https://mahabaleshwartourism.in › elphinstone-point-mah...\", \"snippet\": \"There is no entry fee to visit Elphinstone Point in Mahabaleshwar. It can be explored by its visitors at any time from 9:00 AM to 6:00 PM on all days.\", \"position\": 1}, {\"title\": \"THE 30 BEST Places to Visit in Mahabaleshwar (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g635749-Activities-Mahabaleshwar_Satara_District_Maharashtra.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Mahabaleshwar\", \"snippet\": \"Attractions & Museums from ₹899 per adult. Mapro Garden, Wax Museum, Wilson Point, Kate's Point, Strawberr... shops were still closed.\", \"position\": 2}, {\"title\": \"20 Places to Visit in Mahabaleshwar in One Day\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-mahabaleshwar-in-one-day\", \"displayedLink\": \"https://www.thrillophilia.com › ... › Mahabaleshwar\", \"snippet\": \"Entry Fee: None Timings: Open 24 hours every day. Entry Fee: None. Timings: 7 am – 7 pm. (Open every day). Entry Fee: Rs 20 per person. Timings: 8 am – 5:30 pm ...\", \"position\": 3}, {\"title\": \"Mahabaleshwar Temple Tickets [2026]\", \"link\": \"https://uk.trip.com/travel-guide/attraction/mahabaleshwar/mahabaleshwar-temple-58278168?poiType=3&scene=gsDestination\", \"displayedLink\": \"https://uk.trip.com › ... › Mahabaleshwar Temple\", \"snippet\": \"Opening hours Open today at 6:00–20:30. Old Mahabaleshwar, Maharashtra 412806, India … 24-Hour Billing | 1–30 Days\", \"position\": 4}, {\"title\": \"Mahabaleshwar Tour Packages\", \"link\": \"https://www.makemytrip.com/holidays-india/mahabaleshwar-travel-packages.html\", \"displayedLink\": \"https://www.makemytrip.com › holidays-india › mahabal...\", \"snippet\": \"There are no entry fees for visitors, while timings range between 05:00 AM-12:00 PM and 04:00 PM-09:00 PM each day. Cameras are allowed, although taking ...\", \"position\": 5}, {\"title\": \"Explore places in Mahabaleshwar, Maharashtra\", \"link\": \"https://www.incredibleindia.gov.in/en/maharashtra/mahabaleshwar\", \"displayedLink\": \"https://www.incredibleindia.gov.in › ... › Maharashtra\", \"snippet\": \"Take a trip to Mahabaleshwar, Maharashtra and explore its stunning landscapes, lush green forests, and breathtaking views. 500-year-old Mahabaleshwar Temple. ...\", \"position\": 6}, {\"title\": \"The best Mahabaleshwar Sightseeing\", \"link\": \"https://www.getyourguide.com/mahabaleshwar-l234964/sightseeing-tc2030/\", \"displayedLink\": \"https://www.getyourguide.com › sightseeing-tc2030\", \"snippet\": \"Day Trip to Mahabaleshwar, Wai, & Panchgani · 10 hours • Pickup available · $75 ; Day Trip to Mahabaleshwar-Panchgani (Guided Full-Day Tour)12 hours • Private ...\", \"rating\": 4.3, \"ratingCount\": 3, \"position\": 7}, {\"title\": \"Mahabaleshwar Entry Fee\", \"link\": \"https://www.facebook.com/fb-answers/mahabaleshwar-entry-fee/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › mahabaleshw...\", \"snippet\": \"The typical rate is ₹1000 per person. Meghalaya's PDEM Waterfall charges ₹50 per person and stays closed on Sundays. ₹5500 per night.\", \"position\": 8}, {\"title\": \"Mahabaleshwar- Things To Do - Places to Visit - Best Time\", \"link\": \"https://go4explore.com/blog/Mahabaleshwar-Things-To-Do-Places-to-Visit-Best%20Time\", \"displayedLink\": \"https://go4explore.com › blog › Mahabaleshwar-Things...\", \"snippet\": \"Timing: Morning 6 o'clock to Evening at 7 o'clock, every day. Entry fee: The entry of Lord Mahabaleshwar Temple is Free. Photography/Videography- Allowed in ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Maharashtra",
+   "city": "Pune",
+   "dest": "Mahabaleshwar",
+   "lang": "Marathi",
+   "d1": "2027-02-27",
+   "d2": "2027-02-28",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "पुणे ते महाबळेश्वर २ दिवसांची सफर",
+   "summary": "पुणे ते महाबळेश्वर या २ दिवसांच्या सहलीचा आनंद घ्या. या प्रवासात तुम्ही कट्स पॉइंट, हॉलीवूड वॅक्स म्युझियम अँड अक्वेरियम, सनराईज पॉइंट महाबळेश्वर, लॉडविक पॉइंट, महाबळेश्वर मंदिर, अंधांनी बनवलेले वॅक्स म्युझियम आणि लिंगमाला वॉटरफॉल पॉइंट येथे भेट देऊ शकता. हे ठिकाण निसर्गप्रेमींसाठी अतिशय सुंदर आहे.",
+   "why_visit": "महाबळेश्वर हे थंड हवेचे ठिकाण असून येथे स्ट्रॉबेरी बागा आणि सुंदर धबधबे आहेत. फेब्रुवारी महिन्यात येथील हवामान अतिशय आल्हाददायक असते. निसर्गरम्य दृश्ये आणि शांतता अनुभवण्यासाठी हे ठिकाण उत्तम आहे.",
+   "weather": "फेब्रुवारीमध्ये येथील तापमान १२°C ते २६°C दरम्यान असते. पाऊस शून्य मिलीमीटर असतो. मागील वर्षीच्या आकडेवारीनुसार, दिवसाचे तापमान १३-२५°C आणि १४-२७°C राहिले होते. हलके स्वेटर आणि जॅकेट सोबत ठेवा.",
+   "packing": [
+    "थंड हवामानासाठी हलके स्वेटर",
+    "चालण्यासाठी आरामदायक शूज",
+    "पावसापासून बचाव करण्यासाठी छत्री",
+    "सनग्लासेस आणि टोपी",
+    "कॅमेरा आणि पॉवर बँक",
+    "औषधे आणि पाण्याची बाटली",
+    "रात्रीसाठी उबदार कपडे"
+   ],
+   "getting_there": [
+    {
+     "mode": "ट्रेन",
+     "option": "पुणे रेल्वे स्थानक ते महाबळेश्वर",
+     "from": "पुणे",
+     "to": "महाबळेश्वर",
+     "duration": "४ तास",
+     "fare": "३०० ते ८०० रुपये",
+     "how": "पुणे रेल्वे स्थानकावर ट्रेनने जा. तेथून महाबळेश्वरसाठी टॅक्सी किंवा बस पकडा. रस्त्याने सुमारे ३ तास लागतात."
+    },
+    {
+     "mode": "बस",
+     "option": "स्वारगेट बस स्थानक ते महाबळेश्वर",
+     "from": "पुणे",
+     "to": "महाबळेश्वर",
+     "duration": "३ ते ४ तास",
+     "fare": "४०० ते ५००० रुपये",
+     "how": "स्वारगेट बस स्थानकातून महाबळेश्वरसाठी बस पकडा. बस प्रवास सुमारे ३ तास चालतो. बस स्थानकावरून हॉटेलपर्यंत चालत जा."
+    }
+   ],
+   "recommended_mode": "बसने प्रवास करणे सर्वात सोयीचे आहे कारण स्वारगेटवरून थेट बस उपलब्ध असते आणि खर्चही कमी येतो. ट्रेनने गेल्यास पुढे रस्ता प्रवास करावा लागतो.",
+   "return_trip": "परतीच्या प्रवासासाठी पुन्हा स्वारगेटवरून बस पकडून पुण्याला परत या. प्रवासासाठी सुमारे ३ ते ४ तास लागतील आणि तिकीट दर ४०० ते ५००० रुपये असेल.",
+   "hotel_reason": "व्हॅलेन्शिया द एक्झॉटिक बुटीक हॉटेल, महाबळेश्वर - प्युअर व्हेज येथे मुक्काम करा. येथे ४.९ रेटिंग आहे. या हॉटेलमध्ये लाउंज, रूफटॉप टेरेस आणि आउटडोअर पूल आहे. तसेच येथे शाकाहारी जेवण मिळते.",
+   "local_transport": [
+    {
+     "mode": "टॅक्सी",
+     "best_for": "हॉटेल ते पॉईंट्स दरम्यान",
+     "cost": "९ ते १७.५ रुपये प्रति किमी"
+    },
+    {
+     "mode": "बाईक रेंटल",
+     "best_for": "स्वतंत्र फिरण्यासाठी",
+     "cost": "१००० ते २००० रुपये"
+    },
+    {
+     "mode": "कॅब",
+     "best_for": "पूर्ण दिवसाची सफर",
+     "cost": "१४५० ते ३००० रुपये"
+    }
+   ],
+   "costs": [
+    {
+     "item": "प्रवास",
+     "amount": 900
+    },
+    {
+     "item": "मुक्काम",
+     "amount": 3000
+    },
+    {
+     "item": "जेवण",
+     "amount": 1500
+    },
+    {
+     "item": "स्थानिक प्रवास",
+     "amount": 500
+    },
+    {
+     "item": "प्रवेश शुल्क",
+     "amount": 300
+    }
+   ],
+   "festivals": "फेब्रुवारी महिन्यात येथे कोणतीही मोठी उत्सव नसतो, पण स्ट्रॉबेरी हंगामाची सुरुवात होते. स्थानिक बाजारपेठेत ताज्या स्ट्रॉबेरी खरेदी करण्याची उत्तम संधी मिळते.",
+   "tips": [
+    "महाबळेश्वरला जाण्यासाठी सकाळी लवकर निघा जेणेकरून ट्रॅफिक टाळता येईल.",
+    "हॉलीवूड वॅक्स म्युझियम अँड अक्वेरियमसाठी तिकीट आधीच तपासा.",
+    "लिंगमाला वॉटरफॉल पॉइंटला जाण्यासाठी चांगल्या शूजची आवश्यकता आहे.",
+    "सूर्योदय पाहण्यासाठी सनराईज पॉइंटवर लवकर पोहोचा.",
+    "स्थानिक टॅक्सी युनियनचे दर आधीच निश्चित करा.",
+    "हॉटेलमध्ये शाकाहारी जेवणाची सोय असल्याची खात्री करा."
+   ]
+  },
+  "days": [
+   {
+    "title": "महाबळेश्वरमधील पहिला दिवस",
+    "note": "संध्याकाळी लॉडविक पॉईंटवर सूर्यास्त पाहिल्यानंतर एमएच१२ मध्ये जेवण करा. दिवसभर फिरल्यामुळे आरामदायी संध्याकाळ घालवा आणि उद्याच्या प्रवासाची तयारी करा.",
+    "cost": "अंदाजे ₹६००० ते ₹८००० प्रति व्यक्ती",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "9:00 AM",
+      "start": 540,
+      "dur": 45,
+      "leg": null,
+      "en": "Valentia The Exotic Boutique Hotel, Mahabaleshwar - Pure Veg",
+      "name": "व्हॅलेंटिया द एक्झॉटिक बुटीक हॉटेल (Valentia The Exotic Boutique Hotel)",
+      "activity": "पुण्याहून ८८ किमीचा प्रवास करून महाबळेश्वरला पोहोचा आणि या हॉटेलमध्ये चेक-इन करा. हे हॉटेल अतिशय शांत असून येथे लाउंज, रूफटॉप टेरेस आणि आउटडोअर पूल आहे. येथील शाकाहारी रेस्टॉरंटमध्ये तुम्हाला उत्तम जेवणाचा आनंद घेता येईल.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "चेक-इन करताना हॉटेलच्या सुविधांची माहिती नक्की घ्या आणि आराम करा.",
+      "rating": 4.9,
+      "ratingCount": 1471,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "A food Affair Resto Mahabaleshwar",
+      "name": "अ फूड अफेअर रेस्टो महाबळेश्वर (A food Affair Resto Mahabaleshwar)",
+      "activity": "दुपारी १२:१० वाजता या रेस्टॉरंटमध्ये जेवणासाठी जा. येथील वातावरण खूप छान आहे आणि येथील खाद्यपदार्थ चविष्ट आहेत. स्थानिक लोकांमध्ये हे रेस्टॉरंट खूप लोकप्रिय असून येथील सेवा उत्कृष्ट आहे.",
+      "travel": "मागील ठिकाणापासून २.० किमी अंतर असून टॅक्सी किंवा ऑटोने १० मिनिटांत पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "दुपारच्या जेवणासाठी येथे लवकर पोहोचा जेणेकरून चांगली जागा मिळेल.",
+      "rating": 4.6,
+      "ratingCount": 2062,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Kates Point",
+      "name": "केट्स पॉईंट (Kates Point)",
+      "activity": "दुपारी १:२० वाजता केट्स पॉईंटला भेट द्या. हा डोंगरावरील पठार असून येथून दरी आणि नदीचे विहंगम दृश्य दिसते. येथे काही कॅफे देखील आहेत जिथे तुम्ही वेळ घालवू शकता.",
+      "travel": "मागील ठिकाणापासून ३.५ किमी अंतर असून टॅक्सी किंवा ऑटोने १० मिनिटांत पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क अंदाजे ₹८९९ ते ₹१००० प्रति प्रौढ आहे, कृपया गेटवर तपासा.",
+      "tip": "सूर्यास्ताचे आणि दरीचे सुंदर फोटो काढण्यासाठी येथे नक्की वेळ द्या.",
+      "rating": 4.6,
+      "ratingCount": 12342,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 80,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "HOLLYWOOD WAX MUSEUM AND AQUARIUM",
+      "name": "हॉलीवूड वॅक्स म्युझियम अँड अक्वेरियम (HOLLYWOOD WAX MUSEUM AND AQUARIUM)",
+      "activity": "दुपारी २:३५ वाजता या म्युझियमला भेट द्या. येथे सेलिब्रिटी, राजकारणी आणि खेळाडूंच्या मेणाच्या मूर्ती पाहायला मिळतात. हे ठिकाण लहान मुलांसाठी आणि कुटुंबासाठी खूप मनोरंजक असून वेळ घालवण्यासाठी उत्तम आहे.",
+      "travel": "मागील ठिकाणापासून ५.० किमी अंतर असून टॅक्सी किंवा ऑटोने १५ मिनिटांत पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क अंदाजे ₹८९९ ते ₹१००० प्रति प्रौढ आहे, कृपया गेटवर तपासा.",
+      "tip": "मूर्तींसोबत फोटो काढण्यासाठी मोबाईल सोबत ठेवा.",
+      "rating": 4.7,
+      "ratingCount": 34195,
+      "hr": "9 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "Sunrise point Mahabaleshwar",
+      "name": "सनराईज पॉईंट महाबळेश्वर (Sunrise point Mahabaleshwar)",
+      "activity": "दुपारी ४:२० वाजता सनराईज पॉईंटला भेट द्या. येथील निसर्गरम्य दृश्ये अतिशय आकर्षक आहेत. दरीतील धुक्याचे आणि हिरव्यागार परिसराचे दर्शन येथे घेता येते.",
+      "travel": "मागील ठिकाणापासून ९.० किमी अंतर असून टॅक्सी किंवा ऑटोने २५ मिनिटांत पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क अंदाजे ₹२० ते ₹१००० प्रति व्यक्ती आहे, कृपया गेटवर तपासा.",
+      "tip": "संध्याकाळच्या वेळी येथील थंड हवेचा आनंद घेण्यासाठी उबदार कपडे सोबत ठेवा.",
+      "rating": 4.6,
+      "ratingCount": 327,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Lodwick Point",
+      "name": "लॉडविक पॉईंट (Lodwick Point)",
+      "activity": "संध्याकाळी ५:४० वाजता लॉडविक पॉईंटला भेट द्या. येथील जंगलातील मार्ग अतिशय सुंदर असून सूर्यास्ताचे विहंगम दृश्य येथे दिसते. टेकड्या आणि दरींचे सौंदर्य अनुभवण्यासाठी हे ठिकाण आदर्श आहे.",
+      "travel": "मागील ठिकाणापासून ७.० किमी अंतर असून टॅक्सी किंवा ऑटोने २० मिनिटांत पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क अंदाजे ₹२० प्रति व्यक्ती आहे, कृपया गेटवर तपासा.",
+      "tip": "सूर्यास्ताचे सुंदर दृश्य पाहण्यासाठी येथे शांतपणे वेळ घालवा.",
+      "rating": 4.4,
+      "ratingCount": 5211,
+      "hr": "7 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:15 PM",
+      "start": 1155,
+      "dur": 60,
+      "leg": {
+       "km": 4.5,
+       "min": 15
+      },
+      "en": "MH12 Pav Bhaji",
+      "name": "एमएच१२ पव भजी (MH12 Pav Bhaji)",
+      "activity": "रात्री ७:१५ वाजता या फास्ट फूड रेस्टॉरंटमध्ये रात्रीच्या जेवणासाठी जा. येथील पव भजी अतिशय प्रसिद्ध आणि चविष्ट आहे. दिवसभराच्या फिरल्यानंतर गरम जेवणाचा आनंद घेण्यासाठी हे ठिकाण उत्तम आहे.",
+      "travel": "मागील ठिकाणापासून ४.५ किमी अंतर असून टॅक्सी किंवा ऑटोने १५ मिनिटांत पोहोचता येते.",
+      "dish": "व्हेज पव भजी, मिसळ",
+      "price": "अंदाजे ₹३०० ते ₹५००",
+      "fee": "",
+      "tip": "रात्रीच्या जेवणासाठी येथे लवकर पोहोचा आणि गरम पव भजीचा आस्वाद घ्या.",
+      "rating": 4.7,
+      "ratingCount": 1606,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "महाबळेश्वर दर्शन आणि निसर्गरम्य स्थळे",
+    "note": "आजचा दिवस निसर्गरम्य स्थळांच्या भेटीने भरलेला आहे. संध्याकाळी हॉटेलमध्ये आराम करा आणि उद्याच्या प्रवासाची तयारी करा. हवामान थंड असल्याने हलके कपडे सोबत ठेवा.",
+    "cost": "अंदाजे ₹२५०० ते ₹३००० प्रति व्यक्ती",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:20 AM",
+      "start": 500,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Cafe Peter Mahabaleshwar",
+      "name": "Cafe Peter Mahabaleshwar (कॅफे पीटर महाबळेश्वर)",
+      "activity": "येथे तुम्ही नाश्त्याचा आनंद घेऊ शकता. हे कॅफे अतिशय सुंदर ठिकाणी असून तिथले वातावरण शांत आणि प्रसन्न आहे, ज्यामुळे दिवसाची सुरुवात चांगल्या प्रकारे होते.",
+      "travel": "हॉटेलवरून ५.५ किमी अंतरावर असून टॅक्सी किंवा ऑटोने सुमारे २० मिनिटांचा प्रवास आहे. अंदाजे भाडे ₹१०० ते ₹१५०.",
+      "dish": "व्हेज पॅनकेक, ऑम्लेट",
+      "price": "₹३००",
+      "fee": "",
+      "tip": "येथे लवकर पोहोचा कारण शनिवार व रविवार गर्दी असू शकते.",
+      "rating": 4.6,
+      "ratingCount": 5290,
+      "hr": "7:30 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:40 AM",
+      "start": 580,
+      "dur": 60,
+      "leg": {
+       "km": 6.5,
+       "min": 20
+      },
+      "en": "Mahabaleshwar Temple",
+      "name": "Mahabaleshwar Temple (महाबळेश्वर मंदिर)",
+      "activity": "हे ५०० वर्षे जुने हिंदू मंदिर आहे. येथे भगवान महाबळेश्वर यांचे दर्शन घेता येते. मंदिराची वास्तुकला आणि आध्यात्मिक शांतता अनुभवण्यासाठी हे ठिकाण खूप महत्त्वाचे आहे.",
+      "travel": "कॅफेवरून ६.५ किमी अंतरावर असून टॅक्सी किंवा ऑटोने सुमारे २० मिनिटांचा प्रवास आहे. अंदाजे भाडे ₹१०० ते ₹१५०.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश मोफत आहे.",
+      "tip": "मंदिराच्या आवारात शांतता राखा आणि योग्य पोशाख घाला.",
+      "rating": 4.7,
+      "ratingCount": 14719,
+      "hr": "6 AM–8:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:30 AM",
+      "start": 690,
+      "dur": 80,
+      "leg": {
+       "km": 17.5,
+       "min": 50
+      },
+      "en": "Wax Museum made by blind",
+      "name": "Wax Museum made by blind (मेकर्स ब्लाइंड वॅक्स म्युझियम)",
+      "activity": "हे संग्रहालय अंध कारागिरांनी बनवले आहे. येथे मेणाच्या विविध मूर्ती आणि कलाकृती पाहता येतात. ही एक अनोखी आणि प्रेरणादायी कलाकृती असल्याने पर्यटकांना येथे नक्कीच आवडते.",
+      "travel": "मंदिरावरून १७.५ किमी अंतरावर असून टॅक्सी किंवा ऑटोने सुमारे ५० मिनिटांचा प्रवास आहे. अंदाजे भाडे ₹३०० ते ₹४००.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क अंदाजे ₹८९९ प्रति प्रौढ, मुलांसाठी तपासा.",
+      "tip": "मूर्तींचे बारकाईने निरीक्षण करा आणि अंध कारागिरांच्या मेहनतीचे कौतुक करा.",
+      "rating": 4.9,
+      "ratingCount": 1946,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Roots Of India - Mahabaleshwar",
+      "name": "Roots Of India - Mahabaleshwar (रूट्स ऑफ इंडिया - महाबळेश्वर)",
+      "activity": "दुपारच्या जेवणासाठी हे रेस्टॉरंट उत्तम आहे. येथील भारतीय खाद्यपदार्थ अतिशय चविष्ट आणि ताज्या मसाल्यांनी बनवलेले असतात. शांत वातावरणात जेवणाचा आनंद घेण्यासाठी हे ठिकाण योग्य आहे.",
+      "travel": "म्युझियमवरून ७.० किमी अंतरावर असून टॅक्सी किंवा ऑटोने सुमारे २० मिनिटांचा प्रवास आहे. अंदाजे भाडे ₹१०० ते ₹१५०.",
+      "dish": "व्हेज बटर चिकन, नान",
+      "price": "₹५००",
+      "fee": "",
+      "tip": "",
+      "rating": 4.6,
+      "ratingCount": 1718,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 80,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Lingmala Waterfall Point",
+      "name": "Lingmala Waterfall Point (लिंगमाला वॉटरफॉल पॉईंट)",
+      "activity": "हे धबधबे निसर्गरम्य दृश्यांसाठी प्रसिद्ध आहेत. येथे हायकिंग ट्रेल, व्ह्यू पॉईंट्स, बसण्याची जागा आणि पार्किंग उपलब्ध आहे. पावसाळ्यात हे ठिकाण अतिशय सुंदर दिसते, त्यामुळे निसर्गप्रेमींना हे खूप आवडते.",
+      "travel": "रेस्टॉरंटवरून ६.० किमी अंतरावर असून टॅक्सी किंवा ऑटोने सुमारे २० मिनिटांचा प्रवास आहे. अंदाजे भाडे ₹१०० ते ₹१५०.",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क अंदाजे ₹२० प्रति व्यक्ती, तपासा.",
+      "tip": "पावसाळ्यात येथे पाणी जास्त असते, त्यामुळे काळजीपूर्वक ट्रेक करा.",
+      "rating": 4.5,
+      "ratingCount": 3896,
+      "hr": "8 AM–5:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Valentia The Exotic Boutique Hotel, Mahabaleshwar - Pure Veg",
+      "name": "Valentia The Exotic Boutique Hotel, Mahabaleshwar - Pure Veg (व्हॅलेंटिया द एक्झॉटिक बुटीक हॉटेल, महाबळेश्वर - शुद्ध शाकाहारी)",
+      "activity": "या हॉटेलमध्ये चेक इन केल्यानंतर तुम्ही लॅउंज, रूफटॉप टेरेस आणि आउटडोअर पूलचा आनंद घेऊ शकता. येथे शुद्ध शाकाहारी रेस्टॉरंट देखील आहे. दिवसभराच्या फिरल्यानंतर विश्रांती घेण्यासाठी हे हॉटेल अतिशय आरामदायक आहे.",
+      "travel": "वॉटरफॉलवरून १.० किमी अंतरावर असून टॅक्सी किंवा ऑटोने सुमारे १० मिनिटांचा प्रवास आहे. अंदाजे भाडे ₹५० ते ₹१००.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "हॉटेलच्या पूलजवळ वेळ घालवा आणि संध्याकाळचा आनंद घ्या.",
+      "rating": 4.9,
+      "ratingCount": 1471,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 25,
+     "lo": 13,
+     "mm": 0
+    },
+    {
+     "hi": 27,
+     "lo": 14,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Valentia The Exotic Boutique Hotel, Mahabaleshwar - Pure Veg",
+    "rating": 4.9,
+    "ratingCount": 1471,
+    "address": "Panchgani - Mahabaleshwar Rd, Mala Colony, Metgutad, Maharashtra 412806, India",
+    "phone": "+91 78077 80716",
+    "website": "https://www.hotelvalentia.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiSJJLT3vlGoHYh3TXeBfSZxikUKKkDhuoxW1xY1E6kKeoVSVGbNLZ0Qc4IhbF3FFgk9EQutT5BJTFEzTM6ZvIp9XYkewDekMkGLvpXHkZ-YXC2qsK2vYGbh0rsVJBfC7DKDfc2",
+    "type": "Hotel"
+   },
+   {
+    "title": "Khushi River Side Resort & Spa",
+    "rating": 4.8,
+    "ratingCount": 1472,
+    "address": "Bus Stop, WMPM+GJ9 Main Road Near Nakinda, Veena Lake Road, Mahabaleshwar, Maharashtra 412806, India",
+    "phone": "+91 96977 07575",
+    "website": "http://www.khushiresort.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj_b_B-gAkn4PBHN3WPnbYrIYENI22ec1EVRuc8UgXauW4RhgMMCYEFEJb0SyUdvRy1l0V84pAiN3urtPnD_GaVNTJJjVUkMEg2Aa8LMjrtGNid1_Rxf_PpahT3LWhkFGSnzoLrhg",
+    "type": "Hotel"
+   },
+   {
+    "title": "La Serene Resort & Spa",
+    "rating": 4.6,
+    "ratingCount": 3349,
+    "address": "Panchgani - Mahabaleshwar Rd, Mahabaleshwar, Maharashtra 412806, India",
+    "phone": "+91 94049 29492",
+    "website": "http://lasereneresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WimavCpWIwFiVs3ItrjHFocH9PykUQ7lw0xfriVPBADcdZ2ux5m5IyPC7ROOYUhmy19egwo9qICnMlr4KP5C8QiA114dSV-z16HUQx85FTWHO_oa4ji9VNh9m1MxD1UkmL_HVFNVw",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Rahi Forest View, Mahabaleshwar",
+    "rating": 4.6,
+    "ratingCount": 1568,
+    "address": "Lingmala Waterfall Road, off Panchgani - Mahabaleshwar Road, Mahabaleshwar, Maharashtra 412806, India",
+    "phone": "+91 2168 299 019",
+    "website": "https://www.rahihotels.com/rahi-forest-view-mahabaleshwar/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhdaakBZZPxB13e3wS5c62sJRTZ0AUXweZvl4Z-PwMph5cKcblGFMx2X5IYopsqcfoh0OzvT7qXl21ShsinRqSaUxxPPirkOjEmIyEc4j4PMlwOKz0psKhhkZ4OFwzGJuPqR0r0h6EGah4",
+    "type": "Hotel"
+   },
+   {
+    "title": "Forest Arch Resort",
+    "rating": 4.7,
+    "ratingCount": 442,
+    "address": "Survey No. 7, Old Mahabaleshwar Rd, near Saba Garden, Mahabaleshwar, Maharashtra 412806, India",
+    "phone": "+91 89996 46998",
+    "website": "https://www.forestarchresort.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjEPRS_GevuoelYfVSuxcvsr0zj82ivcWWTfKV1rh8C7zYItvBs8ewmsZp5NWuGSiyvTIDBgoVTfwbhxmhntk7Uwup82-4JbJbGq1ah91G2Hrtx6N4ZUJEgzq1_-pMUc29KMROKFsNzKOiA",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Pune to Mahabaleshwar - Multiple Options To Reach By ...",
+    "https://www.makemytrip.com/routeplanner/pune-mahabaleshwar.html"
+   ],
+   [
+    "Pune to Mahabaleshwar Bus – Book from 53 Buses ...",
+    "https://www.redbus.in/bus-tickets/pune-to-mahabaleshwar"
+   ],
+   [
+    "Cheap Flights to Mahabaleshwar - Book your flight tickets ...",
+    "https://www.expedia.co.in/Cheap-Flights-To-Mahabaleshwar.d6126712.Travel-Guide-Flights"
+   ],
+   [
+    "Cheap Flights to Mahābaleshwar - Skyscanner",
+    "https://www.skyscanner.co.in/flights-to/32652773/cheap-flights-to-mahabaleshwar.html"
+   ],
+   [
+    "Pune to Mahabaleshwar Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/pune-mahabaleshwar-bus-ticket-booking.html"
+   ],
+   [
+    "Pune to Mahabaleshwar Bus – Book from 53 Buses ...",
+    "https://www.redbus.in/bus-tickets/pune-to-mahabaleshwar"
+   ],
+   [
+    "Taxi Services In Mahabaleshwar Near You | New Cabs & ...",
+    "https://www.makemytrip.com/car-rental/mahabaleshwar-city-cabs.html"
+   ],
+   [
+    "Popular Cab Service in Mahabaleshwar At ₹9/km",
+    "https://hurryupcabs.com/cabs/mahabaleshwar"
+   ],
+   [
+    "Mahabaleshwar Weather in February 2026",
+    "https://www.makemytrip.com/tripideas/mahabaleshwar/mahabaleshwar-weather-in-february"
+   ],
+   [
+    "Best time to visit Mahabaleshwar",
+    "https://www.stayvista.com/blog/best-time-to-visit-mahabaleshwar/"
+   ],
+   [
+    "Elphinstone Point Timings",
+    "https://mahabaleshwartourism.in/elphinstone-point-mahabaleshwar"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Mahabaleshwar (2026)",
+    "https://www.tripadvisor.in/Attractions-g635749-Activities-Mahabaleshwar_Satara_District_Maharashtra.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 88
+ }
+}

@@ -1,0 +1,524 @@
+{
+ "case": "Mysuru to Coorg 2d Kannada",
+ "version": "v3.0",
+ "at": "2026-12-25T22:00:24",
+ "ok": true,
+ "seconds": 8.3,
+ "retries": 1,
+ "errors": [
+  "day:5_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 54.3,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 1,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 1,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Taj Madikeri Resort & Spa, Coorg\", \"1st Monnangeri, Post, Galibeedu, Madikeri, Karnataka 571202, India\", \"High-end hideaway surrounded by rainforest, plus 4 restaurants, an outdoor pool & a spa.\"], [\"Coorg Marriott Resort & Spa\", \"Somwarpet Rd, Post, Makkanduru, Madikeri, Karnataka 571201, India\", \"Chic rooms & villas in a refined hotel featuring 2 restaurants, a spa & a pool, plus forest views.\"], [\"Coorg Wilderness Resort & Spa\", \"Virajpet Main Road, Mekeri, Karnataka 571201, India\", \"\"], [\"Gateway Coorg\", \"1st, Monnageri, Galibeedu, Karnataka 571202, India\", \"Warmly furnished rooms in an upscale hotel offering dining, an outdoor pool & a spa, plus a dog run.\"], [\"The Ibnii\", \"123 Ibnivalavadi Village, Boikeri, Madikeri, Madikeri, Karnataka 571201, India\", \"Serene forest property offering cottages & elegant villas with plunge pools, plus dining & a spa.\"], [\"Indo Asia Heritage, Coorg\", \"1st, 50/3, Taluk, Monnageri, Galibeedu, Karnataka 571202, India\", \"Relaxed hotel with thatched cottages & laid-back suites, plus a restaurant, a pool & a spa.\"], [\"Greenpark Resort and Spa, Madikeri, Coorg\", \"Karnangeri, Madikeri, Karnangeri, Karnataka 571201, India\", \"\"], [\"Ibnisprings Chalets Madikeri Coorg\", \"Ibnivalavadi Rural, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Gavadana\", \"Mekeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Hillscape Resort | Luxury Resort in Madikeri, Coorg | Premium Stay Amidst the Hills\", \"Near, Neerkoli Road, Siddapura, Madikeri, Kaggodlu, Karnataka 571248, India\", \"\"], [\"Treebo Vrindavan, Madikeri\", \"Somwarpet, Road, near Welcome Arch, Sampigekatte, Madikeri, Karnataka 571201, India\", \"Simply furnished rooms with balconies in an unpretentious hotel offering complimentary breakfast.\"], [\"Akshaya Homestay\", \"14th Block, Old, Rifle Range, Karnangeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Anahata Coorg\", \"CMGG+Q5, Monnageri, Made, Karnataka 571201, India\", \"\"], [\"Coorg Jungle Mist\", \"Survey No. 47/49, Mekeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Ibbani Cadu Estate Homestay - Madikeri, Coorg\", \"Ibbanibelavadi, Taluk, Madikeri, Kadagadal, Karnataka 571201, India\", \"\"], [\"Coorg Hill View Home Stay\", \"Chamaraja Villa, Opp, Gate Road, Dechur, Madikeri, Karnataka 571201, India\", \"\"], [\"KK RESIDENCES\", \"Subramanyanagar, Karnangeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Hasu Stay\", \"Sampige Katte, Kannanda Bane, Madikeri, Karnataka 571201, India\", \"\"], [\"Silver Brook Estate Coorg Homestay\", \"Kadagadal Village, Madikeri, Coorg, KA, Karnataka 571248, India\", \"Elegantly furnished rooms in a tranquil guesthouse set on a coffee & pepper plantation.\"], [\"COORG ASHOK PALACE\", \"CPGQ+6X4, Daswal St, Mahadevpet, Madikeri, Karnataka 571201, India\", \"\"], [\"Taj Madikeri Resort & Spa, Coorg\", \"1st Monnangeri, Post, Galibeedu, Madikeri, Karnataka 571202, India\", \"High-end hideaway surrounded by rainforest, plus 4 restaurants, an outdoor pool & a spa.\"], [\"Coorg Marriott Resort & Spa\", \"Somwarpet Rd, Post, Makkanduru, Madikeri, Karnataka 571201, India\", \"Chic rooms & villas in a refined hotel featuring 2 restaurants, a spa & a pool, plus forest views.\"], [\"Coorg Wilderness Resort & Spa\", \"Virajpet Main Road, Mekeri, Karnataka 571201, India\", \"\"], [\"Gateway Coorg\", \"1st, Monnageri, Galibeedu, Karnataka 571202, India\", \"Warmly furnished rooms in an upscale hotel offering dining, an outdoor pool & a spa, plus a dog run.\"], [\"The Ibnii\", \"123 Ibnivalavadi Village, Boikeri, Madikeri, Madikeri, Karnataka 571201, India\", \"Serene forest property offering cottages & elegant villas with plunge pools, plus dining & a spa.\"], [\"Indo Asia Heritage, Coorg\", \"1st, 50/3, Taluk, Monnageri, Galibeedu, Karnataka 571202, India\", \"Relaxed hotel with thatched cottages & laid-back suites, plus a restaurant, a pool & a spa.\"], [\"Ibnisprings Chalets Madikeri Coorg\", \"Ibnivalavadi Rural, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Gavadana\", \"Mekeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Hillscape Resort | Luxury Resort in Madikeri, Coorg | Premium Stay Amidst the Hills\", \"Near, Neerkoli Road, Siddapura, Madikeri, Kaggodlu, Karnataka 571248, India\", \"\"], [\"Anahata Coorg\", \"CMGG+Q5, Monnageri, Made, Karnataka 571201, India\", \"\"], [\"Akshaya Homestay\", \"14th Block, Old, Rifle Range, Karnangeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Jungle Mist\", \"Survey No. 47/49, Mekeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Treebo Vrindavan, Madikeri\", \"Somwarpet, Road, near Welcome Arch, Sampigekatte, Madikeri, Karnataka 571201, India\", \"Simply furnished rooms with balconies in an unpretentious hotel offering complimentary breakfast.\"], [\"Capitol Village Resort\", \"5th Kilometer Road, Siddapura, Kadagadal, Karnataka 571248, India\", \"\"], [\"Hasu Stay\", \"Sampige Katte, Kannanda Bane, Madikeri, Karnataka 571201, India\", \"\"], [\"KK RESIDENCES\", \"Subramanyanagar, Karnangeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Hill View Home Stay\", \"Chamaraja Villa, Opp, Gate Road, Dechur, Madikeri, Karnataka 571201, India\", \"\"], [\"The Cliff Edge Coorg Hotel\", \"Block No. 16, 536/2, Mangaladevinagar, Madikeri, Karnataka 571201, India\", \"Unassuming rooms with balconies & desks, in a low-key hotel featuring a restaurant.\"], [\"Dream Garden\", \"CPF2+2W9, Katakeri, Madikeri, Karnataka 571201, India\", \"\"], [\"VIVIPRA HABITAT, Coorg\", \"Biligeri junction, Mekeri, Karnataka 571201, India\", \"\"], [\"Raintree Restaurants\", \"Pension Lane, behind Town Hall, Madikeri, Karnataka 571201, India\", \"Relaxed venue offering a range of classic & innovative Indian dishes, plus terrace seating.\"], [\"TAWA RESTAURANT | TOP RATED RESTAURANT IN COORG\", \"Hotel Madikeri Heritage Daswal, Cross, Road, Madikeri, Karnataka 571201, India\", \"\"], [\"The Heritage Table Coorg\", \"Unnamed road, Katakeri, Madikeri, Karnataka 571201, India\", \"\"], [\"Silver Oaks Madikeri: Multi Cuisine Restaurant\", \"Convent Road, Bhagavathi Nagar, Madikeri, Karnataka 571201, India\", \"\"], [\"Kailash Parbat- Pure Vegetarian Restaurant\", \"General Thimmayya Main Road, Road, opposite Shanthi Church, Mysore, Madikeri, Karnataka 571201, India\", \"\"], [\"Stone Hill 1959 cafe & Restaurant\", \"No 14, near Raja Seat, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Chimmy's Cafe and Roastery\", \"Sampige Katte, Kannanda Bane, Madikeri, Karnataka 571201, India\", \"\"], [\"Mask: Multi Cuisine Restaurant, Coorg\", \"50/3, 1st, Taluk, Monnageri, Galibeedu, Karnataka 571202, India\", \"\"], [\"Coorg Cuisine\", \"Main, Bus Stand Rd, opposite Post Office, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"KA12 Choice Cafe and Restaurant\", \"Junior, College Rd, Mahadevpet, Madikeri, Karnataka 571201, India\", \"\"], [\"BELLI’S restaurant\", \"K S T R C Depot, , Near K.S.R.T.C. Bus Stand, G.T. Circle, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Grills N Chills | Authentic Arabic Resto Cafe in Madikeri\", \"Basement, Coorg center, Kannanda Bane, Madikeri, Karnataka 571201, India\", \"\"], [\"Paakashala Madikeri\", \"No 10-1-10-11 Block No 11 Survey No-390/6, P2, Kohinoor Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Tiger Tiger\", \"Raja Seat Road, Near Rajdarshan Hotel, Madikeri, Karnataka 571201, India\", \"\"], [\"Thaliya - Traditional Kodava Restaurant\", \"Brahmins Valley, Temple Rd, above New Redfern, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Nammura Mane Oota\", \"GT Rd, near Shanthi Church, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Bandhiraaa\", \"Madikeri Fort, Janatha bazar, Madikeri, Karnataka 571201, India\", \"\"], [\"D Shetty's Cafe\", \"CPHQ+VF4, Mahadevpet, Madikeri, Karnataka 571201, India\", \"\"], [\"Greens Naati Style\", \"Convent Junction, near New Taluk office, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Gate Family Restaurant\", \"Perumbadi, Near, Kannur - Mattannur - Coorg Rd, Periambodi Toli, Forest Chekpost, Arji, Karnataka 571218, India\", \"Family-friendly eatery offering global dishes, views of the countryside & a shop selling coffee.\"], [\"Stone Hill 1959 cafe & Restaurant\", \"No 14, near Raja Seat, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Big Cup Cafe\", \"Flagship Café & Roastery, Mysore - Madikeri Rd, Sampigekatte, Kannanda Bane, Madikeri, Karnataka 571201, India\", \"Relaxed, eco-friendly venture with a terrace offering carefully sourced coffee & classic cafe fare.\"], [\"The Wheel café, Madikeri, Coorg\", \"Vanadeep, near Crystal Hall, Madikeri, Karnataka 571201, India\", \"\"], [\"Yellowgate cafe and bistro\", \"Yellowgate cafe and bistro, Mangalore - Mysore Hwy, near Katekeri, junction, Madikeri, Katakeri, Karnataka 571201, India\", \"\"], [\"Ainmane Café & Speciality Store\", \"Cauvery Building, College Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Agastya Coffee Cafe & Store, Madikeri\", \"CPFR+RGQ, Guddemane Appaiah Gowda Rd, opposite Government PU College, Dechoor, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Tender Cafe\", \"Road, Karavale Badaga, Galibeedu, Madikeri, Karnataka 571202, India\", \"\"], [\"Beans N Brews At Raintree\", \"Rain Tree Restaurant, behind Town Hall, Madikeri, Karnataka 571201, India\", \"\"], [\"Wintercafecoorg\", \"NH 275, Boikeri, Ibnivalavadi, Post, Ibnivalvadi Rural, Karnataka 571201, India\", \"\"], [\"Tiger Tiger\", \"Raja Seat Road, Near Rajdarshan Hotel, Madikeri, Karnataka 571201, India\", \"\"], [\"Grills N Chills | Authentic Arabic Resto Cafe in Madikeri\", \"Basement, Coorg center, Kannanda Bane, Madikeri, Karnataka 571201, India\", \"\"], [\"Greens Naati Style\", \"Convent Junction, near New Taluk office, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"New Freemans Family Restaurant & Bakers\", \"GT Rd, opp. to Shanthi Church, near East End Petrol Bunk, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Coffee Blossom Restaurant\", \"Club Mahindra Resort - Madikeri - Coorg, Karnataka, Karavale Badaga, Madikeri, Karnataka 571202, India\", \"\"], [\"BELLI’S restaurant\", \"K S T R C Depot, , Near K.S.R.T.C. Bus Stand, G.T. Circle, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Coorg Cuisine\", \"Main, Bus Stand Rd, opposite Post Office, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Thaliya - Traditional Kodava Restaurant\", \"Brahmins Valley, Temple Rd, above New Redfern, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Kimberly Coorg\", \"beside Rajaseat, Rajaseat, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Alpha the cafe\", \"saalumarada, thimmakka park, near ambedkar bhavana, Madikeri, Karnataka 571201, India\", \"\"], [\"Raintree Restaurants\", \"Pension Lane, behind Town Hall, Madikeri, Karnataka 571201, India\", \"Relaxed venue offering a range of classic & innovative Indian dishes, plus terrace seating.\"], [\"Raja Seat Garden\", \"Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Abbi Waterfall\", \"Abbey Falls Rd, Kalakeri Nidugane, Karnataka 571202, India\", \"\"], [\"COORG WHEEL TAXI\", \"near royal biryani centre, Mahadevpet, Madikeri, Karnataka 571201, India\", \"\"], [\"Madikeri Retaining Wall\", \"CPFQ+3HP, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Starscapes Observatory and Experience Centre\", \"Celestial Escapades, 9/8, Vidyanagara, Karavale Badaga, Madikeri, Karnataka 571202, India\", \"\"], [\"Coorg Tourist Places - cab booking, bangalore to coorg tour\", \"Umesh B.S s/o Sheshappa B.U, K H B Colony AL 18 FMC College Post, Madikeri, Karnataka 571201, India\", \"\"], [\"Mandalpatti / Mugilpete Peak\", \"Mandalpatti Rd, Madikeri, Kalur, Karnataka 571202, India\", \"Views over hills, wildflowers & swirling clouds from a peak on a popular hiking & 4x4 driving route.\"], [\"Taxitaxi\", \"Mahadevpet, Madikeri, Karnataka 571201, India\", \"\"], [\"Shri Omkareshwara Swamy Temple, Madikeri\", \"CPCR+6GF, Temple Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Raja's Seat, Coorg - Ticket Counter\", \"Raja Seat Premisses, Raja Seat Road, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Madikeri Fort\", \"Madikeri Fort, Fort Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"Museum in a historic 17th-century fort & palace with 2 whimsical elephant sculptures.\"], [\"Government Museum -Madikeri\", \"Madikeri Fort, Fort Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Gaddige - Raja's Tomb, Madikeri\", \"CPPQ+6XR, 7/73(1, SH27, Mahadevpet, Madikeri, Karnataka 571201, India\", \"Hilltop site from the 1800s with 3 royal tombs with ornately entrances, plus gardens & city views.\"], [\"Madikeri Fort\", \"Madikeri Fort, Fort Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"Museum in a historic 17th-century fort & palace with 2 whimsical elephant sculptures.\"], [\"Mandalpatti / Mugilpete Peak\", \"Mandalpatti Rd, Madikeri, Kalur, Karnataka 571202, India\", \"Views over hills, wildflowers & swirling clouds from a peak on a popular hiking & 4x4 driving route.\"], [\"Government Museum -Madikeri\", \"Madikeri Fort, Fort Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"General Thimmaiah Memorial Madikeri\", \"CP9V+897, GT Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Shri Omkareshwara Swamy Temple, Madikeri\", \"CPCR+6GF, Temple Rd, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Raja Seat Garden\", \"Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"Mallalli Waterfalls\", \"Kumaralli, Karnataka 571236, India\", \"Scenic natural hiking area offering multi-tiered waterfalls set amid lush scenery.\"], [\"Starscapes Observatory and Experience Centre\", \"Celestial Escapades, 9/8, Vidyanagara, Karavale Badaga, Madikeri, Karnataka 571202, India\", \"\"], [\"Abbi Waterfall\", \"Abbey Falls Rd, Kalakeri Nidugane, Karnataka 571202, India\", \"\"], [\"View point of Kodagu Institute of Medical Science\", \"Bhagavathi Temple Rd, Bhagavathi Nagar, Madikeri, Karnataka 571202, India\", \"\"], [\"Irpu Waterfalls - Brahmagiri\", \"Brahmagiri range, Kurchi, Karnataka 571217, India\", \"Scenic area featuring a waterfall with a natural pool & a walking path in a jungle-like locale.\"], [\"Greenway Coffee Island plantation tour\", \"Green way coffee island Nature walk, 7th, Mysore Bangalore road, 7 Th Hosakote, Karnataka 571237, India\", \"\"], [\"Namdroling Monastery Golden Temple\", \"Arlikumari, Aralikumari, Karnataka 571104, India\", \"Prominent Tibetan Buddhist monastery with large statues, frequent ceremonies & 5,000 monks & nuns.\"], [\"Sri Omkareshwar Temple Park\", \"CPCV+646, Stuart Hill, Madikeri, Karnataka 571201, India\", \"\"], [\"World Coffee Museum, Coorg\", \"GOLD COFFEE ESTATE, Madikeri, Katakeri, Karnataka 571201, India\", \"\"], [\"Kotē Abbey Waterfalls\", \"GPCQ+VPC, Kote Abbe Falls, Karnataka 571251, India\", \"\"], [\"The Vintage Cars Museum - Coorg\", \"Mubarak Estate Nellihudikeri, Dist, Siddapura, Karnataka 571253, India\", \"\"], [\"Coorg Hanging bridge\", \"CWPF+RWR, Basavanahalli, Karnataka 571234, India\", \"\"], [\"Talakaveri Temple\", \"Tala Kaveri, Cherangala, Karnataka 571247, India\", \"At this famous Hindu temple, visitors can bathe in the spring waters of the holy river Kaveri.\"], [\"Mathanda Aiyappa view point\", \"CP7Q+747 The Greater Raja's Seat, Madikeri, Karnataka 571201, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Mysuru to Coorg train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Mysore to Coorg train name number departure time duration fare\"}, \"organic\": [{\"title\": \"Mysore To Coorg Trains | Book From 3 Trains, Timetable, ...\", \"link\": \"https://www.makemytrip.com/railways/mysore-coorg-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like GOLGUMBAZ EXP, which departs from at 15:45 and reaches by 09:15 in approximately 17:30hrs. Having this daily train timing and ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Mysore to Coorg Trains | 3 Trains with Timings, Price and ...\", \"link\": \"https://www.redbus.in/train-tickets/mysore-to-coorg-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Mysore to Coorg Train Overview ; Mysore to Coorg Duration. 18h 09m ; Total number of trains running from Mysore to Coorg. 3 ; Number of trains during the day. 3.\", \"position\": 2}, {\"title\": \"Mysore to Coorg Trains - Book from 3 Trains\", \"link\": \"https://www.goibibo.com/trains/mysore-to-coorg-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 16535 - GOLGUMBAZ EXP is the quickest option, taking just 15 hrs 35 mins ; it departs from Mysore Junction(MYS) at 03:45 PM. For early travelers, the first ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 3}, {\"title\": \"How can I travel from the Mysore Railway Station to Coorg ...\", \"link\": \"https://www.quora.com/How-can-I-travel-from-the-Mysore-Railway-Station-to-Coorg-either-by-a-Volvo-Bus-or-a-cab\", \"displayedLink\": \"30+ answers  ·  8 years ago\", \"snippet\": \"How can I travel from the Mysore Railway Station to Coorg either by a Volvo Bus or a cab?\", \"date\": \"8 years ago\", \"sitelinks\": [{\"title\": \"33 answers\", \"link\": \"https://www.quora.com/How-can-I-travel-from-the-Mysore-Railway-Station-to-Coorg-either-by-a-Volvo-Bus-or-a-cab?top_ans=92903864\"}], \"position\": 4}, {\"title\": \"Mysore to Coorg Distance: Road, Bus, Train Guide 2026\", \"link\": \"https://haveliulfatrai.com/mysore-to-coorg-distance/\", \"displayedLink\": \"https://haveliulfatrai.com › mysore-to-coorg-distance\", \"snippet\": \"Mysore to Coorg distance is 117–125 km. Compare road, KSRTC bus and train-plus-road options, fares and times, then plan your trip.\", \"date\": \"17 Nov 2026\", \"position\": 5}, {\"title\": \"Mysore to Coorg: Distance, Route, Bus & Taxi | Amanvana\", \"link\": \"https://www.amanvanaspa.com/the-amanvana-blog-a-guide-to-coorg/mysore-to-coorg.html\", \"displayedLink\": \"https://www.amanvanaspa.com › mysore-to-coorg\", \"snippet\": \"Mysore to Coorg is about 90 km and 2 hours by road to Kushalnagar. The route through Hunsur, buses, taxis, trains and the Golden Temple stop on the way.\", \"position\": 6}, {\"title\": \"Mysuru to Coorg: Travel Cost, Taxi, Bus & Train\", \"link\": \"https://www.trypdeals.com/route/mysuru-to-coorg/\", \"displayedLink\": \"https://www.trypdeals.com › Routes\", \"snippet\": \"Plan your trip from Mysuru to Coorg with route details, distance and estimated cost. Check taxi, bus and train fares, travel time and key stops.\", \"position\": 7}, {\"title\": \"Mysore to Coorg Tour Packages, Coorg ...\", \"link\": \"https://coorgtourism.co.in/mysore-to-coorg-tour-packages\", \"displayedLink\": \"https://coorgtourism.co.in › mysore-to-coorg-tour-packa...\", \"snippet\": \"Mysore to Coorg Tour Packages, Coorg Package from Mysore with Price & Itinerary ... Best Time to visit Coorg / Madikeri. Accomodation at Madikeri. Top 12 ...\", \"position\": 8}, {\"title\": \"MYSORE JN (MYS) to KOCHI (CHTX) Trains\", \"link\": \"https://www.railyatri.in/mysore-jn-to-kochi-trains\", \"displayedLink\": \"https://www.railyatri.in › mysore-jn-to-kochi-trains\", \"snippet\": \"Mysore Jn to Kochi Train Time Table. Train No./Name, Departure, Arrival, Train Status, Duration. 16315 Mysuru - Thiruvananthapuram North (Kochuveli) Express, 13 ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mysuru to Coorg flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"TRAVEL | Evolve Back, Coorg\", \"link\": \"https://www.evolveback.com/evolve-back-coorg/travel.html\", \"displayedLink\": \"https://www.evolveback.com › evolve-back-coorg › travel\", \"snippet\": \"Coorg is just a 235 km (4.5 hour) The Bengaluru–Mysuru Expressway (NH-275) Airport (IXE): 176 km (approximately 4.5 hours by road)\", \"position\": 1}, {\"title\": \"How to Reach Coorg: Nearest Airport and Railway\", \"link\": \"https://www.amanvanaspa.com/the-amanvana-blog-a-guide-to-coorg/how-to-reach-coorg.html\", \"displayedLink\": \"https://www.amanvanaspa.com › how-to-reach-coorg\", \"snippet\": \"Nearest airports to Coorg Mysore (MYQ) About. About 165 km, about 4 hours. About 260 km, about 5.5 hours. Most flights, including from Delhi and Mumbai. call ...\", \"position\": 2}, {\"title\": \"Distance Between Coorg to Mysore Is 112 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-coorg-to-mysore.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Coorg to Mysore by Flight is 91 Kms Travel Time from Coorg to Mysore by Road is 3:36 hrs Nearest Airport in Coorg Bajpe airport (12.34, 75.81)\", \"position\": 3}, {\"title\": \"Mysore to Coorg Distance, Airport Route and Trip Plan\", \"link\": \"https://www.tejastravels.com/blogs/travel-guides/mysore-to-coorg-distance\", \"displayedLink\": \"https://www.tejastravels.com › Blogs\", \"snippet\": \"Mysore to Coorg: quick facts ; From Bangalore airport, 290 km, about 6.5 hr ; Mysore return, About 240 km ; Road, NH 275 ; Goes via, Hunsur, ...\", \"date\": \"26 Nov 2026\", \"position\": 4}, {\"title\": \"How To Reach Coorg by Flights, Train, Air\", \"link\": \"https://www.thomascook.in/india-tourism/coorg-tourism/how-to-reach-coorg\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"For domestic flights, the nearest one is at Mysore, 120 kms from Coorg. The most well-connected airport near Coorg, however, is the Bangalore International ...\", \"position\": 5}, {\"title\": \"Bangalore to Coorg Flights: Fares, Timings & Travel Options\", \"link\": \"https://routechef.com/flights/bangalore-to-coorg\", \"displayedLink\": \"https://routechef.com › flights › bangalore-to-coorg\", \"snippet\": \"Airports & railway gateways for Coorg ; Subrahmanya Road (SBHR), Railway Station, 85.7 km, 2–2.5 hrs ; Kannur Airport (CNN), Airport, 89.4 km, 2–2.5 hrs.\", \"position\": 6}, {\"title\": \"Mysuru Airport To Coorg Distance & Duration\", \"link\": \"https://www.clearcarrental.com/mysuru-airport-to-coorg-distance\", \"displayedLink\": \"https://www.clearcarrental.com › mysuru-airport-to-coo...\", \"snippet\": \"Mysuru Airport to Coorg approximate distance is 124 Kms and takes approximately by road. The roundtrip travel fare would be Approx. Rs 3650 by Tata Indica AC\", \"position\": 7}, {\"title\": \"Nearest Airport to Coorg: Kannur (CNN)\", \"link\": \"https://www.happyfares.in/flights/flights-to-coorg\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-coorg\", \"snippet\": \"The nearest airport to Coorg is Kannur (CNN) in Kerala, about 120 km from Madikeri. Mysuru (MYQ) is about 121 km and Mangaluru (IXE) about 137 ...\", \"date\": \"17 Dec 2026\", \"position\": 8}, {\"title\": \"HOW TO REACH COORG: BY AIR: The nearest airport ...\", \"link\": \"https://www.instagram.com/reel/Da52w1RyOcf/\", \"displayedLink\": \"130+ likes  ·  5 months ago\", \"snippet\": \"HOW TO REACH COORG: BY AIR: The nearest airport to Kodagu is the Mangalore International Airport, located about 140 Km from the city center.\", \"date\": \"5 months ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mysuru to Coorg bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Mysore to Coorg bus and road distance duration fare\"}, \"organic\": [{\"title\": \"Mysore to Coorg Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/mysore-coorg-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Fares start at Rs. 549. Apply code MEGABUS to save more. Easily compare prices, user ratings, departure times, and seat types—all in one place. Experience a ...\", \"rating\": 3.7, \"ratingCount\": 16, \"position\": 1}, {\"title\": \"Mysuru to Coorg Bus – Book from 53 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/mysore-to-coorg\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"You can book affordable bus tickets from Mysuru to Coorg starting from INR 200 - INR 3500.00. The first bus departs at 00:00 while, the last bus ...\", \"date\": \"26 Dec 2025\", \"position\": 2}, {\"title\": \"Mysore to Coorg (Madikeri) KSRTC Bus Timings Today - Fare ...\", \"link\": \"https://kempubus.in/mysore-to-coorg-bus-timetable/\", \"displayedLink\": \"https://kempubus.in › Routes\", \"snippet\": \"Mysore to Coorg KSRTC bus timings today: 27 daily buses, fare ₹166 – ₹623, duration 2-3 hrs. Check live schedule & book.\", \"position\": 3}, {\"title\": \"Mysore to Coorg Bus from ₹200 - Save up to ₹500\", \"link\": \"https://www.abhibus.com/buses/7883/Mysore-Coorg\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The distance by bus is approximately 63 km, and the journey takes around 03:16, depending on road conditions, traffic, and bus type. Ticket prices are about INR ...\", \"position\": 4}, {\"title\": \"Mysore to Coorg Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/mysore-to-coorg-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Buses for the route start at 12:35 AM daily and you can book buses until 11:59 PM for the day. It would take nearly 3h 24m to complete the trip. Choose your ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Mysore to Coorg Tour Packages, Coorg ...\", \"link\": \"https://coorgtourism.co.in/mysore-to-coorg-tour-packages\", \"displayedLink\": \"https://coorgtourism.co.in › mysore-to-coorg-tour-packa...\", \"snippet\": \"It's a beautiful route and doesn't take more than 2 hours to reach Coorg from Mysore. The time taken also depends on the route you take. For instance, it will ...\", \"position\": 6}, {\"title\": \"are there frequent local buses from Mysore to Coorg? I am ...\", \"link\": \"https://www.reddit.com/r/mysore/comments/uhixfr/are_there_frequent_local_buses_from_mysore_to/\", \"displayedLink\": \"10+ comments  ·  4 years ago\", \"snippet\": \"There are plenty of buses run by KSRTC to Coorg (Kushalnagar and Madikeri), atleast one per hour. Just show up at the sub-urban bus stand ...\", \"date\": \"4 years ago\", \"position\": 7}, {\"title\": \"Mysore to Coorg - Multiple Options To Reach By Bus, Cab, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/mysore-coorg.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › mysore-c...\", \"snippet\": \"The recommended way to reach Coorg from Mysore is by Bus which would take approximately 3 hours. The fastest way to reach Coorg from Mysore is by Bus which ...\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Coorg local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bike Rentals in Coorg | Bikes for Rent in Madikeri\", \"link\": \"https://www.royalbrothers.com/coorg/bike-rentals\", \"displayedLink\": \"https://www.royalbrothers.com › coorg › bike-rentals\", \"snippet\": \"Hire licensed bikes including Royal Enfields, Bajaj Avenger, Activa and other 2 wheeler for rent in Coorg. Visit our website for more details.\", \"position\": 1}, {\"title\": \"Vehicle Rental, Van Hire in Coorg\", \"link\": \"https://dir.indiamart.com/coorg/vehicle-rental-services.html\", \"displayedLink\": \"https://dir.indiamart.com › ... › Vehicle Rental\", \"snippet\": \"Vehicle Rental Providers in Coorg, ₹ 3,600/Day Nagarhole Package 8hr. Wide range of cars/cabs/ taxis … available for employ at affordable prices.\", \"position\": 2}, {\"title\": \"Bike Rental in Coorg from ₹299/day\", \"link\": \"https://sukuto.com/bike-rental-in-coorg/\", \"displayedLink\": \"https://sukuto.com › bike-rental-in-coorg\", \"snippet\": \"Rent bikes & scooters in Coorg from ₹299/day — Activa, Pulsar, Royal Enfield & more. ✓Zero deposit ✓Doorstep delivery ✓Instant booking on Sukuto.\", \"position\": 3}, {\"title\": \"Hourly Car Rentals in Coorg (Madikeri) for Local Travel w\", \"link\": \"https://coorgwheels.com/local-car-rental/\", \"displayedLink\": \"https://coorgwheels.com › local-car-rental\", \"snippet\": \"Car Rentals in Coorg (Madikeri) for Local Travel w/ Tariff 8 Hours Coorg Cab Package ・ 8 Hrs / 80 Kms ₹1800 ・ ₹3800 * Including Driver Charges. 120 Kms ₹2200 ...\", \"position\": 4}, {\"title\": \"Vehicle Rental Price List of Coorg Taxi in Virajpet Madikeri, ...\", \"link\": \"https://www.justdial.com/Coorg/Coorg-Taxi-Near-Clock-Tower-Virajpet-Madikeri/9999P8272-8272-170926151204-Y1U8_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Coorg Taxi\", \"snippet\": \"Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and Round Trips. Cab Service ₹3,200 onwards / unit … car rentals, bike rentals,\", \"rating\": 4.9, \"ratingCount\": 167, \"position\": 5}, {\"title\": \"Vehicle Rental in Coorg | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/coorg\", \"displayedLink\": \"https://transrentals.in › coorg\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Coorg. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 6}, {\"title\": \"TopGear Bike Rentals: Bike Rentals in Coorg | Bikes for Rent ...\", \"link\": \"https://topgearbikerentals.com/\", \"displayedLink\": \"https://topgearbikerentals.com\", \"snippet\": \"Safe and Affordable Bike Rentals in Coorg. Phone :+91 8884447142. It offers detailed information about their services, bike options, and rental rates.\", \"position\": 7}, {\"title\": \"local cabs vs hiring a car with driver for entire trip : r/coorg\", \"link\": \"https://www.reddit.com/r/coorg/comments/1ve6key/need_advice_on_transportation_in_coorg_local_cabs/\", \"displayedLink\": \"20+ comments  ·  4 months ago\", \"snippet\": \"I have received a quote of around ₹20,000–20,500 for a car + driver for the entire 5 days (4 nights). The vehicle will stay with us throughout ...\", \"date\": \"4 months ago\", \"sitelinks\": [{\"title\": \"My friends and I are visiting Coorg from June 1st to 3rd ...\", \"link\": \"https://www.reddit.com/r/coorg/comments/1ktju3s/my_friends_and_i_are_visiting_coorg_from_june_1st/\", \"date\": \"6 posts23 May 2025\"}, {\"title\": \"Transportation in Coorg - Reddit\", \"link\": \"https://www.reddit.com/r/coorg/comments/1tpttcv/transportation_in_coorg/\", \"date\": \"7 posts28 May 2026\"}], \"position\": 8}, {\"title\": \"Taxi Services In Coorg Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/coorg-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Looking for a cab in Coorg? Book easily on MakeMyTrip for local travel, airport transfers or outstation trips. Fares start at ₹2140, with options available ...\", \"rating\": 4.5, \"ratingCount\": 145880, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Coorg festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Discover Coorg in February: Coffee Festival & Nature Fun\", \"link\": \"https://www.agoda.com/travel-guides/india/coorg/discover-coorg-in-february-coffee-festival-nature-fun/\", \"displayedLink\": \"https://www.agoda.com › Travel Guides\", \"snippet\": \"February in Coorg is pleasantly cool, with temperatures ranging from 15°C to 25°C. It's an ideal time for outdoor activities and sightseeing.\", \"date\": \"21 Mar 2025\", \"position\": 1}, {\"title\": \"Coorg Weather in February 2026 - Temperature & Climate\", \"link\": \"https://www.makemytrip.com/tripideas/coorg/coorg-weather-in-february\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › coorg-weathe...\", \"snippet\": \"February continues with mild, dry weather and temperatures between 12°C and 28°C. Visitors can enjoy cultural events and local markets showcasing Coorg's rich ...\", \"position\": 2}, {\"title\": \"Best Time to Visit Coorg (Weather, Events, & More)\", \"link\": \"https://www.shortform.com/pages/travel/best-time-to-visit/best-time-to-visit-coorg.html\", \"displayedLink\": \"https://www.shortform.com › pages › travel › best-time...\", \"snippet\": \"Average Temperature: 15°C / 59°F · Days of Rainfall: 2 days · Season: Dry season · Cost: Moderate · Activities: Coffee plantation tours, bird watching, trekking to ...\", \"position\": 3}, {\"title\": \"Best Time to Visit Coorg: Seasons, Festivals & What to Pack\", \"link\": \"https://www.aarikahospitalitys.com/blogs/best-time-to-visit-coorg\", \"displayedLink\": \"https://www.aarikahospitalitys.com › Blogs\", \"snippet\": \"February: clear, cool and busy with festivals … averages around 15°C between late November and February.\", \"date\": \"17 Nov 2026\", \"position\": 4}, {\"title\": \"Coorg (Kodagu) Crowd Calendar 2026-27\", \"link\": \"https://www.travelmetry.com/destinations/coorg-kodagu/crowd-calendar\", \"displayedLink\": \"https://www.travelmetry.com › ... › Coorg (Kodagu)\", \"snippet\": \"Coorg (Kodagu) Crowd Calendar. Coorg (Kodagu) is quietest in good weather in February 2027 (crowd score 75/100). Busiest: October 2027 (100/100). Next long ...\", \"position\": 5}, {\"title\": \"Best time to visit Coorg: a month-by-month guide\", \"link\": \"https://mokhagrove.com/journal/best-time-to-visit-coorg/\", \"displayedLink\": \"https://mokhagrove.com › Journal\", \"snippet\": \"daytime highs from November to February sit between 25 and 28 °C, nights fall to 12 to 16 °C, and rain is rare.\", \"date\": \"11 Oct 2026\", \"position\": 6}, {\"title\": \"India in February 2027: Weather, Festivals & Where to Go\", \"link\": \"https://www.itinerarydiary.com/journal/india-in-february-2027/\", \"displayedLink\": \"https://www.itinerarydiary.com › ... › Destination Guides\", \"snippet\": \"The north is dry and sunny, with days of about 24–27 °C in Delhi, Agra, Jaipur and Varanasi; the winter fog that disrupts December and January ...\", \"date\": \"26 Nov 2026\", \"position\": 7}, {\"title\": \"Best Time to Visit Coorg: October to February\", \"link\": \"https://www.hattieden.com/blogs/best-time-to-visit-coorg-october-to-february\", \"displayedLink\": \"https://www.hattieden.com › blogs › best-time-to-visit-c...\", \"snippet\": \"Coorg's winter runs roughly October through February, with daytime temperatures generally between 15°C and 28°C and cooler mornings and nights,\", \"position\": 8}, {\"title\": \"Best Time to Visit Coorg: A Kushalnagar Month-by- ...\", \"link\": \"https://www.thealtitudehotels.com/blog/best-time-to-visit-coorg-a-kushalnagar-month-by-month-guide\", \"displayedLink\": \"https://www.thealtitudehotels.com › Blog\", \"snippet\": \"The best time to visit Coorg's Kushalnagar side is December to February, when days are warm, nights cool to about 16°C and rain is rare.\", \"date\": \"14 Oct 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Coorg attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Coorg (Kodagu) | Best Places to Visit, Things to Do & ...\", \"link\": \"https://karnatakatourism.org/en/destinations/coorg/\", \"displayedLink\": \"https://karnatakatourism.org › destinations › coorg\", \"snippet\": \"Entry fee, timings & how to reach Entry Fee ₹20 per person | Bathing/Activities: ₹500 - ₹800 per person Timings 9:00 AM - 11:00 AM and 4:30 PM - 5:30 PM\", \"position\": 1}, {\"title\": \"Coorg Darshan Packages with Price & Itinerary\", \"link\": \"https://coorgtourism.co.in/coorg-darshan-packages\", \"displayedLink\": \"https://coorgtourism.co.in › coorg-darshan-packages\", \"snippet\": \"Timings: 12:00 AM – 12:00 AM Entry Fee: ₹50 (Adult), ₹25 (Child) 7. Timings: 6:00 AM – 9:00 AM and 3:00 PM - 5:00 PM. Timings: 9:00 AM – 11:00 AM, 4:30 PM – 5: ...\", \"position\": 2}, {\"title\": \"THE 30 BEST Places to Visit in Kodagu (Coorg) (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g503697-Activities-Kodagu_Coorg_Karnataka.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Kodagu (Coorg)\", \"snippet\": \"Visitors need to pay an entry fee of ₹50 per person to the Forest Department before proceeding further. There is no admission fee. The entry fee is nominal, ...\", \"position\": 3}, {\"title\": \"17 Places to Visit in Coorg in 2 Days with Itinerary\", \"link\": \"https://banbanjara.com/places-to-visit-in-coorg-in-2-days?srsltid=AY6E962n56tZ-uCHPf87tHDWv4JwNIxxdWa9xZNXCBCvVG4ojfR_Y4n3\", \"displayedLink\": \"https://banbanjara.com › places-to-visit-in-coorg-in-2-days\", \"snippet\": \"Timings: 9 a.m. to 11 p.m. 4:30 p.m. to 5:30 p.m.. Entry fee: INR 1310 (for Indians); INR 1447 (for foreigners). Start your 2-day itinerary for Coorg by ...\", \"position\": 4}, {\"title\": \"Madikeri Fort | Coorg - What to Expect | Timings | Tips\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/madikeri-fort\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › attractions\", \"snippet\": \"The fort is open from 10 a.m.to 5:30 p.m. 2. The fort is closed on Mondays. 3. There is no entrance fee for the fort. There is no Madikeri Fort entry fee. ...\", \"position\": 5}, {\"title\": \"21 Places to visit in Coorg. Here you ...\", \"link\": \"https://www.instagram.com/reel/CvTpqsnJ1rG/?hl=en\", \"displayedLink\": \"4.4K+ likes  ·  3 years ago\", \"snippet\": \"Entry fee : Rs. 15/person. Timings : 9:00 am – 5:00 pm (Mon to Sun) 2 ... Day 1 is busy; visit all places only if time and access permit.\", \"date\": \"3 years ago\", \"position\": 6}, {\"title\": \"4 Places to Add to Your Coorg Itinerary: Abbey Falls, Dubare ...\", \"link\": \"https://www.facebook.com/makemytrip/posts/coorg-has-a-few-surprises-for-you-beyond-its-coffee-plantations-its-the-kind-of/1560714346103236/\", \"displayedLink\": \"20+ reactions  ·  2 months ago\", \"snippet\": \"This cost us Rs. 4,000/- Public Coorg is a one-stop destination on everyone's travel bucket list! visit the nearby attractions and enjoy the ...\", \"date\": \"2 months ago\", \"position\": 7}, {\"title\": \"Coorg Tourist Guide Tickets [2026]\", \"link\": \"https://us.trip.com/travel-guide/attraction/kodagu/coorg-tourist-guide-142710154/\", \"displayedLink\": \"https://us.trip.com › ... › India › Karnataka › Kodagu\", \"snippet\": \"What are the business hours of Coorg Tourist Guide? Open 9:00 AM–5:00 AM (the next day) · What are some recommended stores near Coorg Tourist Guide? According to ...\", \"position\": 8}, {\"title\": \"15 Places to Visit in Coorg in 2 Days\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-coorg-in-two-days\", \"displayedLink\": \"https://www.thrillophilia.com › India › Karnataka › Coorg\", \"snippet\": \"Timings: 09:00 AM to 05:00 PM every day. Entry Fees: INR 10 per person. Location: Nisargadhama, Coorg, Karnataka, 571234.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Karnataka",
+   "city": "Mysuru",
+   "dest": "Coorg",
+   "lang": "Kannada",
+   "d1": "2027-02-20",
+   "d2": "2027-02-21",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ಮೈಸೂರು ನಿಂದ ಕೊಡಗಿಗೆ 2 ದಿನಗಳ ಪ್ರವಾಸ",
+   "summary": "ಈ ಪ್ರವಾಸವು ಮೈಸೂರಿನಿಂದ ಕೊಡಗಿಗೆ 2 ದಿನಗಳ ಸುಂದರ ಪ್ರಯಾಣವನ್ನು ಒಳಗೊಂಡಿದೆ. ನೀವು ತಜ್ ಮಡಿಕೇರಿ ರೆಸಾರ್ಟ್ ಅಂಡ್ ಸ್ಪಾ (Taj Madikeri Resort & Spa, Coorg) ನಲ್ಲಿ ಉಳಿದುಕೊಳ್ಳುತ್ತೀರಿ. ಗ್ರೀನ್ವೇ ಕಾಫಿ ಐಲೆಂಡ್ ತೋಟದ ಭೇಟಿ, ಕೊಡಗು ಹ್ಯಾಂಗಿಂಗ್ ಬ್ರಿಡ್ಜ್, ರಾಜಾ ಸೀಟ್ ಗಾರ್ಡನ್, ಶ್ರೀ ಓಂಕಾರೇಶ್ವರ ಟೆಂಪಲ್ ಪಾರ್ಕ್ ಮತ್ತು ಮಾಥಂಡ ಅಯ್ಯಪ್ಪ ವ್ಯೂ ಪಾಯಿಂಟ್ ಗಳನ್ನು ನೋಡಬಹುದು. ಫೆಬ್ರವರಿ ತಿಂಗಳ ತಂಪಾದ ಹವಾಮಾನದಲ್ಲಿ ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯವನ್ನು ಆನಂದಿಸಲು ಇದು ಅತ್ಯುತ್ತಮ ಅವಕಾಶ.",
+   "why_visit": "ಕೊಡಗು ತನ್ನ ಕಾಫಿ ತೋಟಗಳು, ಹಸಿರು ಬೆಟ್ಟಗಳು ಮತ್ತು ಪ್ರಶಾಂತ ವಾತಾವರಣಕ್ಕೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಫೆಬ್ರವರಿ ತಿಂಗಳಲ್ಲಿ ಹವಾಮಾನವು ಆಹ್ಲಾದಕರವಾಗಿರುತ್ತದೆ. ಕಾಫಿ ಉತ್ಸವ ಮತ್ತು ಪ್ರಕೃತಿಯ ಮಡಿಲಲ್ಲಿ ಸಮಯ ಕಳೆಯಲು ಇದು ಹೇಳಿಮಾಡಿಸಿದ ಸಮಯ.",
+   "weather": "ಕಳೆದ ವರ್ಷದ ಅಂಕಿಅಂಶಗಳ ಪ್ರಕಾರ, ಹಗಲಿನ ಉಷ್ಣಾಂಶ 17°C ಇಂದ 30°C ವರೆಗೆ ಇರುತ್ತದೆ ಮತ್ತು ರಾತ್ರಿ 17°C ಇರುತ್ತದೆ. ಮಳೆಯ ಪ್ರಮಾಣ ತೀರಾ ಕಡಿಮೆ, ಸುಮಾರು 0.5mm ಇಂದ 1.9mm ನಷ್ಟು ಮಾತ್ರ. ಹವಾಮಾನವು ಒಣ ಮತ್ತು ತಂಪಾಗಿರುತ್ತದೆ. ಬೆಚ್ಚಗಿನ ಉಡುಪುಗಳನ್ನು ಧರಿಸುವುದು ಸೂಕ್ತ. ಈ ತಾಪಮಾನದ ವಿವರಗಳು ಕಳೆದ ವರ್ಷದವು.",
+   "packing": [
+    "ಬೆಚ್ಚಗಿನ ಉಡುಪುಗಳು, ಏಕೆಂದರೆ ರಾತ್ರಿ ವೇಳೆ ತಾಪಮಾನ 17°C ಗೆ ಇಳಿಯುತ್ತದೆ.",
+    "ಮಳೆ ಬಂದರೆ ಬಳಸಲು ಸಣ್ಣ ಛತ್ರಿ ಅಥವಾ ರೈನ್ ಕೋಟ್.",
+    "ಕಾಫಿ ತೋಟಗಳಲ್ಲಿ ನಡೆಯಲು ಆರಾಮದಾಯಕವಾದ ವಾಕಿಂಗ್ ಶೂಗಳು.",
+    "ಸೂರ್ಯನ ಬೆಳಕಿನಿಂದ ರಕ್ಷಣೆ ಪಡೆಯಲು ಸನ್ ಗ್ಲಾಸ್ ಮತ್ತು ಟೋಪಿ.",
+    "ಕ್ಯಾಮೆರಾ, ಪ್ರಕೃತಿಯ ಸುಂದರ ದೃಶ್ಯಗಳನ್ನು ಸೆರೆಹಿಡಿಯಲು.",
+    "ಔಷಧಿಗಳು ಮತ್ತು ವೈಯಕ್ತಿಕ ವಸ್ತುಗಳು.",
+    "ಈಜುಕೊಳದ ಬಳಿ ಬಳಸಲು ಸ್ವಿಮ್ಮಿಂಗ್ ಕಾಸ್ಟ್ಯೂಮ್."
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "train to Mysore Junction (MYS) then road",
+     "from": "Mysuru",
+     "to": "Coorg",
+     "duration": "15h 35m to 18h 09m",
+     "fare": "Approx 300 to 800 INR per person",
+     "how": "ಮೊದಲು ಮೈಸೂರು ಜಂಕ್ಷನ್ ಗೆ ಹೋಗಿ. ಅಲ್ಲಿಂದ ಗೋಲ್ಗುಂಬಜ್ ಎಕ್ಸ್‌ಪ್ರೆಸ್ ನಂತಹ ರೈಲುಗಳನ್ನು ಹಿಡಿಯಿರಿ. ರೈಲು ಪ್ರಯಾಣ ಮುಗಿದ ನಂತರ, ಕೊಡಗಿನ ಹತ್ತಿರದ ನಿಲ್ದಾಣದಿಂದ ರಸ್ತೆ ಮಾರ್ಗವಾಗಿ ಕ್ಯಾಬ್ ಅಥವಾ ಬಸ್ ಮೂಲಕ ತಜ್ ಮಡಿಕೇರಿ ರೆಸಾರ್ಟ್ ಗೆ ತಲುಪಬೇಕು."
+    },
+    {
+     "mode": "flight",
+     "option": "flight to Mysore Airport (MYQ) then road",
+     "from": "Mysuru",
+     "to": "Coorg",
+     "duration": "4.5 hours",
+     "fare": "Approx 3000 to 8000 INR per person",
+     "how": "ಮೊದಲು ಮೈಸೂರು ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ವಿಮಾನದಲ್ಲಿ ಪ್ರಯಾಣಿಸಿ. ಅಲ್ಲಿಂದ ಕೊಡಗಿಗೆ ರಸ್ತೆ ಮಾರ್ಗವಾಗಿ ಸುಮಾರು 4.5 ಗಂಟೆಗಳ ಕಾಲ ಕ್ಯಾಬ್ ಅಥವಾ ಬಸ್ ಮೂಲಕ ಪ್ರಯಾಣಿಸಿ. ಕೊನೆಯ ಹಂತದಲ್ಲಿ ತಜ್ ಮಡಿಕೇರಿ ರೆಸಾರ್ಟ್ ಗೆ ತಲುಪಬೇಕು."
+    },
+    {
+     "mode": "bus",
+     "option": "KSRTC bus",
+     "from": "Mysuru",
+     "to": "Coorg",
+     "duration": "2 to 3 hours",
+     "fare": "Approx 166 to 623 INR per person",
+     "how": "ಮೈಸೂರಿನ ಉಪನಗರ ಬಸ್ ನಿಲ್ದಾಣಕ್ಕೆ ಹೋಗಿ. ಅಲ್ಲಿಂದ ಕೊಡಗಿಗೆ ಕೆಎಸ್‌ಆರ್‌ಟಿಸಿ ಬಸ್ ಗಳನ್ನು ಹಿಡಿಯಿರಿ. ಬಸ್ ಪ್ರಯಾಣವು ಸುಮಾರು 2 ರಿಂದ 3 ಗಂಟೆಗಳ ಕಾಲ ತೆಗೆದುಕೊಳ್ಳುತ್ತದೆ. ನಂತರ ಬಸ್ ನಿಲ್ದಾಣದಿಂದ ನಿಮ್ಮ ಹೋಟೆಲ್ ಗೆ ಆಟೋ ಅಥವಾ ಕ್ಯಾಬ್ ಮೂಲಕ ಹೋಗಿ."
+    }
+   ],
+   "recommended_mode": "ರಸ್ತೆ ಮಾರ್ಗದ ಬಸ್ ಅಥವಾ ಕ್ಯಾಬ್ ಅತ್ಯುತ್ತಮ ಆಯ್ಕೆಯಾಗಿದೆ. ಏಕೆಂದರೆ ಇದು ಕೇವಲ 2 ರಿಂದ 3 ಗಂಟೆಗಳ ಪ್ರಯಾಣವಾಗಿದ್ದು, ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯವನ್ನು ಆನಂದಿಸುತ್ತಾ ನೇರವಾಗಿ ಕೊಡಗನ್ನು ತಲುಪಬಹುದು ಮತ್ತು ವೆಚ್ಚವೂ ಕಡಿಮೆ ಇರುತ್ತದೆ.",
+   "return_trip": "ಪ್ರವಾಸದ ಕೊನೆಯಲ್ಲಿ ಮತ್ತೆ ಮೈಸೂರಿಗೆ ಹಿಂತಿರುಗಲು ಬಸ್ ಅಥವಾ ಖಾಸಗಿ ಕ್ಯಾಬ್ ಅನ್ನು ಬಳಸಬಹುದು. ಪ್ರಯಾಣದ ಸಮಯ ಸುಮಾರು 2 ರಿಂದ 3 ಗಂಟೆಗಳಾಗಿರುತ್ತದೆ. ಹಿಂದಿರುಗುವಾಗ ಸ್ಥಳೀಯ ದೃಶ್ಯಗಳನ್ನು ನೋಡುತ್ತಾ ಪ್ರಯಾಣಿಸುವುದು ಉತ್ತಮ.",
+   "hotel_reason": "ತಜ್ ಮಡಿಕೇರಿ ರೆಸಾರ್ಟ್ ಅಂಡ್ ಸ್ಪಾ (Taj Madikeri Resort & Spa, Coorg) ಮಳೆಕಾಡಿನ ಮಧ್ಯೆ ಇರುವ ಉನ್ನತ ದರ್ಜೆಯ ತಾಣವಾಗಿದೆ. ಇಲ್ಲಿ 4 ರೆಸ್ಟೋರೆಂಟ್ ಗಳು, ಹೊರಾಂಗಣ ಈಜುಕೊಳ ಮತ್ತು ಸ್ಪಾ ಸೌಲಭ್ಯಗಳಿವೆ. ಪ್ರಕೃತಿಯ ಮಡಿಲಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಇದು ಸೂಕ್ತವಾಗಿದೆ.",
+   "local_transport": [
+    {
+     "mode": "bike",
+     "best_for": "ಸ್ವತಂತ್ರವಾಗಿ ಕಾಫಿ ತೋಟಗಳು ಮತ್ತು ಬೆಟ್ಟಗಳನ್ನು ಸುತ್ತುವುದು",
+     "cost": "299 INR per day"
+    },
+    {
+     "mode": "car",
+     "best_for": "ಗುಂಪು ಪ್ರಯಾಣ ಮತ್ತು ದೂರದ ಸ್ಥಳಗಳಿಗೆ ಭೇಟಿ",
+     "cost": "1800 INR for 8 hours"
+    },
+    {
+     "mode": "auto",
+     "best_for": "ಸ್ಥಳೀಯ ಮಾರುಕಟ್ಟೆ ಮತ್ತು ಹತ್ತಿರದ ಸ್ಥಳಗಳಿಗೆ",
+     "cost": "Approx 100 to 200 INR per trip"
+    }
+   ],
+   "costs": [
+    {
+     "item": "travel both ways",
+     "amount": 400
+    },
+    {
+     "item": "stay",
+     "amount": 15000
+    },
+    {
+     "item": "food",
+     "amount": 3000
+    },
+    {
+     "item": "local transport",
+     "amount": 800
+    },
+    {
+     "item": "entry fees",
+     "amount": 500
+    }
+   ],
+   "festivals": "ಫೆಬ್ರವರಿ ತಿಂಗಳಲ್ಲಿ ಕೊಡಗಿನಲ್ಲಿ ಕಾಫಿ ಉತ್ಸವ ನಡೆಯುತ್ತದೆ. ಸ್ಥಳೀಯ ಮಾರುಕಟ್ಟೆಗಳಲ್ಲಿ ಸಾಂಸ್ಕೃತಿಕ ಕಾರ್ಯಕ್ರಮಗಳು ಮತ್ತು ಹಬ್ಬದ ವಾತಾವರಣವಿರುತ್ತದೆ. ಇದು ಪ್ರವಾಸಿಗರಿಗೆ ಸ್ಥಳೀಯ ಸಂಸ್ಕೃತಿಯನ್ನು ಅನುಭವಿಸಲು ಉತ್ತಮ ಅವಕಾಶ ನೀಡುತ್ತದೆ.",
+   "tips": [
+    "ಕೊಡಗಿನಲ್ಲಿ ಬೆಳಗಿನ ಜಾವ ತಂಪಾಗಿರುವುದರಿಂದ ಬೆಚ್ಚಗಿನ ಬಟ್ಟೆಗಳನ್ನು ಜೊತೆಯಲ್ಲಿ ಇಟ್ಟುಕೊಳ್ಳಿ.",
+    "ಕಾಫಿ ತೋಟದ ಪ್ರವಾಸಕ್ಕೆ ಹೋಗುವಾಗ ಉತ್ತಮ ಕ್ಯಾಮೆರಾ ಬಳಸಿ.",
+    "ತಜ್ ಮಡಿಕೇರಿ ರೆಸಾರ್ಟ್ ಅಂಡ್ ಸ್ಪಾ (Taj Madikeri Resort & Spa, Coorg) ನಲ್ಲಿ ಮುಂಚಿತವಾಗಿ ರೂಮ್ ಬುಕ್ ಮಾಡಿ.",
+    "ಸ್ಥಳೀಯ ರಸ್ತೆಗಳಲ್ಲಿ ಚಾಲನೆ ಮಾಡುವಾಗ ಎಚ್ಚರಿಕೆ ವಹಿಸಿ, ಏಕೆಂದರೆ ಮಳೆಗಾಲದ ನಂತರ ರಸ್ತೆಗಳು ಕಿರಿದಾಗಿರಬಹುದು.",
+    "ಹ್ಯಾಂಗಿಂಗ್ ಬ್ರಿಡ್ಜ್ ಮತ್ತು ವ್ಯೂ ಪಾಯಿಂಟ್ ಗಳಿಗೆ ಹೋಗುವಾಗ ಸೂಕ್ತವಾದ ಪಾದರಕ್ಷೆಗಳನ್ನು ಧರಿಸಿ.",
+    "ಸ್ಥಳೀಯ ಸಾರಿಗೆಗಾಗಿ ಪರವಾನಗಿ ಹೊಂದಿರುವ ವಾಹನಗಳನ್ನು ಮಾತ್ರ ಬಾಡಿಗೆಗೆ ಪಡೆಯಿರಿ."
+   ]
+  },
+  "days": [
+   {
+    "title": "ಮೈಸೂರಿನಿಂದ ಕೊಡಗಿಗೆ ಒಂದು ದಿನದ ಪ್ರವಾಸ",
+    "note": "ಈ ದಿನವು ಪ್ರಕೃತಿ ಮತ್ತು ರುಚಿಕರವಾದ ಊಟದ ಅನುಭವವನ್ನು ನೀಡುತ್ತದೆ. ರಾತ್ರಿ ವಿಶ್ರಾಂತಿಗಾಗಿ ರೆಸಾರ್ಟ್ ಗೆ ಹಿಂತಿರುಗಿ.",
+    "cost": "₹1100",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "10:15 AM",
+      "start": 615,
+      "dur": 45,
+      "leg": null,
+      "en": "Taj Madikeri Resort & Spa, Coorg",
+      "name": "ತಲುಪುವಿಕೆ ಮತ್ತು ತಂಗುವಿಕೆ (Taj Madikeri Resort & Spa, Coorg)",
+      "activity": "ಬೆಳಿಗ್ಗೆ 10:15 ಕ್ಕೆ ಮೈಸೂರಿನಿಂದ ಸುಮಾರು 136 ಕಿ.ಮೀ ಪ್ರಯಾಣಿಸಿ ಕೊಡಗಿನ ಮಡಿಕೇರಿಗೆ ತಲುಪಿ. ಈ 4.7 ರೇಟಿಂಗ್ ಇರುವ ಹೈ-ಎಂಡ್ ರೆಸಾರ್ಟ್ ಮಳೆಕಾಡಿನ ಮಧ್ಯೆ ಇದೆ. ಇಲ್ಲಿ ಹೊರಾಂಗಣ ಈಜುಕೊಳ, ಸ್ಪಾ ಮತ್ತು 4 ರೆಸ್ಟೋರೆಂಟ್‌ಗಳಿವೆ. ಚೆಕ್-ಇನ್ ಮಾಡಿ ಪ್ರಕೃತಿಯ ಮಡಿಲಲ್ಲಿ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ರೆಸಾರ್ಟ್ ಪ್ರವೇಶಿಸಲು ಐಡಿ ಕಾರ್ಡ್ ತೆಗೆದುಕೊಂಡು ಹೋಗಿ ಮತ್ತು ಮುಂಚಿತವಾಗಿ ಬುಕ್ ಮಾಡಿ.",
+      "rating": 4.7,
+      "ratingCount": 4932,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Mask: Multi Cuisine Restaurant, Coorg",
+      "name": "ಮಧ್ಯಾಹ್ನದ ಊಟ (Mask: Multi Cuisine Restaurant, Coorg)",
+      "activity": "ಮಧ್ಯಾಹ್ನ 12:10 ಕ್ಕೆ ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 3.5 ಕಿ.ಮೀ ದೂರದಲ್ಲಿರುವ ಮಾಸ್ಕ್ ರೆಸ್ಟೋರೆಂಟ್‌ಗೆ ತೆರಳಿ. ಇದು 4.8 ರೇಟಿಂಗ್ ಹೊಂದಿದ್ದು, ಸ್ಥಳೀಯ ಮತ್ತು ಬಹುಪಯೋಗಿ ಖಾದ್ಯಗಳಿಗೆ ಹೆಸರುವಾಸಿಯಾಗಿದೆ. ಇಲ್ಲಿನ ವಾತಾವರಣ ಶಾಂತವಾಗಿದ್ದು, ರುಚಿಕರವಾದ ಊಟವನ್ನು ಸವಿಯಲು ಉತ್ತಮ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 10 ನಿಮಿಷದ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಪ್ರಯಾಣ. ದರ ಅಂದಾಜು ₹150 - ₹250.",
+      "dish": "ವೆಜ್ ಬಿರಿಯಾನಿ, ನಾನ್-ವೆಜ್ ರೋಸ್ಟ್",
+      "price": "₹400",
+      "fee": "",
+      "tip": "ಭಾನುವಾರ ರಜೆಯ ದಿನವಾದ್ದರಿಂದ ಸ್ವಲ್ಪ ಕಾಯಬೇಕಾಗಬಹುದು, ಮುಂಚಿತವಾಗಿ ಟೇಬಲ್ ಕಾಯ್ದಿರಿಸಿ.",
+      "rating": 4.8,
+      "ratingCount": 666,
+      "hr": "7:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 60,
+      "leg": {
+       "km": 27.5,
+       "min": 80
+      },
+      "en": "Greenway Coffee Island plantation tour",
+      "name": "ಕಾಫಿ ತೋಟದ ಪ್ರವಾಸ (Greenway Coffee Island plantation tour)",
+      "activity": "ಮಧ್ಯಾಹ್ನ 2:30 ಕ್ಕೆ ಗ್ರೀನ್‌ವೇ ಕಾಫಿ ಐಲ್ಯಾಂಡ್ ತೋಟಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. 4.9 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಈ ಪ್ರವಾಸಿ ತಾಣದಲ್ಲಿ ಕಾಫಿ ಬೆಳೆಯುವ ವಿಧಾನವನ್ನು ನೋಡಿ. ಇದು ಪ್ರಕೃತಿ ಪ್ರಿಯರಿಗೆ ಮತ್ತು ಛಾಯಾಗ್ರಾಹಕರಿಗೆ ಅತ್ಯುತ್ತಮ ಅನುಭವ ನೀಡುತ್ತದೆ. ತೋಟದ ಸುತ್ತಲೂ ನಡೆಯುತ್ತಾ ಕಾಫಿ ಬೀಜಗಳ ಪ್ರಕ್ರಿಯೆಯನ್ನು ವೀಕ್ಷಿಸಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 27.5 ಕಿ.ಮೀ ದೂರ, ಸುಮಾರು 80 ನಿಮಿಷಗಳ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಪ್ರಯಾಣ. ದರ ಅಂದಾಜು ₹1800 - ₹2500.",
+      "dish": "",
+      "price": "",
+      "fee": "₹20",
+      "tip": "ತೋಟದಲ್ಲಿ ನಡೆಯಲು ಅನುಕೂಲಕರವಾದ ಬೂಟುಗಳನ್ನು ಧರಿಸಿ ಮತ್ತು ಕ್ಯಾಮೆರಾ ತೆಗೆದುಕೊಂಡು ಹೋಗಿ.",
+      "rating": 4.9,
+      "ratingCount": 1346,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:00 PM",
+      "start": 960,
+      "dur": 60,
+      "leg": {
+       "km": 10.0,
+       "min": 30
+      },
+      "en": "Coorg Hanging bridge",
+      "name": "ಹ್ಯಾಂಗಿಂಗ್ ಬ್ರಿಡ್ಜ್ ಭೇಟಿ (Coorg Hanging bridge)",
+      "activity": "ಸಂಜೆ 4:00 ಗಂಟೆಗೆ ಕೊಡಗಿನ ಹ್ಯಾಂಗಿಂಗ್ ಬ್ರಿಡ್ಜ್‌ಗೆ ಭೇಟಿ ನೀಡಿ. 4.2 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಈ ಪ್ರವಾಸಿ ತಾಣವು ನದಿಯ ಮೇಲಿನ ತೂಗು ಸೇತುವೆಯಾಗಿದೆ. ಇಲ್ಲಿನ ಪ್ರಶಾಂತ ವಾತಾವರಣವು ಮನಸ್ಸಿಗೆ ನೆಮ್ಮದಿ ನೀಡುತ್ತದೆ. ಸೇತುವೆಯ ಮೇಲೆ ನಿಂತು ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯವನ್ನು ಆಸ್ವಾದಿಸಿ ಮತ್ತು ಫೋಟೋಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 10 ಕಿ.ಮೀ ದೂರ, ಸುಮಾರು 30 ನಿಮಿಷಗಳ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಪ್ರಯಾಣ. ದರ ಅಂದಾಜು ₹600 - ₹1000.",
+      "dish": "",
+      "price": "",
+      "fee": "₹500 - ₹800",
+      "tip": "ಸೂರ್ಯಾಸ್ತದ ಸಮಯವಾದ್ದರಿಂದ ಉತ್ತಮ ಬೆಳಕಿನಲ್ಲಿ ಫೋಟೋಗಳನ್ನು ತೆಗೆಯಿರಿ.",
+      "rating": 4.2,
+      "ratingCount": 774,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "8:10 PM",
+      "start": 1210,
+      "dur": 60,
+      "leg": {
+       "km": 24.0,
+       "min": 70
+      },
+      "en": "Wintercafecoorg",
+      "name": "ರಾತ್ರಿಯ ಊಟ (Wintercafecoorg)",
+      "activity": "ರಾತ್ರಿ 8:10 ಕ್ಕೆ ವಿಂಟರ್ ಕೆಫೆ ಕೊಡಗಿನಲ್ಲಿ ಭೋಜನ ಮಾಡಿ. 4.6 ರೇಟಿಂಗ್ ಹೊಂದಿರುವ ಈ ಕೆಫೆ ಸ್ಥಳೀಯ ಕಾಫಿ ಮತ್ತು ಖಾದ್ಯಗಳಿಗೆ ಪ್ರಸಿದ್ಧವಾಗಿದೆ. ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 24 ಕಿ.ಮೀ ಪ್ರಯಾಣಿಸಿ ಇಲ್ಲಿಗೆ ತಲುಪಿ. ದಿನದ ಆಯಾಸವನ್ನು ಮರೆತು ರುಚಿಕರವಾದ ಊಟವನ್ನು ಸವಿಯುತ್ತಾ ದಿನವನ್ನು ಮುಕ್ತಾಯಗೊಳಿಸಿ.",
+      "travel": "ಹಿಂದಿನ ಸ್ಥಳದಿಂದ 24 ಕಿ.ಮೀ ದೂರ, ಸುಮಾರು 70 ನಿಮಿಷಗಳ ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಪ್ರಯಾಣ. ದರ ಅಂದಾಜು ₹1500 - ₹2000.",
+      "dish": "ಕಾಫಿ ಕೇಕ್, ವೆಜ್ ಸ್ಯಾಂಡ್‌ವಿಚ್",
+      "price": "₹350",
+      "fee": "",
+      "tip": "ಕೆಫೆಯಲ್ಲಿ ಜನಜಂಗುಳಿ ಇರಬಹುದು, ಆದ್ದರಿಂದ ಬೇಗನೆ ತಲುಪಿ ಆರ್ಡರ್ ಮಾಡಿ.",
+      "rating": 4.6,
+      "ratingCount": 1358,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ಕೊರ್ಗು ಪ್ರಕೃತಿ ಮತ್ತು ದೇವಾಲಯಗಳ ದಿನ",
+    "note": "ಈ ದಿನವು ಪ್ರಕೃತಿ ಮತ್ತು ದೇವಾಲಯಗಳ ಭೇಟಿಯಿಂದ ತುಂಬಿದೆ. ಮನೆಗೆ ಹಿಂದಿರುಗುವ ಮೊದಲು ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ ಮತ್ತು ಸುರಕ್ಷಿತವಾಗಿ ಪ್ರಯಾಣ ಮಾಡಿ.",
+    "cost": "₹500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:30 AM",
+      "start": 510,
+      "dur": 60,
+      "leg": {
+       "km": 10.0,
+       "min": 30
+      },
+      "en": "Kimberly Coorg",
+      "name": "ಕಿಂಬರ್ಲಿ ಕೊರ್ಗು (Kimberly Coorg)",
+      "activity": "ಬೆಳಗಿನ ಉಪಾಹಾರಕ್ಕಾಗಿ ಈ ಸುಂದರ ಕೆಫೆಗೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ಸ್ಥಳೀಯ ಕಾಫಿ ಮತ್ತು ಬಿಸಿ ಬಿಸಿ ತಿಂಡಿಗಳನ್ನು ಸವಿಯುತ್ತಾ ನಿಮ್ಮ ದಿನವನ್ನು ಪ್ರಾರಂಭಿಸಿ. ಇದು ವಿಶ್ರಾಂತಿ ಪಡೆಯಲು ಮತ್ತು ಮುಂದಿನ ಪ್ರವಾಸಕ್ಕೆ ಶಕ್ತಿ ತುಂಬಲು ಉತ್ತಮ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "",
+      "dish": "ಇಡ್ಲಿ, ವಡಾ",
+      "price": "₹150",
+      "fee": "",
+      "tip": "ಉಪಾಹಾರದ ನಂತರ ಬಿಲ್ ಪಾವತಿಸಿ ಹೊರಡಿ.",
+      "rating": 4.7,
+      "ratingCount": 2979,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:40 AM",
+      "start": 580,
+      "dur": 105,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Raja Seat Garden",
+      "name": "ರಾಜ ಸೀಟ್ ಗಾರ್ಡನ್ (Raja Seat Garden)",
+      "activity": "ಈ ಪ್ರಸಿದ್ಧ ಪ್ರವಾಸಿ ತಾಣಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿನ ಸುಂದರವಾದ ಉದ್ಯಾನವನ, ಹಸಿರು ಬೆಟ್ಟಗಳು ಮತ್ತು ಸೂರ್ಯಾಸ್ತದ ನೋಟವನ್ನು ಆನಂದಿಸಿ. ಇದು ಪ್ರಕೃತಿ ಪ್ರಿಯರಿಗೆ ಮತ್ತು ಫೋಟೋಗ್ರಫಿ ಮಾಡಲು ಅತ್ಯುತ್ತಮ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ನಿಲ್ದಾಣದಿಂದ 0.5 ಕಿ.ಮೀ, ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಸುಮಾರು 10 ನಿಮಿಷ",
+      "dish": "",
+      "price": "",
+      "fee": "₹20",
+      "tip": "ಉದ್ಯಾನವನದ ಒಳಗೆ ನಡೆದು ಪ್ರಕೃತಿಯ ಸೌಂದರ್ಯವನ್ನು ಆಸ್ವಾದಿಸಿ.",
+      "rating": 4.4,
+      "ratingCount": 19980,
+      "hr": "9 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:35 AM",
+      "start": 695,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Sri Omkareshwar Temple Park",
+      "name": "ಶ್ರೀ ಓಂಕಾರೇಶ್ವರ ಟೆಂಪಲ್ ಪಾರ್ಕ್ (Sri Omkareshwar Temple Park)",
+      "activity": "ಈ ಪ್ರಶಾಂತವಾದ ದೇವಾಲಯದ ಉದ್ಯಾನವನವನ್ನು ವೀಕ್ಷಿಸಿ. ಇಲ್ಲಿನ ಆಧ್ಯಾತ್ಮಿಕ ವಾತಾವರಣ ಮತ್ತು ಶಾಂತಿಯುತ ಪರಿಸರವು ಮನಸ್ಸಿಗೆ ನೆಮ್ಮದಿ ನೀಡುತ್ತದೆ. ಇದು ಸ್ಥಳೀಯ ಸಂಸ್ಕೃತಿಯನ್ನು ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಉತ್ತಮ ಅವಕಾಶವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ನಿಲ್ದಾಣದಿಂದ 1.5 ಕಿ.ಮೀ, ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಸುಮಾರು 10 ನಿಮಿಷ",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ದೇವಾಲಯದ ಆವರಣದಲ್ಲಿ ಗೌರವಯುತವಾಗಿ ನಡೆದುಕೊಳ್ಳಿ.",
+      "rating": 4.6,
+      "ratingCount": 1189,
+      "hr": "8 AM–1 PM, 5–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:45 PM",
+      "start": 765,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Kailash Parbat- Pure Vegetarian Restaurant",
+      "name": "ಕೈಲಾಶ್ ಪರ್ಬತ್ (Kailash Parbat)",
+      "activity": "ಶುದ್ಧ ಸಸ್ಯಾಹಾರಿ ಭೋಜನಕ್ಕಾಗಿ ಈ ರೆಸ್ಟೋರೆಂಟ್ ಗೆ ಹೋಗಿ. ಇಲ್ಲಿನ ರುಚಿಕರವಾದ ಸ್ಥಳೀಯ ಮತ್ತು ಉತ್ತರ ಭಾರತೀಯ ಖಾದ್ಯಗಳನ್ನು ಸವಿಯಿರಿ. ಇದು ಶುದ್ಧ ಸಸ್ಯಾಹಾರಿ ಆಹಾರ ಪ್ರಿಯರಿಗೆ ಅತ್ಯುತ್ತಮ ಆಯ್ಕೆಯಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ನಿಲ್ದಾಣದಿಂದ 1.0 ಕಿ.ಮೀ, ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಸುಮಾರು 10 ನಿಮಿಷ",
+      "dish": "ದಾಲ್ ಮಖನಿ, ಪನೀರ್ ಟಿಕ್ಕಾ",
+      "price": "₹300",
+      "fee": "",
+      "tip": "ಊಟದ ನಂತರ ಸ್ವಲ್ಪ ಸಮಯ ವಿಶ್ರಾಂತಿ ಪಡೆಯಿರಿ.",
+      "rating": 4.7,
+      "ratingCount": 8619,
+      "hr": "10 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:55 PM",
+      "start": 835,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Mathanda Aiyappa view point",
+      "name": "ಮಥಂಡ ಐಯ್ಯಪ್ಪ ವ್ಯೂ ಪಾಯಿಂಟ್ (Mathanda Aiyappa view point)",
+      "activity": "ಈ ಸುಂದರವಾದ ವೀಕ್ಷಣಾ ಸ್ಥಳಕ್ಕೆ ಭೇಟಿ ನೀಡಿ. ಇಲ್ಲಿಂದ ಕಾಣುವ ಬೆಟ್ಟದ ನೋಟ ಮತ್ತು ಕಣಿವೆಯ ದೃಶ್ಯಗಳು ಅದ್ಭುತವಾಗಿವೆ. ಫೋಟೋಗಳನ್ನು ತೆಗೆಯಲು ಮತ್ತು ಪ್ರಕೃತಿಯ ಮಡಿಲಲ್ಲಿ ಸಮಯ ಕಳೆಯಲು ಇದು ಹೇಳಿ ಮಾಡಿಸಿದ ಸ್ಥಳವಾಗಿದೆ.",
+      "travel": "ಹಿಂದಿನ ನಿಲ್ದಾಣದಿಂದ 1.5 ಕಿ.ಮೀ, ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಸುಮಾರು 10 ನಿಮಿಷ",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ವೀಕ್ಷಣಾ ಸ್ಥಳದಿಂದ ಹಿಂದಿರುಗುವ ಮುನ್ನ ಫೋಟೋಗಳನ್ನು ತೆಗೆದುಕೊಳ್ಳಿ.",
+      "rating": 4,
+      "ratingCount": 53,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 10.5,
+       "min": 30
+      },
+      "en": "Taj Madikeri Resort & Spa, Coorg",
+      "name": "ತಾಜ್ ಮಡಿಕೇರಿ ರೆಸಾರ್ಟ್ ಅಂಡ್ ಸ್ಪಾ, ಕೊರ್ಗು (Taj Madikeri Resort & Spa, Coorg)",
+      "activity": "ಹೊರಡುವ ಮೊದಲು ಈ ಐಷಾರಾಮಿ ರೆಸಾರ್ಟ್ ಗೆ ಭೇಟಿ ನೀಡಿ. ಮಳೆಕಾಡಿನ ಮಧ್ಯೆ ಇರುವ ಈ ರೆಸಾರ್ಟ್ ನಲ್ಲಿ ಚೆಕ್ ಔಟ್ ಮಾಡಿ ಮತ್ತು ಮನೆಗೆ ಹಿಂದಿರುಗುವ ಪ್ರಯಾಣದ ಸಿದ್ಧತೆ ಮಾಡಿಕೊಳ್ಳಿ. ಇಲ್ಲಿನ ಸ್ಪಾ ಮತ್ತು ಪೂಲ್ ಸೌಲಭ್ಯಗಳು ವಿಶ್ರಾಂತಿಗೆ ಉತ್ತಮವಾಗಿವೆ.",
+      "travel": "ಹಿಂದಿನ ನಿಲ್ದಾಣದಿಂದ 10.5 ಕಿ.ಮೀ, ಟ್ಯಾಕ್ಸಿ ಅಥವಾ ಆಟೋ ಮೂಲಕ ಸುಮಾರು 30 ನಿಮಿಷ",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ರೆಸಾರ್ಟ್ ನಿಂದ ಚೆಕ್ ಔಟ್ ಮಾಡಿ ಮನೆಗೆ ಪ್ರಯಾಣ ಬೆಳೆಸಿ.",
+      "rating": 4.7,
+      "ratingCount": 4932,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 28,
+     "lo": 17,
+     "mm": 1.9
+    },
+    {
+     "hi": 30,
+     "lo": 17,
+     "mm": 0.5
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Taj Madikeri Resort & Spa, Coorg",
+    "rating": 4.7,
+    "ratingCount": 4932,
+    "address": "1st Monnangeri, Post, Galibeedu, Madikeri, Karnataka 571202, India",
+    "phone": "+91 82722 65900",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-madikeri-coorg/?utm_source=Google&utm_medium=Local&utm_campaign=Taj-Madikeri-Coorg",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whfj9NhS7oJepiECbG2nYYemjAjezem2FqQfZfq98tWo1PtY6MPkYboLSVx3uZWEYHW7dwCbeOvr-i4BvMEtnICKFbgZZ3E4pnB_qloZBdqd_XIjs35v2qJa5MkBh_YlVWD5HTPJeYrkbJN",
+    "type": "Hotel"
+   },
+   {
+    "title": "Ibnisprings Chalets Madikeri Coorg",
+    "rating": 4.6,
+    "ratingCount": 2103,
+    "address": "Ibnivalavadi Rural, Madikeri, Karnataka 571201, India",
+    "phone": "+91 88677 67361",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix-DG0w0ogQiE-oWP-jT6nlKhgSyaxDdwmpuyFoqLqXYPkRXlKraKvadUThLlYsg0sKEFxikLqyP6KZn6XjS4Ndt8MsjTYov-tfiOFMt8oLCUCSW0fA3GFNbit-95lMZKy28kMqd7Duhg",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Gateway Coorg",
+    "rating": 4.6,
+    "ratingCount": 1135,
+    "address": "1st, Monnageri, Galibeedu, Karnataka 571202, India",
+    "phone": "+91 82723 52000",
+    "website": "https://www.gateway-hotels.com/en-in/hotels/gateway-coorg",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wix_kqdPiOm0jHQCvHe2Zx6BN5GND4GXReeD0W9PMqcm-E-1NRZjollNfSfDGrzgD5yVYlLZbuzLGgQLPO69cACbiq7PTcjeh07vZ-zgULlZyZAbk7ieUrEkc9aHm8ZzCnZ58eNCKEs4Q2z",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Coorg Jungle Mist",
+    "rating": 4.7,
+    "ratingCount": 382,
+    "address": "Survey No. 47/49, Mekeri, Madikeri, Karnataka 571201, India",
+    "phone": "+91 96062 01999",
+    "website": "https://coorgjunglemistresort.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WizPc5wN41a3L3O1wLGM1URbCjFIo0a4n2fkMBoZo2jX_XkG4qvbcT-_x92sjDB8UmV5DQ4ORMKaK0sOwqpp7pjmy3sy44v-6qE9cr12DZ1_c5_k4FJ-llNlNMOBaU2CBbsPZjHyIyytQzt",
+    "type": "Homestay"
+   },
+   {
+    "title": "The Ibnii",
+    "rating": 4.5,
+    "ratingCount": 2795,
+    "address": "123 Ibnivalavadi Village, Boikeri, Madikeri, Madikeri, Karnataka 571201, India",
+    "phone": "+91 80 4718 3111",
+    "website": "https://www.ibnii.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WguhMgglPwP2CAKzxZ8rmOP3B6puXWPjMtxtZSt4XytxZLiIJ3MeVoj6FpU3QOTKgoEsKmZViC7uGVbXbA4RgyYmvZ5EUUj7ipxZ-w6LEbj3CYSvsn7dz7B6BpE4EPNLpDy4mNttQ",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Mysore To Coorg Trains | Book From 3 Trains, Timetable, ...",
+    "https://www.makemytrip.com/railways/mysore-coorg-train-tickets.html"
+   ],
+   [
+    "Mysore to Coorg Trains | 3 Trains with Timings, Price and ...",
+    "https://www.redbus.in/train-tickets/mysore-to-coorg-trains"
+   ],
+   [
+    "TRAVEL | Evolve Back, Coorg",
+    "https://www.evolveback.com/evolve-back-coorg/travel.html"
+   ],
+   [
+    "How to Reach Coorg: Nearest Airport and Railway",
+    "https://www.amanvanaspa.com/the-amanvana-blog-a-guide-to-coorg/how-to-reach-coorg.html"
+   ],
+   [
+    "Mysore to Coorg Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/mysore-coorg-bus-ticket-booking.html"
+   ],
+   [
+    "Mysuru to Coorg Bus – Book from 53 Buses ...",
+    "https://www.redbus.in/bus-tickets/mysore-to-coorg"
+   ],
+   [
+    "Bike Rentals in Coorg | Bikes for Rent in Madikeri",
+    "https://www.royalbrothers.com/coorg/bike-rentals"
+   ],
+   [
+    "Vehicle Rental, Van Hire in Coorg",
+    "https://dir.indiamart.com/coorg/vehicle-rental-services.html"
+   ],
+   [
+    "Discover Coorg in February: Coffee Festival & Nature Fun",
+    "https://www.agoda.com/travel-guides/india/coorg/discover-coorg-in-february-coffee-festival-nature-fun/"
+   ],
+   [
+    "Coorg Weather in February 2026 - Temperature & Climate",
+    "https://www.makemytrip.com/tripideas/coorg/coorg-weather-in-february"
+   ],
+   [
+    "Coorg (Kodagu) | Best Places to Visit, Things to Do & ...",
+    "https://karnatakatourism.org/en/destinations/coorg/"
+   ],
+   [
+    "Coorg Darshan Packages with Price & Itinerary",
+    "https://coorgtourism.co.in/coorg-darshan-packages"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 136
+ }
+}

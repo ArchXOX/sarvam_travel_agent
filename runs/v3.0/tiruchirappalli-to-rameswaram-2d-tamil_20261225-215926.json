@@ -1,0 +1,559 @@
+{
+ "case": "Tiruchirappalli to Rameswaram 2d Tamil",
+ "version": "v3.0",
+ "at": "2026-12-25T21:59:26",
+ "ok": true,
+ "seconds": 5.1,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 76.7,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"The Residency Towers Rameswaram\", \"D. No.: 1A, 1, Madurai Dhanushkodi Road, Rameswaram, Tamil Nadu 623526, India\", \"Stylish hotel offering an outdoor pool, a spa & a gym, plus a bar, a cafe & event space.\"], [\"Hotel Rameswaram Grand\", \"Railway Feeder Rd, opp. to Railway Station, Rameswaram, Tamil Nadu 623526, India\", \"Warmly decorated rooms in a laid-back hotel offering free breakfast, Wi-Fi & parking.\"], [\"Daiwik Hotels Rameswaram\", \"82 B (1), Madurai-Dhanushkodi, NH- 49, near Bus stand, Rameswaram, Tamil Nadu 623526, India\", \"Elegant hotel featuring an exercise room, a lounge & a spa, as well as a restaurant.\"], [\"HOTEL SRI ASHVIK\", \"S NO 130/4A, 130/4A1A, BEACH ROAD, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"MKT Shanthi Nivas\", \"93, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel ARJUNAA\", \"15K1, Temple Road, near Bus Stand, Rameswaram, Tamil Nadu 623526, India\", \"Relaxed quarters in an unfussy hotel offering a restaurant, plus complimentary breakfast & parking.\"], [\"Hotel Sai Saran\", \"766/9, Thulasi Bava Madam St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"BOOMERANK INN\", \"2/1730/5, Santhiya Nagar, PO, Ariyangundu, Thangachimadam, Tamil Nadu 623529, India\", \"\"], [\"Hotel Taika\", \"kattupillaiyar kovil street, Rameswaram, Tamil Nadu 623526, India\", \"Relaxed rooms & suites, some with balconies, in a low-key hotel offering a vegetarian restaurant.\"], [\"Hotel Star Palace\", \"14/69 E1, Madurai-Rameswaram Highway, NH87, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Natchathra\", \"No.5/1A2, Agasthiyar Theertham Road, V. O. C. Nagar, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Harriet\", \"West gate, 12, Middle St, near Temple, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Milele\", \"2/1061/6, Ariyankundu Rd, behind APJ Abdul Kalam National Memorial Peikarumbu, Rameswaram, Pamban, Tamil Nadu 623529, India\", \"\"], [\"Hotel AJ International\", \"51, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"RCH Home Stay\", \"Eswari Amman Koil St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"DUSK AND DAWN BEACH RESORT\", \"BEACH STREET, Maraikayar Pattinam, Mandapam, Tamil Nadu 623520, India\", \"\"], [\"EPR Residency\", \"SF.NO.380/2A2A, Semma Madam, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Happy stay\", \"near DSP office, Thampiankollai, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Road House Resorts\", \"House Resorts, Road, Sea Shore Street, Maraikayar Pattinam, Mandapam, Tamil Nadu 623520, India\", \"\"], [\"Hotel Rudriya Residency\", \"15/2, sithivinayagar Kovil Street, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"The Residency Towers Rameswaram\", \"D. No.: 1A, 1, Madurai Dhanushkodi Road, Rameswaram, Tamil Nadu 623526, India\", \"Stylish hotel offering an outdoor pool, a spa & a gym, plus a bar, a cafe & event space.\"], [\"DUSK AND DAWN BEACH RESORT\", \"BEACH STREET, Maraikayar Pattinam, Mandapam, Tamil Nadu 623520, India\", \"\"], [\"Road House Resorts\", \"House Resorts, Road, Sea Shore Street, Maraikayar Pattinam, Mandapam, Tamil Nadu 623520, India\", \"\"], [\"Daiwik Hotels Rameswaram\", \"82 B (1), Madurai-Dhanushkodi, NH- 49, near Bus stand, Rameswaram, Tamil Nadu 623526, India\", \"Elegant hotel featuring an exercise room, a lounge & a spa, as well as a restaurant.\"], [\"MKT Shanthi Nivas\", \"93, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Milele\", \"2/1061/6, Ariyankundu Rd, behind APJ Abdul Kalam National Memorial Peikarumbu, Rameswaram, Pamban, Tamil Nadu 623529, India\", \"\"], [\"Hotel Rameswaram Grand\", \"Railway Feeder Rd, opp. to Railway Station, Rameswaram, Tamil Nadu 623526, India\", \"Warmly decorated rooms in a laid-back hotel offering free breakfast, Wi-Fi & parking.\"], [\"HOTEL SRI ASHVIK\", \"S NO 130/4A, 130/4A1A, BEACH ROAD, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel ARJUNAA\", \"15K1, Temple Road, near Bus Stand, Rameswaram, Tamil Nadu 623526, India\", \"Relaxed quarters in an unfussy hotel offering a restaurant, plus complimentary breakfast & parking.\"], [\"Hotel Sai Saran\", \"766/9, Thulasi Bava Madam St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Dusk and Dawn\", \"11/0, keelakadu, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Harriet\", \"West gate, 12, Middle St, near Temple, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Taika\", \"kattupillaiyar kovil street, Rameswaram, Tamil Nadu 623526, India\", \"Relaxed rooms & suites, some with balconies, in a low-key hotel offering a vegetarian restaurant.\"], [\"EPR Residency\", \"SF.NO.380/2A2A, Semma Madam, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Star Palace\", \"14/69 E1, Madurai-Rameswaram Highway, NH87, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Natchathra\", \"No.5/1A2, Agasthiyar Theertham Road, V. O. C. Nagar, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Coral Casita Beach Resort\", \"76RH+GCP, Pamban, Tamil Nadu 623521, India\", \"\"], [\"Hotel Rudriya Residency\", \"15/2, sithivinayagar Kovil Street, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel AJ International\", \"51, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel Rameswaram KNP Nest\", \"14/40-2, Kattupillayar Kovil Street, next to Bharat Sevasrama sangham, Rameswaram, Tamil Nadu 623526, India\", \"Modest rooms offering a/c in a basic budget hotel featuring a vegetarian restaurant.\"], [\"The Curry Rameswaram restaurant\", \"opp. Railway Station, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Ahaan Restaurant - Daiwik Hotels Rameshwaram\", \"Bus stand, 82 B (1), Madurai-Dhanushkodi NH- 49, near Rameswaram, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Sri Murugan Mess\", \"32, Tourism Hotel, N Car St, Rameswaram, Tamil Nadu 623526, India\", \"Unassuming outfit with seating offering informal Chinese eats, plus North & South Indian plates.\"], [\"The Residency Towers Rameswaram\", \"D. No.: 1A, 1, Madurai Dhanushkodi Road, Rameswaram, Tamil Nadu 623526, India\", \"Stylish hotel offering an outdoor pool, a spa & a gym, plus a bar, a cafe & event space.\"], [\"The Grand Delhi Food Plaza\", \"opposite to Dr.APJ Abdul Kalam Memorial Rameswaram, Rameswaram, Pamban, Tamil Nadu 623529, India\", \"\"], [\"Vinayaga Restaurant - Rameswaram\", \"5, Railway Feeder Rd, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"HOTEL MEGA SANGEETHA\", \"72, Middle St, near senthil Andavar lodge, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Pavilion\", \"D. No.: 1A, 1, Rameswaram-Dhanushkodi Rd, Madurai, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Star Dining - Restaurant & Cafe\", \"G Floor @ Hotel Star Palace,14/69 E1, NH 49, Madurai - Rameswaram Hwy, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Mr.fish Seafood Restaurant\", \"On The Way, Rameswaram, Tamil Nadu 623526, India\", \"Simple housemade seafood meals are served in this modest locale set on the beach.\"], [\"Original Marwadi Dhaba\", \"5A, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Urban Veggie Restaurant - Rameswaram\", \"4A, Railway Feeder Rd, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel New Maruthi bhavan\", \"15, E Bazaar St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"KAVI CHETTINADU RESTAURANT\", \"KATTUPILLAIYAR KOVIL STREET, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Daiwik Hotels Rameswaram\", \"82 B (1), Madurai-Dhanushkodi, NH- 49, near Bus stand, Rameswaram, Tamil Nadu 623526, India\", \"Elegant hotel featuring an exercise room, a lounge & a spa, as well as a restaurant.\"], [\"Evening Embers\", \"D. No.: 1A, 1, Rameswaram-Dhanushkodi Rd, Madurai, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Sri Arulmigu Ramanathaswamy Temple\", \"E Car St, Rameswaram, Tamil Nadu 623526, India\", \"This temple and site of pilgrimage is one of the holiest in the Hindu religion with several shrines.\"], [\"Vinayaga by Poppys - Rameswaram\", \"5, Railway Feeder Rd, Rameswaram, Tamil Nadu 623526, India\", \"Laid-back hotel offering bright, simple rooms, plus a vegetarian restaurant & 24-hour room service.\"], [\"GANESH MESS\", \"5A, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Vitamin R (Brindavan Restaurant)\", \"C/O Hotel Brindavan Residency 21/26-A1,Agasthiyar Theertham St, near Agni Theertham, Rameswaram, Tamil Nadu 623526, India\", \"Low-key vegetarian eatery in Hotel Brindavan Residency serving paneer & rice dishes, plus curries.\"], [\"The Curry Rameswaram restaurant\", \"opp. Railway Station, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Sri Murugan Mess\", \"32, Tourism Hotel, N Car St, Rameswaram, Tamil Nadu 623526, India\", \"Unassuming outfit with seating offering informal Chinese eats, plus North & South Indian plates.\"], [\"Brindavan Cafe\", \"37A, W Car St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"The Grand Delhi Food Plaza\", \"opposite to Dr.APJ Abdul Kalam Memorial Rameswaram, Rameswaram, Pamban, Tamil Nadu 623529, India\", \"\"], [\"Cafe\", \"D. No.: 1A/1, near Kaatupillaiyar Temple, Rameswaram, Tamil Nadu 623526, India\", \"Relaxed choice with an airy ambiance specialising in international vegetarian cuisine.\"], [\"Original Marwadi Dhaba\", \"5A, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Vitamin R (Brindavan Restaurant)\", \"C/O Hotel Brindavan Residency 21/26-A1,Agasthiyar Theertham St, near Agni Theertham, Rameswaram, Tamil Nadu 623526, India\", \"Low-key vegetarian eatery in Hotel Brindavan Residency serving paneer & rice dishes, plus curries.\"], [\"KAVI CHETTINADU RESTAURANT\", \"KATTUPILLAIYAR KOVIL STREET, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Mr.fish Seafood Restaurant\", \"On The Way, Rameswaram, Tamil Nadu 623526, India\", \"Simple housemade seafood meals are served in this modest locale set on the beach.\"], [\"GANESH MESS\", \"5A, Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Ramleela Cafe\", \"90C, Eswari Amman Koil St, near Temple car parking, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Aaladipattiyan Rameswaram\", \"77MX+X9G, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hotel New Maruthi bhavan\", \"15, E Bazaar St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Vinayaga Restaurant - Rameswaram\", \"5, Railway Feeder Rd, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Hari Bhavan Family Pure Veg(No onion&No garlic) Restaurant\", \"3, New St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"The Rameshwaram Cafe @ Indiranagar\", \"847/1(Old No. 847/A), Binnamangala 1st Stage, 100 Feet Rd, Bengaluru, Karnataka 560038, India\", \"\"], [\"HOTEL MEGA SANGEETHA\", \"72, Middle St, near senthil Andavar lodge, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"The Rameshwaram Cafe @ JP Nagar\", \"52, Outer Ring Rd, 2nd Phase, J. P. Nagar, Bengaluru, Karnataka 560078, India\", \"\"], [\"SS RESTAURANT RAMESHWARAM\", \"BUS STAND, near BUS STAND, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"AARAMBAM RESTAURENT\", \"Middle St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Sri Arulmigu Ramanathaswamy Temple\", \"E Car St, Rameswaram, Tamil Nadu 623526, India\", \"This temple and site of pilgrimage is one of the holiest in the Hindu religion with several shrines.\"], [\"Rameswaram Lighthouse\", \"RAMESWARAM LIGHTHOUSE, OLAKKUDA VILLAGE, RAMANATHAPURAM DISTRICT. PINCODE: 623 526, Tamil Nadu 623526, India\", \"\"], [\"Rameshwaram Sea Shore\", \"78RC+2FW, V. O. C. Nagar, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Sunrise View Point\", \"78RC+7V4, Unnamed Road, V. O. C. Nagar, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Lakshmana Theertham\", \"78P4+7FV, AH43, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Rameswaram TV Tower\", \"Rameswaram TV Tower, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"House of Kalam (APJ Abdul Kalam House / Museum\", \"12/7, Mosque Street, Rameswaram, Tamil Nadu 623526, India\", \"Small museum in the childhood home of India’s one-time president, with photos & memorabilia.\"], [\"GK Holidays Rameswaram\", \"Thittakudi street, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Dr. A. P. J. Abdul Kalam National Memorial\", \"77QC+793, Dhanushkodi Road, Rameswaram, Pamban, Tamil Nadu 623529, India\", \"Burial site of former President of India Dr A.P.J. Abdul Kalam, marked by a life-sized statue.\"], [\"Villoondi Theertham\", \"Thangachimadam Rd, Rameswaram, Thangachimadam, Tamil Nadu 623529, India\", \"This tranquil beachfront features a wide sandy expanse, clear waters & a revered freshwater spring.\"], [\"Rameshwaram Beach Park\", \"78RF+F58 Beach Park, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Kothandaramaswamy Temple\", \"Kochi - Madurai - Dhanushkodi Rd, Munichallai, Madurai, Rameswaram, Tamil Nadu 623526, India\", \"Humble Hindu temple on a small island on the Palk Strait, dedicated to Rama & featuring a veranda.\"], [\"Rameswaram Dhanushkodi Sea Point\", \"59RW+6GG, Rameswaram-Dhanushkodi Rd, Dhanushkodi, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"The Sangumal Beach\", \"Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Ramar Padam temple\", \"Gandha Madhana Parvatham, Kendhamana paruvatham, Rameswaram, Tamil Nadu 623526, India\", \"2-story hilltop Hindu temple with holy wells, a shrine to Lord Rama's footprints & good views.\"], [\"Rameswaram Ariya Vysya Nagaraja Temple\", \"Kochi - Madurai - Dhanushkodi Rd, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"RameswaramYatra\", \"Dr.A.P.J Abdul Kalam House, Mosque Street, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"House of Kalam (APJ Abdul Kalam House / Museum\", \"12/7, Mosque Street, Rameswaram, Tamil Nadu 623526, India\", \"Small museum in the childhood home of India’s one-time president, with photos & memorabilia.\"], [\"Sri Arulmigu Ramanathaswamy Temple\", \"E Car St, Rameswaram, Tamil Nadu 623526, India\", \"This temple and site of pilgrimage is one of the holiest in the Hindu religion with several shrines.\"], [\"Dr. A. P. J. Abdul Kalam National Memorial\", \"77QC+793, Dhanushkodi Road, Rameswaram, Pamban, Tamil Nadu 623529, India\", \"Burial site of former President of India Dr A.P.J. Abdul Kalam, marked by a life-sized statue.\"], [\"Villoondi Theertham\", \"Thangachimadam Rd, Rameswaram, Thangachimadam, Tamil Nadu 623529, India\", \"This tranquil beachfront features a wide sandy expanse, clear waters & a revered freshwater spring.\"], [\"Ramar Padam temple\", \"Gandha Madhana Parvatham, Kendhamana paruvatham, Rameswaram, Tamil Nadu 623526, India\", \"2-story hilltop Hindu temple with holy wells, a shrine to Lord Rama's footprints & good views.\"], [\"Kothandaramaswamy Temple\", \"Kochi - Madurai - Dhanushkodi Rd, Munichallai, Madurai, Rameswaram, Tamil Nadu 623526, India\", \"Humble Hindu temple on a small island on the Palk Strait, dedicated to Rama & featuring a veranda.\"], [\"Sunrise View Point\", \"78RC+7V4, Unnamed Road, V. O. C. Nagar, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Lakshmana Theertham\", \"78P4+7FV, AH43, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Rameshwaram Sea Shore\", \"78RC+2FW, V. O. C. Nagar, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Gandhamadhana Parvatham\", \"Parvatham, Gandhamadana, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Arulmigu Panchamukhi Hanuman Temple, Rameswaram\", \"Rameswaram, Tamil Nadu 623526, India\", \"Brightly painted temple to a 5-faced deity, with carved \\\"floating stones\\\" linked to a mythic bridge.\"], [\"Agni Teertham\", \"78QC+95H, Sannadhi St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Rameswaram Dhanushkodi Sea Point\", \"59RW+6GG, Rameswaram-Dhanushkodi Rd, Dhanushkodi, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Jada Theertham Sivan Temple\", \"Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"22 Kodi Theertham\", \"Ramanathaswamy Temple Gopuram, E Car St, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Rameswaram Ariya Vysya Nagaraja Temple\", \"Kochi - Madurai - Dhanushkodi Rd, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Vivekananda Memorial House\", \"765C+7GX, Rameswaram-Dhanushkodi Rd, Rameswaram, Pamban, Tamil Nadu 623521, India\", \"\"], [\"Rameswaram temple guide and travels\", \"Melavasal, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"SethuYatra\", \"No. 3, Kenthamanaparvatham, near Ramarpadam, Rameswaram, Tamil Nadu 623526, India\", \"\"], [\"Rameswaram Iyer For Poojas And Pariharam(Sri Sai Prohithams)\", \"14/d, Eswari Amman Koil St, Rameswaram, Tamil Nadu 623526, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Tiruchirappalli to Rameswaram train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Tiruchirappalli To Rameswaram Trains | Book From 9 ...\", \"link\": \"https://www.makemytrip.com/railways/tiruchirappalli-rameswaram-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like MS RMM SF EXP, which departs from Tiruchirappalli at 23:20 and reaches Rameswaram by 04:35 in approximately 05:15hrs. Having this ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"TIRUCHIRAPPALLI (TPJ) to RAMESWARAM (RMM) Trains\", \"link\": \"https://www.railyatri.in/tiruchirappalli-to-rameswaram-trains\", \"displayedLink\": \"https://www.railyatri.in › tiruchirappalli-to-rameswaram...\", \"snippet\": \"Tiruchirappalli to Rameswaram Train Time Table ; 22661 Sethu SF Express, 23:25, 23:25, Mostly Delayed, 4H 35M ; 16779 Tirupati - Rameswaram Express, 23:30, 23:30 ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Tiruchirappalli to Rameswaram Trains\", \"link\": \"https://www.redbus.in/train-tickets/tiruchirappalli-to-rameswaram-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Tiruchirappalli to Rameswaram Duration. 05h 05m ; Total number of trains running from Tiruchirappalli to Rameswaram. 7 ; Number of trains during the day. 2.\", \"position\": 3}, {\"title\": \"Tiruchchirappalli Jn to Rameswaram Trains\", \"link\": \"https://erail.in/trains-between-stations/tiruchchirappalli-jn-TPJ/rameswaram-RMM\", \"displayedLink\": \"https://erail.in › rameswaram-RMM\", \"snippet\": \"Tiruchchirappalli Jn to Rameswaram Trains ; 22614AYC RMM SF EXP · 22:00 ; 22661MS RMM SF EXP · 23:25 ; 16779TPTY RMM EXP · 23:30 ; 16751MS RMM EXPRESS · 04:00 ; 20611MS ...\", \"position\": 4}, {\"title\": \"Tiruchirappalli to Rameswaram Trains - Book from 9 Trains\", \"link\": \"https://www.goibibo.com/trains/tiruchirappalli-to-rameswaram-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 22614 - AYC RMM SF EXP is the quickest option, taking just 4 hrs 34 mins ; it departs from Tiruchirappalli Junction(TPJ) at 10:00 PM. For early travelers, ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Trains from Tiruchirapalli to Rameswaram\", \"link\": \"https://www.confirmtkt.com/trains/tiruchirapalli-to-rameswaram-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › tiruchirapalli-to-ra...\", \"snippet\": \"The cheapest train from Tiruchirapalli to Rameswaram is MS RMM EXPRESS (16751). The lowest price for Tiruchirapalli to Rameswaram train tickets is ₹200.\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 6}, {\"title\": \"Tpj Rmm Passenger 56829 Train Route\", \"link\": \"https://www.ixigo.com/trains/56829\", \"displayedLink\": \"https://www.ixigo.com › Trains\", \"snippet\": \"Tpj Rmm Passenger 56829 Train Information ; Duration, 5hr 30min ; Departure Time (from source), 07:05 from Tiruchchirapali ; Arrival Time (at destination), 12:35 ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 7}, {\"title\": \"Trichy to Rameswaram Trains | Book From 5 Trains\", \"link\": \"https://www.easemytrip.com/railways/trichy-to-rameswaram-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › railways › trichy-to-rames...\", \"snippet\": \"Train Name (No.) · Time of Departure · Time of Arrival ; Ubl Rmm Exp (07355) · 00:10 · 05:20 ; Ms Rmm Express (16751) · 04:00 · 09:00 ; Rmm Humsafar Sf (20498) · 15:15.\", \"position\": 8}, {\"title\": \"16849 Tiruchchirappalli Rameswaram Express (Un ...\", \"link\": \"https://www.railyatri.in/trains/route-16849-tiruchchirappalli-rameswaram-express-(unreserved)\", \"displayedLink\": \"https://www.railyatri.in › trains › route-16849-tiruchchi...\", \"snippet\": \"The 16849 Tiruchchirappalli Rameswaram Express (Un Reserved) train leaves Tiruchirappalli at 07:05 hours and reaches RMM station at 12:25 hours on the 1st day ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Tiruchirappalli to Rameswaram flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Find Cheap Flights to Rameswaram\", \"link\": \"https://www.google.com/travel/flights/flights-to-rameswaram.html?gl=SG&hl=en\", \"displayedLink\": \"https://www.google.com › Flights › To India\", \"snippet\": \"starting at SGD 402, Direct flights every day 4 hr 40 min +. Tiruchirappalli International Airport (TRZ)\", \"position\": 1}, {\"title\": \"Book Flights from Tiruchirappalli (TRZ) - EaseMyTrip.ae\", \"link\": \"https://www.easemytrip.ae/flights/flights-from-tiruchirappalli-trz/\", \"displayedLink\": \"https://www.easemytrip.ae › Flights\", \"snippet\": \"Actually, the longest flight duration is around 15 hours from Tiruchirappalli International Airport (TRZ) Airport to Chicago.\", \"position\": 2}, {\"title\": \"Tiruchchirapali to Rameswaram Station - 5 ways to travel ...\", \"link\": \"https://www.rome2rio.com/s/Tiruchchirapali/Rameswaram-Station\", \"displayedLink\": \"https://www.rome2rio.com › Tiruchchirapali › Ramesw...\", \"snippet\": \"The cheapest way to get from Tiruchchirapali to Rameswaram Station costs only $8, and the quickest way takes just 3½ hours. Tickets cost ₹210–1,600 and the ...\", \"position\": 3}, {\"title\": \"Find Cheap Flights from Tiruchirappalli\", \"link\": \"https://www.google.com/travel/flights/flights-from-tiruchirappalli.html?gl=BE&hl=en\", \"displayedLink\": \"https://www.google.com › travel › flights-from-tiruchir...\", \"snippet\": \"Direct flights every day. 4 hr 15 min +. Explore all Scoot flights. Popular airports near Tiruchirappalli. Distance and driving time are relative to the city ...\", \"position\": 4}, {\"title\": \"Flights Near Rameshwaram\", \"link\": \"https://www.facebook.com/fb-answers/flights-near-rameshwaram/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › flights-near-r...\", \"snippet\": \"The closest airports to Rameshwaram are Madurai, Trichy, and Tuticorin, all roughly 3-4 hours by road. There's no direct commercial airport on Rameswaram island ...\", \"position\": 5}, {\"title\": \"Distance from TRZ to Rameswaram, India\", \"link\": \"https://www.travelmath.com/distance/from/TRZ/to/Rameswaram,+India\", \"displayedLink\": \"https://www.travelmath.com › distance › Rameswaram,+I...\", \"snippet\": \"The distance from Tiruchirappalli International Airport to Rameswaram, India is: 141 miles / 227 km driving 110 miles / 176 km flying. The total straight line ...\", \"position\": 6}, {\"title\": \"Find Cheap Flights to Tiruchirappalli\", \"link\": \"https://www.google.com/travel/flights/flights-to-tiruchirappalli.html?gl=CO&hl=en\", \"displayedLink\": \"https://www.google.com › Flights › To India\", \"snippet\": \"Direct flights every day. 3 hr 50 min +. Popular airports near Tiruchirappalli. Distance and driving time are relative to the city center. Airports ...\", \"position\": 7}, {\"title\": \"Tiruchanur to Rameswaram - 8 ways to travel via train, bus, ...\", \"link\": \"https://www.rome2rio.com/s/Tiruchanur/Rameswaram\", \"displayedLink\": \"https://www.rome2rio.com › Tiruchanur › Rameswaram\", \"snippet\": \"Chennai International Airport (MAA) to Trichy International Airport (TRZ) flights 42Weekly Planes 1h 4mAverage Duration ₹5,116Cheapest. Distance: 588.9 km ...\", \"position\": 8}, {\"title\": \"Flights from Tiruchirappalli to Madurai Airport (IXM)\", \"link\": \"https://in.trip.com/flights/city-trz-airport-ixm/\", \"displayedLink\": \"https://in.trip.com › ... › Tiruchirappalli to Madurai flight\", \"snippet\": \"One-way flights from Tiruchirappalli to Madurai Airport currently start from ₹ 7,865, and round-trip fares start from ₹ 15,422. The lowest fare is currently ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Tiruchirappalli to Rameswaram bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Tiruchirapalli to Rameswaram Bus – Book from 28 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/tiruchirapalli-to-rameswaram\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Tiruchirapalli to Rameswaram Bus Timings & Fare ; PALSLNT Travels, First Bus - 03:15, Last Bus - 04:00, Duration - 4 hrs 35 mins. VIEW PRICE ; Krish Travels ...\", \"position\": 1}, {\"title\": \"Tiruchirapalli to Rameswaram Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/tiruchirapalli-rameswaram-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 179 Km. The journey typically takes around 4h 38m. This popular route offers over 5 daily options. The first bus departs ...\", \"rating\": 4, \"ratingCount\": 8, \"position\": 2}, {\"title\": \"Tiruchirapalli to Rameswaram Bus from ₹886\", \"link\": \"https://www.abhibus.com/buses/16084/Trichy-Rameshwaram\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The distance by bus is approximately 231 km, and the journey takes around 04:44, depending on road conditions, traffic, and bus type. Ticket prices are about ...\", \"position\": 3}, {\"title\": \"Tiruchirapalli to Rameswaram bus ticket booking\", \"link\": \"https://www.flixbus.in/bus-routes/in-in/tiruchirapalli-rameswaram\", \"displayedLink\": \"https://www.flixbus.in › ... › India › Tiruchirapalli\", \"snippet\": \"Bus tickets from Tiruchirapalli to Rameswaram start from ₹1,039. Fares vary by date and demand so booking early or travelling midweek usually gets you the best ...\", \"position\": 4}, {\"title\": \"Tiruchirapalli to Rameswaram Sleeper Bus Ticket Booking ...\", \"link\": \"https://www.goibibo.com/bus/tiruchirapalli-to-rameswaram-sleeper-bus-ticket-booking/\", \"displayedLink\": \"https://www.goibibo.com › bus › tiruchirapalli-to-rames...\", \"snippet\": \"Book Sleeper buses from Tiruchirapalli to Rameswaram on Goibibo with fares starting from 711. This route covers about 180 km and usually takes 3h 45m. With ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Tiruchirappalli to Rameswaram - 4 ways to travel via train, ...\", \"link\": \"https://www.rome2rio.com/s/Tiruchirappalli/Rameswaram\", \"displayedLink\": \"https://www.rome2rio.com › Tiruchirappalli › Rameswa...\", \"snippet\": \"The cheapest way to get from Tiruchirappalli to Rameswaram costs only $8, and the quickest way takes just 3½ hours. Find the travel option that best suits ...\", \"position\": 6}, {\"title\": \"Trichy to Rameswaram Bus Timings – TNSTC Bus Schedule\", \"link\": \"https://www.tickettogetlost.com/2023/09/08/tnstc-tn-45-n-4082-trichy-to-rameswaram-bus-timings/\", \"displayedLink\": \"https://www.tickettogetlost.com › Bus Timings\", \"snippet\": \"The TNSTC Trichy to Rameswaram bus ticket price is Rs. 202/-. (Bus fare may vary based on the route and bus class). Trichy & Rameswaram Bus ...\", \"date\": \"8 Sept 2023\", \"position\": 7}, {\"title\": \"Tiruchirappalli to Rameswaram Bus: 15 + Buses from ₹886\", \"link\": \"https://www.easemytrip.com/bus/tiruchirappalli-to-rameswaram-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"Tiruchirappalli to Rameswaram Bus Fare and Schedule ; Sri Kumaran Travels, AC Sleeper (2 + 1), ₹886, 05h 15m, 04:00 ; Sri Bhagyalakshmi Travels, AC Seater/ ...\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Rameswaram local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Taxi Services In Rameshwaram Near You | New Cabs & ...\", \"link\": \"https://www.makemytrip.com/car-rental/rameshwaram-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Fares start at ₹2025, with options available up to ₹19077. Use promo code CABTRIP to save up to ₹500. Extra fare ₹20.5/km … a local cab.\", \"rating\": 4.5, \"ratingCount\": 85739, \"position\": 1}, {\"title\": \"Tour Travels in Rameshwaram - Full one Day Car rental\", \"link\": \"https://rameswaramtourism.com/tour-travels-in-rameshwaram-full-one-day-car-rental\", \"displayedLink\": \"https://rameswaramtourism.com › tour-travels-in-rames...\", \"snippet\": \"Call Now : +91 7299668315. More than 80 km, per KM Rates applicable. Rates are Excluding Toll, Permit, Driver Allowance & parking. Tariff may vary depends up ...\", \"position\": 2}, {\"title\": \"Price List of Vehicle on Rent Cheap & Best Bike Rental ...\", \"link\": \"https://www.justdial.com/Rameswaram/Cheap-Best-Bike-Rental-Ramanathaswamy-Temple-Sannathi-Street/9999P4573-4573-240729104114-A2G5_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Cheap & Best Bike Rental\", \"snippet\": \"Cheap & Best Bike Rental provides a wide range of transport rental services in Rameswaram, including car rentals, bike rentals, and commercial vehicle rentals\", \"rating\": 5, \"ratingCount\": 3, \"position\": 3}, {\"title\": \"Local Transport in Rameshwaram: Getting Around the Island\", \"link\": \"https://www.trypdeals.com/destination/rameshwaram/local-transport-in-rameshwaram/\", \"displayedLink\": \"https://www.trypdeals.com › destination › local-transpo...\", \"snippet\": \"•Motorcycles (Royal Enfield, Bajaj): ₹500-700 per day •Bicycles: ₹50-100 per day. Yes, bikes and scooters are available for rent near the temple area. ...\", \"position\": 4}, {\"title\": \"Rameshwaram Local Tour - Quick Rameswaram Tour ...\", \"link\": \"https://www.speedtoursandtravels.com/\", \"displayedLink\": \"https://www.speedtoursandtravels.com\", \"snippet\": \"We endow with all range of vehicle rentals in Rameswaram. All sorts of busses, cars, cabs are rent out in a cost-effective manner. Furnish 24hours day and ...\", \"position\": 5}, {\"title\": \"Bike Rental in Rameswaram from ₹299/day\", \"link\": \"https://sukuto.com/bike-rental-in-rameswaram/\", \"displayedLink\": \"https://sukuto.com › bike-rental-in-rameswaram\", \"snippet\": \"Rent bikes & scooters in Rameswaram from ₹299/day — Activa, Pulsar, Royal Enfield & more. ✓Zero deposit ✓Doorstep delivery ✓Instant booking on Sukuto.\", \"position\": 6}, {\"title\": \"How powerful are these autowalas? Look what they did in ...\", \"link\": \"https://www.reddit.com/r/Chennai/comments/1hcen9z/how_powerful_are_these_autowalas_look_what_they/\", \"displayedLink\": \"50+ comments  ·  2 years ago\", \"snippet\": \"... local rental agencies with the help of local Goondas. Managed ... local auto drivers came and threatened to leave the cab driver. The ...\", \"date\": \"2 years ago\", \"sitelinks\": [{\"title\": \"54 answers\", \"link\": \"https://www.reddit.com/r/Chennai/comments/1hcen9z/how_powerful_are_these_autowalas_look_what_they/m1no05x/\"}], \"position\": 7}, {\"title\": \"Local Car Rental in Rameswaram with Driver\", \"link\": \"https://www.getmecab.com/rameswaram/local-rentals\", \"displayedLink\": \"https://www.getmecab.com › rameswaram › local-rentals\", \"snippet\": \"Rameswaram local cab package fares ; 4 hours, 40 km, Sedan, ₹2,520, ₹14/km ; 4 hours, 40 km, Suv 7 Str, ₹3,150, ₹17/km ...\", \"position\": 8}, {\"title\": \"Rameswaram Bike Rent\", \"link\": \"https://www.facebook.com/Rameshwarambikerent/posts/bike-rental-in-rameshwaram-rameshwaram-bike-rental-bike-rent-in-rameshwaram-rame/675068260518038/?locale=lv_LV\", \"displayedLink\": \"1 reaction  ·  4 years ago\", \"snippet\": \"#bike rental in rameshwaram\\n\\n#rameshwaram bike rental\\n\\n#bike rent in rameshwaram\\n\\n#rameswaram bike rental\\n\\n#rental bikes in rameshwaram\\n\\n#bike rentals ...\", \"date\": \"4 years ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Rameswaram festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Arasalamkarambai, Tamil Nadu, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/arasalamkarambai/2811009/february-weather/2811009?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Arasalamkarambai's February 2027 forecast shows daily high temperatures ranging from 92° to 96°, with overnight lows between 68° and 70°. The average high for ...\", \"position\": 1}, {\"title\": \"Srivaramangaipuram, Tamil Nadu, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/srivaramangaipuram/2814536/february-weather/2814536?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Srivaramangaipuram's February 2027 forecast shows daily high temperatures ranging from 90° to 98°, with overnight lows between 69° and 75°.\", \"position\": 2}, {\"title\": \"Rangasamudram, Tamil Nadu, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/rangasamudram/2873053/february-weather/2873053?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Rangasamudram's February 2027 forecast shows daily high temperatures ranging from 90° to 101°, with overnight lows between 62° and 70°.\", \"position\": 3}, {\"title\": \"Sriramvalasa, Andhra Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/sriramvalasa/2944776/february-weather/2944776?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Sriramvalasa's February 2027 forecast shows daily high temperatures ranging from 84° to 92°, with overnight lows between 68° and 77°. The average high for ...\", \"position\": 4}, {\"title\": \"Renoshi, Maharashtra, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/renoshi/2781884/february-weather/2781884?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Renoshi's February 2027 forecast shows daily high temperatures ranging from 86° to 93°, with overnight lows between 54° and 62°. The average high for February ...\", \"position\": 5}, {\"title\": \"Rachapalem, Andhra Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/rachapalem/2841724/february-weather/2841724?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Rachapalem's February 2027 forecast shows daily high temperatures ranging from 87° to 100°, with overnight lows between 63° and 73°. The average high for ...\", \"position\": 6}, {\"title\": \"Weather in Rameswaram (Tamil Nadu, India): Best time to visit ...\", \"link\": \"https://www.binditravel.com/en/tamil-nadu/when-to-visit-rameswaram\", \"displayedLink\": \"https://www.binditravel.com › tamil-nadu › when-to-vis...\", \"snippet\": \"February 26.2°/27.1°. February-March: Perfect and very good conditions with warm, pleasant temperatures and minimal rainfall, perfect for enjoying this coastal ...\", \"position\": 7}, {\"title\": \"Rameswaram Panchangam 18 February 2027 – Rahu Kalam\", \"link\": \"https://astrotamil.co.in/en/panchangam/rameswaram/2027-02-18\", \"displayedLink\": \"https://astrotamil.co.in › ... › Panchangam › Rameswaram\", \"snippet\": \"Rameswaram Panchangam for 18 February 2027: February 2027: 1:56 – 3:25 PM (Rameswaram time). Sunrise 6:31 AM, sunset 6:22 PM. Sunset 6:22 PM ...\", \"date\": \"18 Feb 2027\", \"position\": 8}, {\"title\": \"Weather in Ramapuram in February 2027\", \"link\": \"https://www.meteospace.in/en/ind/bez-regiona/ramapuram/february-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Ramapuram\", \"snippet\": \"What is the average temperature in Ramapuram in February 2027? The average temperature in Ramapuram in February 2027 is +29°C during the day and +19°C at night.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Rameswaram attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Rameswaram Sightseeing Places Opening and Closing Timings\", \"link\": \"https://madurairameswaramtour.in/blog/rameswaram-sightseeing-places-timings/\", \"displayedLink\": \"https://madurairameswaramtour.in › Blog › Rameswaram\", \"snippet\": \"Most Rameswaram attractions open between 6:00 AM and 9:00 AM and close between 5:00 PM and 8:30 PM. Individual temples, memorials and beaches ...\", \"date\": \"4 Oct 2026\", \"position\": 1}, {\"title\": \"Temple Opening Timings\", \"link\": \"https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=35671&action=pooja_info\", \"displayedLink\": \"https://rameswaramramanathar.hrce.tn.gov.in › hrcehome\", \"snippet\": \"The temple opens daily at 4.00 AM.Devotees. The temple is closed by 9.00 PM daily. 5.30 am to 12.30 pm and 3.00 pm to 7.00 pm.\", \"position\": 2}, {\"title\": \"10 Must Visit Places in Rameshwaram - Timings, Fee, Distance\", \"link\": \"https://www.bestbus.in/tourism/rameshwaram/best-places-to-visit-in-rameshwaram\", \"displayedLink\": \"https://www.bestbus.in › Tourism\", \"snippet\": \"Entry Fee: Free Timings: 7:00 AM To 3:00 PM Distance. Entry Fee: Free Timings: 6:00 AM To 6:00 PM Distance. Entry Fee: Free Timings: 5:00 AM To 6:00 PM ...\", \"position\": 3}, {\"title\": \"Places to Visit in Rameshwaram: 25 Spots with Fees (2026)\", \"link\": \"https://mytriplama.com/blog/places-to-visit-in-rameshwaram-25-spots-fees-timings-2026\", \"displayedLink\": \"https://mytriplama.com › Travel guides\", \"snippet\": \"Timings are usually quoted as 5 am to 1 pm and 3 pm to 9 pm, some sources say the doors open as early as 4 am and shut by 8 pm, so treat the ...\", \"date\": \"9 Dec 2026\", \"position\": 4}, {\"title\": \"Places to Visit in Rameshwaram\", \"link\": \"https://rameshwaramtourism.co.in/places-to-visit-in-rameshwaram\", \"displayedLink\": \"https://rameshwaramtourism.co.in › places-to-visit-in-ra...\", \"snippet\": \"Timings: 4:00 AM – 1:00 PM, 3:00 PM – 8:00 PM Entry Fee: Free 2. Timings: 5:00 AM – 6:00 PM Entry Fee: Free 3. Timings: 6:00 AM – 6:00 PM Entry Fee: Free 4. 7: ...\", \"position\": 5}, {\"title\": \"Rameshwaram Temple Darshan Guide 2026: Timings & Tips\", \"link\": \"https://www.stayvista.com/blog/rameshwaram-temple-darshan-guide-2026/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"General darshan at Rameshwaram is completely free — no ticket needed. General Darshan 1–3 hours. Rameshwaram range from 1–3 hours on normal ...\", \"date\": \"12 Mar 2026\", \"rating\": 4.4, \"ratingCount\": 9, \"position\": 6}, {\"title\": \"First-Time Visitors to Rameswaram 2026 Guide: Costs & Tips\", \"link\": \"https://myrameswaramtrip.com/blog/first-time-visitors-rameswaram-guide\", \"displayedLink\": \"https://myrameswaramtrip.com › Blog\", \"snippet\": \"5:00–6:00 AM (₹50, arrive by 4:30 AM) Midday closure: 1:00 PM–3:00 PM daily Evening worship: 3:00 PM–9:00 PM During the midday closure, visit the. Abdul Kalam ...\", \"position\": 7}, {\"title\": \"Theerthams\", \"link\": \"https://rameswaramtourism.org/attractions/1\", \"displayedLink\": \"https://rameswaramtourism.org › attractions\", \"snippet\": \"Visiting Hours: 6.00 AM to 12.30 PM, 3.00 PM to 7.00 PM. Entry Fee: Rs.25 per Head. Rameswaram. Contact Us. support[at]rameswaramtourism[dot]org. Register a ...\", \"position\": 8}, {\"title\": \"THE 10 BEST Free Things to Do in Rameswaram (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g303894-Activities-zft11292-Rameswaram_Ramanathapuram_District_Tamil_Nadu.html\", \"displayedLink\": \"https://www.tripadvisor.in › Attractions-g303894-Activi...\", \"snippet\": \"Highly rated activities with free entry in Rameswaram: The top things to do for free. See Tripadvisor's 22104 traveller reviews and photos of Rameswaram ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Tamil Nadu",
+   "city": "Tiruchirappalli",
+   "dest": "Rameswaram",
+   "lang": "Tamil",
+   "d1": "2027-02-20",
+   "d2": "2027-02-21",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "திருச்சியிலிருந்து ராமேஸ்வரம் பயணம்",
+   "summary": "2027 பிப்ரவரி 20 முதல் 21 வரை திருச்சியிலிருந்து ராமேஸ்வரம் செல்லும் 2 நாட்கள் பயணத் திட்டம். சாலை தூரம் 237 கி.மீ. திருச்சிராப்பள்ளி சந்திப்பிலிருந்து ராமேஸ்வரம் வரை ரயில், பஸ் அல்லது விமானம் மூலம் செல்லலாம். ராமேஸ்வரத்தில் ஸ்ரீ ராமநாதசுவாமி கோவில், டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம் நினைவு இல்லம், வில்லுண்டி தீர்த்தம் போன்ற இடங்களை பார்வையிடலாம். ஹோட்டல் தைகாவில் தங்கி சுவையான சைவ உணவுகளை அருந்தலாம்.",
+   "why_visit": "ராமேஸ்வரம் ஒரு மிக முக்கியமான ஆன்மீக தலமாகும். இங்குள்ள ராமநாதசுவாமி கோவிலில் வழிபடுவது சிறப்பான அனுபவம். டாக்டர் அப்துல் கலாம் அவர்களின் இல்லம் மற்றும் நினைவு மண்டபத்தை பார்வையிடுவது உத்வேகம் தரும். வில்லுண்டி தீர்த்தம் மற்றும் ராமர்படம் கோவிலின் இயற்கை அழகு மனதிற்கு அமைதி தரும்.",
+   "weather": "பிப்ரவரி மாதத்தில் ராமேஸ்வரத்தில் பகல் நேர அதிகபட்ச வெப்பநிலை 26-27C ஆகவும், இரவு நேர குறைந்தபட்ச வெப்பநிலை 26-27C ஆகவும் இருக்கும். கடந்த ஆண்டு இதே தேதிகளில் 2.1mm மற்றும் 1.3mm மழை பெய்துள்ளது. லேசான மழைக்கு வாய்ப்புள்ளதால் குடை மற்றும் பருத்தி ஆடைகளை அணியவும். இந்த வெப்பநிலை கடந்த ஆண்டின் உண்மையான தரவுகள் ஆகும்.",
+   "packing": [
+    "குடை எடுத்துச் செல்லவும், ஏனெனில் லேசான மழை பெய்ய வாய்ப்புள்ளது.",
+    "பருத்தி ஆடைகளை அணியவும், ஏனெனில் பகல் நேரம் வெப்பமாக இருக்கும்.",
+    "கோவில் தரிசனத்திற்கு பாரம்பரிய உடைகளை எடுத்துச் செல்லவும்.",
+    "தண்ணீர் பாட்டில் மற்றும் சன்ஸ்கிரீன் பயன்படுத்தவும்.",
+    "வசதியான செருப்புகள் அணியவும், ஏனெனில் கோவில்களில் நீண்ட நேரம் நிற்க வேண்டி இருக்கும்.",
+    "கேமரா எடுத்துச் சென்று இயற்கை அழகை புகைப்படமாக எடுக்கவும்.",
+    "மருத்துவ தேவைகளுக்கு அடிப்படை மருந்துகளை பேக்கில் வைக்கவும்."
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "22661 Sethu SF Express",
+     "from": "திருச்சிராப்பள்ளி சந்திப்பு",
+     "to": "ராமேஸ்வரம்",
+     "duration": "4h 35m",
+     "fare": 100,
+     "how": "முதலில் திருச்சிராப்பள்ளி சந்திப்பிற்கு செல்லவும். அங்கு 22661 செது எஸ்.எஃப் எக்ஸ்பிரஸ் ரயிலில் ஏறி ஏறக்குறைய 4 மணி 35 நிமிடங்களில் ராமேஸ்வரம் ரயில் நிலையத்தை அடையவும். ரயில் நிலையத்திலிருந்து வெளியே வந்து உள்ளூர் ஆட்டோ அல்லது கேப் மூலம் ஹோட்டலுக்கு செல்லவும்."
+    },
+    {
+     "mode": "flight",
+     "option": "flight",
+     "from": "திருச்சிராப்பள்ளி சர்வதேச விமான நிலையம்",
+     "to": "ராமேஸ்வரம்",
+     "duration": "4h 15m+",
+     "fare": 402,
+     "how": "முதலில் திருச்சிராப்பள்ளி சர்வதேச விமான நிலையத்திற்கு செல்லவும். அங்கிருந்து ராமேஸ்வரத்திற்கு விமானம் மூலம் சென்று இறங்கவும். விமான நிலையத்திலிருந்து வெளியே வந்து ராமேஸ்வரம் நகரத்திற்கு சாலை வழியாக சுமார் 3 முதல் 4 மணி நேரம் பயணிக்கவும். கடைசி கட்டமாக உள்ளூர் போக்குவரத்து மூலம் ஹோட்டலை அடையவும்."
+    }
+   ],
+   "recommended_mode": "ரயில் பயணம் சிறந்தது, ஏனெனில் இது செலவு குறைவானது மற்றும் இரவு நேரத்தில் பயணம் செய்து காலையில் ஓய்வாக ராமேஸ்வரத்தை அடையலாம். 22661 செது எஸ்.எஃப் எக்ஸ்பிரஸ் ரயிலில் செல்வது பாதுகாப்பானது.",
+   "return_trip": "பிப்ரவரி 21 அன்று ராமேஸ்வரத்திலிருந்து புறப்பட்டு திருச்சிராப்பள்ளி திரும்பலாம். மீண்டும் ரயிலில் அல்லது பஸ்ஸில் பயணிக்கலாம். பயண நேரம் சுமார் 4 முதல் 5 மணி நேரம் ஆகும்.",
+   "hotel_reason": "ஹோட்டல் தைகா (Hotel Taika) 4.7 ரேட்டிங் கொண்டது. இங்கு ஓய்வான அறைகள் மற்றும் பால்கனி வசதி உள்ளது. சைவ உணவகம் இருப்பதால் பயணிகளுக்கு சுவையான உணவு கிடைக்கும். குறைந்த செலவில் நல்ல தங்குமிடம் இது.",
+   "local_transport": [
+    {
+     "mode": "auto",
+     "best_for": "குறுகிய தூர பயணங்களுக்கு",
+     "cost": 50
+    },
+    {
+     "mode": "taxi",
+     "best_for": "முழு நாள் சுற்றி பார்க்க",
+     "cost": 2000
+    },
+    {
+     "mode": "bike",
+     "best_for": "சுயாதீன பயணத்திற்கு",
+     "cost": 300
+    }
+   ],
+   "costs": [
+    {
+     "item": "பயண கட்டணம்",
+     "amount": 500
+    },
+    {
+     "item": "தங்குமிடம்",
+     "amount": 2500
+    },
+    {
+     "item": "உணவு",
+     "amount": 1200
+    },
+    {
+     "item": "உள்ளூர் போக்குவரத்து",
+     "amount": 500
+    },
+    {
+     "item": "நுழைவுக் கட்டணம்",
+     "amount": 200
+    }
+   ],
+   "festivals": "பிப்ரவரி மாதத்தில் ராமேஸ்வரத்தில் பெரிய விழாக்கள் எதுவும் இல்லை. ஆனால் வார இறுதி நாட்களில் கோவில்களில் சிறப்பு பூஜைகள் நடைபெறும். அமைதியான சூழலில் சாமி தரிசனம் செய்ய இது சிறந்த நேரம்.",
+   "tips": [
+    "ராமநாதசுவாமி கோவிலுக்கு செல்லும் முன் குளித்து சுத்தமான ஆடைகளை அணியவும்.",
+    "வில்லுண்டி தீர்த்தத்தில் இறங்கும் முன் பாதுகாப்பு விதிகளை பின்பற்றவும்.",
+    "ஹோட்டல் தைகாவில் முன்பதிவு செய்து சைவ உணவை உறுதி செய்யவும்.",
+    "கோவில் தரிசனத்திற்கு ஆன்லைன் டிக்கெட் முன்பதிவு செய்வது நல்லது.",
+    "ராமேஸ்வரம் தீவில் வாகனங்கள் அனுமதிக்கப்படுவதால் நடைபயிற்சி சிறந்தது.",
+    "கலாம் நினைவு இல்லத்திற்கு செல்லும் முன் நேரம் குறித்து கொள்ளவும்."
+   ]
+  },
+  "days": [
+   {
+    "title": "ராமೇಶ್ವರம் புனிதப் பயணம்",
+    "note": "இன்று இரவு ராமநாதசுவாமி கோயிலின் அமைதியான சூழலில் ஓய்வெடுத்துவிட்டு, நாளை காலை கடல் நீச்சல் மற்றும் கோயிலின் மற்ற இடங்களை முழுமையாகப் பார்வையிடத் தயாராகுங்கள்.",
+    "cost": "தோராயமாக ஒரு நபருக்கு ₹3000 முதல் ₹4000 வரை செலவாகும்.",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Hotel Taika",
+      "name": "ஹோட்டல் தைக்கா (Hotel Taika)",
+      "activity": "திருச்சியிலிருந்து சுமார் 237 கி.மீ பயணம் செய்து ராமநாதஸ்வாமி கோயிலுக்கு அருகே உள்ள ஹோட்டல் தைக்காவில் வந்து சேரவும். இங்கு ஓய்வெடுத்துவிட்டு, சுவையான சைவ உணவுகளை வழங்கும் உணவகத்தில் மதிய உணவை அருந்தவும். இது ஒரு அமைதியான சூழல் கொண்ட இடம் என்பதால் பயணக் களைப்பை நீக்க இது மிகவும் ஏற்றது.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "அறைக்கு முன்பதிவு செய்துவிட்டு, உள்ளே இருக்கும் உணவகத்தில் சுவையான உணவுகளை சுவைத்து மகிழவும்.",
+      "rating": 4.7,
+      "ratingCount": 2499,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "The Residency Towers Rameswaram",
+      "name": "தி ரெசிடென்சி டவர்ஸ் ராமೇಶ್வரம் (The Residency Towers Rameswaram)",
+      "activity": "ஹோட்டலில் இருந்து வெறும் 0.5 கி.மீ தொலைவில் உள்ள இந்த ரெசிடென்சி டவர்ஸ் உணவகத்திற்குச் செல்லவும். இங்கு வெளிப்புற நீச்சல் குளம், ஸ்பா மற்றும் ஜிம் போன்ற வசதிகள் உள்ளன. மதிய நேரத்தில் ஓய்வெடுத்துவிட்டு, சுவையான உணவுகளைச் சாப்பிட்டுவிட்டு அடுத்த இடத்திற்குச் செல்லவும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 0.5 கி.மீ தூரம், சுமார் 10 நிமிடங்களில் டாக்ஸி அல்லது ஆட்டோவில் செல்லலாம். தோராயமாக ₹50 முதல் ₹100 வரை கட்டணம் ஆகும்.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "மதிய உணவிற்கு முன் வெளிப்புற நீச்சல் குளத்தில் சிறிது நேரம் ஓய்வெடுப்பது புத்துணர்ச்சியாக இருக்கும்.",
+      "rating": 4.5,
+      "ratingCount": 3102,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 80,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "House of Kalam (APJ Abdul Kalam House / Museum",
+      "name": "கலாம் இல்லம் (House of Kalam)",
+      "activity": "அப்துல் கலாம் அவர்களின் குழந்தை பருவ இல்லமான இந்த அருங்காட்சியகத்திற்குச் செல்லவும். இங்கு அவரது புகைப்படங்கள் மற்றும் நினைவுப் பொருட்கள் காட்சிப்படுத்தப்பட்டுள்ளன. இந்தியாவின் முன்னாள் குடியரசுத் தலைவரின் வாழ்க்கையைப் பற்றித் தெரிந்துகொள்ள இது ஒரு சிறந்த இடமாகும். சுமார் 80 நிமிடங்கள் இங்கு செலவிடலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 2.0 கி.மீ தொலைவில், சுமார் 10 நிமிடங்களில் டாக்ஸி அல்லது ஆட்டோவில் செல்லலாம். தோராயமாக ₹100 முதல் ₹150 வரை செலவாகும்.",
+      "dish": "",
+      "price": "",
+      "fee": "நுழைவுக் கட்டணம் இலவசம்.",
+      "tip": "அப்துல் கலாம் அவர்களின் வாழ்க்கை வரலாற்றை முழுமையாகப் படிக்க நேரம் ஒதுக்கிப் பார்வையிடவும்.",
+      "rating": 4.5,
+      "ratingCount": 26826,
+      "hr": "7 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:05 PM",
+      "start": 965,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Sri Arulmigu Ramanathaswamy Temple",
+      "name": "ஸ்ரீ அருள்மிகு ராமநாதசுவாமி கோயில் (Sri Arulmigu Ramanathaswamy Temple)",
+      "activity": "இந்து மதத்தின் மிக முக்கியமான புனிதத் தலங்களில் ஒன்றான இந்த பிரம்மாண்டமான கோயிலுக்குச் செல்லவும். இங்கு பல சிறிய சன்னதிகள் உள்ளன. மாலை நேரத்தில் தரிசனம் செய்வது மன அமைதியைத் தரும். சுமார் 60 நிமிடங்கள் இங்கு செலவிடலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.0 கி.மீ தொலைவில், சுமார் 10 நிமிடங்களில் டாக்ஸி அல்லது ஆட்டோவில் செல்லலாம். தோராயமாக ₹50 முதல் ₹100 வரை செலவாகும்.",
+      "dish": "",
+      "price": "",
+      "fee": "பொது தரிசனத்திற்கு நுழைவுக் கட்டணம் இலவசம்.",
+      "tip": "கோயில் காலை 4:00 மணி முதல் இரவு 9:00 மணி வரை திறந்திருக்கும் என்பதை நினைவில் கொண்டு தரிசனம் செய்யவும்.",
+      "rating": 4.7,
+      "ratingCount": 33874,
+      "hr": "4 AM–1 PM, 3–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:15 PM",
+      "start": 1035,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "SethuYatra",
+      "name": "சேது யாத்திரை (SethuYatra)",
+      "activity": "ராமர் சேது கடலில் பாலம் அமைத்ததாகக் கருதப்படும் இந்த புனித யாத்திரையில் பங்கேற்கவும். பூசகரின் வழிகாட்டுதலின்படி சடங்குகளைச் செய்து இறைவனைத் தரிசிக்கவும். இது ஆன்மீக ரீதியாக ஒரு சிறப்பான அனுபவமாக இருக்கும். சுமார் 60 நிமிடங்கள் இங்கு செலவிடலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 2.5 கி.மீ தொலைவில், சுமார் 10 நிமிடங்களில் டாக்ஸி அல்லது ஆட்டோவில் செல்லலாம். தோராயமாக ₹100 முதல் ₹150 வரை செலவாகும்.",
+      "dish": "",
+      "price": "",
+      "fee": "யாத்திரைக்கான கட்டணம் தோராயமாக ₹100 முதல் ₹200 வரை இருக்கலாம், பூசகரிடம் கேட்டு உறுதிப்படுத்திக் கொள்ளவும்.",
+      "tip": "யாத்திரைக்குச் செல்லும் முன் சுத்தமான ஆடைகளை அணிந்து கொண்டு மரியாதையுடன் நடந்து கொள்ளவும்.",
+      "rating": 4.9,
+      "ratingCount": 502,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:25 PM",
+      "start": 1105,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Hotel Taika",
+      "name": "ஹோட்டல் தைக்கா (Hotel Taika)",
+      "activity": "யாத்திரையை முடித்துவிட்டு மீண்டும் ஹோட்டல் தைக்காவிற்குத் திரும்பி ஓய்வெடுக்கவும். அறையில் உள்ள பால்கனியில் அமர்ந்து மாலை நேரக் காற்றை ரசிக்கலாம். அடுத்த நிகழ்வுக்குத் தயாராக இது ஒரு நல்ல இடைவேளையாக அமையும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 3.0 கி.மீ தொலைவில், சுமார் 10 நிமிடங்களில் டாக்ஸி அல்லது ஆட்டோவில் செல்லலாம். தோராயமாக ₹100 முதல் ₹150 வரை செலவாகும்.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ஓய்வெடுக்கும் போது ஹோட்டலின் சைவ உணவகத்தில் மாலை நேரச் சிற்றுண்டி அருந்தலாம்.",
+      "rating": 4.7,
+      "ratingCount": 2499,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:35 PM",
+      "start": 1175,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Vinayaga by Poppys - Rameswaram",
+      "name": "வினாயகா பை பாப்பீஸ் - ராமேஷ்வரம் (Vinayaga by Poppys - Rameswaram)",
+      "activity": "மாலை 7:35 மணிக்கு இந்த உணவகத்தில் இரவு உணவை அருந்தவும். இங்கு பிரகாசமான அறைகள் மற்றும் 24 மணி நேர அறை சேவை உள்ளது. இரவு நேரத்தில் குடும்பத்துடன் அமர்ந்து சுவையான உணவைச் சாப்பிட்டு அன்றைய நாளை இனிமையாக முடிக்கலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.5 கி.மீ தொலைவில், சுமார் 10 நிமிடங்களில் டாக்ஸி அல்லது ஆட்டோவில் செல்லலாம். தோராயமாக ₹50 முதல் ₹100 வரை செலவாகும்.",
+      "dish": "சைவம்: தோசை, இட்லி. அசைவம்: சிக்கன் பிரியாணி.",
+      "price": "தோராயமாக ₹400 முதல் ₹800 வரை ஒரு நபருக்கு செலவாகும்.",
+      "fee": "",
+      "tip": "",
+      "rating": 4.5,
+      "ratingCount": 6206,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ராமேஸ்வரம் புனிதப் பயணம்",
+    "note": "இந்த நாள் ராமேஸ்வரத்தின் முக்கிய இடங்களை உள்ளடக்கியது. மாலை புறப்படுவதற்கு முன் ஹோட்டலில் ஓய்வெடுத்துவிட்டு அடுத்த பயணத்திற்கு தயாராகுங்கள்.",
+    "cost": "சுமார் ₹1500 முதல் ₹2000 வரை",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "HOTEL MEGA SANGEETHA",
+      "name": "ஹோட்டல் மெகா சங்கீதா (Hotel Mega Sangeetha)",
+      "activity": "இந்த காலை உணவகம் அமைதியான சூழலில் சுவையான சைவ உணவுகளை வழங்குகிறது. முந்தைய நாள் பயணத்திற்குப் பிறகு உடலைத் தளர்வாக வைத்திருக்க இது மிகவும் ஏற்றது. 4.4 மதிப்பீடு பெற்ற இந்த இடம் பயணத்திற்கு நல்ல தொடக்கமாக அமையும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 2.0 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோவில்.",
+      "dish": "இட்லி, தோசை (Veg)",
+      "price": "₹150",
+      "fee": "",
+      "tip": "காலை உணவை முன்கூட்டியே முடித்துவிட்டு அடுத்த இடத்திற்குச் செல்ல திட்டமிடுங்கள்.",
+      "rating": 4.4,
+      "ratingCount": 2803,
+      "hr": "7 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Dr. A. P. J. Abdul Kalam National Memorial",
+      "name": "டாக்டர் ஏ. பி. ஜே. அப்துல் கலாம் தேசிய நினைவுச் சின்னம் (Dr. A. P. J. Abdul Kalam National Memorial)",
+      "activity": "இந்தியாவின் முன்னாள் குடியரசுத் தலைவர் டாக்டர் ஏ.பி.ஜே. அப்துல் கலாம் அவர்களின் இறுதி ஓய்விடமான இங்கு அவரது முழு உருவச் சிலை அமைந்துள்ளது. அவரது வாழ்க்கையையும் சாதனைகளையும் நினைவுகூர்ந்து பார்க்க இது ஒரு சிறந்த இடமாகும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 7.0 கி.மீ, சுமார் 20 நிமிடம் டாக்ஸி அல்லது ஆட்டோவில்.",
+      "dish": "",
+      "price": "",
+      "fee": "இலவசம்.",
+      "tip": "அங்குள்ள நினைவுச் சின்னங்களை அமைதியாகப் பார்வையிட்டு புகைப்படங்கள் எடுக்கவும்.",
+      "rating": 4.8,
+      "ratingCount": 34855,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:40 AM",
+      "start": 640,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Villoondi Theertham",
+      "name": "வில்லூண்டி தீர்த்தம் (Villoondi Theertham)",
+      "activity": "இந்த அமைதியான கடற்கரை பரந்த மணல் பரப்பையும் தெளிவான நீரையும் கொண்டுள்ளது. இங்குள்ள புனிதமான நன்னீர் ஊற்று மிகவும் சிறப்பானது. ஓய்வெடுக்கவும் இயற்கையை ரசிக்கவும் இது ஒரு அருமையான இடமாகும்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.5 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோவில்.",
+      "dish": "",
+      "price": "",
+      "fee": "சுமார் ₹25 முதல் ₹50 வரை இருக்கலாம், நுழைவாயிலில் சரிபார்க்கவும்.",
+      "tip": "கடற்கரையில் சிறிது நேரம் ஓய்வெடுத்து தெளிவான நீரை ரசிக்கவும்.",
+      "rating": 4.6,
+      "ratingCount": 4648,
+      "hr": "7 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 105,
+      "leg": {
+       "km": 7.5,
+       "min": 20
+      },
+      "en": "Ramar Padam temple",
+      "name": "ராமர் பாதம் கோவில் (Ramar Padam temple)",
+      "activity": "மலை உச்சியில் அமைந்துள்ள இந்த 2-அடுக்கு இந்து கோவில் நல்ல காட்சிகளை வழங்குகிறது. இங்குள்ள புனிதமான கிணறுகள், ராமர் காலடி மற்றும் ராமர் மீதான கோவில் ஆகியவை பக்தர்களை ஈர்க்கின்றன. 4.5 மதிப்பீடு பெற்ற இது 105 நிமிடங்கள் செலவிட ஏற்றது.",
+      "travel": "முந்தைய இடத்திலிருந்து 7.5 கி.மீ, சுமார் 20 நிமிடம் டாக்ஸி அல்லது ஆட்டோவில்.",
+      "dish": "",
+      "price": "",
+      "fee": "இலவசம்.",
+      "tip": "கோவிலின் புனித கிணறுகளில் நீராடி தரிசனம் செய்துவிட்டு நல்ல காட்சிகளை ரசிக்கவும்.",
+      "rating": 4.5,
+      "ratingCount": 6939,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:55 PM",
+      "start": 835,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "The Curry Rameswaram restaurant",
+      "name": "தி கறி ராமேஸ்வரம் உணவகம் (The Curry Rameswaram restaurant)",
+      "activity": "இந்த இந்திய உணவகம் 4.5 மதிப்பீடு பெற்றுள்ளது. மதிய உணவிற்கு இது ஒரு சிறந்த தேர்வாகும். உள்ளூர் சுவைகளை அனுபவிக்க இது ஏற்ற இடம். 60 நிமிடங்கள் இங்கு ஓய்வெடுக்கலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 3.5 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோவில்.",
+      "dish": "சீரகசம்பா பிரியாணி, மீன் குழம்பு (Non-Veg)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "மதிய உணவை சுவையாக முடித்துவிட்டு மாலை புறப்பட தயாராகுங்கள்.",
+      "rating": 4.5,
+      "ratingCount": 1874,
+      "hr": "12:30–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Hotel Taika",
+      "name": "ஹோட்டல் தைக்கா (Hotel Taika)",
+      "activity": "இது 4.7 மதிப்பீடு பெற்ற ஒரு அமைதியான ஹோட்டல். இங்கு ஓய்வறைகள் மற்றும் பால்கனிகள் உள்ளன. சைவ உணவகம் ஒன்றும் இங்கு செயல்படுகிறது. புறப்படுவதற்கு முன் 30 நிமிடங்கள் இங்கு ஓய்வெடுக்கலாம்.",
+      "travel": "முந்தைய இடத்திலிருந்து 1.5 கி.மீ, சுமார் 10 நிமிடம் டாக்ஸி அல்லது ஆட்டோவில்.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ஹோட்டலில் இருந்து புறப்படும் முன் உங்கள் பொருட்களை சரிபார்த்துக்கொள்ளவும்.",
+      "rating": 4.7,
+      "ratingCount": 2499,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 27,
+     "lo": 26,
+     "mm": 2.1
+    },
+    {
+     "hi": 27,
+     "lo": 26,
+     "mm": 1.3
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Hotel Taika",
+    "rating": 4.7,
+    "ratingCount": 2499,
+    "address": "kattupillaiyar kovil street, Rameswaram, Tamil Nadu 623526, India",
+    "phone": "+91 93631 57026",
+    "website": "https://hoteltaika.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WivUxiT02bntgi2CB37yPqNDG2RcdXQN3he-DG_vL-kXXxohAOC9fL3Bwp850aP76F0dU29HbmZIY8uhGWf9VIpTvr2Q9DJTjQbfCS94CkrRAFV-kkKKSAUHcrdoUcThUogoUyRoBQH5gdi",
+    "type": "Hotel"
+   },
+   {
+    "title": "Coral Casita Beach Resort",
+    "rating": 4.8,
+    "ratingCount": 699,
+    "address": "76RH+GCP, Pamban, Tamil Nadu 623521, India",
+    "phone": "+91 72000 87772",
+    "website": "http://www.coralcasita.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhpOPA-fKwS9vi3hP6zSuJWwf6tBK67sgQi1yR0w_AMhzPgX3TEOvzt71-H_1YSKjE1FD2xErMfn3JUCZSoezs3QMGj4F63K5iWxLx6zAFD09lM6aO22wznuJSFShHZxPV7c0c",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "BOOMERANK INN",
+    "rating": 4.8,
+    "ratingCount": 541,
+    "address": "2/1730/5, Santhiya Nagar, PO, Ariyangundu, Thangachimadam, Tamil Nadu 623529, India",
+    "phone": "+91 81100 66266",
+    "website": "http://www.boomerankinn.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhyHxC29pWoUoIi5EXguITouLnf6Ay343-gfYrPkDU1dKkExBpZpX0ufEt59n-043a1WjVGYvdwR_QIbnPYDUl3SpKQjpFKLYpGL7gi3VB9owqkPhG8hwGJJynIOYBUDeA2jpIUaw",
+    "type": "Cottage"
+   },
+   {
+    "title": "Hotel Natchathra",
+    "rating": 4.7,
+    "ratingCount": 707,
+    "address": "No.5/1A2, Agasthiyar Theertham Road, V. O. C. Nagar, Sudukattanpatti, Rameswaram, Tamil Nadu 623526, India",
+    "phone": "+91 63740 04468",
+    "website": "https://www.hotelnatchathra.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg9KfXvq2cZaLHzZuwfgDuxydKfA8SuG6VANMM94c3nTDu4B0rxz1DDQG2_rOxQc0YtmH0ESzbMKL-sy2wV3O2pVCDvj5kqebbmGZ51ieHhX3Tz4LlsVX-YKOXZWR5f4rkq4oDf",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Rameswaram KNP Nest",
+    "rating": 4.6,
+    "ratingCount": 1797,
+    "address": "14/40-2, Kattupillayar Kovil Street, next to Bharat Sevasrama sangham, Rameswaram, Tamil Nadu 623526, India",
+    "phone": "+91 90478 98979",
+    "website": "http://www.knpnest.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhmnqCIk3x5R4miXoqzdMXkjChwDsW6GEeQu7G4XUrBU9KxBGjIo0JEqh89XJ9POZJkKBBzXWE7Ue4b48ELF7MJYoWVOhfARFJw8OiJvYp2iBnNL_da71XFjm3ovWgy4-xMud-BOg",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Tiruchirappalli To Rameswaram Trains | Book From 9 ...",
+    "https://www.makemytrip.com/railways/tiruchirappalli-rameswaram-train-tickets.html"
+   ],
+   [
+    "TIRUCHIRAPPALLI (TPJ) to RAMESWARAM (RMM) Trains",
+    "https://www.railyatri.in/tiruchirappalli-to-rameswaram-trains"
+   ],
+   [
+    "Find Cheap Flights to Rameswaram",
+    "https://www.google.com/travel/flights/flights-to-rameswaram.html?gl=SG&hl=en"
+   ],
+   [
+    "Book Flights from Tiruchirappalli (TRZ) - EaseMyTrip.ae",
+    "https://www.easemytrip.ae/flights/flights-from-tiruchirappalli-trz/"
+   ],
+   [
+    "Tiruchirapalli to Rameswaram Bus – Book from 28 Buses ...",
+    "https://www.redbus.in/bus-tickets/tiruchirapalli-to-rameswaram"
+   ],
+   [
+    "Tiruchirapalli to Rameswaram Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/tiruchirapalli-rameswaram-bus-ticket-booking.html"
+   ],
+   [
+    "Taxi Services In Rameshwaram Near You | New Cabs & ...",
+    "https://www.makemytrip.com/car-rental/rameshwaram-city-cabs.html"
+   ],
+   [
+    "Tour Travels in Rameshwaram - Full one Day Car rental",
+    "https://rameswaramtourism.com/tour-travels-in-rameshwaram-full-one-day-car-rental"
+   ],
+   [
+    "Arasalamkarambai, Tamil Nadu, India Monthly Weather",
+    "https://www.accuweather.com/en/in/arasalamkarambai/2811009/february-weather/2811009?year=2027"
+   ],
+   [
+    "Srivaramangaipuram, Tamil Nadu, India Monthly Weather",
+    "https://www.accuweather.com/en/in/srivaramangaipuram/2814536/february-weather/2814536?year=2027"
+   ],
+   [
+    "Rameswaram Sightseeing Places Opening and Closing Timings",
+    "https://madurairameswaramtour.in/blog/rameswaram-sightseeing-places-timings/"
+   ],
+   [
+    "Temple Opening Timings",
+    "https://rameswaramramanathar.hrce.tn.gov.in/hrcehome/index_temple.php?tid=35671&action=pooja_info"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 237
+ }
+}

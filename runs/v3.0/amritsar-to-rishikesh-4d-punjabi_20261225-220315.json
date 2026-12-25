@@ -1,0 +1,1010 @@
+{
+ "case": "Amritsar to Rishikesh 4d Punjabi",
+ "version": "v3.0",
+ "at": "2026-12-25T22:03:15",
+ "ok": true,
+ "seconds": 8.6,
+ "retries": 1,
+ "errors": [
+  "day:7_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 62.2,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 1,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"GANGA KINARE - A Riverside Boutique Resort\", \"Barrage Road, 237, Virbhadra Rd, near AIIMS, Sturida Colony, Rishikesh, Uttarakhand 249201, India\", \"Sophisticated rooms & suites in a polished riverfront hotel with a restaurant, a terrace & a spa.\"], [\"Lemon Tree Premier, Rishikesh\", \"48GC+RG6, Shesdhara, Laxman Jhula Rd, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Airy venue with contemporary rooms & a restaurant, plus an outdoor pool & a seated terrace.\"], [\"Hotel Ishan - A Riverside Retreat by Salvus, Rishikesh\", \"Lakshman Jhula, chowk, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Warm rooms in a laid-back hotel with free Wi-Fi, yoga & a rooftop terrace with river views.\"], [\"Hotel EllBee Ganga View\", \"355, Haridwar Rd, Palika Nagar, Rishikesh, Uttarakhand 249201, India\", \"Upscale pick offering plush rooms, free breakfast & yoga classes, plus a rooftop restaurant & a spa.\"], [\"Lamrin Boutique Cottages | Luxury Hotel & Resort in Rishikesh\", \"Cottage No, Ganga Vatika, C-7 & C-10, Phase-2, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India\", \"Pair of laid-back cottages featuring 4 bedrooms, warm furnishings & river views.\"], [\"The Neeraj Ganga Heritage Palace | Best Hotel In Rishikesh\", \"Omkarananda Gita sadan Badrinath Road, NH 58, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India\", \"Elegant hotel offering a restaurant, an open-air cafe & yoga sessions, plus views of the Ganges.\"], [\"Sterling Palm Bliss Wellness Resort Rishikesh\", \"Badrinath Marg, opp. Vithal Ashram, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Narayana Sanctuary Resort by SALVUS, Rishikesh\", \"Badrinath Marg, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Relaxed hotel featuring an international restaurant & an outdoor pool, plus yoga classes.\"], [\"Natraj Hotel Rishikesh - Rooms l Spa l Destination Wedding l Events\", \"Natraj Chowk, Dehradun Rd, Rishikesh, Uttarakhand 249201, India\", \"Unfussy quarters in a refined hotel with vegetarian dining, an Ayurvedic spa & an outdoor pool.\"], [\"Rêveries Luxury Hotel Rishikesh\", \"Badrinath Marg, opposite Kriya Yoga Ashram, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Hotel The Great Ganga\", \"near Ram Jhula, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India\", \"Laid-back lodging with river views & free breakfast, plus a restaurant, a spa & a rooftop terrace.\"], [\"Terrakotta Rishikesh\", \"Laxman Jhula Rd, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Warmly decorated rooms in a laid-back hotel offering a yoga hall & a restaurant.\"], [\"Antalya Hotel, Resort & Spa | Rishikesh\", \"Laxman Jhoola, Distt, Vill. Post, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Laid-back hotel offering a restaurant & river views, plus massages, yoga & meditation.\"], [\"Arogyadham Retreat | Luxury Hotel In Rishikesh\", \"Aamkhala, Badrinath Marg, near Maa Yoga Ashram, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Hotel Holy Vivasa\", \"19, Dehradun Rd, Adarsh Gram, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Lemon Tree Hotel, Rishikesh\", \"Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"THE SHANTI NATURECURE ON GANGA\", \"244/14, AIIMS Road, Ganga Vihar Colony, Sturida Colony, Rishikesh, Uttarakhand 249201, India\", \"Laid-back hotel featuring a dining room, a terrace & river views, plus an Ayurvedic wellness centre.\"], [\"HOLYWATER Hotel by Ganga Kinare\", \"7, Virbhadra Rd, near AIIMS, Avas Vikas Colony, Rishikesh, Uttarakhand 249201, India\", \"Relaxed hotel offering river views & a spa, plus terrace dining & a rooftop cafe.\"], [\"Hotel The Shivaay - Delight Inn Rishikesh\", \"First Left on, Balaknath Mandir Road Opposite State Bank of India, Badrinath Highway, Balaknath Mandir Road, near Lakshman Jhula, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Unassuming rooms, some with mountain views, in a casual hotel offering dining & a rooftop terrace.\"], [\"Divine Lakshmi Ganga Rishikesh\", \"Tapovan Chowk, NH-58, Badrinath Marg, near Lakshman jhula, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Warmly furnished quarters in an upscale hotel offering 2 restaurants, a spa & a rooftop pool.\"], [\"GANGA KINARE - A Riverside Boutique Resort\", \"Barrage Road, 237, Virbhadra Rd, near AIIMS, Sturida Colony, Rishikesh, Uttarakhand 249201, India\", \"Sophisticated rooms & suites in a polished riverfront hotel with a restaurant, a terrace & a spa.\"], [\"The Neeraj Ganga Heritage Palace | Best Hotel In Rishikesh\", \"Omkarananda Gita sadan Badrinath Road, NH 58, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India\", \"Elegant hotel offering a restaurant, an open-air cafe & yoga sessions, plus views of the Ganges.\"], [\"Hotel EllBee Ganga View\", \"355, Haridwar Rd, Palika Nagar, Rishikesh, Uttarakhand 249201, India\", \"Upscale pick offering plush rooms, free breakfast & yoga classes, plus a rooftop restaurant & a spa.\"], [\"Lemon Tree Premier, Rishikesh\", \"48GC+RG6, Shesdhara, Laxman Jhula Rd, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Airy venue with contemporary rooms & a restaurant, plus an outdoor pool & a seated terrace.\"], [\"Narayana Sanctuary Resort by SALVUS, Rishikesh\", \"Badrinath Marg, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Relaxed hotel featuring an international restaurant & an outdoor pool, plus yoga classes.\"], [\"Sterling Palm Bliss Wellness Resort Rishikesh\", \"Badrinath Marg, opp. Vithal Ashram, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Lamrin Boutique Cottages | Luxury Hotel & Resort in Rishikesh\", \"Cottage No, Ganga Vatika, C-7 & C-10, Phase-2, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India\", \"Pair of laid-back cottages featuring 4 bedrooms, warm furnishings & river views.\"], [\"Rêveries Luxury Hotel Rishikesh\", \"Badrinath Marg, opposite Kriya Yoga Ashram, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Antalya Hotel, Resort & Spa | Rishikesh\", \"Laxman Jhoola, Distt, Vill. Post, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Laid-back hotel offering a restaurant & river views, plus massages, yoga & meditation.\"], [\"Maharishi Ayurveda Rishikesh\", \"Mahila Dhyan Vidyapeeth, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Arogyadham Retreat | Luxury Hotel In Rishikesh\", \"Aamkhala, Badrinath Marg, near Maa Yoga Ashram, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Oscenox Swiss Cottage\", \"ByPass Road, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Natraj Hotel Rishikesh - Rooms l Spa l Destination Wedding l Events\", \"Natraj Chowk, Dehradun Rd, Rishikesh, Uttarakhand 249201, India\", \"Unfussy quarters in a refined hotel with vegetarian dining, an Ayurvedic spa & an outdoor pool.\"], [\"Hanumant Resort\", \"Laxman Jhula Rd, near Laxman Temple, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Hotel The Great Ganga\", \"near Ram Jhula, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India\", \"Laid-back lodging with river views & free breakfast, plus a restaurant, a spa & a rooftop terrace.\"], [\"Swiss Cottage And Spa By Salvus, Rishikesh\", \"Area, By Pass Road, Tapovan Rd, Laxman Jhula, Rishikesh, Uttarakhand 249192, India\", \"Modest rooms, some with balconies, in an unassuming property offering dining & mountain views.\"], [\"THE SHANTI NATURECURE ON GANGA\", \"244/14, AIIMS Road, Ganga Vihar Colony, Sturida Colony, Rishikesh, Uttarakhand 249201, India\", \"Laid-back hotel featuring a dining room, a terrace & river views, plus an Ayurvedic wellness centre.\"], [\"Lemon Tree Hotel, Rishikesh\", \"Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Ganga River The Homestay\", \"Number 02, Lane, Virbhadra Rd, near yogendra public school, Sturida Colony, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"The Palms Resort\", \"Rajaji Tiger Reserve, Haridwar-Rishikesh National Highway, Surrounded by, next to Railway Underpass, Raiwala, Rishikesh, Uttarakhand 249205, India\", \"Simple permanent tents & cottages in a low-key resort in parkland, plus mountain views & dining.\"], [\"The Sitting Elephant\", \"Hotel EllBee Ganga View, 355, Haridwar Rd, Palika Nagar, Rishikesh, Uttarakhand 249201, India\", \"North Indian fare offered in a spacious river-view restaurant with bamboo decor & outdoor seating.\"], [\"Sky Deck Restaurant\", \"19, Dehradun Rd, Adarsh Gram, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"The FoodLoft\", \"Shop no 9A, 4th floor, complex, Aiims Road, near SBI bank, near or Seema dental, Aam Bag, IDPL Colony, veer Bhadra, Rishikesh, Uttarakhand 249203, India\", \"\"], [\"Anna's Mess (South-Indian Restaurant)\", \"Next to Hashtag Hostel, Lower Balaknath Mandir Road, NH 58, Badrinath Marg, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Thalaivar pure veg\", \"Ghat Rd, behind Mayur Collection, Uttarakha, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Aviary Cafe Rishikesh\", \"5th Floor, Hotel Yog Vashishth, Janki Bridge, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Kaafe\", \"Ram Jhula, near Parmarth Niketan, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Barasinghaa Cafe\", \"Hotel Meeram Ganga 5, 25, Asthapath, near Jai Ram Ashram Road, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Tulsi Restaurant\", \"Tapovan, Ghugtyani Malli, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"RamJhula Restaurant\", \"Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Bistro Nirvana\", \"Swami Omkarananda Saraswati Rd, Near Green Valley Cottage, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"Casual, calm cafe under leafy trees offering vegetarian Indian snacks & drinks.\"], [\"Garh Bhoj Restaurant- Authentic Pahadi Food\", \"Maniram Marg, above PNB, opposite Panjab Sindh School, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Shivani's Cafe\", \"SHIVANI'S Cafe, Neelkanth Road, opp. Govt hospital, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"Green Italian Cafe & Restaurant (Hotel Green View Rooftop)\", \"Swargashram Rd, near Janki Bridge, behind Parmarth Nikethan, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Cafe Royale Rishikesh\", \"Beside River Ganga Near Gramin Bank, Laxman Jhula Post office Road Above Himalayan Travels Laxman Jhula, Area, Swarg Ashram, Rishikesh, Uttarakhand 249302, India\", \"Easygoing vegetarian cafe, overlooking the Ganga, featuring Continental & Italian cuisine.\"], [\"Chakra House Cafe Rishikesh\", \"Balaknath Rd, Upper Tapovan, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"House Of Amritsar\", \"Tapovan Rd, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"GANGA VIEW CAFE\", \"Ganga View Cafe, near 13 Stories Temple, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"Cafe with multicuisine options & a soothing vibe, with the Ganges flowing behind it.\"], [\"Rajasthani Jalpan Grih Evam Bhojanalaya\", \"Haridwar Rd, Mayakund, Tiraha, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Fork & Flora, A Garden Café\", \"Yoga St, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"GANGA VIEW CAFE\", \"Ganga View Cafe, near 13 Stories Temple, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"Cafe with multicuisine options & a soothing vibe, with the Ganges flowing behind it.\"], [\"The Arches Cafe & Bakery by SALVUS\", \"Laxman Jhoola, chowk, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Cafe Royale Rishikesh\", \"Beside River Ganga Near Gramin Bank, Laxman Jhula Post office Road Above Himalayan Travels Laxman Jhula, Area, Swarg Ashram, Rishikesh, Uttarakhand 249302, India\", \"Easygoing vegetarian cafe, overlooking the Ganga, featuring Continental & Italian cuisine.\"], [\"Kaafe\", \"Ram Jhula, near Parmarth Niketan, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Shivani's Cafe\", \"SHIVANI'S Cafe, Neelkanth Road, opp. Govt hospital, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"The Sitting Elephant\", \"Hotel EllBee Ganga View, 355, Haridwar Rd, Palika Nagar, Rishikesh, Uttarakhand 249201, India\", \"North Indian fare offered in a spacious river-view restaurant with bamboo decor & outdoor seating.\"], [\"Pure Soul Cafe & Organic Kitchen\", \"Tapovan Dewa Retreat, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Little Buddha Cafe\", \"Laxman Jhula Rd, near Little Buddha Cafe, Lakshman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"The Blue Art Cafe\", \"Balaknath Rd, beside Colour Box Home Stay, Upper Tapovan, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Barasinghaa Cafe\", \"Hotel Meeram Ganga 5, 25, Asthapath, near Jai Ram Ashram Road, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Harry Cafe\", \"near Rani Mandir Krimula ghat, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"Bhūmi Café\", \"Divya, Yoga St, opposite Patanjali Yoga Foundation, Lower, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Secret Garden Cafe\", \"Tapovan Rd, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Tattv cafe\", \"Tapovan, Rishikesh, Jonk, Uttarakhand 249192, India\", \"\"], [\"Fork & Flora, A Garden Café\", \"Yoga St, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Chakra House Cafe Rishikesh\", \"Balaknath Rd, Upper Tapovan, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"CAFE MYO | Healthy Breakfast & Brunch | Chef-led Café\", \"Balaknath Rd, beside AYM Yoga School, opposite Himalayan Wellness Center, Upper Tapovan, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Aviary Cafe Rishikesh\", \"5th Floor, Hotel Yog Vashishth, Janki Bridge, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"OM Freedom Cafe\", \"Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"TAT Cafe\", \"Hanuman Mandir paidal marg, near Anand dham, Laxman Jhula, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Triveni Ghat\", \"Triveni Ghat, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"Elaborate statues & other structures line this spiritual site on the banks of the Ganges River.\"], [\"Lakshman Jhula\", \"Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"Towering suspension bridge crossing the Ganges, with views of riverside temples & forested hills.\"], [\"Tapovan Public Ghat\", \"212, Laxman Jhula Rd, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Rishikesh Ganga Arti Purnanand Ghat Janki Jhula\", \"4894+5JV, Muni Ki Reti, Rishikesh, Uttarakhand 249137, India\", \"\"], [\"Rishikesh - The City Of Love\", \"Triveni Ghat, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"Rishikesh Trip.\", \"NH 58 Badrinath road, Aamkhala, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"HimShail WaterFall\", \"488C+CGC HimShail WaterFall, Yoga Villa Rd, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Janaki setu\", \"4885+J95, Muni Ki Reti, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"The Secret Waterfall Rishikesh - DhaulSrot ( Brahmsutras Yog Village )\", \"kunja puri trek By Pass road village dhaulSrot, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Ganga River, Rishikesh\", \"48C5+MV4, Swarg Ashram, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Goa Beach Rishikesh\", \"48MM+5PH, near District magistrate camp office, Rishikesh, Jonk, Uttarakhand 249302, India\", \"\"], [\"Nilkanth waterfalls\", \"4839+367, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Patna Waterfall\", \"49F3+QQ6, Neelkanth Bridge Rd, Patna, Uttarakhand 249302, India\", \"\"], [\"Rishikesh View Point\", \"Unnamed Road, Lakshman Jhula, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"Garud Chatti Waterfall\", \"49F3+QR9, Patna, Uttarakhand 249302, India\", \"\"], [\"Neer Waterfall\", \"Neergarh Waterfall Rd, Rishikesh, Kuee, Uttarakhand 249192, India\", \"\"], [\"Tour uttrakhand in (rishikesh)\", \"near Balaknath Road, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Rishikesh River Rafting\", \"1002, Avas Vikas Colony, Rishikesh, Uttarakhand 249201, India\", \"Adventure tour company offering whitewater rafting trips on the Ganges & add-ons like cliff-jumping.\"], [\"Ramjhula View Point\", \"48F8+4J5, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Himnish waterfall Rishikesh\", \"Jonk, Uttarakhand 249302, India\", \"\"], [\"Triveni Ghat\", \"Triveni Ghat, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"Elaborate statues & other structures line this spiritual site on the banks of the Ganges River.\"], [\"Shri Neelkanth Mahadev temple\", \"38JR+C7G Shri Neelkanth Mahadev temple, near Ram Jhulla Geeta Ashram, Rishikesh, Uttarakhand 249304, India\", \"Mountainside temple & mythological site where the Hindu deity Shiva consumed poison from the sea.\"], [\"Lakshman Jhula\", \"Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"Towering suspension bridge crossing the Ganges, with views of riverside temples & forested hills.\"], [\"Patna Waterfall\", \"49F3+QQ6, Neelkanth Bridge Rd, Patna, Uttarakhand 249302, India\", \"\"], [\"Parmarth Niketan Ashram\", \"Main Market Road, near Ram Jhula, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"Spacious Himalayan ashram with lush gardens, offering courses in yoga, meditation & Ayurveda.\"], [\"Janaki setu\", \"4885+J95, Muni Ki Reti, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Trayambakeshwar Temple, Rishikesh\", \"Shiv chowk, near trimbakeshwar temple, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"This 13-story Hindu temple perched along the banks of the Ganges River is open to the public.\"], [\"Neer Waterfall\", \"Neergarh Waterfall Rd, Rishikesh, Kuee, Uttarakhand 249192, India\", \"\"], [\"Rishikesh View Point\", \"Unnamed Road, Lakshman Jhula, Laxman Jhula, Rishikesh, Uttarakhand 249302, India\", \"\"], [\"The Secret Waterfall Rishikesh - DhaulSrot ( Brahmsutras Yog Village )\", \"kunja puri trek By Pass road village dhaulSrot, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Ramjhula View Point\", \"48F8+4J5, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"HimShail WaterFall\", \"488C+CGC HimShail WaterFall, Yoga Villa Rd, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Goa Beach Rishikesh\", \"48MM+5PH, near District magistrate camp office, Rishikesh, Jonk, Uttarakhand 249302, India\", \"\"], [\"Sunrise Point, Kunjapuri\", \"58F7+HRW, Kunjapuri Rd, Adali, Uttarakhand 249175, India\", \"\"], [\"Tour uttrakhand in (rishikesh)\", \"near Balaknath Road, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"Bhootnath Temple Rishikesh\", \"4889+J6Q, Swargashram Rd, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"\"], [\"Ganga Aarti Sthal, Rishikesh\", \"473X+CV9, Mayakund, Rishikesh, Uttarakhand 249201, India\", \"\"], [\"RISHIKESH\", \"48GJ+3P9, Laxman Jhula, Rishikesh, Jonk, Uttarakhand 249302, India\", \"\"], [\"Kunjapuri Sunrise Trek Rishikesh\", \"opposite Uttar Dakshin Restaurant, Tapovan, Rishikesh, Uttarakhand 249192, India\", \"\"], [\"The Beatles Ashram, Rishikesh\", \"4876+4V3, Swarg Ashram, Rishikesh, Uttarakhand 249304, India\", \"Ashram where the pop band once stayed in the ’60s, now featuring Beatles art & graffiti.\"]], [{\"searchParameters\": {\"q\": \"Amritsar to Rishikesh train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Amritsar To Rishikesh Trains | Book From 6 ...\", \"link\": \"https://www.makemytrip.com/railways/amritsar-rishikesh-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"ASR DDN EXPRESS (14632) leaves around 21:40. Travel time by train between Amritsar to Rishikesh is 10h 19m.\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Amritsar to Rishikesh Trains | 11 Trains with Timings, Price ...\", \"link\": \"https://www.redbus.in/train-tickets/amritsar-to-rishikesh-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"There are 3 weekly trains operating from Amritsar to Rishikesh. Train Name Departure Time. SF EXP (22446) 12:45 19:18 Information. Duration07h 40m Trains During\", \"position\": 2}, {\"title\": \"Amritsar to Rishikesh Trains - Book from 13 Trains\", \"link\": \"https://www.goibibo.com/trains/amritsar-to-rishikesh-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The fastest train from Amritsar to Rishikesh is Asr Tata Exp (18104). It departs from Amritsar at 12:45 and arrives at Rishikesh at 19:14. It takes only 6h 29m ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 3}, {\"title\": \"Trains from Amritsar to Rishikesh\", \"link\": \"https://www.confirmtkt.com/trains/amritsar-to-rishikesh-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › amritsar-to-rishike...\", \"snippet\": \"14632 ASR DDN EXPRESS departs Amritsar at 21:35 and reaches Rishikesh at 08:12 Running days: Sun Mon Tue Wed Thu Fri Sat. How do I book Amritsar to Rishikesh ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 4}, {\"title\": \"Amritsar to Rishikesh Trains - 2 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/amritsar-to-rishikesh-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › amritsar-to-rishi...\", \"snippet\": \"The fastest train from Amritsar to Rishikesh is 14632 ASR DDN EXPRESS. It takes about 10:37 hours to reach Rishikesh. This train leaves Amritsar (ASR) at 21:35 ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 5}, {\"title\": \"Amritsar Jn (ASR) to Rishikesh (RKSH) Trains\", \"link\": \"https://www.railmitra.com/trains/amritsar-to-rishikesh\", \"displayedLink\": \"https://www.railmitra.com › trains › amritsar-to-rishikesh\", \"snippet\": \"The fastest train 12054-hw Janshatabdi takes 07.00 hr n/a to reach from Amritsar to Rishikesh and 14632-asr Ddn Express takes longest time; approx 09.50 hr n/a ...\", \"position\": 6}, {\"title\": \"Rishikesh to Amritsar Jn Trains\", \"link\": \"https://erail.in/trains-between-stations/rishikesh-RKSH/amritsar-jn-ASR\", \"displayedLink\": \"https://erail.in › trains-between-stations › rishikesh-RKSH\", \"snippet\": \"Rishikesh to Amritsar Jn Trains ; 12053ASR JANSHATABDI. M · 14:45 · 08:00 hr ; 14655ASR JANSHATABDI. M · 14:45 · 08:00 hr ; 14631DDN ASR EXPRESS. Daily. 21:47 · 10:33 ...\", \"position\": 7}, {\"title\": \"Amritsar Jn to Yog Nagari Rishikesh train tickets\", \"link\": \"https://www.redbus.in/train-tickets/amritsar-jn-to-yog-nagari-rishikesh-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Duration07h 40m. Train Name Departure Time Arrival ・ 18:25 01:56 07 hrs 31 mins ₹245 GANGASATLUJ EXP (13308) 17:16 01:01 07 hrs 45 mins ・ duration, and ...\", \"position\": 8}, {\"title\": \"Amritsar to Rishikesh (Station) Trains | 7-Day Timetable\", \"link\": \"https://www.rome2rio.com/Train/Amritsar/Rishikesh-Station-India\", \"displayedLink\": \"https://www.rome2rio.com › Train › Rishikesh-Station-...\", \"snippet\": \"Train tickets from Amritsar to Rishikesh (Station) start at ₹1986, and the quickest route takes just 8h 39m. Check timetables and book your tickets with ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Amritsar to Rishikesh flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Flight tickets from Amritsar to Rishikesh - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/routes/atq/32667726/amritsar-to-rishikesh.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Punjab › Amritsar\", \"snippet\": \"Flight tickets to Rishikesh start from ₹ 3,714 one-way. Currently, there are no airlines that fly direct from Amritsar flights with one or more stops from ₹ 6, ...\", \"position\": 1}, {\"title\": \"Find Cheap Flights from Amritsar to Rishikesh\", \"link\": \"https://www.google.com/travel/flights/flights-from-amritsar-to-rishikesh.html?gl=IN&hl=en\", \"displayedLink\": \"https://www.google.com › Flights › From Amritsar\", \"snippet\": \"The cheapest round-trip flight from Amritsar to Rishikesh starts at ₹8,850 from Thu, The cheapest one-way flight starts at ₹4,375 and departs on Thu, Jan 28.\", \"position\": 2}, {\"title\": \"Distance Between Amritsar to Rishikesh Is 429 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-amritsar-to-rishikesh.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"by Flight is 367 Kms Travel Time from Amritsar to Rishikesh by Road is 7:40 hrs Nearest Airport in Amritsar. Jee International Airport (31.63, 74.87)\", \"position\": 3}, {\"title\": \"Amritsar to Rishikesh: Distance, Travel Time & Best Route\", \"link\": \"https://www.makemytrip.com/routeplanner/amritsar-rishikesh-distance.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › amritsar-r...\", \"snippet\": \"Flying is the fastest way to reach Rishikesh, with a total travel time of approximately 7 hours. Time6hr 38min Amritsar. Costs vary by mode — approximately ₹ ...\", \"position\": 4}, {\"title\": \"Amritsar to Rishikesh by bus, flight, taxi from ...\", \"link\": \"https://12go.asia/en/travel/amritsar/rishikesh\", \"displayedLink\": \"https://12go.asia › India 🎫 › Amritsar › Rishikesh\", \"snippet\": \"the whole journey should take from 5 to 40 hours. flight price: $62 - $295. starting from 07:35 Amritsar Airport … an estimated cost of the ride is from $102 ...\", \"position\": 5}, {\"title\": \"Distance From Amritsar To Rishikesh\", \"link\": \"https://www.travanya.com/tourism/india/uttarakhand/temples/rishikesh/distance/from-amritsar/\", \"displayedLink\": \"https://www.travanya.com › ... › Distance To Rishikesh\", \"snippet\": \"Amritsar to Rishikesh distance by air will waver as there is no airport (therefore no flights) in Rishikesh. 8 hour to 9 hour … airfare INR9174\", \"position\": 6}, {\"title\": \"Book Amritsar to Dehradun Flight Tickets, Fares @₹4626 + ...\", \"link\": \"https://www.cleartrip.com/flight-schedule/amritsar-dehradun-flights.html\", \"displayedLink\": \"https://www.cleartrip.com › ... › Flights from Amritsar\", \"snippet\": \"06:30 fare: Starts at Rs.4802. Round-trip fare: Starts at Rs.16718 with Air India. flight duration ranging from 4h 30m to 15h 30m. nearest airport for ...\", \"position\": 7}, {\"title\": \"What are options for traveling from Amritsar to Rishikesh in ...\", \"link\": \"https://www.facebook.com/groups/385735402390239/posts/1309256346704802/\", \"displayedLink\": \"20+ comments  ·  2 years ago\", \"snippet\": \"Looking into getting from Amritsar to Rishikesh, or reverse, In February/March 2025.\\nAlliance Air seem to fly 3 times a week at the moment, but no ...\", \"date\": \"2 years ago\", \"position\": 8}, {\"title\": \"Amritsar to Rishīkesh - 7 ways to travel via train, bus, car ...\", \"link\": \"https://www.rome2rio.com/s/Amritsar/Rish%C4%ABkesh\", \"displayedLink\": \"https://www.rome2rio.com › Amritsar › Rishīkesh\", \"snippet\": \"The fastest way to get from Amritsar to Rishīkesh is to fly which takes 5h 48m and costs ₹5,500 - ₹12,000. ... Is there a direct bus between Amritsar and ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Amritsar to Rishikesh bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Amritsar to Rishikesh Bus\", \"link\": \"https://www.redbus.in/bus-tickets/amritsar-to-rishikesh\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Duration : 10 hrs 18 mins. The Amritsar to Rishikesh bus covers about 440 kms and takes around 10 hrs 18 mins. Ticket prices start at INR 523 and go up to INR ...\", \"position\": 1}, {\"title\": \"Amritsar to Rishikesh Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/amritsar-to-rishikesh-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"1 Buses ₹1200 Onwards First Bus : 11:50 PM Last. Duration : 9Hrs 40Mins. Distance 366 Km Avg. Bus Duration 10h 45m. It would take nearly 10h 45m to complete ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 2}, {\"title\": \"Amritsar to Rishikesh Bus from ₹659 - Save up to ₹500\", \"link\": \"https://www.abhibus.com/buses/189125/Amritsar-Rishikesh\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The distance by bus is approximately 367 km, and the journey takes around 10:22, Ticket prices are about INR 659. Ticket prices are about INR 659.\", \"position\": 3}, {\"title\": \"Amritsar to Rishikesh: Distance, Travel Time & Best Route\", \"link\": \"https://www.makemytrip.com/routeplanner/amritsar-rishikesh-distance.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › amritsar-r...\", \"snippet\": \"The road distance between Amritsar and Rishikesh is approximately 450+ km, bus services, which generally take 11 hours. It takes around 9 hours by road.\", \"position\": 4}, {\"title\": \"Amritsar to Rishikesh Bus Tickets Booking Online\", \"link\": \"https://www.cleartrip.com/bus/amritsar-to-rishikesh-bus-tickets\", \"displayedLink\": \"https://www.cleartrip.com › Bus\", \"snippet\": \"Starts at ₹899. It takes around 9 hours 50 minutes. The first bus from Amritsar leaves at 07:00 pm and the last bus at 11:50 pm. It normally takes about 9 ...\", \"position\": 5}, {\"title\": \"Amritsar to Rishīkesh - 7 ways to travel via train, bus, car ...\", \"link\": \"https://www.rome2rio.com/s/Amritsar/Rish%C4%ABkesh\", \"displayedLink\": \"https://www.rome2rio.com › Amritsar › Rishīkesh\", \"snippet\": \"The road distance is 418.5 km. takes 8h 19m and costs ₹1,200 - ₹3,100. the driving distance between Amritsar to Rishīkesh is 419 km.\", \"position\": 6}, {\"title\": \"Amritsar to Rishikesh Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/amritsar-rishikesh-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 366 Km. The journey typically takes around 10h 8m. This popular route offers over 5 daily options. The first bus departs ...\", \"rating\": 4.2, \"ratingCount\": 47, \"position\": 7}, {\"title\": \"Laxmi Holidays Pvt Ltd Bus Booking Amritsar to Rishikesh\", \"link\": \"https://tickets.paytm.com/bus/travelxme/amritsar-rishikesh\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"It takes around 10:00 hours to cover the Amritsar-Rishikesh route by bus. There are 4 Laxmi Holidays Pvt Ltd buses that operate from Amritsar to Rishikesh , ...\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Rishikesh local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bike Rental in Rishikesh from ₹500/day\", \"link\": \"https://touron2wheelers.com/bike-rental-in-rishikesh/\", \"displayedLink\": \"https://touron2wheelers.com › bike-rental-in-rishikesh\", \"snippet\": \"Bike on rent in Rishikesh from ₹500/day – Royal Enfield Himalayan, Classic, Hunter, Meteor & scooters. Govt-approved, unlimited km, helmets included. ...\", \"position\": 1}, {\"title\": \"Renting Vehicles in Rishikesh: Bikes, Scooters, Taxis & Costs\", \"link\": \"https://www.facebook.com/fb-answers/renting-vehicles-in-rishikesh/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › renting-vehic...\", \"snippet\": \"Daily rates start around ₹350-500 for an Activa/scooty and go up to ₹1000-1300 for Royal Enfield Bullets and 350cc bikes. Most shops are in Tapovan and near ...\", \"position\": 2}, {\"title\": \"All Transportation Transport Services | Car, Cab, Taxi & ...\", \"link\": \"https://rishikeshtourandtravels.com/transport/?srsltid=AY6E963bKhLpQTosIJ7bREW3AHU6Wddge5PtPEdgKU0MGc_UgWrdukZC\", \"displayedLink\": \"https://rishikeshtourandtravels.com › transport\", \"snippet\": \"Rent cars, cabs, bikes, and taxis at affordable rates. Duration: 6 hours 💰 Fare: ₹4,500 (incl. Toll & Taxes)\", \"position\": 3}, {\"title\": \"Bike Rental in Rishikesh | Flat 100% Cashback\", \"link\": \"https://www.rentrip.in/rent-bike/rishikesh\", \"displayedLink\": \"https://www.rentrip.in › rent-bike › rishikesh\", \"snippet\": \"Popular Models in Rishikesh · Activa. 400/day · Activa 3G. 450/day · Jupiter. 450/day · Activa 6G. 450/day · Access 125. 450/day · Access. 499/day · Dio. 500/day.\", \"rating\": 4.8, \"ratingCount\": 15966, \"position\": 4}, {\"title\": \"Top Motorcycle Taxi Services in Rishikesh\", \"link\": \"https://www.justdial.com/Rishikesh/Motorcycle-Taxi-Services/nct-11299021\", \"displayedLink\": \"https://www.justdial.com › Rishikesh › nct-11299021\", \"snippet\": \"Popular Motorcycle Taxi Services in Rishikesh ; Pawan Tour & Travels · 682 Ratings. Aam Bagh Ganga Nagar ; Expert Vacation · 544 Ratings. Railway Road Natraj Chowk.\", \"position\": 5}, {\"title\": \"Vehicle Rental in Rishikesh | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/rishikesh\", \"displayedLink\": \"https://transrentals.in › rishikesh\", \"snippet\": \"Vehicle rental in Rishikesh starts from ₹299/day for bikes and ₹999/day for cars with TransRentals. including one-way and round trips at affordable rates.\", \"position\": 6}, {\"title\": \"Bike Rent Price in Rishikesh — Full Rate List\", \"link\": \"https://hikenride.com/bike-rent-price-in-rishikesh/\", \"displayedLink\": \"https://hikenride.com › bike-rent-price-in-rishikesh\", \"snippet\": \"Bike and scooty rent price in Rishikesh: Activa 125 Rs 500, Royal Enfield 350 Rs 1200, Himalayan 450 Rs 2000 per day. Rates are per vehicle per day. Our rates ...\", \"position\": 7}, {\"title\": \"Planning Rishikesh on a budget?  DON'T rent a bike ...\", \"link\": \"https://www.instagram.com/reel/Dc5-L5PSt96/\", \"displayedLink\": \"150+ likes  ·  3 months ago\", \"snippet\": \"I found a bike/scooty rental option in Rishikesh starting from ₹500 And if you're planning to explore Rishikesh on two wheels, this can save ...\", \"date\": \"3 months ago\", \"position\": 8}, {\"title\": \"Taxi Services In Rishikesh Near You - Cabs\", \"link\": \"https://www.makemytrip.com/car-rental/rishikesh-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Looking for a cab in Rishikesh? Book easily on MakeMyTrip for local travel, airport transfers or outstation trips. Fares start at ₹652, with options ...\", \"rating\": 4.5, \"ratingCount\": 85551, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Rishikesh festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Weather, Yoga Festival and Spring Travel Tips\", \"link\": \"https://www.rootsandpeaks.in/blog/rishikesh-in-march-weather-yoga-festival-spring-travel-tips\", \"displayedLink\": \"https://www.rootsandpeaks.in › Blog\", \"snippet\": \"Explore Rishikesh in March with spring weather guidance, the 2027 International Yoga Festival, packing advice and ideas for a balanced ...\", \"date\": \"15 Oct 2026\", \"position\": 1}, {\"title\": \"Best Time to Visit Rishikesh for Yoga (Month by Month)\", \"link\": \"https://www.swaastikyogschool.com/blog/best-time-to-visit-rishikesh-for-yoga\", \"displayedLink\": \"https://www.swaastikyogschool.com › Blog\", \"snippet\": \"The 2027 festival is listed for 9–15 March 2027. It needs a separate registration on the festival's own website. Not sure which month suits you?\", \"date\": \"28 Apr 2026\", \"position\": 2}, {\"title\": \"Uttarakhand in March 2027: Weather, Holi & Places to Visit\", \"link\": \"https://meridevbhoomi.com/blog/uttarakhand-in-march\", \"displayedLink\": \"https://meridevbhoomi.com › Blog\", \"snippet\": \"Festivals and events in March 2027 ; 9–15 March, International Yoga Festival, Parmarth Niketan, Rishikesh; tickets only through the festival's ...\", \"date\": \"8 Dec 2026\", \"position\": 3}, {\"title\": \"International Yoga Festival Rishikesh 2027: dates, passes\", \"link\": \"https://rishikesh.info/en/international-yoga-festival/\", \"displayedLink\": \"https://rishikesh.info › international-yoga-festival\", \"snippet\": \"International Yoga Festival in Rishikesh: 9–15 March 2027 at Parmarth Niketan ... March weather is ideal: 27–32 °C (81–90 °F) by day and 12–16 °C ...\", \"date\": \"9 Nov 2026\", \"position\": 4}, {\"title\": \"Weather in Rishikesh in March 2027\", \"link\": \"https://www.meteospace.in/en/ind/utaranchal/rishikesh/march-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Rishikesh\", \"snippet\": \"The average temperature in Rishikesh in March 2027 is +26°C during the day and +13°C at night. Climate normals by month. average daytime ...\", \"position\": 5}, {\"title\": \"Rishikesh International Yoga Festival 2027: Dates and Guide\", \"link\": \"https://www.vrindavanmathuraguide.com/tripideas/blog/rishikesh-international-yoga-festival\", \"displayedLink\": \"https://www.vrindavanmathuraguide.com › Blog\", \"snippet\": \"The International Yoga Festival 2027 runs 9 to 15 March 2027 at Parmarth Niketan, Rishikesh. running from 16 to 22 March 2027. The festival is ...\", \"date\": \"17 Nov 2026\", \"position\": 6}, {\"title\": \"Rishikesh Weather - Char Dham Yatra\", \"link\": \"https://www.sacredyatra.com/rishikesh-weather.html\", \"displayedLink\": \"https://www.sacredyatra.com › rishikesh-weather\", \"snippet\": \"Summer in Rishikesh (March to June). During the summer, temperatures in Rishikesh can range from 25 degrees Celsius to 35 degrees Celsius (March to June).\", \"position\": 7}, {\"title\": \"Rishikesh Weather 2027 by Month & Best Time to Visit\", \"link\": \"https://rishikeshyogavalley.com/rishikesh-weather-guide/\", \"displayedLink\": \"https://rishikeshyogavalley.com › Blog\", \"snippet\": \"March 2027: Spring Awakening Temperature range: 12°C to 27°C Sunny, pleasant days (about 27°C), cool nights (about 12°C), visible greenery ...\", \"date\": \"16 Dec 2026\", \"position\": 8}, {\"title\": \"International Yoga Festival 2027 | Mar 9 |… - BrightStar\", \"link\": \"https://www.brightstarevents.com/en/events/international-yoga-festival-2027\", \"displayedLink\": \"https://www.brightstarevents.com › Home › Events\", \"snippet\": \"The International Yoga Festival convenes each March at Parmarth Niketan Ashram in Rishikesh, drawing teachers and practitioners from diverse lineages and...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Rishikesh attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Rishikesh (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g580106-Activities-Rishikesh_Dehradun_District_Uttarakhand.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Rishikesh\", \"snippet\": \"from ₹5,712 per adult (price varies by group size) Rishikesh Guided Day Tour With Scooter Ride Day Trips English from ₹5,236 per adult\", \"position\": 1}, {\"title\": \"Things to Do in Rishikesh in 2026\", \"link\": \"https://www.expedia.com/Things-To-Do-In-Rishikesh.d6053463.Travel-Guide-Activities\", \"displayedLink\": \"https://www.expedia.com › Asia › India › Uttarakhand\", \"snippet\": \"$35 per adult Tours & Price is $32 per adult$32. Price is $59 per adult$59. The Beatles Ashram is one place that doesn't have an entrance fee.\", \"position\": 2}, {\"title\": \"Hrishikesh Tickets [2026] - Promos, Prices, Reviews & ...\", \"link\": \"https://www.trip.com/travel-guide/attraction/rishikesh/hrishikesh-147442761/\", \"displayedLink\": \"https://www.trip.com › ... › Uttarakhand › Rishikesh\", \"snippet\": \"Opening hours Please contact the attraction to confirm specific opening hours  37Q9+3MJ, Karnprayag - Haridwar Rd, Geeta Nagar, Rishikesh, Uttarakhand 249202 ...\", \"position\": 3}, {\"title\": \"Rishikesh - Tourist Places & Top Things to Do in 2026\", \"link\": \"https://www.makemytrip.com/tripideas/places/rishikesh\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › Uttarakhand\", \"snippet\": \"On average, a budget trip, including transport, lodging, food, and basic activities, could cost around INR 10,000/- to 16,000/- (on the outer side) per person ...\", \"position\": 4}, {\"title\": \"Top #42 places to visit Rishikesh-best Rishikesh attractions ...\", \"link\": \"https://allseasonsz.com/uttarakhand/rishikesh/rishikesh_attractions.asp\", \"displayedLink\": \"https://allseasonsz.com › uttarakhand › rishikesh_attracti...\", \"snippet\": \"Opening Time:Open all days from 6am to 7pm. Entry Fee: No entry fee … places in Rishikesh.. Opening Time:Open all days (6 am to 9 am & 3 pm to 6 pm)\", \"position\": 5}, {\"title\": \"Tourists visiting the newly-constructed Bajrang Setu in ...\", \"link\": \"https://www.facebook.com/etnow/posts/tourists-visiting-the-newly-constructed-bajrang-setu-in-rishikesh-may-soon-have-/1466107512214815/\", \"displayedLink\": \"10+ reactions  ·  4 months ago\", \"snippet\": \"Bajrang Setu in Rishikesh may soon have to pay an entry fee. Rs 50 for children and Rs 100 for adults … expected to open by December 2025. ...\", \"date\": \"4 months ago\", \"position\": 6}, {\"title\": \"Beatles Ashram Timings & Ticket Price - Haridwar Rishikesh ...\", \"link\": \"https://haridwarrishikeshtourism.in/beatles-ashram-rishikesh\", \"displayedLink\": \"https://haridwarrishikeshtourism.in › beatles-ashram-rishi...\", \"snippet\": \"Entry Fee 200 per person. Timing Monday 10:00 am – 4:00 pm Tuesday 10:00 am – 4:00 pm Wednesday 10:00 am – 4:00 pm Thursday 10:00 am – 4:00 pm Friday 10:00 am ...\", \"position\": 7}, {\"title\": \"Things to Do in Rishikesh: 20 Places to Visit and Activities\", \"link\": \"https://saltstayz.com/insights/things-to-do-in-rishikesh-20-best-places-and-activities\", \"displayedLink\": \"https://saltstayz.com › insights › things-to-do-in-rishikes...\", \"snippet\": \"The best things to do in Rishikesh include river rafting, attending Ganga Aarti at Triveni Ghat, visiting Beatles Ashram, exploring Ram Jhula, ...\", \"date\": \"7 Nov 2026\", \"position\": 8}, {\"title\": \"Rishikesh\", \"link\": \"https://www.uttarakhandtourism.gov.in/destination/rishikesh\", \"displayedLink\": \"https://www.uttarakhandtourism.gov.in › destination › ris...\", \"snippet\": \"Known as world capital of yoga and meditation · Holy town with pleasant weather throughout the year · Most loved place for all Beatles' fan across the world ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Punjab",
+   "city": "Amritsar",
+   "dest": "Rishikesh",
+   "lang": "Punjabi",
+   "d1": "2027-03-18",
+   "d2": "2027-03-21",
+   "n": 4,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਰਿਸ਼ੀਕੇਸ਼ ਦਾ 4 ਦਿਨਾਂ ਸਫ਼ਰ",
+   "summary": "ਇਹ 4 ਦਿਨਾਂ ਦਾ ਸਫ਼ਰ ਤੁਹਾਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਰਿਸ਼ੀਕੇਸ਼ ਲੈ ਜਾਵੇਗਾ। ਤੁਸੀਂ ਰਿਸ਼ੀਕੇਸ਼ ਦੇ ਪਵਿੱਤਰ ਘਾਟਾਂ, ਜਿਵੇਂ ਕਿ ਤ੍ਰਿਵੇਣੀ ਘਾਟ, ਪਰਮਾਰਥ ਨਿਕੇਤਨ ਆਸ਼ਰਮ ਅਤੇ ਨੀਲਕੰਠ ਮਹਾਦੇਵ ਮੰਦਰ ਦੇ ਦਰਸ਼ਨ ਕਰੋਗੇ। ਇਸ ਯਾਤਰਾ ਵਿੱਚ ਰਿਵਰ ਰਾਫਟਿੰਗ, ਜੰਕੀ ਝੂਲਾ, ਅਤੇ ਲੋਕਲ ਝਰਨਿਆਂ ਦੀ ਸੈਰ ਸ਼ਾਮਲ ਹੈ। Hotel Holy Vivasa (Hotel Holy Vivasa) ਵਿੱਚ ਠਹਿਰਨ ਨਾਲ ਤੁਹਾਡਾ ਆਰਾਮਦਾਇਕ ਅਨੁਭਵ ਰਹੇਗਾ। ਮਾਰਚ 2027 ਵਿੱਚ ਮੌਸਮ ਸੁਹਾਵਣਾ ਰਹੇਗਾ।",
+   "why_visit": "ਰਿਸ਼ੀਕੇਸ਼ ਅਧਿਆਤਮਿਕ ਸ਼ਾਂਤੀ ਅਤੇ ਕੁਦਰਤੀ ਸੁੰਦਰਤਾ ਦਾ ਕੇਂਦਰ ਹੈ। ਇੱਥੇ ਤੁਸੀਂ ਗੰਗਾ ਆਰਤੀ, ਰਿਵਰ ਰਾਫਟਿੰਗ ਅਤੇ ਪ੍ਰਾਚੀਨ ਮੰਦਰਾਂ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ। ਮਾਰਚ ਵਿੱਚ ਇੰਟਰਨੈਸ਼ਨਲ ਯੋਗ ਫੈਸਟੀਵਲ ਵੀ ਹੁੰਦਾ ਹੈ, ਜੋ ਇਸ ਯਾਤਰਾ ਨੂੰ ਹੋਰ ਵੀ ਖਾਸ ਬਣਾਉਂਦਾ ਹੈ।",
+   "weather": "ਮਾਰਚ 2027 ਵਿੱਚ ਰਿਸ਼ੀਕੇਸ਼ ਦਾ ਤਾਪਮਾਨ ਦਿਨ ਵੇਲੇ 26°C ਤੋਂ 28°C ਅਤੇ ਰਾਤ ਨੂੰ 12°C ਤੋਂ 16°C ਦੇ ਵਿਚਕਾਰ ਰਹੇਗਾ। ਪਿਛਲੇ ਸਾਲ ਇਸੇ ਸਮੇਂ ਦੌਰਾਨ ਦਿਨ 1 ਵਿੱਚ 15-28°C, ਦਿਨ 2 ਵਿੱਚ 15-19°C, ਦਿਨ 3 ਵਿੱਚ 12-24°C ਅਤੇ ਦਿਨ 4 ਵਿੱਚ 12-26°C ਤਾਪਮਾਨ ਦਰਜ ਕੀਤਾ ਗਿਆ ਸੀ। ਮੀਂਹ 0.1mm ਤੋਂ 25.2mm ਤੱਕ ਪੈ ਸਕਦਾ ਹੈ। ਹਲਕੀ ਜੈਕਟ ਅਤੇ ਆਰਾਮਦਾਇਕ ਕੱਪੜੇ ਪਹਿਨੋ।",
+   "packing": [
+    "ਮੀਂਹ ਤੋਂ ਬਚਣ ਲਈ ਹਲਕੀ ਜੈਕਟ ਜਾਂ ਛਤਰੀ ਰੱਖੋ ਕਿਉਂਕਿ ਮੀਂਹ ਪੈ ਸਕਦਾ ਹੈ।",
+    "ਧਾਰਮਿਕ ਸਥਾਨਾਂ 'ਤੇ ਜਾਣ ਲਈ ਸਾਦੇ ਅਤੇ ਢਿੱਲੇ ਕੱਪੜੇ ਪਾਓ।",
+    "ਰਿਵਰ ਰਾਫਟਿੰਗ ਲਈ ਤੈਰਾਕੀ ਦੇ ਕੱਪੜੇ ਅਤੇ ਤੌਲੀਆ ਨਾਲ ਰੱਖੋ।",
+    "ਸੈਰ-ਸਪਾਟੇ ਲਈ ਆਰਾਮਦਾਇਕ ਜੁੱਤੀਆਂ ਜ਼ਰੂਰ ਪਾਓ।",
+    "ਸੂਰਜ ਤੋਂ ਬਚਣ ਲਈ ਸਨਗਲਾਸ ਅਤੇ ਟੋਪੀ ਲੈ ਕੇ ਚੱਲੋ।",
+    "ਜ਼ਰੂਰੀ ਦਵਾਈਆਂ ਅਤੇ ਪਰਸਨਲ ਕੇਅਰ ਦਾ ਸਮਾਨ ਬੈਗ ਵਿੱਚ ਪਾਓ।",
+    "ਕੈਮਰਾ ਅਤੇ ਪਾਵਰ ਬੈਂਕ ਨਾਲ ਰੱਖੋ ਤਾਂ ਜੋ ਯਾਦਾਂ ਸਾਂਭ ਸਕੋ।"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "14632 ASR DDN EXPRESS (14632 ASR DDN EXPRESS)",
+     "from": "ਅੰਮ੍ਰਿਤਸਰ (ਅੰਮ੍ਰਿਤਸਰ)",
+     "to": "ਰਿਸ਼ੀਕੇਸ਼ (ਰਿਸ਼ੀਕੇਸ਼)",
+     "duration": "10h 19m",
+     "fare": "₹800 per person",
+     "how": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਅੰਮ੍ਰਿਤਸਰ ਸਟੇਸ਼ਨ ਜਾਓ ਅਤੇ 14632 ASR DDN EXPRESS (14632 ASR DDN EXPRESS) ਵਿੱਚ ਸਵਾਰ ਹੋਵੋ। ਇਹ ਟ੍ਰੇਨ ਰਾਤ 21:35 ਵਜੇ ਚੱਲਦੀ ਹੈ ਅਤੇ ਅਗਲੀ ਸਵੇਰ 08:12 ਵਜੇ ਰਿਸ਼ੀਕੇਸ਼ ਪਹੁੰਚਦੀ ਹੈ। ਸਟੇਸ਼ਨ ਤੋਂ ਬਾਹਰ ਆ ਕੇ ਲੋਕਲ ਆਟੋ ਜਾਂ ਟੈਕਸੀ ਲਓ ਅਤੇ Hotel Holy Vivasa (Hotel Holy Vivasa) ਵੱਲ ਜਾਓ।"
+    },
+    {
+     "mode": "bus",
+     "option": "bus",
+     "from": "ਅੰਮ੍ਰਿਤਸਰ (ਅੰਮ੍ਰਿਤਸਰ)",
+     "to": "ਰਿਸ਼ੀਕੇਸ਼ (ਰਿਸ਼ੀਕੇਸ਼)",
+     "duration": "10h 18m",
+     "fare": "₹659 per person",
+     "how": "ਅੰਮ੍ਰਿਤਸਰ ਬੱਸ ਸਟੈਂਡ ਤੋਂ ਰਿਸ਼ੀਕੇਸ਼ ਲਈ ਬੱਸ ਲਓ। ਸਫ਼ਰ ਲਗਭਗ 10 ਘੰਟੇ ਦਾ ਹੈ। ਬੱਸ ਤੋਂ ਉਤਰ ਕੇ ਰਿਸ਼ੀਕੇਸ਼ ਬੱਸ ਸਟੈਂਡ ਪਹੁੰਚੋ ਅਤੇ ਉੱਥੋਂ Hotel Holy Vivasa (Hotel Holy Vivasa) ਜਾਣ ਲਈ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਿਜ਼ਰਵ ਕਰੋ।"
+    },
+    {
+     "mode": "flight",
+     "option": "flight",
+     "from": "ਅੰਮ੍ਰਿਤਸਰ (ਅੰਮ੍ਰਿਤਸਰ)",
+     "to": "ਰਿਸ਼ੀਕੇਸ਼ (ਰਿਸ਼ੀਕੇਸ਼)",
+     "duration": "7 hours",
+     "fare": "₹4375 per person",
+     "how": "ਅੰਮ੍ਰਿਤਸਰ ਏਅਰਪੋਰਟ ਤੋਂ ਫਲਾਈਟ ਲਓ ਜੋ ਦਿੱਲੀ ਜਾਂ ਦੇਹਰਾਦੂਨ ਪਹੁੰਚੇਗੀ। ਫਲਾਈਟ ਦਾ ਸਮਾਂ ਲਗਭਗ 1 ਘੰਟਾ ਹੈ। ਏਅਰਪੋਰਟ ਤੋਂ ਬਾਹਰ ਆ ਕੇ ਕੈਬ ਬੁੱਕ ਕਰੋ ਅਤੇ ਸੜਕ ਰਾਹੀਂ ਰਿਸ਼ੀਕੇਸ਼ ਪਹੁੰਚੋ, ਜਿਸ ਵਿੱਚ 2 ਤੋਂ 3 ਘੰਟੇ ਲੱਗਣਗੇ।"
+    }
+   ],
+   "recommended_mode": "ਟ੍ਰੇਨ ਰਾਹੀਂ ਜਾਣਾ ਸਭ ਤੋਂ ਵਧੀਆ ਵਿਕਲਪ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸਸਤਾ ਹੈ ਅਤੇ ਰਾਤ ਦਾ ਸਫ਼ਰ ਆਰਾਮਦਾਇਕ ਰਹਿੰਦਾ ਹੈ। 14632 ASR DDN EXPRESS (14632 ASR DDN EXPRESS) ਤੁਹਾਨੂੰ ਸਿੱਧਾ ਰਿਸ਼ੀਕੇਸ਼ ਪਹੁੰਚਾਉਂਦੀ ਹੈ, ਜਿਸ ਨਾਲ ਦਿਨ ਦਾ ਸਮਾਂ ਬਚਦਾ ਹੈ।",
+   "return_trip": "ਰਿਟਰਨ ਟ੍ਰਿਪ ਲਈ ਵੀ ਤੁਸੀਂ 14632 ASR DDN EXPRESS (14632 ASR DDN EXPRESS) ਜਾਂ ਬੱਸ ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ। ਟ੍ਰੇਨ ਰਾਤ 21:47 ਵਜੇ ਚੱਲਦੀ ਹੈ ਅਤੇ ਅਗਲੇ ਦਿਨ ਸਵੇਰੇ ਪਹੁੰਚਦੀ ਹੈ। ਵਾਪਸ ਅੰਮ੍ਰਿਤਸਰ ਜਾਣ ਲਈ ਪਹਿਲਾਂ ਤੋਂ ਟਿਕਟ ਬੁੱਕ ਕਰਵਾ ਲਓ।",
+   "hotel_reason": "Hotel Holy Vivasa (Hotel Holy Vivasa) ਰਿਸ਼ੀਕੇਸ਼ ਵਿੱਚ ਇੱਕ ਵਧੀਆ ਰੇਟਿੰਗ ਵਾਲਾ ਹੋਟਲ ਹੈ ਜਿਸਦਾ ਸਕੋਰ 4.8 ਹੈ। ਇੱਥੇ ਸਾਫ਼ ਕਮਰੇ ਅਤੇ ਵਧੀਆ ਸਹੂਲਤਾਂ ਮਿਲਦੀਆਂ ਹਨ। ਇਹ ਤ੍ਰਿਵੇਣੀ ਘਾਟ ਅਤੇ ਪਰਮਾਰਥ ਨਿਕੇਤਨ ਆਸ਼ਰਮ ਦੇ ਨੇੜੇ ਹੋਣ ਕਾਰਨ ਸੈਰ-ਸਪਾਟੇ ਲਈ ਬਹੁਤ ਸੁਵਿਧਾਜਨਕ ਹੈ।",
+   "local_transport": [
+    {
+     "mode": "bike",
+     "best_for": "ਆਪਣੀ ਮਰਜ਼ੀ ਨਾਲ ਘੁੰਮਣ ਲਈ",
+     "cost": "₹500 per vehicle per day"
+    },
+    {
+     "mode": "taxi",
+     "best_for": "ਪਰਿਵਾਰ ਨਾਲ ਲੰਬੀ ਦੂਰੀ ਲਈ",
+     "cost": "₹4500 per vehicle"
+    },
+    {
+     "mode": "auto",
+     "best_for": "ਛੋਟੀ ਦੂਰੀ ਲਈ",
+     "cost": "₹100 to 300 per ride"
+    }
+   ],
+   "costs": [
+    {
+     "item": "travel both ways",
+     "amount": 1600
+    },
+    {
+     "item": "stay",
+     "amount": 8000
+    },
+    {
+     "item": "food",
+     "amount": 3000
+    },
+    {
+     "item": "local transport",
+     "amount": 1500
+    },
+    {
+     "item": "entry fees",
+     "amount": 500
+    }
+   ],
+   "festivals": "ਮਾਰਚ 2027 ਵਿੱਚ ਰਿਸ਼ੀਕੇਸ਼ ਵਿਖੇ 9 ਤੋਂ 15 ਮਾਰਚ ਤੱਕ ਇੰਟਰਨੈਸ਼ਨਲ ਯੋਗ ਫੈਸਟੀਵਲ ਹੋਵੇਗਾ। ਇਹ ਪਰਮਾਰਥ ਨਿਕੇਤਨ ਆਸ਼ਰਮ ਵਿੱਚ ਆਯੋਜਿਤ ਕੀਤਾ ਜਾਵੇਗਾ। ਇਸ ਲਈ ਵੱਖਰੀ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਦੀ ਲੋੜ ਪਵੇਗੀ, ਜੋ ਫੈਸਟੀਵਲ ਦੀ ਵੈੱਬਸਾਈਟ ਰਾਹੀਂ ਕਰਨੀ ਪਵੇਗੀ।",
+   "tips": [
+    "ਇੰਟਰਨੈਸ਼ਨਲ ਯੋਗ ਫੈਸਟੀਵਲ ਲਈ ਪਹਿਲਾਂ ਹੀ ਆਨਲਾਈਨ ਰਜਿਸਟ੍ਰੇਸ਼ਨ ਕਰਵਾ ਲਓ।",
+    "ਗੰਗਾ ਆਰਤੀ ਦੇਖਣ ਲਈ ਪਰਮਾਰਥ ਨਿਕੇਤਨ ਆਸ਼ਰਮ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚੋ।",
+    "ਰਿਵਰ ਰਾਫਟਿੰਗ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਲਾਈਫ ਜੈਕਟ ਜ਼ਰੂਰ ਪਹਿਨੋ।",
+    "ਨੀਲਕੰਠ ਮਹਾਦੇਵ ਮੰਦਰ ਜਾਣ ਵੇਲੇ ਸਿਰ ਢੱਕ ਕੇ ਰੱਖੋ।",
+    "ਝਰਨਿਆਂ ਵੱਲ ਜਾਣ ਵਾਲੇ ਰਸਤਿਆਂ ਦੀ ਸਥਿਤੀ ਪਹਿਲਾਂ ਹੀ ਚੈੱਕ ਕਰ ਲਓ।",
+    "Hotel Holy Vivasa (Hotel Holy Vivasa) ਵਿੱਚ ਕਮਰਾ ਬੁੱਕ ਕਰਨ ਵੇਲੇ ਰਿਵਿਊ ਜ਼ਰੂਰ ਪੜ੍ਹੋ।"
+   ]
+  },
+  "days": [
+   {
+    "title": "ਰਿਸ਼ਿਕੇਸ਼ ਪਹੁੰਚਣਾ ਅਤੇ ਗੰਗਾ ਆਰਤੀ",
+    "note": "ਸ਼ਾਮ ਨੂੰ ਗੰਗਾ ਆਰਤੀ ਦਾ ਆਨੰਦ ਲੈਣ ਤੋਂ ਬਾਅਦ ਹੋਟਲ ਵਾਪਸ ਆਓ। ਰਾਤ ਦਾ ਖਾਣਾ ਸਕਾਈ ਡੈੱਕ ਵਿੱਚ ਖਾਓ ਅਤੇ ਅਗਲੇ ਦਿਨ ਦੀਆਂ ਥਾਵਾਂ ਲਈ ਤਿਆਰੀ ਕਰੋ।",
+    "cost": "₹2500 ਤੋਂ ₹3500",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Hotel Holy Vivasa",
+      "name": "Hotel Holy Vivasa (Hotel Holy Vivasa)",
+      "activity": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਰਿਸ਼ੀਕੇਸ਼ ਦੀ ਲੰਬੀ ਯਾਤਰਾ ਤੋਂ ਬਾਅਦ ਇੱਥੇ ਪਹੁੰਚੋ ਅਤੇ ਕਮਰੇ ਵਿੱਚ ਆਰਾਮ ਕਰੋ। ਇਹ ਹੋਟਲ ਸ਼ਹਿਰ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਸਥਿਤ ਹੈ ਅਤੇ ਯਾਤਰੀਆਂ ਲਈ ਵਧੀਆ ਸਹੂਲਤਾਂ ਦਿੰਦਾ ਹੈ, ਜਿਸ ਨਾਲ ਤੁਸੀਂ ਦਿਨ ਭਰ ਦੀ ਥਕਾਵਟ ਦੂਰ ਕਰ ਸਕਦੇ ਹੋ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਕਮਰੇ ਦੀਆਂ ਚਾਬੀਆਂ ਪਹਿਲਾਂ ਹੀ ਤਿਆਰ ਰੱਖੋ ਅਤੇ ਹੋਟਲ ਸਟਾਫ ਤੋਂ ਸਥਾਨਕ ਆਵਾਜਾਈ ਬਾਰੇ ਜਾਣਕਾਰੀ ਜ਼ਰੂਰ ਲਓ।",
+      "rating": 4.8,
+      "ratingCount": 3391,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Kaafe",
+      "name": "Kaafe (Kaafe)",
+      "activity": "ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਲਈ ਇਸ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਜਾਓ। ਇੱਥੇ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਵਧੀਆ ਹੈ ਅਤੇ ਖਾਣਾ ਤਾਜ਼ਾ ਮਿਲਦਾ ਹੈ। ਪਰਿਵਾਰ ਨਾਲ ਬੈਠ ਕੇ ਖਾਣਾ ਖਾਣ ਅਤੇ ਆਰਾਮ ਕਰਨ ਲਈ ਇਹ ਇੱਕ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਜੋ ਕਿ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ ਲਗਭਗ 10 ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹100 ਪ੍ਰਤੀ ਕਿਰਾਇਆ ਹੈ।",
+      "dish": "ਪਨੀਰ ਟਿੱਕਾ (veg), ਬਟਰ ਨਾਨ (veg)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਲਈ ਭੀੜ ਤੋਂ ਬਚਣ ਲਈ ਥੋੜ੍ਹਾ ਜਲਦੀ ਪਹੁੰਚੋ ਅਤੇ ਪਾਣੀ ਪੀਂਦੇ ਰਹੋ।",
+      "rating": 4.8,
+      "ratingCount": 5159,
+      "hr": "8:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Triveni Ghat",
+      "name": "Triveni Ghat (Triveni Ghat)",
+      "activity": "ਗੰਗਾ ਨਦੀ ਦੇ ਕੰਢੇ ਸਥਿਤ ਇਸ ਪਵਿੱਤਰ ਸਥਾਨ 'ਤੇ ਜਾਓ। ਇੱਥੇ ਸ਼ਾਨਦਾਰ ਮੂਰਤੀਆਂ ਅਤੇ ਹੋਰ ਢਾਂਚੇ ਬਣੇ ਹੋਏ ਹਨ ਜੋ ਇਸ ਜਗ੍ਹਾ ਨੂੰ ਬਹੁਤ ਅਧਿਆਤਮਿਕ ਬਣਾਉਂਦੇ ਹਨ। ਸ਼ਾਮ ਦੀ ਗੰਗਾ ਆਰਤੀ ਦੇਖਣਾ ਇੱਕ ਯਾਦਗਾਰ ਅਨੁਭਵ ਹੋਵੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਜੋ ਕਿ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ ਲਗਭਗ 10 ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹100 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰੋ ਗੇਟ 'ਤੇ",
+      "tip": "ਪਵਿੱਤਰ ਨਦੀ ਦੇ ਕੰਢੇ ਫੋਟੋਆਂ ਖਿੱਚੋ ਅਤੇ ਸਥਾਨਕ ਰੀਤੀ-ਰਿਵਾਜਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ।",
+      "rating": 4.6,
+      "ratingCount": 64155,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:45 PM",
+      "start": 945,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Rishikesh Ganga Arti Purnanand Ghat Janki Jhula",
+      "name": "Rishikesh Ganga Arti Purnanand Ghat Janki Jhula (Rishikesh Ganga Arti Purnanand Ghat Janki Jhula)",
+      "activity": "ਇਸ ਸੁੰਦਰ ਘਾਟ 'ਤੇ ਗੰਗਾ ਆਰਤੀ ਦਾ ਆਨੰਦ ਲਓ। ਇੱਥੇ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਸ਼ਾਂਤਮਈ ਹੈ ਅਤੇ ਜੰਕੀ ਝੂਲ ਦੇ ਨਜ਼ਾਰੇ ਬਹੁਤ ਖੂਬਸੂਰਤ ਹਨ। ਇਹ ਜਗ੍ਹਾ ਅਧਿਆਤਮਿਕ ਸ਼ਾਂਤੀ ਪ੍ਰਦਾਨ ਕਰਦੀ ਹੈ ਅਤੇ ਸਥਾਨਕ ਸੱਭਿਆਚਾਰ ਨੂੰ ਸਮਝਣ ਦਾ ਮੌਕਾ ਦਿੰਦੀ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਜੋ ਕਿ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ ਲਗਭਗ 10 ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹100 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰੋ ਗੇਟ 'ਤੇ",
+      "tip": "ਆਰਤੀ ਦੇ ਸਮੇਂ ਸ਼ਾਂਤ ਰਹੋ ਅਤੇ ਭੀੜ ਦਾ ਧਿਆਨ ਰੱਖੋ।",
+      "rating": 4.9,
+      "ratingCount": 527,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:55 PM",
+      "start": 1015,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Rishikesh View Point",
+      "name": "Rishikesh View Point (Rishikesh View Point)",
+      "activity": "ਸ਼ਹਿਰ ਦੇ ਸ਼ਾਨਦਾਰ ਨਜ਼ਾਰਿਆਂ ਲਈ ਇਸ ਵਿਊ ਪੁਆਇੰਟ 'ਤੇ ਜਾਓ। ਇੱਥੋਂ ਗੰਗਾ ਨਦੀ ਅਤੇ ਪਹਾੜਾਂ ਦਾ ਸੁੰਦਰ ਦ੍ਰਿਸ਼ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ। ਇਹ ਜਗ੍ਹਾ ਸ਼ਾਮ ਦੇ ਸਮੇਂ ਫੋਟੋਆਂ ਖਿੱਚਣ ਅਤੇ ਆਰਾਮ ਕਰਨ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਜੋ ਕਿ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ ਲਗਭਗ 10 ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹100 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰੋ ਗੇਟ 'ਤੇ",
+      "tip": "ਕੈਮਰੇ ਨਾਲ ਨਜ਼ਾਰਿਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਲਓ ਅਤੇ ਠੰਡੀ ਹਵਾ ਦਾ ਆਨੰਦ ਲਓ।",
+      "rating": 4.6,
+      "ratingCount": 897,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:10 PM",
+      "start": 1090,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Hotel Holy Vivasa",
+      "name": "Hotel Holy Vivasa (Hotel Holy Vivasa)",
+      "activity": "ਸ਼ਾਮ ਨੂੰ ਆਰਾਮ ਕਰਨ ਅਤੇ ਤਾਜ਼ਾ ਹੋਣ ਲਈ ਵਾਪਸ ਹੋਟਲ ਆਓ। ਇੱਥੇ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਸ਼ਾਂਤਮਈ ਹੈ ਅਤੇ ਤੁਸੀਂ ਦਿਨ ਭਰ ਦੀ ਸੈਰ ਤੋਂ ਬਾਅਦ ਆਰਾਮ ਕਰ ਸਕਦੇ ਹੋ। ਹੋਟਲ ਦੀ ਰੇਟਿੰਗ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 5.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਜੋ ਕਿ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ ਲਗਭਗ 15 ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਆਪਣੇ ਕਮਰੇ ਨੂੰ ਸਾਫ਼ ਰੱਖੋ ਅਤੇ ਹੋਟਲ ਸਟਾਫ ਦੀ ਮਦਦ ਲਓ।",
+      "rating": 4.8,
+      "ratingCount": 3391,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Sky Deck Restaurant",
+      "name": "Sky Deck Restaurant (Sky Deck Restaurant)",
+      "activity": "ਰਾਤ ਦੇ ਖਾਣੇ ਲਈ ਇਸ ਪਰਿਵਾਰਕ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਜਾਓ। ਇੱਥੇ ਦਾ ਖਾਣਾ ਬਹੁਤ ਸੁਆਦੀ ਹੈ ਅਤੇ ਮਾਹੌਲ ਵੀ ਵਧੀਆ ਹੈ। ਪਰਿਵਾਰ ਨਾਲ ਰਾਤ ਦਾ ਖਾਣਾ ਖਾਣ ਅਤੇ ਦਿਨ ਭਰ ਦੀ ਥਕਾਵਟ ਦੂਰ ਕਰਨ ਲਈ ਇਹ ਇੱਕ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 0.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਜੋ ਕਿ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ ਲਗਭਗ 10 ਮਿੰਟ ਵਿੱਚ ਪਹੁੰਚਿਆ ਜਾ ਸਕਦਾ ਹੈ। ਕਿਰਾਇਆ ਲਗਭਗ ₹30 ਤੋਂ ₹50 ਹੈ।",
+      "dish": "ਬਟਰ ਚਿਕਨ (non-veg), ਦਾਲ ਮੱਖਣੀ (veg)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "ਰਾਤ ਦੇ ਖਾਣੇ ਲਈ ਰਿਜ਼ਰਵੇਸ਼ਨ ਕਰਵਾ ਲਓ ਅਤੇ ਸਥਾਨਕ ਪਕਵਾਨਾਂ ਦਾ ਆਨੰਦ ਲਓ।",
+      "rating": 4.8,
+      "ratingCount": 1021,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ਰਿਸ਼ੀਕੇਸ਼ ਵਿੱਚ ਸਾਹਸ ਅਤੇ ਮੰਦਰ",
+    "note": "ਸ਼ਾਮ ਨੂੰ ਹੋਟਲ ਵਾਪਸ ਆ ਕੇ ਆਰਾਮ ਕਰੋ। ਰਾਤ ਦਾ ਖਾਣਾ ਬਾਰਾਸਿੰਘਾ ਕੈਫੇ ਵਿੱਚ ਖਾਓ। ਅਗਲੇ ਦਿਨ ਦੀ ਤਿਆਰੀ ਕਰੋ ਅਤੇ ਮੌਸਮ ਦਾ ਧਿਆਨ ਰੱਖੋ ਕਿਉਂਕਿ ਮੀਂਹ ਪੈ ਸਕਦਾ ਹੈ।",
+    "cost": "ਲਗਭਗ ₹2,500 ਤੋਂ ₹3,500 ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "The Sitting Elephant",
+      "name": "ਨਾਸ਼ਤਾ ਦ ਸਿਟਿੰਗ ਐਲੀਫੈਂਟ (The Sitting Elephant) ਵਿੱਚ",
+      "activity": "ਸਵੇਰੇ ਇੱਥੇ ਆ ਕੇ ਨਦੀ ਦੇ ਸੁੰਦਰ ਨਜ਼ਾਰੇ ਦੇਖੋ ਅਤੇ ਬਾਂਸ ਦੀ ਸਜਾਵਟ ਵਾਲੇ ਖੁੱਲ੍ਹੇ ਮਾਹੌਲ ਵਿੱਚ ਬੈਠੋ। ਇਹ ਜਗ੍ਹਾ ਆਪਣੇ ਸੁਆਦੀ ਉੱਤਰੀ ਭਾਰਤੀ ਖਾਣੇ ਅਤੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਇੱਥੇ ਰੁਕਣਾ ਤੁਹਾਡੇ ਦਿਨ ਦੀ ਸ਼ੁਰੂਆਤ ਨੂੰ ਤਾਜ਼ਗੀ ਭਰਪੂਰ ਬਣਾ ਦੇਵੇਗਾ ਅਤੇ ਤੁਹਾਨੂੰ ਸਥਾਨਕ ਸੱਭਿਆਚਾਰ ਦਾ ਅਨੁਭਵ ਕਰਨ ਦਾ ਮੌਕਾ ਮਿਲੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਬਾਹਰ ਬੈਠਣ ਵਾਲੀ ਜਗ੍ਹਾ ਚੁਣੋ ਅਤੇ ਨਦੀ ਦਾ ਨਜ਼ਾਰਾ ਦੇਖਦੇ ਹੋਏ ਨਾਸ਼ਤੇ ਦਾ ਆਨੰਦ ਲਓ।",
+      "rating": 4.7,
+      "ratingCount": 9834,
+      "hr": "8–10:30 AM, 12:30–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Rishikesh River Rafting",
+      "name": "ਰਿਸ਼ੀਕੇਸ਼ ਰਿਵਰ ਰਾਫਟਿੰਗ (Rishikesh River Rafting) ਦਾ ਦੌਰਾ",
+      "activity": "ਗੰਗਾ ਨਦੀ ਵਿੱਚ ਵ੍ਹਾਈਟਵਾਟਰ ਰਾਫਟਿੰਗ ਦਾ ਰੋਮਾਂਚਕ ਅਨੁਭਵ ਲਓ। ਇਹ ਕੰਪਨੀ ਐਡਵੈਂਚਰ ਟੂਰ ਕਰਵਾਉਂਦੀ ਹੈ ਜਿਸ ਵਿੱਚ ਕਲਿਫ-ਜੰਪਿੰਗ ਵਰਗੀਆਂ ਗਤੀਵਿਧੀਆਂ ਵੀ ਸ਼ਾਮਲ ਹਨ। ਇਹ ਜਗ੍ਹਾ ਉਨ੍ਹਾਂ ਯਾਤਰੀਆਂ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ ਜੋ ਰੋਮਾਂਚ ਪਸੰਦ ਕਰਦੇ ਹਨ ਅਤੇ ਨਦੀ ਦੇ ਤੇਜ਼ ਵਹਾਅ ਦਾ ਸਾਹਮਣਾ ਕਰਨਾ ਚਾਹੁੰਦੇ ਹਨ। ਇਹ ਯਾਦਗਾਰ ਪਲ ਬਣਾਏਗਾ ਅਤੇ ਤੁਹਾਨੂੰ ਕੁਦਰਤ ਦੇ ਨੇੜੇ ਲੈ ਜਾਵੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹150 ਤੋਂ ₹200 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਲਗਭਗ ₹1,500 ਤੋਂ ₹3,000 ਪ੍ਰਤੀ ਵਿਅਕਤੀ (ਜਾਂ ਗਰੁੱਪ ਦੇ ਆਕਾਰ ਅਨੁਸਾਰ ਬਦਲਦਾ ਹੈ, ਚੈੱਕ ਕਰੋ)।",
+      "tip": "ਲਾਈਫ ਜੈਕਟ ਚੰਗੀ ਤਰ੍ਹਾਂ ਪਹਿਨੋ ਅਤੇ ਰਾਫਟਿੰਗ ਗਾਈਡ ਦੀਆਂ ਹਦਾਇਤਾਂ ਦੀ ਪਾਲਣਾ ਜ਼ਰੂਰ ਕਰੋ।",
+      "rating": 4.5,
+      "ratingCount": 2087,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:40 AM",
+      "start": 640,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Bhootnath Temple Rishikesh",
+      "name": "ਭੋਲੇਨਾਥ ਮੰਦਰ ਰਿਸ਼ੀਕੇਸ਼ (Bhootnath Temple Rishikesh) ਦਾ ਦਰਸ਼ਨ",
+      "activity": "ਇਹ ਪ੍ਰਾਚੀਨ ਹਿੰਦੂ ਮੰਦਰ ਗੰਗਾ ਦੇ ਕੰਢੇ ਸਥਿਤ ਹੈ ਅਤੇ ਆਪਣੀ ਸ਼ਾਂਤੀ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਆ ਕੇ ਤੁਸੀਂ ਸਥਾਨਕ ਪੂਜਾ ਅਤੇ ਅਧਿਆਤਮਿਕ ਮਾਹੌਲ ਦਾ ਅਨੁਭਵ ਕਰ ਸਕਦੇ ਹੋ। ਇਹ ਮੰਦਰ ਇਤਿਹਾਸਕ ਮਹੱਤਤਾ ਰੱਖਦਾ ਹੈ ਅਤੇ ਨਦੀ ਦੇ ਕਿਨਾਰੇ ਇਸਦੀ ਸਥਿਤੀ ਇਸਨੂੰ ਹੋਰ ਵੀ ਸੁੰਦਰ ਬਣਾਉਂਦੀ ਹੈ। ਇੱਥੇ ਸਮਾਂ ਬਿਤਾਉਣਾ ਮਨ ਨੂੰ ਸਕੂਨ ਦਿੰਦਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 6.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 20 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹300 ਤੋਂ ₹400 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਕੋਈ ਐਂਟਰੀ ਫੀਸ ਨਹੀਂ",
+      "tip": "ਮੰਦਰ ਦੇ ਅੰਦਰ ਸ਼ਾਂਤ ਰਹੋ ਅਤੇ ਸਥਾਨਕ ਰੀਤੀ-ਰਿਵਾਜਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ।",
+      "rating": 4.7,
+      "ratingCount": 1919,
+      "hr": "8 AM–4:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:50 AM",
+      "start": 710,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Lakshman Jhula",
+      "name": "ਲਕਸ਼ਮਣ ਝੁਲਾ (Lakshman Jhula) ਦੀ ਸੈਰ",
+      "activity": "ਗੰਗਾ ਨਦੀ ਉੱਤੇ ਬਣੇ ਇਸ ਵਿਸ਼ਾਲ ਸਸਪੈਂਸ਼ਨ ਪੁਲ ਤੋਂ ਨਦੀ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਜੰਗਲੀ ਪਹਾੜਾਂ ਦੇ ਸ਼ਾਨਦਾਰ ਨਜ਼ਾਰੇ ਦੇਖੋ। ਪੁਲ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਕਈ ਛੋਟੇ ਮੰਦਰ ਅਤੇ ਦੁਕਾਨਾਂ ਹਨ ਜਿੱਥੇ ਤੁਸੀਂ ਘੁੰਮ ਸਕਦੇ ਹੋ। ਇਹ ਜਗ੍ਹਾ ਫੋਟੋਗ੍ਰਾਫੀ ਅਤੇ ਕੁਦਰਤ ਪ੍ਰੇਮੀਆਂ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਪੁਲ ਦੀ ਬਣਤਰ ਅਤੇ ਇੱਥੋਂ ਦਾ ਦ੍ਰਿਸ਼ ਤੁਹਾਨੂੰ ਮੰਤਰਮੁਗਧ ਕਰ ਦੇਵੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹150 ਤੋਂ ₹200 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਕੋਈ ਐਂਟਰੀ ਫੀਸ ਨਹੀਂ",
+      "tip": "ਪੁਲ ਦੇ ਦੋਵੇਂ ਪਾਸੇ ਖੜ੍ਹ ਕੇ ਨਦੀ ਦੀਆਂ ਲਹਿਰਾਂ ਅਤੇ ਪਹਾੜਾਂ ਦਾ ਖੂਬਸੂਰਤ ਨਜ਼ਾਰਾ ਜ਼ਰੂਰ ਲਓ।",
+      "rating": 4.5,
+      "ratingCount": 59234,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:00 PM",
+      "start": 780,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Anna's Mess (South-Indian Restaurant)",
+      "name": "ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ ਅੰਨਾਜ਼ ਮੈਸ (Anna's Mess) ਵਿੱਚ",
+      "activity": "ਇਸ ਪ੍ਰਸਿੱਧ ਦੱਖਣੀ ਭਾਰਤੀ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਆ ਕੇ ਇੱਥੋਂ ਦੇ ਸੁਆਦੀ ਅਤੇ ਤਾਜ਼ੇ ਖਾਣੇ ਦਾ ਆਨੰਦ ਲਓ। ਇਹ ਜਗ੍ਹਾ ਆਪਣੇ ਸਾਫ਼-ਸੁਥਰੇ ਮਾਹੌਲ ਅਤੇ ਤੇਜ਼ ਸੇਵਾ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ। ਇੱਥੇ ਦੱਖਣੀ ਭਾਰਤ ਦੇ ਰਵਾਇਤੀ ਪਕਵਾਨ ਮਿਲਦੇ ਹਨ ਜੋ ਤੁਹਾਡੇ ਸਵਾਦ ਨੂੰ ਸੰਤੁਸ਼ਟ ਕਰਨਗੇ। ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਲਈ ਇਹ ਇੱਕ ਵਧੀਆ ਵਿਕਲਪ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਹੈ।",
+      "dish": "ਮਸਾਲਾ ਡੋਸਾ (ਸ਼ਾਹੀਨ), ਇਡਲੀ (ਸ਼ਾਕਾਹਾਰੀ)",
+      "price": "₹300 ਤੋਂ ₹500 ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+      "fee": "",
+      "tip": "",
+      "rating": 4.8,
+      "ratingCount": 5372,
+      "hr": "9:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:25 PM",
+      "start": 865,
+      "dur": 60,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "Shri Neelkanth Mahadev temple",
+      "name": "ਸ਼੍ਰੀ ਨੀਲਕੰਠ ਮਹਾਦੇਵ ਮੰਦਰ (Shri Neelkanth Mahadev temple) ਦਾ ਦਰਸ਼ਨ",
+      "activity": "ਪਹਾੜਾਂ ਵਿੱਚ ਸਥਿਤ ਇਹ ਪ੍ਰਾਚੀਨ ਮੰਦਰ ਹਿੰਦੂ ਮਿਥਿਹਾਸਕ ਕਹਾਣੀ ਨਾਲ ਜੁੜਿਆ ਹੋਇਆ ਹੈ ਜਿੱਥੇ ਭਗਵਾਨ ਸ਼ਿਵ ਨੇ ਸਮੁੰਦਰ ਵਿੱਚੋਂ ਜ਼ਹਿਰ ਪੀਤਾ ਸੀ। ਇੱਥੇ ਆ ਕੇ ਤੁਸੀਂ ਕੁਦਰਤੀ ਸੁੰਦਰਤਾ ਅਤੇ ਅਧਿਆਤਮਿਕ ਸ਼ਾਂਤੀ ਦਾ ਅਨੁਭਵ ਕਰ ਸਕਦੇ ਹੋ। ਮੰਦਰ ਦੀ ਚੜ੍ਹਾਈ ਥੋੜ੍ਹੀ ਔਖੀ ਹੈ ਪਰ ਇੱਥੋਂ ਦਾ ਦ੍ਰਿਸ਼ ਬਹੁਤ ਮਨਮੋਹਕ ਹੈ। ਇਹ ਜਗ੍ਹਾ ਸ਼ਰਧਾਲੂਆਂ ਅਤੇ ਕੁਦਰਤ ਪ੍ਰੇਮੀਆਂ ਲਈ ਬਹੁਤ ਖਾਸ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 8.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 25 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹500 ਤੋਂ ₹700 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਕੋਈ ਐਂਟਰੀ ਫੀਸ ਨਹੀਂ",
+      "tip": "ਪਹਾੜੀ ਰਸਤੇ 'ਤੇ ਧਿਆਨ ਨਾਲ ਚੱਲੋ ਅਤੇ ਪਾਣੀ ਦੀ ਬੋਤਲ ਨਾਲ ਰੱਖੋ।",
+      "rating": 4.7,
+      "ratingCount": 43460,
+      "hr": "5 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:40 PM",
+      "start": 940,
+      "dur": 80,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Nilkanth waterfalls",
+      "name": "ਨੀਲਕੰਠ ਝਰਨੇ (Nilkanth waterfalls) ਦਾ ਦੌਰਾ",
+      "activity": "ਮੰਦਰ ਦੇ ਨੇੜੇ ਸਥਿਤ ਇਨ੍ਹਾਂ ਸੁੰਦਰ ਝਰਨਿਆਂ ਵਿੱਚ ਕੁਦਰਤੀ ਪਾਣੀ ਦਾ ਵਹਾਅ ਦੇਖੋ। ਇੱਥੇ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਸ਼ਾਂਤ ਅਤੇ ਹਰਿਆ-ਭਰਿਆ ਹੈ। ਤੁਸੀਂ ਇੱਥੇ ਕੁਦਰਤ ਦੇ ਨੇੜੇ ਸਮਾਂ ਬਿਤਾ ਸਕਦੇ ਹੋ ਅਤੇ ਫੋਟੋਆਂ ਖਿੱਚ ਸਕਦੇ ਹੋ। ਝਰਨੇ ਦੇ ਕੋਲ ਬੈਠ ਕੇ ਠੰਡੀ ਹਵਾ ਦਾ ਆਨੰਦ ਲੈਣਾ ਇੱਕ ਵਧੀਆ ਅਨੁਭਵ ਰਹੇਗਾ। ਇਹ ਜਗ੍ਹਾ ਥਕਾਵਟ ਦੂਰ ਕਰਨ ਲਈ ਆਦਰਸ਼ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 5.0 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 15 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹300 ਤੋਂ ₹400 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਕੋਈ ਐਂਟਰੀ ਫੀਸ ਨਹੀਂ",
+      "tip": "ਤਿਲਕਣ ਵਾਲੇ ਪੱਥਰਾਂ ਤੋਂ ਬਚੋ ਅਤੇ ਗਿੱਲੇ ਹੋਣ ਲਈ ਤਿਆਰ ਰਹੋ।",
+      "rating": 4.3,
+      "ratingCount": 448,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:10 PM",
+      "start": 1030,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Hotel Holy Vivasa",
+      "name": "ਆਰਾਮ ਹੋਟਲ ਹੋਲੀ ਵਿਵਸਾ (Hotel Holy Vivasa) ਵਿੱਚ",
+      "activity": "ਦੁਪਹਿਰ ਦੀ ਸੈਰ ਤੋਂ ਬਾਅਦ ਇਸ ਆਰਾਮਦਾਇਕ ਹੋਟਲ ਵਿੱਚ ਆ ਕੇ ਆਰਾਮ ਕਰੋ। ਇਹ ਜਗ੍ਹਾ ਆਪਣੇ ਉੱਚ ਦਰਜੇ ਅਤੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ। ਇੱਥੇ ਤੁਸੀਂ ਤਾਜ਼ਾ ਹੋ ਕੇ ਅਗਲੇ ਪ੍ਰੋਗਰਾਮ ਲਈ ਤਿਆਰੀ ਕਰ ਸਕਦੇ ਹੋ। ਕਮਰੇ ਦੀ ਸਫਾਈ ਅਤੇ ਸੇਵਾ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਇਹ ਆਰਾਮ ਤੁਹਾਡੇ ਦਿਨ ਨੂੰ ਪੂਰਾ ਕਰਨ ਲਈ ਜ਼ਰੂਰੀ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹200 ਤੋਂ ₹300 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਕਮਰੇ ਵਿੱਚ ਆਰਾਮ ਕਰੋ ਅਤੇ ਅਗਲੇ ਸ਼ਾਮ ਦੇ ਪ੍ਰੋਗਰਾਮ ਲਈ ਤਿਆਰੀ ਕਰੋ।",
+      "rating": 4.8,
+      "ratingCount": 3391,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Barasinghaa Cafe",
+      "name": "ਰਾਤ ਦਾ ਖਾਣਾ ਬਾਰਾਸਿੰਘਾ ਕੈਫੇ (Barasinghaa Cafe) ਵਿੱਚ",
+      "activity": "ਸ਼ਾਮ ਨੂੰ ਇਸ ਸ਼ਾਕਾਹਾਰੀ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਆ ਕੇ ਸੁਆਦੀ ਭੋਜਨ ਦਾ ਆਨੰਦ ਲਓ। ਇਹ ਜਗ੍ਹਾ ਆਪਣੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਅਤੇ ਵਧੀਆ ਪਕਵਾਨਾਂ ਲਈ ਪ੍ਰਸਿੱਧ ਹੈ। ਇੱਥੇ ਉੱਤਰੀ ਭਾਰਤੀ ਅਤੇ ਸਥਾਨਕ ਪਕਵਾਨ ਮਿਲਦੇ ਹਨ ਜੋ ਸਿਹਤਮੰਦ ਅਤੇ ਸੁਆਦੀ ਹੁੰਦੇ ਹਨ। ਪਰਿਵਾਰ ਜਾਂ ਦੋਸਤਾਂ ਨਾਲ ਖਾਣਾ ਖਾਣ ਲਈ ਇਹ ਇੱਕ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ। ਰਾਤ ਦੇ ਖਾਣੇ ਤੋਂ ਬਾਅਦ ਦਿਨ ਦਾ ਅੰਤ ਸੁਖਦ ਹੋਵੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.5 ਕਿਲੋਮੀਟਰ ਦੀ ਦੂਰੀ ਹੈ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150 ਹੈ।",
+      "dish": "ਪਨੀਰ ਟਿੱਕਾ (ਸ਼ਾਕਾਹਾਰੀ), ਦਾਲ ਮੱਖਣੀ (ਸ਼ਾਕਾਹਾਰੀ)",
+      "price": "₹400 ਤੋਂ ₹600 ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+      "fee": "",
+      "tip": "",
+      "rating": 4.7,
+      "ratingCount": 1856,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ਰਿਸ਼ikesh ਦੇ ਪਵਿੱਤਰ ਸਥਾਨ ਅਤੇ ਝਰਨੇ",
+    "note": "ਅੱਜ ਦਾ ਦਿਨ ਰਿਸ਼ੀਕੇਸ਼ ਦੇ ਸੁੰਦਰ ਝਰਨਿਆਂ ਅਤੇ ਪਹਾੜੀ ਪੁਆਇੰਟਾਂ ਦੀ ਸੈਰ ਨਾਲ ਭਰਪੂਰ ਹੈ। ਸ਼ਾਮ ਨੂੰ ਹੋਟਲ ਵਿੱਚ ਆਰਾਮ ਕਰਨ ਤੋਂ ਬਾਅਦ ਰਾਜਸਥਾਨੀ ਖਾਣੇ ਦਾ ਆਨੰਦ ਲਓ।",
+    "cost": "ਲਗਭਗ ₹2500 ਤੋਂ ₹3500 ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "RamJhula Restaurant",
+      "name": "ਰਾਮ ਝੁਲਾ ਰੈਸਟੋਰੈਂਟ (RamJhula Restaurant)",
+      "activity": "ਸਵੇਰ ਦੇ ਨਾਸ਼ਤੇ ਲਈ ਇਸ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਜਾਓ। ਇੱਥੇ ਸ਼ੁੱਧ ਸ਼ਾਕਾਹਾਰੀ ਭੋਜਨ ਮਿਲਦਾ ਹੈ ਅਤੇ ਰੇਟਿੰਗ ਬਹੁਤ ਵਧੀਆ ਹੈ। ਇਹ ਦਿਨ ਦੀ ਸ਼ੁਰੂਆਤ ਕਰਨ ਦਾ ਇੱਕ ਵਧੀਆ ਤਰੀਕਾ ਹੈ ਅਤੇ ਇੱਥੋਂ ਆਲੇ-ਦੁਆਲੇ ਦਾ ਨਜ਼ਾਰਾ ਵੀ ਦੇਖਣ ਨੂੰ ਮਿਲਦਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 4.0 km, ਲਗਭਗ 15 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਨਾਸ਼ਤਾ ਜਲਦੀ ਖਤਮ ਕਰੋ ਤਾਂ ਜੋ ਅਗਲੇ ਸਥਾਨਾਂ 'ਤੇ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚਿਆ ਜਾ ਸਕੇ।",
+      "rating": 4.8,
+      "ratingCount": 1731,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:25 AM",
+      "start": 565,
+      "dur": 105,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Goa Beach Rishikesh",
+      "name": "ਗੋਆ ਬੀਚ ਰਿਸ਼ੀਕੇਸ਼ (Goa Beach Rishikesh)",
+      "activity": "ਇਸ ਸੁੰਦਰ ਬੀਚ 'ਤੇ ਜਾਓ ਅਤੇ ਗੰਗਾ ਨਦੀ ਦੇ ਕੰਢੇ ਆਰਾਮ ਕਰੋ। ਇਹ ਜਗ੍ਹਾ ਸੈਲਾਨੀਆਂ ਵਿੱਚ ਬਹੁਤ ਮਸ਼ਹੂਰ ਹੈ ਅਤੇ ਰੇਟਿੰਗ 4.5 ਹੈ। ਇੱਥੇ ਕੁਦਰਤੀ ਸੁੰਦਰਤਾ ਦਾ ਆਨੰਦ ਲੈਣਾ ਅਤੇ ਫੋਟੋਆਂ ਖਿੱਚਣਾ ਬਹੁਤ ਵਧੀਆ ਅਨੁਭਵ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹80 ਤੋਂ ₹120।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰਨ ਲਈ ਗੇਟ 'ਤੇ ਪੁੱਛੋ।",
+      "tip": "ਬੀਚ 'ਤੇ ਜਾਣ ਲਈ ਹਲਕੇ ਕੱਪੜੇ ਪਾਓ ਅਤੇ ਪਾਣੀ ਵਿੱਚ ਜਾਣ ਵੇਲੇ ਸਾਵਧਾਨੀ ਵਰਤੋ।",
+      "rating": 4.5,
+      "ratingCount": 2488,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:20 AM",
+      "start": 680,
+      "dur": 80,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Neer Waterfall",
+      "name": "ਨੀਰ ਝਰਨਾ (Neer Waterfall)",
+      "activity": "ਇਸ ਸੁੰਦਰ ਝਰਨੇ ਦੇ ਕੋਲ ਜਾਓ ਅਤੇ ਕੁਦਰਤ ਦੀ ਸ਼ਾਂਤੀ ਦਾ ਆਨੰਦ ਲਓ। ਇੱਥੇ 105 ਮਿੰਟ ਬਿਤਾਓ। ਇਸਦੀ ਰੇਟਿੰਗ 4.4 ਹੈ ਅਤੇ 15110 ਰਿਵਿਊਜ਼ ਹਨ। ਇਹ ਜਗ੍ਹਾ ਆਰਾਮ ਕਰਨ ਅਤੇ ਕੁਦਰਤ ਦੀ ਆਵਾਜ਼ ਸੁਣਨ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹60 ਤੋਂ ₹100।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰਨ ਲਈ ਗੇਟ 'ਤੇ ਪੁੱਛੋ.",
+      "tip": "ਝਰਨੇ ਦੇ ਕੋਲ ਗਿੱਲੀ ਜ਼ਮੀਨ 'ਤੇ ਤਿਲਕਣ ਤੋਂ ਬਚਣ ਲਈ ਚੰਗੇ ਜੁੱਤੇ ਪਹਿਨੋ।",
+      "rating": 4.4,
+      "ratingCount": 15110,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Tulsi Restaurant",
+      "name": "ਤੁਲਸੀ ਰੈਸਟੋਰੈਂਟ (Tulsi Restaurant)",
+      "activity": "ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਲਈ ਇੱਥੇ ਆਓ। ਇਹ ਇੱਕ ਸ਼ੁੱਧ ਸ਼ਾਕਾਹਾਰੀ ਰੈਸਟੋਰੈਂਟ ਹੈ ਜਿਸਦੀ ਰੇਟਿੰਗ 4.9 ਹੈ। ਇੱਥੇ 60 ਮਿੰਟ ਬਿਤਾਓ ਅਤੇ ਸਥਾਨਕ ਪਕਵਾਨਾਂ ਦਾ ਸੁਆਦ ਲਓ। ਇਹ ਖਾਣਾ ਖਾਣ ਲਈ ਇੱਕ ਸ਼ਾਂਤ ਅਤੇ ਸਾਫ਼ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹90 ਤੋਂ ₹130।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਦਾ ਸਮਾਂ ਖਤਮ ਹੋਣ ਤੋਂ ਪਹਿਲਾਂ ਆਰਡਰ ਕਰੋ ਤਾਂ ਜੋ ਭੀੜ ਤੋਂ ਬਚਿਆ ਜਾ ਸਕੇ।",
+      "rating": 4.9,
+      "ratingCount": 1030,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 80,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "The Secret Waterfall Rishikesh - DhaulSrot ( Brahmsutras Yog Village )",
+      "name": "ਦਿ ਸੀਕ੍ਰੇਟ ਵਾਟਰਫਾਲ ਰਿਸ਼ੀਕੇਸ਼ - ਧੌਲਸਰੋਤ (The Secret Waterfall Rishikesh - DhaulSrot)",
+      "activity": "ਇਸ ਗੁਪਤ ਝਰਨੇ ਅਤੇ ਯੋਗ ਪਿੰਡ ਦਾ ਦੌਰਾ ਕਰੋ। ਇੱਥੇ 80 ਮਿੰਟ ਬਿਤਾਓ। ਇਸਦੀ ਰੇਟਿੰਗ 4.5 ਹੈ ਅਤੇ 2891 ਰਿਵਿਊਜ਼ ਹਨ। ਇਹ ਜਗ੍ਹਾ ਅਧਿਆਤਮਿਕ ਸ਼ਾਂਤੀ ਅਤੇ ਕੁਦਰਤੀ ਸੁੰਦਰਤਾ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ, ਜਿੱਥੇ ਤੁਸੀਂ ਯੋਗ ਦਾ ਅਭਿਆਸ ਵੀ ਕਰ ਸਕਦੇ ਹੋ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹70 ਤੋਂ ₹110।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰਨ ਲਈ ਗੇਟ 'ਤੇ ਪੁੱਛੋ।",
+      "tip": "ਯੋਗ ਪਿੰਡ ਵਿੱਚ ਦਾਖਲ ਹੋਣ ਵੇਲੇ ਸ਼ਾਂਤ ਰਹੋ ਅਤੇ ਸਥਾਨਕ ਨਿਯਮਾਂ ਦਾ ਪਾਲਣ ਕਰੋ।",
+      "rating": 4.5,
+      "ratingCount": 2891,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:35 PM",
+      "start": 935,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Sunrise Point, Kunjapuri",
+      "name": "ਸਨਰਾਈਜ਼ ਪੁਆਇੰਟ, ਕੁੰਜਾਪੁਰੀ (Sunrise Point, Kunjapuri)",
+      "activity": "ਇਸ ਸੁੰਦਰ ਪੁਆਇੰਟ 'ਤੇ ਸੂਰਜ ਡੁੱਬਣ ਦਾ ਨਜ਼ਾਰਾ ਦੇਖੋ। ਇੱਥੇ 60 ਮਿੰਟ ਬਿਤਾਓ। ਇਸਦੀ ਰੇਟਿੰਗ 4.8 ਹੈ ਅਤੇ 520 ਰਿਵਿਊਜ਼ ਹਨ। ਇਹ ਪਹਾੜੀ ਚੋਟੀ ਤੋਂ ਪੂਰਾ ਰਿਸ਼ੀਕੇਸ਼ ਸ਼ਹਿਰ ਦਿਖਾਈ ਦਿੰਦਾ ਹੈ, ਜੋ ਕਿ ਫੋਟੋਗ੍ਰਾਫੀ ਲਈ ਬਹੁਤ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 4.0 km, ਲਗਭਗ 15 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹120 ਤੋਂ ₹180।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰਨ ਲਈ ਗੇਟ 'ਤੇ ਪੁੱਛੋ।",
+      "tip": "ਸੂਰਜ ਡੁੱਬਣ ਦਾ ਨਜ਼ਾਰਾ ਦੇਖਣ ਲਈ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚੋ ਅਤੇ ਗਰਮ ਕੱਪੜੇ ਨਾਲ ਰੱਖੋ।",
+      "rating": 4.8,
+      "ratingCount": 520,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:55 PM",
+      "start": 1015,
+      "dur": 60,
+      "leg": {
+       "km": 7.5,
+       "min": 20
+      },
+      "en": "Rishikesh Trip.",
+      "name": "ਰਿਸ਼ikesh ਟ੍ਰਿਪ (Rishikesh Trip)",
+      "activity": "ਸ਼ਾਮ ਨੂੰ ਰਿਸ਼ੀਕੇਸ਼ ਸ਼ਹਿਰ ਦੀ ਸੈਰ ਕਰੋ। ਇੱਥੇ 60 ਮਿੰਟ ਬਿਤਾਓ। ਇਸਦੀ ਰੇਟਿੰਗ 4.5 ਹੈ ਅਤੇ 126 ਰਿਵਿਊਜ਼ ਹਨ। ਇਹ ਜਗ੍ਹਾ ਸਥਾਨਕ ਬਾਜ਼ਾਰਾਂ ਅਤੇ ਗੰਗਾ ਨਦੀ ਦੇ ਕੰਢੇ ਘੁੰਮਣ ਲਈ ਵਧੀਆ ਹੈ, ਜਿੱਥੇ ਤੁਸੀਂ ਖਰੀਦਦਾਰੀ ਅਤੇ ਸਥਾਨਕ ਸੱਭਿਆਚਾਰ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 7.5 km, ਲਗਭਗ 20 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹200 ਤੋਂ ₹250।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰਨ ਲਈ ਗੇਟ 'ਤੇ ਪੁੱਛੋ।",
+      "tip": "ਬਾਜ਼ਾਰ ਵਿੱਚ ਘੁੰਮਣ ਵੇਲੇ ਕੀਮਤਾਂ ਬਾਰੇ ਗੱਲਬਾਤ ਜ਼ਰੂਰ ਕਰੋ।",
+      "rating": 4.5,
+      "ratingCount": 126,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:15 PM",
+      "start": 1095,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Hotel Holy Vivasa",
+      "name": "ਹੋਟਲ ਹੋਲੀ ਵਿਵਾਸ (Hotel Holy Vivasa)",
+      "activity": "ਸ਼ਾਮ ਨੂੰ ਆਰਾਮ ਕਰਨ ਲਈ ਇਸ ਹੋਟਲ ਵਿੱਚ ਚੈੱਕ ਇਨ ਕਰੋ। ਇੱਥੇ 60 ਮਿੰਟ ਬਿਤਾਓ। ਇਸਦੀ ਰੇਟਿੰਗ 4.8 ਹੈ ਅਤੇ 3391 ਰਿਵਿਊਜ਼ ਹਨ। ਇਹ ਦਿਨ ਭਰ ਦੀ ਥਕਾਵਟ ਉਤਾਰਨ ਅਤੇ ਅਗਲੇ ਦਿਨ ਦੀ ਤਿਆਰੀ ਕਰਨ ਲਈ ਇੱਕ ਸ਼ਾਂਤ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 6.0 km, ਲਗਭਗ 20 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹150 ਤੋਂ ₹200।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਹੋਟਲ ਦੇ ਕਮਰੇ ਵਿੱਚ ਆਰਾਮ ਕਰੋ ਅਤੇ ਅਗਲੇ ਦਿਨ ਲਈ ਆਪਣਾ ਸਮਾਨ ਤਿਆਰ ਰੱਖੋ।",
+      "rating": 4.8,
+      "ratingCount": 3391,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:25 PM",
+      "start": 1165,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Rajasthani Jalpan Grih Evam Bhojanalaya",
+      "name": "ਰਾਜਸਥਾਨੀ ਜਲਪਾਨ ਗ੍ਰਹਿ ਐਵਮ ਭੋਜਨਾਲਿਆ (Rajasthani Jalpan Grih Evam Bhojanalaya)",
+      "activity": "ਰਾਤ ਦੇ ਖਾਣੇ ਲਈ ਇਸ ਰਾਜਸਥਾਨੀ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਜਾਓ। ਇੱਥੇ 60 ਮਿੰਟ ਬਿਤਾਓ। ਇਸਦੀ ਰੇਟਿੰਗ 4.6 ਹੈ ਅਤੇ 5349 ਰਿਵਿਊਜ਼ ਹਨ। ਇੱਥੇ ਰਾਜਸਥਾਨੀ ਪਕਵਾਨਾਂ ਦਾ ਅਸਲੀ ਸੁਆਦ ਮਿਲਦਾ ਹੈ, ਜੋ ਕਿ ਸ਼ਾਕਾਹਾਰੀ ਯਾਤਰੀਆਂ ਲਈ ਬਹੁਤ ਵਧੀਆ ਵਿਕਲਪ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹80।",
+      "dish": "ਦਾਲ ਬਾਟੀ ਚੂਰਮਾ (veg), ਗੱਟੇ ਦੀ ਸਬਜ਼ੀ (veg)",
+      "price": "ਲਗਭਗ ₹300 ਤੋਂ ₹500 ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+      "fee": "",
+      "tip": "ਰਾਜਸਥਾਨੀ ਖਾਣੇ ਦਾ ਸੁਆਦ ਲੈਣ ਲਈ ਗਰਮਾ-ਗਰਮ ਰੋਟੀ ਅਤੇ ਸਬਜ਼ੀ ਆਰਡਰ ਕਰੋ।",
+      "rating": 4.6,
+      "ratingCount": 5349,
+      "hr": "9 AM–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ਰਿਸ਼ਿਕੇਸ਼ ਤੋਂ ਵਾਪਸੀ",
+    "note": "ਇਹ ਆਖਰੀ ਦਿਨ ਹੈ, ਇਸ ਲਈ ਆਰਾਮ ਨਾਲ ਆਪਣਾ ਸਮਾਨ ਪੈਕ ਕਰੋ ਅਤੇ ਅਗਲੀ ਯਾਤਰਾ ਲਈ ਤਿਆਰ ਰਹੋ। ਹੋਟਲ ਤੋਂ ਚੈੱਕ ਆਊਟ ਕਰਕੇ ਵਾਪਸੀ ਦਾ ਸਫ਼ਰ ਸ਼ੁਰੂ ਕਰੋ।",
+    "cost": "₹1500 ਤੋਂ ₹2500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Aviary Cafe Rishikesh",
+      "name": "Aviary Cafe Rishikesh (Aviary Cafe Rishikesh)",
+      "activity": "ਇਸ ਸੁਹਾਵਣੇ ਕੈਫੇ ਵਿੱਚ ਨਾਸ਼ਤਾ ਕਰੋ ਜਿੱਥੇ ਤੁਸੀਂ ਤਾਜ਼ੀ ਹਵਾ ਅਤੇ ਵਧੀਆ ਮਾਹੌਲ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ। ਇਹ ਜਗ੍ਹਾ ਸਥਾਨਕ ਪਕਵਾਨਾਂ ਅਤੇ ਪੀਣ ਵਾਲੇ ਪਦਾਰਥਾਂ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ, ਜੋ ਤੁਹਾਡੇ ਦਿਨ ਦੀ ਸ਼ੁਰੂਆਤ ਨੂੰ ਸ਼ਾਂਤਮਈ ਬਣਾਉਂਦੀ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਕੈਫੇ ਦੇ ਬਾਹਰ ਬੈਠ ਕੇ ਸਵੇਰ ਦੀ ਠੰਡੀ ਹਵਾ ਦਾ ਆਨੰਦ ਲਓ ਅਤੇ ਫੋਟੋਆਂ ਖਿੱਚੋ।",
+      "rating": 4.8,
+      "ratingCount": 820,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Janaki setu",
+      "name": "Janaki setu (Janaki setu)",
+      "activity": "ਇਸ ਸੁੰਦਰ ਪੁਲ ਉੱਤੇ ਸੈਰ ਕਰੋ ਅਤੇ ਗੰਗਾ ਨਦੀ ਦੇ ਸ਼ਾਨਦਾਰ ਨਜ਼ਾਰਿਆਂ ਦਾ ਆਨੰਦ ਮਾਣੋ। ਇਹ ਪੁਲ ਆਸਪਾਸ ਦੇ ਪਹਾੜਾਂ ਅਤੇ ਪਾਣੀ ਦੇ ਸ਼ਾਂਤ ਦ੍ਰਿਸ਼ ਪੇਸ਼ ਕਰਦਾ ਹੈ, ਜੋ ਇਸਨੂੰ ਫੋਟੋਗ੍ਰਾਫੀ ਅਤੇ ਸ਼ਾਂਤੀ ਲਈ ਇੱਕ ਵਧੀਆ ਸਥਾਨ ਬਣਾਉਂਦਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 0.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹80।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਸਵੇਰ ਦੀ ਧੁੱਪ ਵਿੱਚ ਪੁਲ ਦੇ ਦ੍ਰਿਸ਼ਾਂ ਦਾ ਅਨੰਦ ਲਓ ਅਤੇ ਨਦੀ ਦੀ ਠੰਡੀ ਹਵਾ ਮਹਿਸੂਸ ਕਰੋ।",
+      "rating": 4.7,
+      "ratingCount": 4439,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Parmarth Niketan Ashram",
+      "name": "Parmarth Niketan Ashram (Parmarth Niketan Ashram)",
+      "activity": "ਇਸ ਵਿਸ਼ਾਲ ਹਿਮਾਲੀਅਨ ਆਸ਼ਰਮ ਵਿੱਚ ਜਾਓ ਜਿੱਥੇ ਹਰੇ-ਭਰੇ ਬਗੀਚੇ ਅਤੇ ਸ਼ਾਂਤ ਮਾਹੌਲ ਹੈ। ਇੱਥੇ ਤੁਸੀਂ ਯੋਗ, ਧਿਆਨ ਅਤੇ ਆਯੁਰਵੇਦ ਦੇ ਕੋਰਸਾਂ ਬਾਰੇ ਜਾਣਕਾਰੀ ਲੈ ਸਕਦੇ ਹੋ। ਇਹ ਜਗ੍ਹਾ ਅਧਿਆਤਮਿਕ ਸ਼ਾਂਤੀ ਅਤੇ ਕੁਦਰਤ ਦੇ ਨੇੜੇ ਹੋਣ ਦਾ ਅਨੁਭਵ ਦੇਣ ਲਈ ਬਹੁਤ ਮਸ਼ਹੂਰ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਆਸ਼ਰਮ ਦੇ ਬਗੀਚਿਆਂ ਵਿੱਚ ਸੈਰ ਕਰੋ ਅਤੇ ਧਿਆਨ ਲਗਾਉਣ ਲਈ ਸ਼ਾਂਤ ਜਗ੍ਹਾ ਲੱਭੋ।",
+      "rating": 4.6,
+      "ratingCount": 24320,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Ganga Aarti Sthal, Rishikesh",
+      "name": "Ganga Aarti Sthal, Rishikesh (Ganga Aarti Sthal, Rishikesh)",
+      "activity": "ਇਸ ਧਾਰਮਿਕ ਸਥਾਨ 'ਤੇ ਗੰਗਾ ਆਰਤੀ ਦੇਖੋ ਜਿੱਥੇ ਸ਼ਰਧਾਲੂ ਇਕੱਠੇ ਹੋ ਕੇ ਪੂਜਾ ਕਰਦੇ ਹਨ। ਇੱਥੇ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਹੀ ਸ਼ਰਧਾ ਭਰਿਆ ਹੁੰਦਾ ਹੈ ਅਤੇ ਨਦੀ ਦੇ ਕਿਨਾਰੇ ਦੀ ਰੌਸ਼ਨੀ ਮਨ ਨੂੰ ਮੋਹ ਲੈਂਦੀ ਹੈ। ਇਹ ਅਨੁਭਵ ਸਥਾਨਕ ਸੱਭਿਆਚਾਰ ਨੂੰ ਸਮਝਣ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹200 ਤੋਂ ₹300।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਆਰਤੀ ਦੇ ਸਮੇਂ ਸ਼ਾਂਤ ਰਹੋ ਅਤੇ ਸਥਾਨਕ ਰੀਤੀ-ਰਿਵਾਜਾਂ ਦਾ ਸਤਿਕਾਰ ਕਰੋ।",
+      "rating": 4.8,
+      "ratingCount": 334,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Garh Bhoj Restaurant- Authentic Pahadi Food",
+      "name": "Garh Bhoj Restaurant- Authentic Pahadi Food (Garh Bhoj Restaurant- Authentic Pahadi Food)",
+      "activity": "ਇਸ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ ਖਾਓ ਜੋ ਆਪਣੇ ਅਸਲੀ ਪਹਾੜੀ ਭੋਜਨ ਲਈ ਜਾਣਿਆ ਜਾਂਦਾ ਹੈ। ਇੱਥੇ ਤੁਸੀਂ ਸਥਾਨਕ ਪਕਵਾਨਾਂ ਦਾ ਸਵਾਦ ਲੈ ਸਕਦੇ ਹੋ ਜੋ ਤੁਹਾਡੇ ਸਵਾਦ ਨੂੰ ਖੁਸ਼ ਕਰ ਦੇਣਗੇ। ਇਹ ਖਾਣੇ ਦਾ ਆਨੰਦ ਲੈਣ ਲਈ ਇੱਕ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 0.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹50 ਤੋਂ ₹80।",
+      "dish": "ਪਹਾੜੀ ਦਾਲ ਅਤੇ ਭਾਤ (Veg), ਕੜਾਹੀ ਮੀਟ (Non-Veg)",
+      "price": "₹300 ਤੋਂ ₹500",
+      "fee": "",
+      "tip": "",
+      "rating": 4.7,
+      "ratingCount": 968,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Hotel Holy Vivasa",
+      "name": "Hotel Holy Vivasa (Hotel Holy Vivasa)",
+      "activity": "ਹੋਟਲ ਵਿੱਚ ਚੈੱਕ ਆਊਟ ਕਰੋ ਅਤੇ ਆਪਣਾ ਸਮਾਨ ਬੰਨ੍ਹ ਲਓ। ਵਾਪਸੀ ਦੀ ਯਾਤਰਾ ਲਈ ਤਿਆਰ ਹੋਵੋ ਅਤੇ ਰਸਤੇ ਵਿੱਚ ਯਾਦਾਂ ਨੂੰ ਤਾਜ਼ਾ ਕਰੋ। ਇਹ ਹੋਟਲ ਆਰਾਮਦਾਇਕ ਠਹਿਰਾਅ ਪ੍ਰਦਾਨ ਕਰਦਾ ਹੈ ਅਤੇ ਇੱਥੋਂ ਦੀ ਸੇਵਾ ਬਹੁਤ ਵਧੀਆ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹100 ਤੋਂ ₹150।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਚੈੱਕ ਆਊਟ ਕਰਨ ਤੋਂ ਬਾਅਦ ਹੋਟਲ ਸਟਾਫ ਦਾ ਧੰਨਵਾਦ ਕਰੋ ਅਤੇ ਸਮਾਨ ਗੱਡੀ ਵਿੱਚ ਰੱਖੋ।",
+      "rating": 4.8,
+      "ratingCount": 3391,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 28,
+     "lo": 15,
+     "mm": 4.1
+    },
+    {
+     "hi": 19,
+     "lo": 15,
+     "mm": 25.2
+    },
+    {
+     "hi": 24,
+     "lo": 12,
+     "mm": 0.1
+    },
+    {
+     "hi": 26,
+     "lo": 12,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Hotel Holy Vivasa",
+    "rating": 4.8,
+    "ratingCount": 3391,
+    "address": "19, Dehradun Rd, Adarsh Gram, Rishikesh, Uttarakhand 249201, India",
+    "phone": "+91 95208 87798",
+    "website": "https://hotelholyvivasa.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjpdiLCPbo9ZMqLrf10BQq-aOimulpJYV8CZB4SkK3undHe9YX7-EeweLIRfTRjEIjBbZZlkqTitnB-zC7eko5Go75AuY_lxsTz_4FcQcszB3Y_fihg1ri9MRcBAO0TyPzZhX_z",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel The Shivaay - Delight Inn Rishikesh",
+    "rating": 4.8,
+    "ratingCount": 2922,
+    "address": "First Left on, Balaknath Mandir Road Opposite State Bank of India, Badrinath Highway, Balaknath Mandir Road, near Lakshman Jhula, Tapovan, Rishikesh, Uttarakhand 249192, India",
+    "phone": "+91 74549 70210",
+    "website": "https://hotel-the-shivaay.grexa.site/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhBjHYHwkzq4b8PYgqxPzR2je8mUeBVERgbo6EgQHX6VPcdpeTnHtcvr3ulGGkIwUAFN4QQ1utUL2AflDk8AhqcSQUW9qHFFMxzqQdXXZCUM72Ac889BBPH7B3_VnPyk1OoKFS4xVeAhRh8",
+    "type": "Hotel"
+   },
+   {
+    "title": "THE SHANTI NATURECURE ON GANGA",
+    "rating": 4.8,
+    "ratingCount": 929,
+    "address": "244/14, AIIMS Road, Ganga Vihar Colony, Sturida Colony, Rishikesh, Uttarakhand 249201, India",
+    "phone": "+91 86794 53331",
+    "website": "https://shantinaturecure.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjvMrcdAyCp5YIcN7bVEb-UCXwTyN8WJBpkwai8VZl-K3Dcf03NvYTy_vXOqmEhe4bFiI1V1LMvowF6oKL7I-YVziXkmUSK__mWU2oWkNEpC9K11DuW_L-uetYXmtyVIKgtjBEClaNTQLzY",
+    "type": "Hotel"
+   },
+   {
+    "title": "Ganga River The Homestay",
+    "rating": 4.7,
+    "ratingCount": 1019,
+    "address": "Number 02, Lane, Virbhadra Rd, near yogendra public school, Sturida Colony, Rishikesh, Uttarakhand 249201, India",
+    "phone": "+91 92583 03443",
+    "website": "https://www.gangariverrafting.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHTv9kA7GLRg64YULj0amnhz1Vr2RSIEgwySRj7k6ySwPsPBMuC3hLtFPf-lhYPo_soRWrHydH61eD-09vXRyr3WXrlBDsi8z6mOD3qGU-0lYFBZNqZRRTnOoxmlmprwdzH1_0gER02fl2",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Neeraj Ganga Heritage Palace | Best Hotel In Rishikesh",
+    "rating": 4.6,
+    "ratingCount": 1039,
+    "address": "Omkarananda Gita sadan Badrinath Road, NH 58, Muni Ki Reti, Rishikesh, Uttarakhand 249192, India",
+    "phone": "+91 99100 63790",
+    "website": "https://theneerajgangaheritagepalace.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wii-nQYoiiA-k_DbipUmNCIdk5vLzJVeI2PwC5_-NvpWh8m1sn7trzOTnj6bv2xLvbCvpZcc1GEoAqgwDTh3ZF0L0cNTgMkSBp_f6eWXg41tV7v1yXCUmMnXuoImOIyCf01E1KyxWNn_MCE",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Amritsar To Rishikesh Trains | Book From 6 ...",
+    "https://www.makemytrip.com/railways/amritsar-rishikesh-train-tickets.html"
+   ],
+   [
+    "Amritsar to Rishikesh Trains | 11 Trains with Timings, Price ...",
+    "https://www.redbus.in/train-tickets/amritsar-to-rishikesh-trains"
+   ],
+   [
+    "Flight tickets from Amritsar to Rishikesh - Skyscanner",
+    "https://www.skyscanner.co.in/routes/atq/32667726/amritsar-to-rishikesh.html"
+   ],
+   [
+    "Find Cheap Flights from Amritsar to Rishikesh",
+    "https://www.google.com/travel/flights/flights-from-amritsar-to-rishikesh.html?gl=IN&hl=en"
+   ],
+   [
+    "Amritsar to Rishikesh Bus",
+    "https://www.redbus.in/bus-tickets/amritsar-to-rishikesh"
+   ],
+   [
+    "Amritsar to Rishikesh Bus Tickets Booking Online",
+    "https://www.goibibo.com/bus/amritsar-to-rishikesh-bus-tickets/"
+   ],
+   [
+    "Bike Rental in Rishikesh from ₹500/day",
+    "https://touron2wheelers.com/bike-rental-in-rishikesh/"
+   ],
+   [
+    "Renting Vehicles in Rishikesh: Bikes, Scooters, Taxis & Costs",
+    "https://www.facebook.com/fb-answers/renting-vehicles-in-rishikesh/"
+   ],
+   [
+    "Weather, Yoga Festival and Spring Travel Tips",
+    "https://www.rootsandpeaks.in/blog/rishikesh-in-march-weather-yoga-festival-spring-travel-tips"
+   ],
+   [
+    "Best Time to Visit Rishikesh for Yoga (Month by Month)",
+    "https://www.swaastikyogschool.com/blog/best-time-to-visit-rishikesh-for-yoga"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Rishikesh (2026)",
+    "https://www.tripadvisor.in/Attractions-g580106-Activities-Rishikesh_Dehradun_District_Uttarakhand.html"
+   ],
+   [
+    "Things to Do in Rishikesh in 2026",
+    "https://www.expedia.com/Things-To-Do-In-Rishikesh.d6053463.Travel-Guide-Activities"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "15110"
+   ]
+  },
+  "road_km": 477
+ }
+}

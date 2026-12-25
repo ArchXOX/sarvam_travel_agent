@@ -74,7 +74,7 @@ class Planner:
             "hotels": [self._card(p) for p in stays],
             "src": [[o["title"], o["link"]] for r in web for o in r.get("organic", [])[:2]
                     if str(o.get("link", "")).startswith("http") and o.get("title")],
-            "warnings": {"train_numbers": numbers},
+            "warnings": {"train_numbers": numbers}, "road_km": road_km,
         }
 
     @staticmethod

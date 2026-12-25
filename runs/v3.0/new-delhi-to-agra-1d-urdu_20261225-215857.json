@@ -1,0 +1,367 @@
+{
+ "case": "New Delhi to Agra 1d Urdu",
+ "version": "v3.0",
+ "at": "2026-12-25T21:58:57",
+ "ok": true,
+ "seconds": 6.1,
+ "retries": 1,
+ "errors": [
+  "day:5_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 88.6,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 1,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"ITC Mughal, a Luxury Collection Resort & Spa, Agra\", \"Tajganj Ground Floor Fatehabad Road 4 kms and 15 minutes drive from Taj Mahal, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Elegant quarters in a ritzy hotel with posh dining, lush gardens & an upscale spa.\"], [\"Tajview, Agra - IHCL SeleQtions\", \"Fatehabad Rd, Bagichi, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Refined hotel with 2 restaurants, an outdoor pool & a cocktail lounge, plus a spa & Taj Mahal views.\"], [\"Radisson Hotel Agra\", \"C-2, C-1, 1, Fatehabad Rd, Taj Nagri Phase 2, Agra, Uttar Pradesh 282004, India\", \"Upmarket hotel offering refined dining, a rooftop bar & Taj Mahal views, plus a spa & a health club.\"], [\"Taj, Agra\", \"Phase 1, Taj East Gate Rd, near Tea Lounge, Taj Nagari Phase 1, Telipara, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"Refined quarters in an upscale hotel offering dining, a spa & a rooftop pool, plus Taj Mahal views.\"], [\"Courtyard Agra\", \"Fatehabad Rd, Taj Nagri Phase 2, Ii, Agra, Basai, Uttar Pradesh 282006, India\", \"Polished lodging offering streamlined rooms & suites, plus upmarket dining & an Ayurvedic spa.\"], [\"DoubleTree by Hilton Hotel Agra\", \"B/H-1&2, Taj Nagri Phase 2, Tajganj, Agra, Basai, Uttar Pradesh 282001, India\", \"Upscale hotel featuring 2 restaurants, a spa & a gym, plus an outdoor pool with Taj Mahal views.\"], [\"Jaypee Palace Hotel & Convention Centre - 5 Star Deluxe Hotel in Agra\", \"Fatehabad Rd, Tajganj, Tora, Uttar Pradesh 282006, India\", \"Ornate quarters in a polished hotel featuring 6 restaurants, a spa & an outdoor pool.\"], [\"Hotel Clarks Shiraz, Agra\", \"54, Taj Rd, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh 282001, India\", \"Sophisticated hotel with Taj Mahal views, plus rooftop dining, a spa & an outdoor pool.\"], [\"Holiday Inn Agra Mg Road, an IHG Hotel\", \"Commercial Complex, 16/2/8, Mahatma Gandhi Marg, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"Contemporary hotel featuring an outdoor pool & a gym, plus a chic restaurant & a sleek lobby bar.\"], [\"Grand Mercure Agra\", \"5342+W84 Crystal Sarovar premiere, 17, Fatehabad Rd, near KFC, Basai Khurd, Tajganj, Agra, Basai, Uttar Pradesh 282004, India\", \"Sophisticated property offering complimentary breakfast, plus an outdoor pool & a cocktail lounge.\"], [\"Trident, Agra\", \"Fatehabad Road Near TDI Mall, Tajganj, Agra, Uttar Pradesh 282006, India\", \"Polished rooms & suites in a garden-set, upscale pick with 2 restaurants, an outdoor pool & a spa.\"], [\"The Oberoi Amarvilas, Agra\", \"Taj East Gate Rd, Paktola, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Ornate rooms & suites in a palatial hotel offering Taj Mahal views, a spa & an outdoor pool.\"], [\"Fairfield by Marriott Agra\", \"119/8 & 120/8, Wazirpura Rd, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"\"], [\"The Grand Imperial\", \"32 / 107-A, Mahatma Gandhi Rd, opposite D.M Bungalow, Chhipitola, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"Refined hotel featuring an outdoor pool, a spa & a restaurant, plus a terrace with Taj Mahal views.\"], [\"The PL Palace Hotel\", \"Mahatma Gandhi Rd, near Income Tax Office, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"Contemporary rooms & suites in an upmarket hotel offering a restaurant, a hip bar & a rooftop pool.\"], [\"Imperial Hotel\", \"32/107, Mahatma Gandhi Rd, opp. D. M. Compound, Chhipitola, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"Stately property in a 1904 building with Colonial-style rooms, a restaurant & an Ayurvedic spa.\"], [\"Aman Homestay, A Boutique Hotel\", \"Shilpgram Parking, P-18, MIG Colony, Shilpgram Rd, Taj Nagari Phase 1, Before, Agra, Uttar Pradesh 282006, India\", \"\"], [\"Foxoso Taj View Hotel\", \"Plot No. 4/305, near Police Chowki Road, Baluganj, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Mansingh Palace\", \"8, Fatehabad Rd, Bansal Nagar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Relaxed hotel offering Taj Mahal views, a gym & an outdoor pool, plus 2 restaurants & free Wi-Fi.\"], [\"Hotel The Taj Vilas Agra\", \"SBG Hotels & Real Estate Pvt. Ltd, Fatehabad Rd, near TDI Mall, opp. Hotel Trident, Tajganj, Agra, Basai, Uttar Pradesh 282006, India\", \"Contemporary property offering warm rooms & complimentary Wi-Fi, plus a restaurant.\"], [\"ITC Mughal, a Luxury Collection Resort & Spa, Agra\", \"Tajganj Ground Floor Fatehabad Road 4 kms and 15 minutes drive from Taj Mahal, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Elegant quarters in a ritzy hotel with posh dining, lush gardens & an upscale spa.\"], [\"Tajview, Agra - IHCL SeleQtions\", \"Fatehabad Rd, Bagichi, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Refined hotel with 2 restaurants, an outdoor pool & a cocktail lounge, plus a spa & Taj Mahal views.\"], [\"Taj, Agra\", \"Phase 1, Taj East Gate Rd, near Tea Lounge, Taj Nagari Phase 1, Telipara, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"Refined quarters in an upscale hotel offering dining, a spa & a rooftop pool, plus Taj Mahal views.\"], [\"Jaypee Palace Hotel & Convention Centre - 5 Star Deluxe Hotel in Agra\", \"Fatehabad Rd, Tajganj, Tora, Uttar Pradesh 282006, India\", \"Ornate quarters in a polished hotel featuring 6 restaurants, a spa & an outdoor pool.\"], [\"Radisson Hotel Agra\", \"C-2, C-1, 1, Fatehabad Rd, Taj Nagri Phase 2, Agra, Uttar Pradesh 282004, India\", \"Upmarket hotel offering refined dining, a rooftop bar & Taj Mahal views, plus a spa & a health club.\"], [\"Trident, Agra\", \"Fatehabad Road Near TDI Mall, Tajganj, Agra, Uttar Pradesh 282006, India\", \"Polished rooms & suites in a garden-set, upscale pick with 2 restaurants, an outdoor pool & a spa.\"], [\"Courtyard Agra\", \"Fatehabad Rd, Taj Nagri Phase 2, Ii, Agra, Basai, Uttar Pradesh 282006, India\", \"Polished lodging offering streamlined rooms & suites, plus upmarket dining & an Ayurvedic spa.\"], [\"DoubleTree by Hilton Hotel Agra\", \"B/H-1&2, Taj Nagri Phase 2, Tajganj, Agra, Basai, Uttar Pradesh 282001, India\", \"Upscale hotel featuring 2 restaurants, a spa & a gym, plus an outdoor pool with Taj Mahal views.\"], [\"Hotel Clarks Shiraz, Agra\", \"54, Taj Rd, Agra Cantt, Idgah Colony, Agra, Uttar Pradesh 282001, India\", \"Sophisticated hotel with Taj Mahal views, plus rooftop dining, a spa & an outdoor pool.\"], [\"The Taj Vista Agra\", \"HIG24A, Taj Nagari Phase 1, Telipara, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"\"], [\"Grand Mercure Agra\", \"5342+W84 Crystal Sarovar premiere, 17, Fatehabad Rd, near KFC, Basai Khurd, Tajganj, Agra, Basai, Uttar Pradesh 282004, India\", \"Sophisticated property offering complimentary breakfast, plus an outdoor pool & a cocktail lounge.\"], [\"The Oberoi Amarvilas, Agra\", \"Taj East Gate Rd, Paktola, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Ornate rooms & suites in a palatial hotel offering Taj Mahal views, a spa & an outdoor pool.\"], [\"The Grand Imperial\", \"32 / 107-A, Mahatma Gandhi Rd, opposite D.M Bungalow, Chhipitola, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"Refined hotel featuring an outdoor pool, a spa & a restaurant, plus a terrace with Taj Mahal views.\"], [\"Imperial Hotel\", \"32/107, Mahatma Gandhi Rd, opp. D. M. Compound, Chhipitola, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"Stately property in a 1904 building with Colonial-style rooms, a restaurant & an Ayurvedic spa.\"], [\"Holiday Inn Agra Mg Road, an IHG Hotel\", \"Commercial Complex, 16/2/8, Mahatma Gandhi Marg, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"Contemporary hotel featuring an outdoor pool & a gym, plus a chic restaurant & a sleek lobby bar.\"], [\"Mansingh Palace\", \"8, Fatehabad Rd, Bansal Nagar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Relaxed hotel offering Taj Mahal views, a gym & an outdoor pool, plus 2 restaurants & free Wi-Fi.\"], [\"Aman Homestay, A Boutique Hotel\", \"Shilpgram Parking, P-18, MIG Colony, Shilpgram Rd, Taj Nagari Phase 1, Before, Agra, Uttar Pradesh 282006, India\", \"\"], [\"Fairfield by Marriott Agra\", \"119/8 & 120/8, Wazirpura Rd, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"\"], [\"Lemon Tree Hotel Agra\", \"near St. Conard school, Kailash Vihar, Khandar, Agra, Uttar Pradesh 282007, India\", \"\"], [\"The PL Palace Hotel\", \"Mahatma Gandhi Rd, near Income Tax Office, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"Contemporary rooms & suites in an upmarket hotel offering a restaurant, a hip bar & a rooftop pool.\"], [\"The Nawaabs\", \"18A/5/4-D, Fatehabad Rd, opp. Axis bank, Bansal Nagar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Taj Terrace\", \"Hotel taj resorts ,Eastern gate of tajmahal, near shilpgram, tajganj, Agra, Uttar Pradesh 282006, India\", \"Candlelit global meals are served at this elegant rooftop hotel restaurant with live music.\"], [\"The Salt Cafe, AGRA\", \"3rd Floor, 1C, Fatehabad Rd, near Taj Mahal, Tajganj, Basai, Uttar Pradesh 282001, India\", \"Spacious rooftop restaurant with chic decor & a global menu, plus views of the Taj Mahal.\"], [\"Heart of Taj Café & Kitchen - Agra\", \"P6 Taj Nagri phase 1, near shilpgram road, Phase One Colony, coloney, Agra, Uttar Pradesh 282006, India\", \"Cosy rooftop hotel spot offering a menu of traditional Indian & Western comfort fare.\"], [\"Joney's Place\", \"Tajmahal, Bhanumati Rd, Agra, Uttar Pradesh 282001, India\", \"Korean, Japanese & North Indian specialties in a basic restaurant, walking distance from Taj Mahal.\"], [\"Shivpen Ryouri Restaurant Near Taj Mahal\", \"Naubat Khana, South gate, 2/26, south gate, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Pashtun || Best Restaurant In Agra For Lunch, Dinner, and Couples\", \"Hotel Ganga Ratan, 18/149-A, Fatehabad Rd, opp. Howard Fern Plaza, Tourist Complex Area, Near Man Singh Palace, 15th Battallion PAC Quaters, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Amritsar Haveli Agra\", \"1st Floor, Vishnu Priya Complex, Fatehabad Rd, near Hotel Howard Plaza, Bansal Nagar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Masala Bistro Restaurant\", \"304, Fatehabad Rd, opp. Taj View Hotel, Tourist Complex Area, Near Man Singh Palace, Impeypura, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Good Vibes Cafe\", \"MIG-36, Shilpgram Rd, Taj Nagari Phase 1, Telipara, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"Terrace cafe with mixed cuisine & bright Indian motifs for decor.\"], [\"Pind Balluchi Agra | Best Veg - Non Veg Restaurant in Agra\", \"Dinesh Nagar, 30/17, Fatehabad Rd, Opposite Saga Emporium, Tajganj, Agra, Basai, Uttar Pradesh 282001, India\", \"\"], [\"Sasural The Restro\", \"Karkunj Rd, Sector 13, Kar Kunj Chauraha, Avas Vikas Colony, Sikandra, Agra, Uttar Pradesh 282007, India\", \"\"], [\"Taj Cafe Restaurant A/C ROOF TOP\", \"3/101, near South gate Chowk, Kinari Bazar, kagziyan, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"THE ROYAL DINING RESTAURANT\", \"Taj East Gate Rd, Taj Nagari Phase 1, Telipara, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"\"], [\"2nd wife (fine dining and rooftop)\", \"Meher Cinema Complex, Shahzadi Mandi, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Pinch Of Spice\", \"1076, 2, Fatehabad Rd, opposite Hotel ITC Mughal, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Two Saints Bar and Kitchen\", \"76, Fatehabad Rd, near Amar hotel, Vibhav Nagar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Bamboo Cafe\", \"M.I, G 30, Shilpgram Rd, Taj Nagari Phase 1, Agra, Uttar Pradesh 282006, India\", \"\"], [\"PESHAWRI, AGRA\", \"Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Shripati Dwarkadhish Restaurant\", \"beside Ambedkar Chowk Metro Station, opposite General Cariappa Road, Nai basti, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"The Salt Cafe, AGRA\", \"3rd Floor, 1C, Fatehabad Rd, near Taj Mahal, Tajganj, Basai, Uttar Pradesh 282001, India\", \"Spacious rooftop restaurant with chic decor & a global menu, plus views of the Taj Mahal.\"], [\"Good Vibes Cafe\", \"MIG-36, Shilpgram Rd, Taj Nagari Phase 1, Telipara, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"Terrace cafe with mixed cuisine & bright Indian motifs for decor.\"], [\"Heart of Taj Café & Kitchen - Agra\", \"P6 Taj Nagri phase 1, near shilpgram road, Phase One Colony, coloney, Agra, Uttar Pradesh 282006, India\", \"Cosy rooftop hotel spot offering a menu of traditional Indian & Western comfort fare.\"], [\"Roastery Coffee House | Agra\", \"Plot 1592, Taj East Gate Rd, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"\"], [\"Sheroes Hangout Cafe\", \"behind Go Stops Hostel, Taj Nagari Phase 1, R.K. Puram Phase-2, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"Social activism in aid of women's rights is the driving force behind this cafe & community hub.\"], [\"Yash cafe\", \"3/137, South gate Tajmahal, near Joey's Hostel, Kinari Bazar, chowk kagzian, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Tea’se Me - Rooftop Cafe & Bar\", \"18/159D Hotel M House, Fatehabad Rd, near Purani Mandi, Agra, Uttar Pradesh 282001, India\", \"Relaxed venue for many types of tea & Indian cuisine in a rooftop space with multiple dining areas.\"], [\"Bamboo Cafe\", \"M.I, G 30, Shilpgram Rd, Taj Nagari Phase 1, Agra, Uttar Pradesh 282006, India\", \"\"], [\"Sidewalk Cafe | Taj Ganj Agra\", \"second phase, plot number 67, Taj Nagri Rd, opposite akbar international, Basai Khurd, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"\"], [\"Eight Herbs Cafe\", \"No. 21, emporium block, in front of Shaheed Smarak, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"\"], [\"3C's Cafe (Chai Coffee Cafe) Agra\", \"Deep Shikha Complex, 114/23, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"\"], [\"Joney's Place\", \"Tajmahal, Bhanumati Rd, Agra, Uttar Pradesh 282001, India\", \"Korean, Japanese & North Indian specialties in a basic restaurant, walking distance from Taj Mahal.\"], [\"Taj Cafe Restaurant A/C ROOF TOP\", \"3/101, near South gate Chowk, Kinari Bazar, kagziyan, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"The Hippie Cafe - Agra\", \"3/142, Chowk Kagziyan, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Cafe G- Holiday Inn Agra MG Road\", \"Commercial Complex, 16/2/8, Mahatma Gandhi Rd, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"\"], [\"Chia Taj View Cafe\", \"Hotel Shanti lodge Rooftop Chowk Kagziyan, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Masala Bistro Restaurant\", \"304, Fatehabad Rd, opp. Taj View Hotel, Tourist Complex Area, Near Man Singh Palace, Impeypura, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"The Hazelnut Factory - Cafe in Agra\", \"Handicraft nagar 18A, Plot no.8, Fatehabad Rd, Vibhav Nagar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Bread n Mime Café\", \"Ground Floor, TDI Mall, Fatehabad Rd, Agra, Uttar Pradesh 282006, India\", \"\"], [\"Cafe Double Shot\", \"Anand Bazar Sai Ka Takia, Mahatma Gandhi Rd, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Itmad-ud-Daula\", \"Moti Bagh, Agra, Uttar Pradesh 282006, India\", \"Mughal style white marble mausoleum, inlaid with semi-precious stones & nicknamed the 'Baby Taj'.\"], [\"Taj Mahal\", \"Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"17th-century, Mughal-style, marble mausoleum with minarets, a mosque & famously symmetrical gardens.\"], [\"Agra Fort\", \"Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Richly decorated semi-circular red sandstone fort complex with double ramparts & monuments.\"], [\"Diwan-E-Aam\", \"52HC+JX2, Unnamed Road, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Audience hall of the 17th-century Red Fort, built in red sandstone with intricate arched colonnades.\"], [\"Akbar's tomb\", \"Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India\", \"Opulent 17th-century Mughal mausoleum built from marble & red sandstone with landscaped gardens.\"], [\"Taj Yamuna View Point\", \"52GV+CH2, Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Anguri Bagh\", \"52HF+966, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Sprawling historical courtyard in front of the Khas Mahal, with a formal charbagh-style garden.\"], [\"Taj View Point ADA\", \"Forest Colony, Tajganj, Agra, Uttar Pradesh 282006, India\", \"Striking views across the Yamuna River to the iconic Taj Mahal, from a lookout backed by gardens.\"], [\"Amar Singh Gate\", \"Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Monumental, pink-sandstone gate covered in intricate tiling, the entrance to a 17th-century fort.\"], [\"The Shish Mahal (The Glass Palace)\", \"52HF+F7X, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Restored 1600s palace, with glittering mirror-glass mosaics & water features in landscaped gardens.\"], [\"The Red Taj\", \"Nehru Nagar, Civil Lines, Agra, Uttar Pradesh 282002, India\", \"\"], [\"Shahi Burj\", \"SH 62, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"\"], [\"Sikandra Fort\", \"6XC2+C53, Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India\", \"\"], [\"Takht-E-Jahangir\", \"52HF+J8V, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"\"], [\"Kanch Mahal\", \"Kanch Mahal, Sikandra - Bhagwan Talkies Rd, Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India\", \"\"], [\"Jahangir Palace\", \"52HF+37V, Rakabganj, Fort, Agra, Uttar Pradesh 282003, India\", \"\"], [\"Taj Museum Agra\", \"Naubat Khana, Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Architectural drawings of the Taj Mahal, plus Mughal miniature paintings, weaponry & jade objects.\"], [\"Gurudwara Guru Kaa Taal Agra\", \"Chennai - Delhi Hwy, Maharishi Puram Colony, Agra, Uttar Pradesh 282007, India\", \"Sprawling center of Sikh worship with historic artifacts, ornate architecture & gardens.\"], [\"Shahjahan Garden\", \"52FG+W37, Taj Road, Fatehabad Rd, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Scenic green space with brick-paved walkways, known for its proximity to the Taj Mahal.\"], [\"Mehtab Bagh\", \"Nagla Devjit, Agra, Uttar Pradesh 282006, India\", \"Partly ruined formal Mughal-era gardens restored in the 1990s, with famous Taj Mahal views.\"], [\"Jahangir Palace\", \"52HF+37V, Rakabganj, Fort, Agra, Uttar Pradesh 282003, India\", \"\"], [\"Agra Fort\", \"Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Richly decorated semi-circular red sandstone fort complex with double ramparts & monuments.\"], [\"Itmad-ud-Daula\", \"Moti Bagh, Agra, Uttar Pradesh 282006, India\", \"Mughal style white marble mausoleum, inlaid with semi-precious stones & nicknamed the 'Baby Taj'.\"], [\"Taj Mahal\", \"Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"17th-century, Mughal-style, marble mausoleum with minarets, a mosque & famously symmetrical gardens.\"], [\"Taj Museum Agra\", \"Naubat Khana, Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"Architectural drawings of the Taj Mahal, plus Mughal miniature paintings, weaponry & jade objects.\"], [\"Chhatrapati Shivaji Maharaj Memorial\", \"52GC+6JM, Dipak Rd, PWD, Munda para, Rakabganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Akbar's tomb\", \"Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India\", \"Opulent 17th-century Mughal mausoleum built from marble & red sandstone with landscaped gardens.\"], [\"Diwan-E-Aam\", \"52HC+JX2, Unnamed Road, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Audience hall of the 17th-century Red Fort, built in red sandstone with intricate arched colonnades.\"], [\"Anguri Bagh\", \"52HF+966, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Sprawling historical courtyard in front of the Khas Mahal, with a formal charbagh-style garden.\"], [\"Taj Mahal & Agra Private Tours by Imran🇮🇳| Luxury UNESCO Heritage Experiences\", \"Taj Mahal, Eastern Gate, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"I LOVE AGRA photo point\", \"Agra - Bah Rd, Basai Khurd, Tajganj, Tora, Dhandhupura, Uttar Pradesh 282006, India\", \"\"], [\"Taj View Point ADA\", \"Forest Colony, Tajganj, Agra, Uttar Pradesh 282006, India\", \"Striking views across the Yamuna River to the iconic Taj Mahal, from a lookout backed by gardens.\"], [\"Taj Yamuna View Point\", \"52GV+CH2, Dharmapuri, Forest Colony, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"], [\"Mehtab Bagh\", \"Nagla Devjit, Agra, Uttar Pradesh 282006, India\", \"Partly ruined formal Mughal-era gardens restored in the 1990s, with famous Taj Mahal views.\"], [\"The Shish Mahal (The Glass Palace)\", \"52HF+F7X, Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Restored 1600s palace, with glittering mirror-glass mosaics & water features in landscaped gardens.\"], [\"Kanch Mahal\", \"Kanch Mahal, Sikandra - Bhagwan Talkies Rd, Tomb of Akbar The Great Area, Sikandra, Agra, Uttar Pradesh 282007, India\", \"\"], [\"Chini Ka Rauza\", \"Katra Wazir Khan, Agra, Uttar Pradesh 282006, India\", \"Monumental tomb decorated with intricate glazed tiles, built in the 1630s for Shah Jahan's vizier.\"], [\"Amar Singh Gate\", \"Agra Fort, Rakabganj, Agra, Uttar Pradesh 282003, India\", \"Monumental, pink-sandstone gate covered in intricate tiling, the entrance to a 17th-century fort.\"], [\"Chhatrapati Shivaji Maharaj museum\", \"Taj East Gate Rd, Telipara, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India\", \"\"], [\"Taj Mahal Agra Tour Guide (Govt. approved) English & German family\", \"near Chowk Thana, Eastern Gate, Kaserat Bazar, Tajganj, Agra, Uttar Pradesh 282001, India\", \"\"]], [{\"searchParameters\": {\"q\": \"New Delhi to Agra train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Delhi To Agra Trains | Book From 114 Trains, Timetable, Fare\", \"link\": \"https://www.makemytrip.com/railways/delhi-agra-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Weekly Train Time Table from Delhi to Agra ; ANVT CNB EXP. (14152). Sunday, New Delhi, 20:45, Tundla ; SVDK JBP EXP. (11450). Thursday, Delhi, 14:00, Agra ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"NEW DELHI (NDLS) to AGRA CANTT (AGC) Trains\", \"link\": \"https://www.railyatri.in/new-delhi-to-agra-cantt-trains\", \"displayedLink\": \"https://www.railyatri.in › new-delhi-to-agra-cantt-trains\", \"snippet\": \"New Delhi to Agra Cantt Train Time Table ; 12618 Mangala Lakshadweep SF Express, 05:35, 05:35 ; 12002 Shatabdi Express, 06:00, 06:00 ; 22470 Vande Bharat Express ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"New Delhi to Agra Cantt Trains\", \"link\": \"https://erail.in/trains-between-stations/new-delhi-NDLS/agra-cantt-AGC\", \"displayedLink\": \"https://erail.in › trains-between-stations › agra-cantt-AGC\", \"snippet\": \"New Delhi to Agra Cantt Trains · 11842GITA JAYANTI EX. Daily. 18:3218:20NDLS. New Delhi · 22692SBC RAJDHANI. Daily. 19:50NZM. Hazrat Nizamuddin · 20806AP EXPRESS.\", \"position\": 3}, {\"title\": \"Trains from New Delhi to Agra\", \"link\": \"https://www.confirmtkt.com/trains/new-delhi-to-agra-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › new-delhi-to-agra-...\", \"snippet\": \"A total of 44 trains run daily from New Delhi to Agra. See the details below: Train Name (No.) Day of Departure, Time of Departure, Time of Arrival, Origin ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 4}, {\"title\": \"Agra to Delhi Trains | Book From 18 Trains\", \"link\": \"https://www.easemytrip.com/railways/agra-to-delhi-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › ... › Agra to Delhi Train\", \"snippet\": \"Agra To Delhi Trains ; Train Name (No.) · Time of Departure · Time of Arrival. Total Time of Travel ; Sachkhand Sf Ex (12715) · 09:43 · 13:05. 03:22 ; Mangladweep Exp ...\", \"position\": 5}, {\"title\": \"Delhi to Agra Train — Timings, Ticket Price, Today's Trains\", \"link\": \"https://www.redbus.in/train-tickets/delhi-to-agra-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"A journey of about 02h 29m allows a morning departure and an evening return where services run both ways on the same day. Return timings are listed on the Agra ...\", \"position\": 6}, {\"title\": \"New Delhi to Agra Trains - 60 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/new-delhi-to-agra-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › new-delhi-to-ag...\", \"snippet\": \"New Delhi to Agra Fastest Train. The fastest train from New Delhi to Agra is 22470 VANDE BHARAT EXP. It takes about 01:40 hours to reach Agra.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 7}, {\"title\": \"Taking the Train Agra to Delhi: Tickets, Options and Honest ...\", \"link\": \"https://awaywiththesteiners.com/train-agra-to-delhi-to-agra-blog/\", \"displayedLink\": \"https://awaywiththesteiners.com › Blog\", \"snippet\": \"Taj Express (#12280): A popular and budget-friendly daily option. Departure: 06:55 from New Delhi (NDLS). Arrival: 09:20 at Agra Cantt (AGC).\", \"date\": \"14 Dec 2026\", \"position\": 8}, {\"title\": \"Best Train: Agra to Delhi (#12049 Pick)\", \"link\": \"https://trainadda.com/trains/agra-to-delhi/\", \"displayedLink\": \"https://trainadda.com › trains › agra-to-delhi\", \"snippet\": \"Agra to Delhi Trains Schedule & Fare Snapshot (70) ; #12049Gatimaan Express#1 Pick · CC. 5:35 PM (AGC), 7:30 PM (NZM), 1h 55m ; #12279VGL Jhansi – New Delhi Taj ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"New Delhi to Agra flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Delhi to Agra Flight\", \"link\": \"https://www.makemytrip.com/flights/new_delhi-agra-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Agra take approximately 14h 45m on non-stop services. One-way fares on MakeMyTrip start at ₹14290\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Delhi to Agra Air Distance: Km & Miles - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-delhi-del-to-agra-agr/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Delhi to Agra flights typically take around hours to complete the journey. The starting fare for Delhi to Agra flights is as low as INR , making it an ...\", \"position\": 2}, {\"title\": \"Flight tickets from Delhi Indira Gandhi International (DEL ...\", \"link\": \"https://www.skyscanner.co.in/routes/del/agr/delhi-indira-gandhi-international-to-agra.html\", \"displayedLink\": \"https://www.skyscanner.co.in › routes › del › agr › delh...\", \"snippet\": \"Flight tickets from Delhi Indira Gandhi International (DEL) to Agra (AGR) from ₹ 12,770 · Travelling from Indira Gandhi International Airport (DEL) to Kheria ...\", \"position\": 3}, {\"title\": \"New Delhi to Agra Flights: Book flights from DEL to AGR on ...\", \"link\": \"https://www.cleartrip.ae/flight-schedule/new-delhi-agra-flights.html\", \"displayedLink\": \"https://www.cleartrip.ae › flights › Flight Schedule\", \"snippet\": \"The travel duration between these cities in a non-stop flight is usually around 03h 30m. New Delhi to Agra flights will cost you a minimum of 0. This may extend ...\", \"position\": 4}, {\"title\": \"Flights to Agra, Agra Flight Ticket Price Starts @ ...\", \"link\": \"https://www.goindigo.in/domestic-flights/flights-to-agra.html\", \"displayedLink\": \"https://www.goindigo.in › Flights › Domestic Flights\", \"snippet\": \"Agra ₹9,578* There is a direct flight from Bhopal to Agra,with a flight time of 1 hour 35 min. located on the Delhi-Agra highway.\", \"position\": 5}, {\"title\": \"Delhi To Agra Flights\", \"link\": \"https://www.goibibo.com/flights/delhi-to-agra-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The shortest duration between Delhi and Agra is 14h 45m. The first flight is by IndiGo and departs from Indira Gandhi International Airport at 22:00. The last ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 6}, {\"title\": \"Distance Between Delhi to Agra Is 221 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-delhi-to-agra.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Delhi to Agra by Flight is 178 Kms Travel Time from Delhi to Agra by Road is 2:40 hrs Nearest Airport in\", \"position\": 7}, {\"title\": \"Delhi to Agra flight time & Schedules\", \"link\": \"https://www.trip.com/hot/delhi-to-agra-flight-time/\", \"displayedLink\": \"https://www.trip.com › hot › delhi-to-agra-flight-time\", \"snippet\": \"Flight Time 46 minutes Earliest Flight 06:00⇒11:40 Cheapest Flight Price US$156 … prices starting at US$474.\", \"position\": 8}, {\"title\": \"Agra Airport: Flights, Fare, Routes & How to Get There\", \"link\": \"https://www.agatetravel.com/agra-airport-india.html\", \"displayedLink\": \"https://www.agatetravel.com › agra-airport-india\", \"snippet\": \"There are some flights that can take even 5-8 hours depending on the route and stops. Air India operates flights between Agra and Delhi from morning to evening.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"New Delhi to Agra bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Delhi to Agra Bus from ₹190\", \"link\": \"https://www.uber.com/in/en/r/intercity/new-delhi-new-delhi-to-agra-uttar-pradesh/bus/\", \"displayedLink\": \"https://www.uber.com › intercity › bus\", \"snippet\": \"Average distance 224 km. Buses on this route start from ₹190, with the average fare at ₹850. Average distance ₹190 ₹850 3 hours 34 minutes 224 kilometers\", \"position\": 1}, {\"title\": \"Delhi to Agra Bus - Book from 770 Buses, Get Up To ₹500 Off\", \"link\": \"https://www.redbus.in/bus-tickets/delhi-to-agra\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The Delhi to Agra bus covers about 221 kms and takes around 4 hrs 3 mins. Ticket prices start at INR 284 and go up to INR 9999.00, around 4 hrs 3 mins, The ...\", \"position\": 2}, {\"title\": \"Delhi to Agra bus ticket booking\", \"link\": \"https://www.flixbus.in/bus-routes/in-in/delhi-agra\", \"displayedLink\": \"https://www.flixbus.in › Bus Routes › India › Delhi\", \"snippet\": \"The fastest bus from Delhi to Agra takes around 2 hours 50 minutes and covers approximately 166 km. Actual travel time may vary depending on traffic and the ...\", \"position\": 3}, {\"title\": \"Kashmiri Gate, Delhi to Agra Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/kashmiri-gate-delhi-to-agra-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Covering a distance of approximately 181 km, the journey typically takes around 5h 28m. Fares start at ₹284. Bus Duration 5h 28m. Pass just for ₹99\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Delhi to Agra Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/delhi-agra-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 191 Km. The journey typically takes around 4h 5m. ₹338 Onwards First bus: 12:30. Duration: 3Hrs 50Mins … route ₹299 ...\", \"rating\": 5, \"ratingCount\": 2925, \"position\": 5}, {\"title\": \"Distance between Delhi to Agra\", \"link\": \"https://www.nuego.in/distance/delhi-to-agra\", \"displayedLink\": \"https://www.nuego.in › distance › delhi-to-agra\", \"snippet\": \"Delhi to Agra Bus Distance is approximately 233 kilometers by road. The journey usually takes around 4 hours 30 minutes by NueGo Bus, depending on traffic and ...\", \"position\": 6}, {\"title\": \"Delhi to Agra Bus – 576+ Buses, Fare Starts @ ₹275\", \"link\": \"https://www.abhibus.com/buses/237/Delhi-Agra\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"Starting Fare ₹275 Distance Between Delhi to Agra by Road … takes approx 3 hours 46 minutes, Ticket prices are about INR 275.\", \"position\": 7}, {\"title\": \"Delhi to Agra Bus: 340+ Buses from ₹300\", \"link\": \"https://www.easemytrip.com/bus/delhi-to-agra-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"340 buses available, fares from ₹300 to ₹799. 178 Km 3h 58m. The average Delhi to Agra bus ticket price starts from INR 300 per passenger.\", \"position\": 8}, {\"title\": \"Delhi to Agra - Multiple Options To Reach By Train, Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/delhi-agra.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › delhi-agra\", \"snippet\": \"The journey takes approximately 2 hours, depending on traffic, road conditions and the time of travel. This is a good option if you want to save time and reach ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Agra local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vehicle Rental Price List of GO to Ride Taxi in Bain Bazar, ...\", \"link\": \"https://www.justdial.com/Agra/GO-to-Ride-Taxi-Near-Ganpati-City-Bankey-Bihari-Dham-Colony-Bain-Bazar/0562PX562-X562-261010181355-D6L2_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › GO to Ride Taxi\", \"snippet\": \"GO to Ride Taxi provides a wide range of transport rental services in Agra, including car rentals, bike rentals, and commercial vehicle rentals\", \"date\": \"12 Dec 2026\", \"rating\": 4.9, \"ratingCount\": 57, \"position\": 1}, {\"title\": \"Vehicle Rental, Van Hire in Agra\", \"link\": \"https://dir.indiamart.com/agra/vehicle-rental-services.html?biz=40\", \"displayedLink\": \"https://dir.indiamart.com › ... › Vehicle Rental › Agra\", \"snippet\": \"Vehicle Rental Providers in Agra, Uttar Pradesh. Rs per KmVehicle Type. We are bona fide taxi rental service provider in Agra. Services ₹ 1,000/day\", \"position\": 2}, {\"title\": \"Car Rental in Agra with Driver, Car Hire कार किराये\", \"link\": \"https://www.sulekha.com/car-rentals/agra\", \"displayedLink\": \"https://www.sulekha.com › Agra › Vehicle Rentals\", \"snippet\": \"You can rent a car in Agra with driver on thrifty price rates for hourly/one day/monthly basis. Door pickup, 24/7 Free roadside assistance,\", \"rating\": 4.8, \"ratingCount\": 64, \"position\": 3}, {\"title\": \"Taxi Services In Agra Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/agra-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"MakeMyTrip offers Taxi Services in Agra - Book your cabs in Agra for Full Day/ Hourly Rental, Talk to agent (24x7) 0124 - 4781861. Fares start at ₹1854, with ...\", \"rating\": 4.5, \"ratingCount\": 41680, \"position\": 4}, {\"title\": \"Agra's 1st License Holder Bike Rental Service with Yellow ...\", \"link\": \"https://www.facebook.com/BYKERIDEAGRA/posts/bike-on-rent-in-agra-trusted-government-authorised-introducing-by-rahul-agras-1s/1437052955108195/\", \"displayedLink\": \"4 reactions  ·  8 months ago\", \"snippet\": \"Agra Taxi Point is making the facilities of luxury cars on rent and cheapest taxi services in Agra. https: //www.agrataxipoint.com/ # ...\", \"date\": \"8 months ago\", \"position\": 5}, {\"title\": \"Hourly Cabs in Agra | Book Hourly Car Rental\", \"link\": \"https://www.wticabs.com/local-cabs/hourly-cab-in-agra\", \"displayedLink\": \"https://www.wticabs.com › Hourly Cab Services\", \"snippet\": \"WTicabs offers hourly cab packages in Agra from short 2-hour trips to full-day 12-hour rentals, suitable for errands, meetings and sightseeing across the city.\", \"position\": 6}, {\"title\": \"Ride in Agra – Book Bike, Auto, Cab & Tempo - Traker\", \"link\": \"https://traker.live/cities/agra\", \"displayedLink\": \"https://traker.live › Cities\", \"snippet\": \"Ride across Agra with Traker Bikes, autos, cabs and tempos at the best fares — anywhere in Agra. From ₹25 Bike Taxi. AC cabs for daily & airport rides.\", \"position\": 7}, {\"title\": \"A Guide to Getting Around in Agra\", \"link\": \"https://www.uber.com/global/en/r/cities/agra-uttar-pradesh-in/\", \"displayedLink\": \"https://www.uber.com › cities › agra-uttar-pradesh-in\", \"snippet\": \"Getting around Agra is effortless with Uber Bike. Zip through traffic and enjoy an affordable and hassle-free ride at your convenience.\", \"position\": 8}, {\"title\": \"THE 10 BEST Agra Taxis & Shuttles (2026) - with Reviews\", \"link\": \"https://www.tripadvisor.in/Attractions-g297683-Activities-c59-t182-Agra_Agra_District_Uttar_Pradesh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Transportation in Agra\", \"snippet\": \"Taxis & Shuttles in Agra ; 1. D.K. Car and Driver India · (598) ; 2. Delhi Agra Jaipur Tour - Taxi Service · (210) ; 3. Anaisha journey · (152).\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Agra festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Taj Mahotsav Agra\", \"link\": \"https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/taj-mahotsav-agra\", \"displayedLink\": \"https://www.incredibleindia.gov.in › uttar-pradesh › taj-...\", \"snippet\": \"Every February, the city of Agra hosts the spectacular Taj Mahotsav, a ten-day festival. Date February 2027\", \"position\": 1}, {\"title\": \"Taj Mahotsav official website:: A festival of Art, Craft, Culture ...\", \"link\": \"https://www.tajmahotsav.org/\", \"displayedLink\": \"https://www.tajmahotsav.org\", \"snippet\": \"Taj Mahotsav, one of the most eagerly awaited festivals, is celebrated from 18 February - 27 February 2026 at Near Windham Garden Hotel, Fatehabad Road,Agra\", \"position\": 2}, {\"title\": \"Taj Mahotsav 2027 isn't staying inside one ground this ...\", \"link\": \"https://www.instagram.com/p/Dg2wj8Kn0cZ/\", \"displayedLink\": \"460+ likes  ·  1 week ago\", \"snippet\": \"Agra's iconic 10-day cultural festival is set to take place from 18–27 February 2027 at Tata Ground, Agra. Celebrations are also planned at ...\", \"date\": \"1 week ago\", \"position\": 3}, {\"title\": \"Agra's Taj Mahotsav 2027 is coming back! Get ready for 10 ...\", \"link\": \"https://www.facebook.com/61572714067839/posts/-agras-taj-mahotsav-2027-is-coming-backget-ready-for-10-days-of-indian-culture-m/122217573254757135/\", \"displayedLink\": \"1 reaction  ·  1 week ago\", \"snippet\": \"Agra's Taj Mahotsav 2027 is coming back! Dates: 18–27 February 2027 📍 Venue: Tata Ground, Fatehabad Road, Agra. Vintage Car Show & Rally … 11 ...\", \"date\": \"1 week ago\", \"position\": 4}, {\"title\": \"10 Best Places to Visit in India in February (2027 Guide)\", \"link\": \"https://www.wovoyage.com/blog/best-places-to-visit-in-india-in-february\", \"displayedLink\": \"https://www.wovoyage.com › Blog\", \"snippet\": \"Agra, Uttar Pradesh February is a lovely month for the Taj Mahal, with soft winter light. Dates for 2027 are announced closer to the time, ...\", \"date\": \"8 Dec 2026\", \"position\": 5}, {\"title\": \"India in February 2027: Weather, Festivals & Where to Go\", \"link\": \"https://www.itinerarydiary.com/journal/india-in-february-2027/\", \"displayedLink\": \"https://www.itinerarydiary.com › ... › Destination Guides\", \"snippet\": \"The north is dry and sunny, with days of about 24–27 °C in Delhi, Agra, Jaipur and Varanasi; the winter fog that disrupts December and January ...\", \"date\": \"26 Nov 2026\", \"position\": 6}, {\"title\": \"Weather in Agra in February 2027 - meteospace.in\", \"link\": \"https://www.meteospace.in/en/ind/uttar_pradesh/agra/february-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Agra\", \"snippet\": \"What is the average temperature in Agra in February 2027? The average temperature in Agra in February 2027 is +27°C during the day and +14°C at night.\", \"position\": 7}, {\"title\": \"Agra Weather in february\", \"link\": \"https://www.makemytrip.com/tripideas/agra/agra-weather-in-february\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › agra-weather-...\", \"snippet\": \"February offers mild weather, with temperatures between 10°C and 25°C. The city enjoys sunny days and cool evenings, with minimal rainfall.\", \"position\": 8}, {\"title\": \"Taj Mahotsav 2027: Dates, Tickets, Timings & Tips\", \"link\": \"https://altitudeagra.com/blog/taj-mahotsav-guide\", \"displayedLink\": \"https://altitudeagra.com › Journal\", \"snippet\": \"On the current rules, expect no night viewing in February 2027; our guide to seeing the Taj at night covers the rest of the year. The weather in ...\", \"date\": \"6 Oct 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Agra attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Visiting Hours\", \"link\": \"https://www.tajmahal.gov.in/visiting-hours.aspx\", \"displayedLink\": \"https://www.tajmahal.gov.in › visiting-hours\", \"snippet\": \"Taj Mahal is closed on Fridays for general viewing. Other days it is always open. Entry Fee S.No. No Entry fee for children below the age of 15 years. AM to 5: ...\", \"position\": 1}, {\"title\": \"Agra Fort Timings & Ticket Price 2026-27: Fees, Friday Rate\", \"link\": \"https://suzutravels.com/agra-fort-timings/?srsltid=AY6E962UJ131XVcNszQ02J_MCzeu65B0FncBFObD9yvXJiVbFlw4GEL_\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Timings: sunrise to sunset, every day (about 7:00 am – 5:30 pm in Dec–Jan) · Closed: no weekly holiday — open on Fridays too · Official fee (ASI + ...\", \"date\": \"5 days ago\", \"position\": 2}, {\"title\": \"Visitors Information | Archaeological Survey of India, Agra ...\", \"link\": \"https://asiagracircle.in/visitor-information.html\", \"displayedLink\": \"https://asiagracircle.in › visitor-information\", \"snippet\": \"DETAILS OF ENTRY FEE FOR VARIOUS MONUMENTS OF AGRA ... In addition to the above, there is provision of Rs.850/- as ASI's Entrance fee per head for Others (All ...\", \"position\": 3}, {\"title\": \"Agra Fort Visiting Guide: Timings, Tickets and Time Needed\", \"link\": \"https://www.vrindavanmathuraguide.com/tripideas/blog/agra-fort-timings\", \"displayedLink\": \"https://www.vrindavanmathuraguide.com › Blog\", \"snippet\": \"Agra Fort is open every day. Entry is ₹50 for Indians, ₹90 for SAARC and BIMSTEC visitors and ₹650 for foreigners, children under 15 free, and ...\", \"date\": \"5 Nov 2026\", \"position\": 4}, {\"title\": \"Ticketing\", \"link\": \"https://www.tajmahal.gov.in/ticketing.aspx\", \"displayedLink\": \"https://www.tajmahal.gov.in › ticketing\", \"snippet\": \"Details of Entry Tickets at Various Monuments in Agra · No entry fee for children below 15 years (both Indian & Foreigner) · Taj Mahal is closed on every Friday.\", \"position\": 5}, {\"title\": \"Agra Monuments: Entrance Fees, Timings and History\", \"link\": \"https://www.rajasthanindiatourdriver.com/blog/agra-monuments-entrance-fees-timings-history/\", \"displayedLink\": \"https://www.rajasthanindiatourdriver.com › blog › agra-...\", \"snippet\": \"The Taj Mahal is open for general viewing on most days but closed every Friday. It normally opens about 30 minutes before sunrise and closes ...\", \"date\": \"31 Oct 2026\", \"position\": 6}, {\"title\": \"Agra Fort Timings, Ticket Price & What to See Inside (2026)\", \"link\": \"https://altitudeagra.com/blog/agra-fort-guide\", \"displayedLink\": \"https://altitudeagra.com › Journal\", \"snippet\": \"Agra Fort is open every day from sunrise to sunset, Fridays included, and a ticket costs ₹50 for Indians and ₹650 for foreign visitors.\", \"date\": \"9 Nov 2026\", \"position\": 7}, {\"title\": \"THE 30 BEST Places to Visit in Agra (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297683-Activities-Agra_Agra_District_Uttar_Pradesh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Agra District › Agra\", \"snippet\": \"Taj Mahal is open every day except Fridays, to COVID-19 restrictions. a visitor limit of 5000 per day.\", \"position\": 8}, {\"title\": \"Taj Mahal Agra 2026: Visiting Hours, Rules & Agra Fort Tips\", \"link\": \"https://www.gomayu.com/blogs/taj-mahal-agra/\", \"displayedLink\": \"https://www.gomayu.com › Blog\", \"snippet\": \"The Taj Mahal opens 30 minutes before sunrise, closes 30 minutes before sunset, and is closed to general visitors every Friday.\", \"date\": \"28 Oct 2026\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Delhi",
+   "city": "New Delhi",
+   "dest": "Agra",
+   "lang": "Urdu",
+   "d1": "2027-02-13",
+   "d2": "2027-02-13",
+   "n": 1,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "دہلی سے آگرہ کا ایک روزہ سفر",
+   "summary": "یہ 1 دن کا سفر آپ کو دہلی سے آگرہ لے جائے گا جہاں آپ تاج محل اور گروద్వారా گرو کا تال دیکھیں گے۔ آپ آئی ٹی سی مغل (ITC Mughal) میں قیام کریں گے۔ یہ منصوبہ 13 فروری 2027 کے لیے ہے جس میں 2 مسافر شامل ہیں۔",
+   "why_visit": "آگرہ میں تاج محل کی خوبصورتی اور گروద్వారా گرو کا تال کی روحانیت آپ کو مسحور کر دے گی۔ فروری میں موسم خوشگوار ہوتا ہے اور تاج مہوتسو کا انعقاد بھی ہوتا ہے جو ثقافتی تجربے کو بڑھاتا ہے۔",
+   "weather": "فروری میں رات کا درجہ حرارت 11 ڈگری اور دن کا 26 ڈگری سینٹی گریڈ رہتا ہے۔ گزشتہ سال بارش 0 ملی میٹر ریکارڈ کی گئی تھی۔ ہلکے گرم کپڑے پہنیں کیونکہ موسم خشک اور دھوپ والا ہوتا ہے۔",
+   "packing": [
+    "ہلکے گرم کپڑے کیونکہ رات میں سردی ہوتی ہے",
+    "آرام دہ جوتے چونکہ آپ کو بہت پیدل چلنا پڑے گا",
+    "دھوپ کی آنکھوں کے لیے چشمہ",
+    "پانی کی بوتل تاکہ خود کو ہائیڈریٹ رکھیں",
+    "چھتری یا رین کوٹ اگر اچانک بارش ہو",
+    "کیمرہ تاکہ یادگار لمحات قید کر سکیں",
+    "موسم کے مطابق جیکٹ"
+   ],
+   "getting_there": [
+    {
+     "mode": "ٹرین",
+     "option": "22470 Vande Bharat Express",
+     "from": "New Delhi",
+     "to": "Agra Cantt",
+     "duration": "1 گھنٹہ 40 منٹ",
+     "fare": "1500 روپے فی شخص",
+     "how": "سب سے پہلے دہلی کے نیو دہلی اسٹیشن پر جائیں اور پلیٹ فارم تلاش کریں۔ ٹرین میں سوار ہوں اور آگرہ کینٹ پہنچیں۔ وہاں سے آگرہ شہر جانے کے لیے آٹو یا ٹیکسی لیں۔"
+    },
+    {
+     "mode": "فلائٹ",
+     "option": "فلائٹ",
+     "from": "Indira Gandhi International Airport",
+     "to": "Kheria Airport",
+     "duration": "3 گھنٹے 30 منٹ",
+     "fare": "12770 روپے فی شخص",
+     "how": "دہلی ایئرپورٹ پہنچیں اور روانگی کے بورڈنگ پاس دکھا کر اندر جائیں۔ فلائٹ سے آگرہ کے کھیڑیا ایئرپورٹ اتریں۔ ایئرپورٹ سے باہر نکل کر شہر کے لیے ٹیکسی یا بس لیں۔"
+    }
+   ],
+   "recommended_mode": "ٹرین کا انتخاب بہترین ہے کیونکہ یہ تیز، آرام دہ اور سستی ہے۔ Vande Bharat Express آپ کو براہ راست آگرہ کینٹ پہنچا دیتی ہے جس سے وقت کی بچت ہوتی ہے۔",
+   "return_trip": "واپسی پر آپ اسی ٹرین یا فلائٹ کے ذریعے دہلی واپس آ سکتے ہیں۔ سفر کا آغاز شام کے وقت کریں تاکہ دن بھر آگرہ کی سیر مکمل ہو سکے۔",
+   "hotel_reason": "آئی ٹی سی مغل (ITC Mughal) ایک شاندار اور پرتعیش ہوٹل ہے جہاں آپ کو بہترین سہولیات ملیں گی۔ اس کے باغات اور سپا آپ کے سفر کو یادگار بنا دیں گے۔",
+   "local_transport": [
+    {
+     "mode": "آٹو رکشہ",
+     "best_for": "مختصر فاصلے اور شہر کے اندر گھومنے کے لیے",
+     "cost": "200 روپے فی سفر"
+    },
+    {
+     "mode": "ٹیکسی",
+     "best_for": "خاندان کے ساتھ مکمل دن کی سیر کے لیے",
+     "cost": "1854 روپے فی دن"
+    },
+    {
+     "mode": "بائیک رینٹل",
+     "best_for": "آزادانہ اور تیز رفتار سفر کے لیے",
+     "cost": "25 روپے فی کلومیٹر"
+    }
+   ],
+   "costs": [
+    {
+     "item": "سفر دونوں طرف",
+     "amount": 1500
+    },
+    {
+     "item": "رہائش",
+     "amount": 15000
+    },
+    {
+     "item": "کھانا",
+     "amount": 2000
+    },
+    {
+     "item": "مقامی ٹرانسپورٹ",
+     "amount": 500
+    },
+    {
+     "item": "داخلہ فیس",
+     "amount": 0
+    }
+   ],
+   "festivals": "18 سے 27 فروری 2027 تک تاج مہوتسو منعقد ہوگا۔ اس میں فن، دستکاری اور ثقافت کے پروگرام ہوں گے جو آپ کے سفر کو مزید خاص بنا دیں گے۔",
+   "tips": [
+    "صبح سویرے تاج محل جائیں تاکہ بھیڑ کم ملے اور روشنی اچھی ہو",
+    "گروద్వారా میں سر ڈھانپ کر اور جوتے اتار کر داخل ہوں",
+    "ہوٹل کے ریستوران میں مقامی کھانوں کا مزہ ضرور لیں",
+    "سردیوں کی دھوپ سے بچنے کے لیے سن بلاک استعمال کریں",
+    "مقامی بازاروں سے خریداری کے لیے نقدی ساتھ رکھیں",
+    "ٹرین کی ٹکٹ پہلے سے بک کروا لیں تاکہ آخری وقت کی پریشانی نہ ہو"
+   ]
+  },
+  "days": [
+   {
+    "title": "آگرہ کی یادگاریں",
+    "note": "شام کو ہوٹل سے روانگی کے بعد نیو دہلی واپسی کا سفر شروع ہوگا۔ راستے میں ٹریفک کا خیال رکھیں۔",
+    "cost": "تقریباً 1500₹ سے 2500₹ فی شخص",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:15 PM",
+      "start": 735,
+      "dur": 45,
+      "leg": null,
+      "en": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+      "name": "آئی ٹی سی مغل، ایک لگژری کلیکشن ریزورٹ اینڈ سپا (ITC Mughal, a Luxury Collection Resort & Spa, Agra)",
+      "activity": "آپ دوپہر بارہ بجے پندرہ منٹ پر آگرہ پہنچیں گے اور اس شاندار ہوٹل میں چیک ان کریں گے۔ یہ ریزورٹ اپنے خوبصورت باغات، پرتعیش کمروں اور بہترین سپا کی وجہ سے بہت مشہور ہے۔ یہاں آرام کرنا سفر کی بہترین شروعات ہے۔",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک ان کے وقت اپنا شناختی کارڈ تیار رکھیں۔",
+      "rating": 4.7,
+      "ratingCount": 21454,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Two Saints Bar and Kitchen",
+      "name": "ٹو سینٹس بار اینڈ کچن (Two Saints Bar and Kitchen)",
+      "activity": "دوپہر ایک بجے دس منٹ پر آپ ٹو سینٹس بار اینڈ کچن میں دوپہر کا کھانا کھائیں گے۔ یہ ریستوران اپنے شاندار ذائقوں اور بہترین سروس کے لیے جانا جاتا ہے۔ یہاں کا ماحول بہت پرسکون ہے جو کھانے کا لطف بڑھاتا ہے۔",
+      "travel": "پچھلی جگہ سے 1.5 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 150 روپے ہے۔",
+      "dish": "سبزہ پالک اور پنیر ٹکہ (ویج)، چکن کڑائی (نان ویج)",
+      "price": "تقریباً 400 روپے",
+      "fee": "",
+      "tip": "ریستوران میں ریزرویشن ضرور کروا لیں۔",
+      "rating": 4.8,
+      "ratingCount": 2983,
+      "hr": "11 AM–1 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:20 PM",
+      "start": 860,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Taj Mahal",
+      "name": "تاج محل (Taj Mahal)",
+      "activity": "دوپہر دو بجے بیس منٹ پر آپ تاج محل دیکھنے جائیں گے۔ یہ سترہویں صدی کا مغل طرز تعمیر کا شاہکار ہے جس میں سفید سنگ مرمر، خوبصورت مینار اور متوازی باغات شامل ہیں۔ اس کی تاریخی اہمیت اسے دنیا بھر میں مشہور بناتی ہے۔",
+      "travel": "پچھلی جگہ سے 2.5 کلومیٹر، تقریباً 10 منٹ ٹیکسی یا آٹو کے ذریعے۔",
+      "dish": "",
+      "price": "",
+      "fee": "بھارتیوں کے لیے تقریباً 50 روپے، غیر ملکیوں کے لیے تقریباً 1100 روپے (بچوں کے لیے مفت)۔",
+      "tip": "جمعہ کے دن یہ بند ہوتا ہے، اس لیے تاریخ چیک کر لیں۔",
+      "rating": 4.6,
+      "ratingCount": 254297,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:55 PM",
+      "start": 955,
+      "dur": 60,
+      "leg": {
+       "km": 12.5,
+       "min": 35
+      },
+      "en": "Gurudwara Guru Kaa Taal Agra",
+      "name": "گوردوارہ گرو کا تال آگرہ (Gurudwara Guru Kaa Taal Agra)",
+      "activity": "تین بجے پچپن منٹ پر آپ گوردوارہ گرو کا تال جائیں گے۔ یہ سکھ عبادت کا ایک وسیع مرکز ہے جہاں تاریخی نوادرات، خوبصورت فن تعمیر اور پرسکون باغات موجود ہیں۔ یہاں کی روحانی فضا بہت سکون بخش ہے۔",
+      "travel": "پچھلی جگہ سے 12.5 کلومیٹر، تقریباً 35 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 800 سے 1000 روپے ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "داخلہ فیس تقریباً 10 سے 50 روپے ہے، چیک کر لیں۔",
+      "tip": "گوردوارہ میں سر ڈھانپنا اور جوتے باہر اتارنا لازمی ہے۔",
+      "rating": 4.7,
+      "ratingCount": 15278,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "5:35 PM",
+      "start": 1055,
+      "dur": 30,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+      "name": "آئی ٹی سی مغل، ایک لگژری کلیکشن ریزورٹ اینڈ سپا (ITC Mughal, a Luxury Collection Resort & Spa, Agra)",
+      "activity": "شام پانچ بجے پینتیس منٹ پر آپ روانگی کے لیے ہوٹل واپس آئیں گے اور چیک آؤٹ کریں گے۔ ہوٹل سے واپسی کا سفر تقریباً 40 منٹ لے گا۔ گھر واپسی کا سفر شروع کرنے سے پہلے سامان باندھ لیں۔",
+      "travel": "پچھلی جگہ سے 14.0 کلومیٹر، تقریباً 40 منٹ ٹیکسی یا آٹو کے ذریعے، کرایہ تقریباً 900 سے 1100 روپے ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک آؤٹ سے پہلے بل ضرور چیک کر لیں۔",
+      "rating": 4.7,
+      "ratingCount": 21454,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 26,
+     "lo": 11,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+    "rating": 4.7,
+    "ratingCount": 21454,
+    "address": "Tajganj Ground Floor Fatehabad Road 4 kms and 15 minutes drive from Taj Mahal, Tajganj, Agra, Uttar Pradesh 282001, India",
+    "phone": "+91 562 402 1700",
+    "website": "https://www.marriott.com/en-us/hotels/agrlc-itc-mughal-a-luxury-collection-resort-and-spa-agra/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiyji3GGMNsQG0PQpCxNyMF4HKlnCDm5GXmSk8lrcG9blzWbA-iE51C7Qwx3Y7xYCjmp3nvUnTeeUOD4XDxWe6zWbLBcVbNzfudCoJWED1hVkY-v4oZDnWVkdKvtoJO6cvQ5mbfEM3MLHU",
+    "type": "Hotel"
+   },
+   {
+    "title": "Holiday Inn Agra Mg Road, an IHG Hotel",
+    "rating": 4.7,
+    "ratingCount": 10789,
+    "address": "Commercial Complex, 16/2/8, Mahatma Gandhi Marg, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India",
+    "phone": "+91 562 423 3333",
+    "website": "https://www.ihg.com/holidayinn/hotels/us/en/agra/agrmg/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-IN-_-AGRMG",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgLWOqFHWPzM3fu4Q42o9jrzFJe-n3h0-Zd-qu8DX_UTO1yHzoVal2pwd8jFyu6tkG31tYM4HFbJxfuFF_bk3XRLu3oVZBCuiwA389aoK7CWuDyKSagOiUmSeq8J34lRTX17jFqaA",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Oberoi Amarvilas, Agra",
+    "rating": 4.7,
+    "ratingCount": 5183,
+    "address": "Taj East Gate Rd, Paktola, Tajganj, Agra, Uttar Pradesh 282001, India",
+    "phone": "+91 562 223 1515",
+    "website": "https://www.oberoihotels.com/hotels-in-agra-amarvilas-resort/?utm_source=GMBlisting&utm_medium=organic",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh2_53uMJ54eWsZBLj0ASGUJBu6RGeolQpcjxrQvGT5jH3XoStMdupcCzfIB3X0AlU9kS8o_xinpZZjFr4UPKcoAsDt3rpJiQF7guM0ZR_MCmw2IDD17Nd1EknshIZrLfOQWykc",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Taj Vista Agra",
+    "rating": 4.8,
+    "ratingCount": 748,
+    "address": "HIG24A, Taj Nagari Phase 1, Telipara, Tajganj, Agra, Dhandhupura, Uttar Pradesh 282006, India",
+    "phone": "+91 99971 13228",
+    "website": "https://www.tajvista.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxTu0E61DQljHdRcL4LQeyPT-_LvKLkpMqYw-MEifymT6teOijfcT1S_kQm5ByqYbGtX_m0YaFH3Ro6-8o6P9pj06bY08FZC5ACy9RkeBZZnsyWT2NR8MSKTBgjJSt7kDpYTb0",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Foxoso Taj View Hotel",
+    "rating": 4.7,
+    "ratingCount": 1524,
+    "address": "Plot No. 4/305, near Police Chowki Road, Baluganj, Rakabganj, Agra, Uttar Pradesh 282001, India",
+    "phone": "+91 93554 44126",
+    "website": "https://www.foxosohotels.com/taj-mahal-view-hotels-agra/agra-hotels",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi9cdho5mxAcSjhaqAi3yt2rPKNOjRBRXKlNHsk8KBoMpjlPMlmZvizkb6Qc_WSs4kaw_SRIepZfO0D_5iDZegjEKJjMFZB3v08SgDG52TYmU34EffsC_U4JTLBJJsIWrhtx9E",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Delhi To Agra Trains | Book From 114 Trains, Timetable, Fare",
+    "https://www.makemytrip.com/railways/delhi-agra-train-tickets.html"
+   ],
+   [
+    "NEW DELHI (NDLS) to AGRA CANTT (AGC) Trains",
+    "https://www.railyatri.in/new-delhi-to-agra-cantt-trains"
+   ],
+   [
+    "Delhi to Agra Flight",
+    "https://www.makemytrip.com/flights/new_delhi-agra-cheap-airtickets.html"
+   ],
+   [
+    "Delhi to Agra Air Distance: Km & Miles - Flights",
+    "https://www.easemytrip.com/flights/distance-delhi-del-to-agra-agr/"
+   ],
+   [
+    "Delhi to Agra Bus from ₹190",
+    "https://www.uber.com/in/en/r/intercity/new-delhi-new-delhi-to-agra-uttar-pradesh/bus/"
+   ],
+   [
+    "Delhi to Agra Bus - Book from 770 Buses, Get Up To ₹500 Off",
+    "https://www.redbus.in/bus-tickets/delhi-to-agra"
+   ],
+   [
+    "Vehicle Rental Price List of GO to Ride Taxi in Bain Bazar, ...",
+    "https://www.justdial.com/Agra/GO-to-Ride-Taxi-Near-Ganpati-City-Bankey-Bihari-Dham-Colony-Bain-Bazar/0562PX562-X562-261010181355-D6L2_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Vehicle Rental, Van Hire in Agra",
+    "https://dir.indiamart.com/agra/vehicle-rental-services.html?biz=40"
+   ],
+   [
+    "Taj Mahotsav Agra",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/taj-mahotsav-agra"
+   ],
+   [
+    "Taj Mahotsav official website:: A festival of Art, Craft, Culture ...",
+    "https://www.tajmahotsav.org/"
+   ],
+   [
+    "Visiting Hours",
+    "https://www.tajmahal.gov.in/visiting-hours.aspx"
+   ],
+   [
+    "Agra Fort Timings & Ticket Price 2026-27: Fees, Friday Rate",
+    "https://suzutravels.com/agra-fort-timings/?srsltid=AY6E962UJ131XVcNszQ02J_MCzeu65B0FncBFObD9yvXJiVbFlw4GEL_"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "12770"
+   ]
+  },
+  "road_km": 236
+ }
+}

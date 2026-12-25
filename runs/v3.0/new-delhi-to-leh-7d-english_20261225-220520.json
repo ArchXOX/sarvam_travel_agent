@@ -1,0 +1,1314 @@
+{
+ "case": "New Delhi to Leh 7d English",
+ "version": "v3.0",
+ "at": "2026-12-25T22:05:20",
+ "ok": true,
+ "seconds": 6.3,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 2,
+  "far_meals": 4,
+  "idle_gaps": 4,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"The Grand Dragon Ladakh\", \"P. Namgyal Road, Sheynam, Leh, Union Territory of Ladakh, Ladakh 194101\", \"Refined hotel with airy rooms & suites, some with mountain views, plus restaurants & a casual cafe.\"], [\"The Bodhi Tree Ladakh\", \"Upper Karzoo, Union Territory of, Leh, Ladakh 194101\", \"Upscale hotel featuring airy rooms with mountain views, plus a refined restaurant & a garden.\"], [\"Dolkhar Resort\", \"Lower Tukcha Rd, opposite Community Hall, Leh, Ladakh 194101\", \"\"], [\"The Indus Valley\", \"Library Rd, Leh, Ladakh 194101\", \"Down-to-earth hotel offering 3 restaurants, billiards & a fitness centre, plus mountain views.\"], [\"Pal Hotel\", \"Tukcha, Upper Tukcha Rd, Leh, Ladakh 194101\", \"\"], [\"The Abduz\", \"Old Road Sheynam, Leh, Jammu and Kashmir 194101\", \"Refined lodging in a polished hotel with a restaurant & a patisserie, plus a gym & valet parking.\"], [\"The Zen Ladakh - Best Hotels In Leh |Centrally Heated 5 Star Super Dlx Hotel.\", \"Sheldan, Fort Rd, Leh, Ladakh 194101\", \"Modern quarters with mountain views in an unassuming hotel offering dining, a pool & a health club.\"], [\"CHOSPA HOTEL\", \"Old Road, Leh, Ladakh 194101\", \"\"], [\"Hotel Padma Ladakh\", \"Library Rd, Shenam, Leh, Ladakh 194101\", \"Laid-back hotel offering cosy rooms with balconies & mountain views, plus gardens & rooftop dining.\"], [\"Hotel The Kaal, Leh, Ladakh\", \"Skara Rd, Leh, Ladakh 194101\", \"Airy rooms & suites in a refined hotel featuring dining & a courtyard garden, plus yoga classes.\"], [\"Hotel Gyalpo Residency - A Mountain View Luxury Hotel in Leh\", \"Skara Rd, Leh, Ladakh 194101\", \"\"], [\"Le Mentok Wellness Resort\", \"Spituk-Choglamsar Rd, Agling, Leh, Spituk, Ladakh 194101\", \"\"], [\"TSOKAR Retreat\", \"Upper Tukcha Rd, Malpak, Leh, Jammu and Kashmir 194101\", \"\"], [\"The Gawaling Ladakh\", \"Upper tukcha road, lower, Changspa Rd, Leh, Ladakh 194101\", \"\"], [\"Lakrook boutique stay\", \"Fort Rd, Leh, Ladakh 194101\", \"\"], [\"Hotel Rewa Ladakh\", \"Skara Rd, opposite Ladakh Public School, Leh, Ladakh 194101\", \"\"], [\"Hotel Ladakh Heights\", \"65, Gonpa Gangles Road, Leh, Ladakh 194101\", \"\"], [\"Hotel Caravan Centre, Leh-Ladakh\", \"Airport Road, Skara Rd, Leh, Ladakh 194101\", \"Warm quarters, some with balconies, in a classic hotel offering buffet dining & free breakfast.\"], [\"Hotel Royal Ladakh - Deluxe Hotel in Ladakh\", \"Upper Karzu, Yourtong Road, Sanker, Leh, Jammu and Kashmir 194101\", \"Warmly furnished rooms in a casual hotel featuring mountain views, a restaurant & a garden.\"], [\"Himalayan Retreat karzoo\", \"karzoo karzoo, Ladakh 194101\", \"\"], [\"The Grand Dragon Ladakh\", \"P. Namgyal Road, Sheynam, Leh, Union Territory of Ladakh, Ladakh 194101\", \"Refined hotel with airy rooms & suites, some with mountain views, plus restaurants & a casual cafe.\"], [\"Dolkhar Resort\", \"Lower Tukcha Rd, opposite Community Hall, Leh, Ladakh 194101\", \"\"], [\"The Bodhi Tree Ladakh\", \"Upper Karzoo, Union Territory of, Leh, Ladakh 194101\", \"Upscale hotel featuring airy rooms with mountain views, plus a refined restaurant & a garden.\"], [\"The Zen Ladakh - Best Hotels In Leh |Centrally Heated 5 Star Super Dlx Hotel.\", \"Sheldan, Fort Rd, Leh, Ladakh 194101\", \"Modern quarters with mountain views in an unassuming hotel offering dining, a pool & a health club.\"], [\"Le Mentok Wellness Resort\", \"Spituk-Choglamsar Rd, Agling, Leh, Spituk, Ladakh 194101\", \"\"], [\"The Indus Valley\", \"Library Rd, Leh, Ladakh 194101\", \"Down-to-earth hotel offering 3 restaurants, billiards & a fitness centre, plus mountain views.\"], [\"Pal Hotel\", \"Tukcha, Upper Tukcha Rd, Leh, Ladakh 194101\", \"\"], [\"The Abduz\", \"Old Road Sheynam, Leh, Jammu and Kashmir 194101\", \"Refined lodging in a polished hotel with a restaurant & a patisserie, plus a gym & valet parking.\"], [\"CHOSPA HOTEL\", \"Old Road, Leh, Ladakh 194101\", \"\"], [\"Hotel Gyalpo Residency - A Mountain View Luxury Hotel in Leh\", \"Skara Rd, Leh, Ladakh 194101\", \"\"], [\"Hotel Padma Ladakh\", \"Library Rd, Shenam, Leh, Ladakh 194101\", \"Laid-back hotel offering cosy rooms with balconies & mountain views, plus gardens & rooftop dining.\"], [\"TSOKAR Retreat\", \"Upper Tukcha Rd, Malpak, Leh, Jammu and Kashmir 194101\", \"\"], [\"Hotel The Kaal, Leh, Ladakh\", \"Skara Rd, Leh, Ladakh 194101\", \"Airy rooms & suites in a refined hotel featuring dining & a courtyard garden, plus yoga classes.\"], [\"Hotel Ladakh Heights\", \"65, Gonpa Gangles Road, Leh, Ladakh 194101\", \"\"], [\"Raks Resort and retreats\", \"shanti stupa, Road, Yurtung, Leh, Ladakh 194101\", \"\"], [\"Hotel Shambhala Resort - 3 Star Hotels In Ladakh\", \"Near Zorawar Fort, Skara Leh Jammu and Kashmir, 194101\", \"Laid-back hotel in an apple orchard offering a garden & a restaurant, plus meeting space.\"], [\"The Gawaling Ladakh\", \"Upper tukcha road, lower, Changspa Rd, Leh, Ladakh 194101\", \"\"], [\"Lakrook boutique stay\", \"Fort Rd, Leh, Ladakh 194101\", \"\"], [\"Himalayan Retreat karzoo\", \"karzoo karzoo, Ladakh 194101\", \"\"], [\"Hotel Royal Ladakh - Deluxe Hotel in Ladakh\", \"Upper Karzu, Yourtong Road, Sanker, Leh, Jammu and Kashmir 194101\", \"Warmly furnished rooms in a casual hotel featuring mountain views, a restaurant & a garden.\"], [\"Tsas by Dolkhar\", \"Lower Tukcha Rd, Leh, Ladakh 194101\", \"\"], [\"Tsaa®️ (Multi Cuisine Restaurant)\", \"SPITUK GONPA COMPLEX, SHAGARAN MAIN MARKET, Leh, Ladakh 194101\", \"\"], [\"FoodyPi\", \"Second floor, Taru Namgail Complex, near main petrol pump, Leh, Ladakh 194101\", \"\"], [\"LEHVENDA RESTAURANT & CAFE\", \"SKARA MAIN MARKET, Skara Rd, Leh, Ladakh 194101\", \"\"], [\"Khanaval by Rover's Den\", \"1st floor, Airtel gallery building, main market, Leh, Ladakh 194101\", \"\"], [\"The Yeti Kitchen\", \"Chubi Road, next to Horpo hotel, Leh, Ladakh 194101\", \"\"], [\"LEHVENDA CAFE\", \"2nd Floor, Mengon Shopping Complex, Main Bazaar Rd, Leh, Ladakh 194101\", \"\"], [\"SKY WOK RESTAURANT\", \"Main Bazaar Rd, near SBI, Leh, 194101\", \"\"], [\"THE RAJASTHANI KITCHEN (PURE VEG)\", \"SHOP NO 02, HOTEL YAKTAIL, Fort Rd, Leh, Ladakh 194101\", \"\"], [\"Taste of Tibet\", \"near chubi petrol pump, chubi, Leh, Ladakh 194101\", \"\"], [\"Saigon BBQ & Hotpot in Ladakh\", \"Goba Skalzang, Fort Rd, opp. of lumbini hotel, Leh, Ladakh 194101\", \"\"], [\"GRAND CHEF SUSHIL KITCHEN\", \"Changspa Rd, Leh, Ladakh 194101\", \"\"], [\"Open SKY Cafe Bar & Restaurant serving authentic Naga cuisine\", \"First Floor, Open Sky Cafe & Restaurant, Raku Complex, Fort Rd, Leh, Ladakh 194101\", \"\"], [\"HAPPY LEH\", \"Airport Road, opp. Tourist Reception Center, Leh, Ladakh 194101\", \"\"], [\"CHIMATH TIBETAN KITCHEN\", \"2nd floor, Mangon Complex, Leh main market, opposite Lehvenda Cafe, Leh, Ladakh 194101\", \"\"], [\"Willow Kitchen and Bar\", \"Chulli Bagh, Stok, Ladakh 194104\", \"\"], [\"Browns Bakery Cafe Kitchen\", \"Caravan Complex, GH Road, Skara Rd, below Bank of India, Leh, Ladakh 194101\", \"\"], [\"De Khambir\", \"Zangsti Rd, Leh, 194101\", \"\"], [\"Nathu's( Pure Vegetarian Restaurant)\", \"13-16, 1 st floor, Himalayan Complex, Main Market, Leh, Ladakh 194104\", \"\"], [\"Chopsticks Noodle Bar\", \"5H7J+JXV, Raku Complex Fort Road, 194101\", \"\"], [\"Leh Cafe, restaurant and cafe\", \"Main market road, opp. SBI bank, Leh, Ladakh 194101\", \"\"], [\"LEHVENDA CAFE\", \"2nd Floor, Mengon Shopping Complex, Main Bazaar Rd, Leh, Ladakh 194101\", \"\"], [\"Cafe De Muse, Leh, Ladakh\", \"Skara Rd, near Hotel Ladakh Imperial, Leh, Ladakh 194101\", \"\"], [\"LEHVENDA RESTAURANT & CAFE\", \"SKARA MAIN MARKET, Skara Rd, Leh, Ladakh 194101\", \"\"], [\"Naas Cafe\", \"Main Bazaar Rd, near Soma Gompa, Leh, Ladakh 194101\", \"\"], [\"Tsaa®️ (Multi Cuisine Restaurant)\", \"SPITUK GONPA COMPLEX, SHAGARAN MAIN MARKET, Leh, Ladakh 194101\", \"\"], [\"Tsas by Dolkhar\", \"Lower Tukcha Rd, Leh, Ladakh 194101\", \"\"], [\"FoodyPi\", \"Second floor, Taru Namgail Complex, near main petrol pump, Leh, Ladakh 194101\", \"\"], [\"Wanderers Terrace & Cafe - Leh\", \"3rd Floor, Tsewang Phuntsog Building Main Bazaar Road Leh Jammu and Kashmir, 194101\", \"\"], [\"Browns Bakery Cafe Kitchen\", \"Caravan Complex, GH Road, Skara Rd, below Bank of India, Leh, Ladakh 194101\", \"\"], [\"Crafty Beanz cafe and roastery\", \"5H5J+7C, Old road, Leh, Ladakh 194101\", \"\"], [\"Metta Cafe\", \"palace road, near jama masjid, inside old town market, Leh, Ladakh 194101\", \"\"], [\"The Tibetan Kitchen\", \"Fort Rd, Leh, Ladakh 194101\", \"\"], [\"Osey Cafe\", \"Shagaran Complex, near JKbank main branch, Leh, Ladakh 194101\", \"\"], [\"Lamayuru Restaurant\", \"Fort Rd, behind yak tail hotel, Leh, Ladakh 194101\", \"\"], [\"Lchangma cafe\", \"Sankar Rd, near chubi Hp Petrol Pump, Leh, Ladakh 194101\", \"\"], [\"Manna Cafe\", \"1st and 2nd floor, Main Market, above Samsara Travels, opposite Jama Masjid, Leh, Ladakh 194101\", \"\"], [\"Leh Town Cafe - Best Cafe in Leh Ladakh\", \"Fort Rd, below Hotel Lumbini, Leh, Ladakh 194101\", \"\"], [\"The Black-Necked Crane Restaurant\", \"Leh, Ladakh 194101\", \"\"], [\"Zula Cafe\", \"Changspa Rd, near Mogol Hotel, Leh, Ladakh 194101\", \"\"], [\"Leh Palace\", \"Namgyal Hill Leh Jammu and Kashmir, 194101\", \"Former royal palace situated on top of a mountain, accessible by hike with picturesque city views.\"], [\"Shanti Stupa\", \"Leh, Ladakh 194101\", \"Remote place of worship with a large golden statue of the Buddha, opened in 1991.\"], [\"Hemis National Park\", \"Leh, District Ladakh 194101\", \"The incredibly rare snow leopard calls this protected mountain region its home.\"], [\"Lamayuru Monastery\", \"7QMF+6J9, B.P.O Khaltse, Ladakh, Leh, Jammu and Kashmir 194106\", \"Monastery dating to the 11th century, located on a scenic hilltop & site of occasional festivals.\"], [\"Hall of Fame, Leh\", \"Leh, Ladakh 194101\", \"Run by the Indian Army, this museum/war memorial houses weapons, history exhibits & a souvenir shop.\"], [\"Zorawar Fort\", \"Zorawar Fort, Skara Rd, Leh, 194101\", \"\"], [\"Ladakh Selfie Point\", \"5H7P+F58, Leh, 194101\", \"\"], [\"Best Tour Operator\", \"Upper Tukcha Rd, Leh, Ladakh 194101\", \"\"], [\"Thiksey Monastery\", \"Thiksey, Ladakh 194201\", \"Large hilltop monastery from the mid 1400s, with temples, a nunnery & a variety of Buddhist art.\"], [\"Umling La\", \"Chisumle Road, Demchok, Ladakh 194202\", \"\"], [\"Spituk Monastery\", \"4GGG+5C9, Leh, Ladakh 194101\", \"\"], [\"Bird Statue\", \"Main market, opposite Taxi Stand, near wine shop, Leh, 194101\", \"\"], [\"हेमिस गोम्पा\", \"Hemis 194201\", \"Tibetan Buddhist monastery on a secluded hill with prayer rooms, a museum & a festival every June.\"], [\"Central Asian Museum\", \"5H8P+523, Main Bazaar Rd, Leh, Ladakh 194101\", \"Opened in 2011, this compact museum features exhibits on the history of Central Asian trade.\"], [\"Visit Ladakh\", \"Yaksha Guest House Changspa Rd Leh Jammu and Kashmir, 194101\", \"\"], [\"Leh Main Market\", \"1st floor, Akbar Shopping Complex, Super Market, Leh, Ladakh 194101\", \"\"], [\"Sangam View Point\", \"NH1, 194107\", \"\"], [\"Tour in leh Ladakh\", \"Skalzangling Kushok bakula rinpochee airport road, Leh, Ladakh 194101\", \"\"], [\"Active Adventures\", \"Hemis Complex Zangsti Uper Tukcha Road Leh Ladakh, Jammu, and Kashmir 194101\", \"\"], [\"Stok Museum\", \"Stok, Ladakh 194104\", \"\"], [\"Leh Palace\", \"Namgyal Hill Leh Jammu and Kashmir, 194101\", \"Former royal palace situated on top of a mountain, accessible by hike with picturesque city views.\"], [\"Shanti Stupa\", \"Leh, Ladakh 194101\", \"Remote place of worship with a large golden statue of the Buddha, opened in 1991.\"], [\"Shey Palace Ladakh\", \"Manali - Leh Hwy, near Shey Palace, Shey, Ladakh 194201\", \"Serene, 17th-century monastery complex with panoramic views & annual cultural events.\"], [\"Offside cafe\", \"Ladakh union territory, Spituk bug near Spituk Gonpa, Leh, Jammu and Kashmir 194101\", \"Ancient Buddhist monastery on a hilltop, with large idols & sweeping views of stark mountains.\"], [\"Hall of Fame, Leh\", \"Leh, Ladakh 194101\", \"Run by the Indian Army, this museum/war memorial houses weapons, history exhibits & a souvenir shop.\"], [\"Spituk Monastery\", \"4GGG+5C9, Leh, Ladakh 194101\", \"\"], [\"Thiksey Monastery\", \"Thiksey, Ladakh 194201\", \"Large hilltop monastery from the mid 1400s, with temples, a nunnery & a variety of Buddhist art.\"], [\"Hemis Monastery Museum\", \"WP63+X4G, Hemis, Ladakh 194201\", \"\"], [\"Lamayuru Monastery\", \"7QMF+6J9, B.P.O Khaltse, Ladakh, Leh, Jammu and Kashmir 194106\", \"Monastery dating to the 11th century, located on a scenic hilltop & site of occasional festivals.\"], [\"Stok Museum\", \"Stok, Ladakh 194104\", \"\"], [\"Central Asian Museum\", \"5H8P+523, Main Bazaar Rd, Leh, Ladakh 194101\", \"Opened in 2011, this compact museum features exhibits on the history of Central Asian trade.\"], [\"Old Castle (Tsemo Hill)\", \"5H8R+W6V, Leh, Ladakh 194101\", \"\"], [\"Sankar Gompa\", \"Sankar Gompa, Leh, 194101\", \"Buddhist monastery complex with an ornate, colorful interior & dramatic mountain views.\"], [\"Tsemo Maitreya Temple\", \"5H8R+X42, Leh, 194101\", \"\"], [\"Zorawar Fort\", \"Zorawar Fort, Skara Rd, Leh, 194101\", \"\"], [\"Namgyal Tsemo Monastery\", \"5H8R+W6V Namgyal Tsemo, Shop, Skalzangling Airport road, Leh, Ladakh 194101\", \"\"], [\"Leh City & Glacier Photography Point\", \"Photography Point, Khardung La Rd, Leh, Ladakh 194101\", \"\"], [\"Leh Museum\", \"3JCM+MPP, Keylong-Leh Rd, Shey, 194201\", \"\"], [\"Moonland Lamayuru\", \"NH1, 194106, Ladakh, 194106\", \"\"], [\"हेमिस गोम्पा\", \"Hemis 194201\", \"Tibetan Buddhist monastery on a secluded hill with prayer rooms, a museum & a festival every June.\"]], [{\"searchParameters\": {\"q\": \"New Delhi to Leh train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Delhi to Leh - Multiple Options To Reach By Flight, Train, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/delhi-leh.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › delhi-leh\", \"snippet\": \"The journey takes approximately. Leh from Delhi is by Train, Flight Via Mohali. The journey takes approximately 7 hours and is ideal for those travelling on a ...\", \"position\": 1}, {\"title\": \"New Delhi to Leh - 4 ways to travel via plane, bus, night ...\", \"link\": \"https://www.rome2rio.com/s/New-Delhi/Leh\", \"displayedLink\": \"https://www.rome2rio.com › New-Delhi › Leh\", \"snippet\": \"The cheapest way to get from New Delhi to Leh costs only $43, and the quickest way takes just 2¾ hours. Find the travel option that best suits you.\", \"position\": 2}, {\"title\": \"Delhi to Ladi Trains - Book from 15 Trains\", \"link\": \"https://www.goibibo.com/trains/delhi-to-ladi-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 22824 - BBS TEJAS RAJ is the quickest option, taking just 15 hrs 18 mins ; it departs from New Delhi Railway Station(NDLS) at 05:00 PM. For early travelers, ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 3}, {\"title\": \"Every Possible Way To Reach Ladakh From Delhi\", \"link\": \"https://www.treebo.com/blog/how-to-reach-leh-ladakh-from-delhi/\", \"displayedLink\": \"https://www.treebo.com › Home\", \"snippet\": \"You cannot reach Ladakh directly by train as there is no train station in Ladakh. The nearest train station from Ladakh is Jammu. The quickest ...\", \"date\": \"17 Jun 2025\", \"position\": 4}, {\"title\": \"IRCTC Tourism Tour Packages | Book Package Online\", \"link\": \"https://irctctourism.com/pacakage_description?packageCode=EHA042D\", \"displayedLink\": \"https://irctctourism.com › pacakage_description\", \"snippet\": \"This Summer IRCTC launches Fixed Departure Tours to Ladakh. In the tour duration of 06 nights and 07 days we will take you to the Sham Valley, Leh, Nubra, ...\", \"position\": 5}, {\"title\": \"How to Go to Leh Ladakh from Delhi: A Complete Guide\", \"link\": \"https://voyagersbeat.com/blogs/post/how-to-go-to-leh-ladakh-from-delhi-a-complete-guide\", \"displayedLink\": \"https://voyagersbeat.com › blogs › post › how-to-go-to...\", \"snippet\": \"20 minutes. Overnight trains are available from Delhi to Jammu. Travel time is around 8 to 10 hours. can take around 15 to 18 hours, with stops.\", \"date\": \"28 Apr 2025\", \"position\": 6}, {\"title\": \"NEW DELHI (NDLS) to KOLKATA SEALDAH (SDAH) Trains\", \"link\": \"https://www.railyatri.in/new-delhi-to-kolkata-sealdah-trains\", \"displayedLink\": \"https://www.railyatri.in › new-delhi-to-kolkata-sealdah-t...\", \"snippet\": \"The first train from New Delhi to Kolkata Sealdah leaves at 05:15 hrs from New Delhi. Train Status Duration 12302 New Delhi - Howrah Rajdhani Express (Via Gaya ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 7}, {\"title\": \"Distance Between Delhi to Leh Is 1023 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-delhi-to-leh.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"(12549) New Delhi - Jammu Tawi 12549 Train Route. 08:02. 17:43. MTWTFSS; 09:41. durg jammu tawi settigunta express (12549) New Delhi - Jammu Tawi Train Route MT ...\", \"position\": 8}, {\"title\": \"How to Reach Ladakh - By Bus, By Train, By Air, By Bike\", \"link\": \"https://www.lehladakhtourism.com/how-to-reach-ladakh/\", \"displayedLink\": \"https://www.lehladakhtourism.com › how-to-reach-ladakh\", \"snippet\": \"Regular flight from Delhi to Leh and return ( One hour and 10 minutes only ). Delhi to Leh only 4 flights are operational By Train Chandigarh is the last ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"New Delhi to Leh flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Delhi to Leh Flight\", \"link\": \"https://www.makemytrip.com/flights/new_delhi-leh-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Book cheap flights from Delhi to Leh fares starting from ₹ 4406, with around 7 flights available every day. The fastest flight takes approximately 1h 15m, ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Flight tickets from Delhi Indira Gandhi International (DEL) ...\", \"link\": \"https://www.skyscanner.co.in/routes/del/ixl/delhi-indira-gandhi-international-to-leh.html\", \"displayedLink\": \"https://www.skyscanner.co.in › routes › del › ixl › delhi...\", \"snippet\": \"1 hour and 30 minutes is the average flight time from Delhi Indira Gandhi International to Leh. Which airlines fly direct from Delhi Indira ...\", \"position\": 2}, {\"title\": \"Delhi to Leh Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/delhi-to-leh-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Delhi to Leh flight duration ;. 1h 15m (for direct flights) ; Delhi to Leh flights : 4 (*daily frequency varies) ; Delhi to Leh Flight Ticket Price : Economy ...\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 3}, {\"title\": \"Delhi to Leh Air Distance: Km & Miles - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-delhi-del-to-leh-ixl/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Delhi To Leh Flight Distance, 620 Km. Delhi To Leh Flight Time, 1h 24m (For Direct Flights). Delhi To Leh Flight Cheapest Price, ₹ 4083 *Prices May Vary ...\", \"position\": 4}, {\"title\": \"Delhi to Leh Flight\", \"link\": \"https://www.goibibo.com/flights/delhi-to-leh-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The fastest flight takes 1h 15m, with fares starting at ₹8243. Two aspects require particular attention when planning this journey. Flights arriving in Leh ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 5}, {\"title\": \"Delhi to Leh Flights\", \"link\": \"https://www.goindigo.in/domestic-flights/delhi-to-leh-flights.html\", \"displayedLink\": \"https://www.goindigo.in › Flights › Domestic Flights\", \"snippet\": \"Delhi to Leh flight offered by IndiGo is of 1 hour 35 minutes and is one of the shortest and most comfortable flights. What are some of the objects that I ...\", \"position\": 6}, {\"title\": \"Delhi to Leh Flight: Winter Fares, Time and Airlines\", \"link\": \"https://www.happyfares.in/blog/delhi-to-leh-ladakh-flights-guide-2026/\", \"displayedLink\": \"https://www.happyfares.in › Home › Uncategorized\", \"snippet\": \"A Delhi to Leh flight in January 2027 costs about ₹4300 one way, and about ₹9000 in February. The flight takes about 1 hour 15 minutes to 1 hour 40 minutes ...\", \"position\": 7}, {\"title\": \"New Delhi to Leh Distance - 620 km, Flight, Road\", \"link\": \"https://www.ixigo.com/flights/new-delhi-del-to-leh-ixl-distance\", \"displayedLink\": \"https://www.ixigo.com › Flights\", \"snippet\": \"Flight fares start as low as ₹22,437, Direct flights from New Delhi to Leh typically take around 1h 25m. New Delhi to Leh flight fares start from as low as ₹22 ...\", \"rating\": 4.8, \"ratingCount\": 168413, \"position\": 8}, {\"title\": \"Delhi to Leh Flight Schedule & Timings Today\", \"link\": \"https://www.airindia.com/en-in/delhi-to-leh-flight-schedule\", \"displayedLink\": \"https://www.airindia.com › ... › Flights From Delhi\", \"snippet\": \"First Flight From Delhi To Leh ; First Flight Fare (Lowest in 7 Days)INR 14,061 ; Average Flying Time1h 15m ; Flight NumberAI 2463 ; Date & Time24 ...\", \"date\": \"8 hours ago\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"New Delhi to Leh bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Delhi to Leh(Ladakh) Bus - Book from 1 Buses, Get Up To ...\", \"link\": \"https://www.redbus.in/bus-tickets/delhi-to-leh-ladakh\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"hrs 50 mins. Ticket prices start at INR 1771 and go up to INR 1771.00, depending on the bus type and the booking date. The road distance is about 1019 kms.\", \"position\": 1}, {\"title\": \"Leh Bus Service from Delhi, Manali and Keylong 2024\", \"link\": \"https://travellingslacker.com/leh-bus-service-delhi-manali/\", \"displayedLink\": \"https://travellingslacker.com › Indian Himalayas\", \"snippet\": \"HRTC bus service from Delhi to Leh covers around 1072 KMs. 5000 meter+ passes. It takes two days, including an overnight ride on the first night\", \"position\": 2}, {\"title\": \"DELHI TO LEH HRTC bus - 2025 Complete Information\", \"link\": \"https://www.youtube.com/watch?v=9H0BHQZkY6U\", \"displayedLink\": \"3.2L+ views  ·  1 year ago\", \"snippet\": \"This 32-hour journey covers 981 km. Duration: ~32 hours 🎫 Fare: ₹1827 🗓️ Operational: June to September every year. Distance: 981 km Major stops ...\", \"date\": \"1 year ago\", \"position\": 3}, {\"title\": \"New Delhi to Leh - 4 ways to travel via plane, bus, night ...\", \"link\": \"https://www.rome2rio.com/s/New-Delhi/Leh\", \"displayedLink\": \"https://www.rome2rio.com › New-Delhi › Leh\", \"snippet\": \"The cheapest way to get from New Delhi to Leh costs only $43, and the quickest way takes just 2¾ hours. The distance between New Delhi and Leh is 646 km. The ...\", \"position\": 4}, {\"title\": \"Delhi to Leh Bus Tickets Booking Online\", \"link\": \"https://www.ixigo.com/buses/delhi-leh-jammuandkashmir-sts\", \"displayedLink\": \"https://www.ixigo.com › delhi-leh-jammuandkashmir-sts\", \"snippet\": \"Bus Ticket fares start from ₹4767, Leh is around 322 km, journey in roughly 4 to 5 hours, fare is Rs 4767 and goes up to Rs 5590, Leh price starts from ₹4767 ...\", \"rating\": 4.8, \"ratingCount\": 298648, \"position\": 5}, {\"title\": \"Distance Between Delhi to Leh Is 1023 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-delhi-to-leh.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Delhi to Leh by Road is, 1023 Kms ; Distance between Delhi to Leh by Flight is, 617 Kms ; Travel Time from Delhi to Leh by Road is, 21:18 hrs.\", \"position\": 6}, {\"title\": \"Delhi to Leh in 1657Rs  Bus Journey Duration Approx. 33 ...\", \"link\": \"https://www.instagram.com/reel/DAKfQ5KSDej/?hl=en\", \"displayedLink\": \"1.3L+ likes  ·  2 years ago\", \"snippet\": \"Delhi to Leh in 1657Rs Bus Journey Duration Approx. 33 Hours Bus Type Non-AC, 3+2 Seating Ticket Fare - Rs 1657 Online. Chandigarh, Mandi, and ...\", \"date\": \"2 years ago\", \"position\": 7}, {\"title\": \"HRTC bus runs on Delhi-Leh route after eight months, 990 KM ...\", \"link\": \"https://www.facebook.com/NewsJLV/posts/hrtc-bus-runs-on-delhi-leh-route-after-eight-months-990-km-journey-fare-rs-1839/1592999026172065/\", \"displayedLink\": \"6 reactions  ·  7 months ago\", \"snippet\": \"HRTC bus runs on Delhi-Leh route after eight months, 990 KM journey fare Rs 1839. Distance: 1026 kms Travel time: 33 hours Fare: ₹1740/- ...\", \"date\": \"7 months ago\", \"position\": 8}, {\"title\": \"Delhi to Leh Ladakh: Distance, Routes, Flight & Bus (2026)\", \"link\": \"https://thetravelstory.net/post/how-to-reach-ladakh-from-delhi\", \"displayedLink\": \"https://thetravelstory.net › post › how-to-reach-ladakh-f...\", \"snippet\": \"Delhi to Leh is 1026 km by road via Manali and 1050 km via Srinagar. Flight takes 1.5 hours. Here is every route compared by cost, time, ...\", \"date\": \"7 Oct 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Leh local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Ladakh taxi rates - 2026: Route-wise - fares and car\", \"link\": \"https://lazyatra.com/blog/ladakh/blog-ladakh-ladakh-taxi-rates/\", \"displayedLink\": \"https://lazyatra.com › Home › Ladakh\", \"snippet\": \"The approximate taxi fare for a premium vehicle is ₹10,470 for a one-day Leh–Pangong–Leh trip and ₹12,464 for a two-day journey. Choosing a ...\", \"date\": \"1 Dec 2026\", \"position\": 1}, {\"title\": \"Leh Taxi & Cab Service 2026 | Ladakh Taxi Union Rate List\", \"link\": \"https://www.travelhimalayas.in/transportation/taxi-rental/316-leh-local-taxi-rates-2015.html\", \"displayedLink\": \"https://www.travelhimalayas.in › ... › Taxi Rental\", \"snippet\": \"Leh taxi service 2026: Ladakh taxi union rates for 118 routes – Nubra 2 days ₹11217, Pangong ₹11841, Leh–Manali ₹24816.\", \"date\": \"6 Nov 2026\", \"position\": 2}, {\"title\": \"Leh Bike Rental Price List & Union Rates [2026-2027]\", \"link\": \"https://rideandfire.in/fleet\", \"displayedLink\": \"https://rideandfire.in › fleet\", \"snippet\": \"Official 2026-2027 Leh bike rental price list and union rates. Bikes from ₹1,500 • Cabs from ₹4,000 Rent - ₹3,500/day RE … ₹2,200/day (New Price) Meteor 350 - ...\", \"position\": 3}, {\"title\": \"Ladakh Trip Cost, Taxi Union & Bike Rental Rules\", \"link\": \"https://makntour.com/guides/ladakh-trip-cost-cab-and-bike-rules/\", \"displayedLink\": \"https://makntour.com › Travel Guides › Ladakh\", \"snippet\": \"Leh bike rentals typically run ₹1,600–₹2,500/day for a Classic 350 and ₹2,500–₹3,500/day for a Himalayan 450, plus a refundable security deposit (usually ₹ ...\", \"position\": 4}, {\"title\": \"Leh-Ladakh Taxi Driver • Tours to Nubra, Pangong, Tso Moriri ...\", \"link\": \"https://www.lehladakhtaxis.com/\", \"displayedLink\": \"https://www.lehladakhtaxis.com\", \"snippet\": \"The taxi rates shown in the tables below are the official taxi rates for the year 2026 ・ ₹ 6,900 ₹ 6,272 ₹ 5,959 ₹ 5,189 ・ ₹ 8,460 Tso Moriri lake (3-day ...\", \"position\": 5}, {\"title\": \"Leh Ladakh Taxi Rates 2025-26 | Union Rate Card\", \"link\": \"https://discoverwithdheeraj.com/leh-ladakh-taxi-rates/\", \"displayedLink\": \"https://discoverwithdheeraj.com › ... › Ladakh\", \"snippet\": \"Quick Answer: Ladakh Taxi Union 2025-26 rates for popular routes (XUV/Innova, base fare): Leh local Rs 2,000-4,000, Pangong 1-day Rs 10,470, Pangong 2-day Rs ...\", \"position\": 6}, {\"title\": \"Vehicle Rental Price List of Ladakh Taxi Booking in Horzey ...\", \"link\": \"https://www.justdial.com/Leh-Ladakh/Ladakh-Taxi-Booking-Horzey/9999P1985-1985-211010224638-H7Z6_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Ladakh Taxi Booking\", \"snippet\": \"Cost of Vehicle on Rent by Ladakh Taxi Booking in Horzey, Leh Ladakh. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and ...\", \"date\": \"1 Nov 2026\", \"rating\": 4.3, \"ratingCount\": 40, \"position\": 7}, {\"title\": \"Bike or Taxi in Leh Ladakh: Compare Riding Experience ...\", \"link\": \"https://www.facebook.com/stanzin.nurboo.547/posts/bike-or-taxi-for-your-ladakh-journey-for-a-leh-ladakh-bike-trip-check-your-ridin/3376100935910095/\", \"displayedLink\": \"3 reactions  ·  4 days ago\", \"snippet\": \"about 10-15% of discount. If renting, ensure good maintenance; Contact us : 8447220341 / 8595871763. You can get about 10-15% of discount\", \"date\": \"4 days ago\", \"position\": 8}, {\"title\": \"Taxi Rental in Leh Ladakh | Affordable Cab Services by ...\", \"link\": \"https://gulliveradventures.com/taxi-rental-in-leh-ladakh-affordable-cab-services-by-gulliver-adventure/\", \"displayedLink\": \"https://gulliveradventures.com › Blog\", \"snippet\": \"Our Taxi Rental Price List (Per Day) ; Dezire (4-Seater Sedan) ? ₹3000 – ₹4000 per day ; Ertiga (6-Seater MUV) ? ₹4000 – ₹5000 per day ; 4×4 ...\", \"date\": \"16 Apr 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Leh festivals events weather in May 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Festivals of Ladakh 2026-2027\", \"link\": \"https://www.ju-lehadventure.com/ladakh-information/festivals-of-ladakh\", \"displayedLink\": \"https://www.ju-lehadventure.com › ladakh-information\", \"snippet\": \"Spituk Gustor is the first festival celebrated in Ladakh after Losar (the New Year). People brave the chilly weather and attend this festival. The main ...\", \"position\": 1}, {\"title\": \"Ladakh in September 2027: Weather, Festival & 7-Day Plan\", \"link\": \"https://suzutravels.com/ladakh-in-september/?srsltid=AY6E9608-sj-e0NhH-8vKdLYYwiboKrvJZ8XBm5uTfdxKs-IHHIhaaPn\", \"displayedLink\": \"https://suzutravels.com › Ladakh\", \"snippet\": \"Ladakh in September: clear skies, Leh averages 23°C by day and 9°C at night, the Ladakh Festival in Leh and fewer crowds; the Manali road ...\", \"date\": \"11 Dec 2026\", \"position\": 2}, {\"title\": \"Monastic Festival Calendar of Ladakh - 2026-2027-2028\", \"link\": \"https://tourism.ladakh.gov.in/pdfs/Monastic-Festival-Calendar.pdf\", \"displayedLink\": \"https://tourism.ladakh.gov.in › pdfs › Monastic-F...\", \"snippet\": \"Leh's festival of purifica- tion where monks per- form rituals to drive away evil spirits and usher in peace. (2026) (2027). (2028). Spituk. Monastery. 16 - 17.\", \"position\": 3}, {\"title\": \"Leh Ladakh in May\", \"link\": \"https://www.thrillophilia.com/ladakh-in-may\", \"displayedLink\": \"https://www.thrillophilia.com › ... › Ladakh\", \"snippet\": \"Leh Ladakh during May experiences mild daytime temperatures ranging from around 15°C to 25°C. The pleasant climate and clear blue skies invite tourists for ...\", \"position\": 4}, {\"title\": \"Best Time to Visit Ladakh: Temperature & Weather 🌡️☀️❄️\", \"link\": \"https://www.lehladakhtaxis.com/practical-info/best-time-to-visit-ladakh-climate-weather\", \"displayedLink\": \"https://www.lehladakhtaxis.com › practical-info › best-ti...\", \"snippet\": \"Ladakh is a high-altitude cold desert with 300 sunny days per year. The best time to visit is summer when temperatures reach 25°C. In winter, -15°C at night ...\", \"position\": 5}, {\"title\": \"Best Time to Visit Ladakh\", \"link\": \"https://www.thomascook.in/india-tourism/best-time-to-visit-ladakh\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"Ladakh Weather in May: May brings the Srinagar-Leh road open, generally. But early-May driving is slow going, slushy from melt, with occasional small landslides ...\", \"position\": 6}, {\"title\": \"Best Time to Visit in Leh | Temperature, Weather & Seasons\", \"link\": \"https://www.makemytrip.com/tripideas/leh/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › Places › Leh\", \"snippet\": \"The best time to visit Leh is between April and June when the weather is pleasant and the days are cool. These months see a high footfall and are considered the ...\", \"position\": 7}, {\"title\": \"Ladakh in May: Weather, Roads and Travel Guide\", \"link\": \"https://ladakhkashmirexpress.com/ladakh-in-may/\", \"displayedLink\": \"https://ladakhkashmirexpress.com › Travel Guides\", \"snippet\": \"Quick answer: May is one of the best months for Ladakh. Leh is pleasant at around 16 °C by day, with cold nights. The Srinagar–Leh road is ...\", \"date\": \"12 Dec 2026\", \"position\": 8}, {\"title\": \"Best Time to Visit Ladakh 2027: Weather & Travel Guide\", \"link\": \"https://exoticindiatourism.com/en/blog/best-time-to-visit-ladakh-2027-weather-seasons-travel-guide\", \"displayedLink\": \"https://exoticindiatourism.com › Home › Blog\", \"snippet\": \"The best time to visit Ladakh generally falls between May and September, when temperatures become more comfortable, major tourist routes become ...\", \"date\": \"4 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Leh attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Leh Palace - Timings, Entry Fee, Best Time to Visit\", \"link\": \"https://vargiskhan.com/log/leh-palace/\", \"displayedLink\": \"https://vargiskhan.com › Home › Leh-Ladakh\", \"snippet\": \"Leh Palace remains open from 8 am to 7 pm on all days, including Sundays. There is an entry fee of Rs. 25 per person to visit Leh Palace for ...\", \"date\": \"26 Apr 2023\", \"position\": 1}, {\"title\": \"Things to Do in Leh: Local Attractions and Day Trips\", \"link\": \"https://www.airasia.com/blog/india/leh/things-to-do-in-leh/\", \"displayedLink\": \"https://www.airasia.com › Home › India › Leh\", \"snippet\": \"Leh Palace, In Leh town, 1 hour ; Shanti Stupa, In Leh town, 1 hour ; Leh Market, In Leh town, 1–2 hours ; Hall of Fame, Excursion, 1–2 hours.\", \"date\": \"30 Nov 2026\", \"position\": 2}, {\"title\": \"Best Places to Visit in Leh Ladakh: 2026 Travel Guide\", \"link\": \"https://travelcoffee.in/blog/best-places-to-visit-in-leh-ladakh\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"The entry fee is currently unclear, as different sources report conflicting information about whether it is free or requires payment.Plan about ...\", \"date\": \"3 Jun 2026\", \"position\": 3}, {\"title\": \"Leh Local Sightseeing: 1–2 Day Itinerary With Timings\", \"link\": \"https://lazyatra.com/blog/ladakh/blog-ladakh-leh-local-sightseeing-itinerary/\", \"displayedLink\": \"https://lazyatra.com › Home › Ladakh\", \"snippet\": \"Travel tip: Confirm current visiting hours and entry charges before your visit, as these details may change.\", \"date\": \"10 Dec 2026\", \"position\": 4}, {\"title\": \"THE 30 BEST Places to Visit in Leh (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297625-Activities-Leh_Leh_District_Ladakh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Leh District › Leh\", \"snippet\": \"Top Attractions in Leh Map 18. Leh Royal Palace 3.5. English from ₹6,854 per adult (price varies by group size) ₹7,425 per adult. Pangong Lake Day Trip\", \"position\": 5}, {\"title\": \"Leh Palace: Fast Track Entry Ticket\", \"link\": \"https://staybook.in/things-to-do/leh-palace-fast-track-entry-ticket\", \"displayedLink\": \"https://staybook.in › things-to-do › leh-palace-fast-track...\", \"snippet\": \"When traveling through , certain monuments and sites may be closed due to religious holidays or national celebrations without prior notice.\", \"position\": 6}, {\"title\": \"Travel Advisory | Ladakh Tourism\", \"link\": \"https://tourism.ladakh.gov.in/advisory\", \"displayedLink\": \"https://tourism.ladakh.gov.in › advisory\", \"snippet\": \"Official travel advisories for Ladakh — travellers to Leh, entry at Shyok Bridge Check Post 7:00 AM – 10:30 AM. All tourists arriving in Leh must undergo at ...\", \"position\": 7}, {\"title\": \"Leh Palace | Leh - What to Expect | Timings | Tips\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/leh-palace\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places to visit in Leh\", \"snippet\": \"The palace is open for the visitors from 7 a.m. to 4 p.m. only. The entry fee is INR 20 per person. best time to be here.\", \"position\": 8}, {\"title\": \"25 Best Things to Do in Ladakh\", \"link\": \"https://beyondwildplaces.com/best-things-to-do-in-ladakh/\", \"displayedLink\": \"https://beyondwildplaces.com › Blog\", \"snippet\": \"Hemis is an hour's drive south from Leh off the Leh-Manali Highway. Entry fee: 100 INR (AU$2). Stok Buddha Statue. What is this? Report Ad ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Delhi",
+   "city": "New Delhi",
+   "dest": "Leh",
+   "lang": "English",
+   "d1": "2027-05-20",
+   "d2": "2027-05-26",
+   "n": 7,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "7-Day Leh Adventure from New Delhi",
+   "summary": "Embark on a 7-day journey from New Delhi to Leh, Ladakh, covering iconic landmarks like Leh Palace, Hall of Fame, Spituk Monastery, Hemis Gompa, Thiksey Monastery, Shanti Stupa, and Sangam View Point. Stay at Hotel Padma Ladakh (Hotel Padma Ladakh) and explore the region's rich culture and stunning landscapes. This trip offers a perfect blend of adventure and tranquility in the high-altitude cold desert.",
+   "why_visit": "Visit Ladakh to witness breathtaking monasteries, ancient forts, and surreal landscapes. Explore Leh Main Market, Central Asian Museum, Zorawar Fort, Hall of Fame, Spituk Monastery, Offside cafe, Shey Palace Ladakh, Stok Museum, Hemis Gompa, Sankar Gompa, Leh City & Glacier Photography Point, Leh Museum, Thiksey Monastery, Shanti Stupa, Sangam View Point, Leh Palace, and Old Castle on Tsemo Hill.",
+   "weather": "Expect mild days between 0°C and 14°C and cool nights near 0°C to 13°C. Light rain is possible, ranging from 0.2mm to 6.0mm on some days. Wear layered clothing, a warm jacket, and waterproof boots. These figures are from last year.",
+   "packing": [
+    "Warm jackets for chilly evenings near 0°C to 13°C.",
+    "Layered thermal wear to adjust between day and night temperatures.",
+    "Waterproof boots to handle light rain and slushy roads.",
+    "Sunscreen and sunglasses for strong high-altitude UV exposure.",
+    "A reusable water bottle to stay hydrated in dry air.",
+    "Personal medications and a basic first-aid kit.",
+    "Daypack for carrying essentials during monastery visits."
+   ],
+   "getting_there": [
+    {
+     "mode": "flight",
+     "option": "flight to Leh Airport then road",
+     "from": "New Delhi",
+     "to": "Leh",
+     "duration": "1h 15m flight + 1h road",
+     "fare": "₹ 4406 per person",
+     "how": "Fly from Delhi to Leh Airport. After landing, take a pre-booked taxi or local cab from Leh Airport to your hotel in Leh. The drive to the city center takes about 30 to 45 minutes depending on traffic."
+    },
+    {
+     "mode": "train",
+     "option": "train to Jammu then road",
+     "from": "New Delhi",
+     "to": "Leh",
+     "duration": "8h to 18h train + 15h road",
+     "fare": "₹ 500 to 1500 per person",
+     "how": "Board an overnight train from New Delhi Railway Station to Jammu. After reaching Jammu, hire a taxi or take a bus to Srinagar, then continue by road to Leh. This long journey requires multiple transfers and takes around 15 to 18 hours by road."
+    }
+   ],
+   "recommended_mode": "Choose the flight option because it is the fastest at around 1h 15m, saving significant time and energy before the high-altitude trek. Road travel is long and tiring.",
+   "return_trip": "Return from Leh to New Delhi on 2027-05-26. You can take a flight back to Delhi or reverse the train and road route via Jammu. Book return tickets in advance for better availability.",
+   "hotel_reason": "Hotel Padma Ladakh (Hotel Padma Ladakh) is chosen for its 4.9 rating and cosy rooms with balconies, mountain views, gardens, and rooftop dining. It offers excellent comfort after long days of sightseeing.",
+   "local_transport": [
+    {
+     "mode": "taxi",
+     "best_for": "Day trips to Nubra, Pangong, and Thiksey",
+     "cost": "₹ 10470 to 12464 per day for a vehicle"
+    },
+    {
+     "mode": "bike",
+     "best_for": "Independent exploration of Leh city",
+     "cost": "₹ 1500 to 3500 per day"
+    },
+    {
+     "mode": "local bus",
+     "best_for": "Budget travel within Leh",
+     "cost": "₹ 50 to 150 per ride"
+    }
+   ],
+   "costs": [
+    {
+     "item": "flight",
+     "amount": 4406,
+     "for travel both ways": true,
+     "stay": false,
+     "food": false,
+     "local transport": false,
+     "entry fees": false
+    },
+    {
+     "item": "train",
+     "amount": 1000,
+     "for travel both ways": true,
+     "stay": false,
+     "food": false,
+     "local transport": false,
+     "entry fees": false
+    },
+    {
+     "item": "hotel",
+     "amount": 6000,
+     "for travel both ways": false,
+     "stay": true,
+     "food": false,
+     "local transport": false,
+     "entry fees": false
+    },
+    {
+     "item": "food",
+     "amount": 3500,
+     "for travel both ways": false,
+     "stay": false,
+     "food": true,
+     "local transport": false,
+     "entry fees": false
+    },
+    {
+     "item": "local transport",
+     "amount": 11000,
+     "for travel both ways": false,
+     "stay": false,
+     "food": false,
+     "local transport": true,
+     "entry fees": false
+    }
+   ],
+   "festivals": "In May, you may catch early preparations for the Losar New Year. The Spituk Gustor festival usually follows Losar, featuring vibrant monastic rituals and mask dances to drive away evil spirits. Check exact dates as they vary yearly.",
+   "tips": [
+    "Carry cash as ATMs in Leh can run dry.",
+    "Drink plenty of water to avoid altitude sickness.",
+    "Wear sunscreen and a hat due to strong UV rays.",
+    "Respect monastery dress codes by covering shoulders and legs.",
+    "Start sightseeing slowly to acclimatize to the high altitude.",
+    "Check road conditions early in May as snow may still linger."
+   ]
+  },
+  "days": [
+   {
+    "title": "Arrival and Leh Town Exploration",
+    "note": "After a long travel day, enjoy a peaceful evening at the hotel before a hearty dinner. Stay warm as temperatures can drop to around 2°C.",
+    "cost": "approx. ₹1500 - ₹2500 per person",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Hotel Padma Ladakh",
+      "name": "Hotel Padma Ladakh (Hotel Padma Ladakh)",
+      "activity": "Arrive at your laid-back retreat after the long journey from New Delhi. Check in, relax on your balcony, and soak in the mountain views and gardens. This is the perfect place to unwind after traveling.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Ask the front desk for warm water and a quick rest before heading out to explore the town.",
+      "rating": 4.9,
+      "ratingCount": 2195,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Tsaa®️ (Multi Cuisine Restaurant)",
+      "name": "Tsaa®️ (Tsaa Multi Cuisine Restaurant)",
+      "activity": "Enjoy a satisfying lunch at this highly-rated Indian restaurant. It is a great way to refuel with familiar flavors after your long travel day. The cozy setting helps you settle into Leh.",
+      "travel": "0.5 km, about 10 min by taxi or auto from Hotel Padma Ladakh.",
+      "dish": "Veg: Dal Makhani, Paneer Tikka. Non-Veg: Chicken Curry, Tandoori Chicken.",
+      "price": "approx. ₹300 - ₹500 per person",
+      "fee": "",
+      "tip": "Order extra bread and rice to share, as portions are generous and filling.",
+      "rating": 4.7,
+      "ratingCount": 933,
+      "hr": "12–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 80,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Leh Main Market",
+      "name": "Leh Main Market (Leh Main Market)",
+      "activity": "Stroll through the bustling Leh Main Market to experience local life. Browse handicrafts, spices, and warm clothing. It is worth visiting to get a feel for the vibrant culture of the region.",
+      "travel": "0.5 km, about 10 min by taxi or auto from Tsaa®️.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Bargain politely for souvenirs and keep small change handy for quick purchases.",
+      "rating": 4.6,
+      "ratingCount": 6958,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:05 PM",
+      "start": 965,
+      "dur": 80,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Central Asian Museum",
+      "name": "Central Asian Museum (Central Asian Museum)",
+      "activity": "Visit this compact museum opened in 2011 to learn about the history of Central Asian trade. The exhibits offer fascinating insights into ancient routes and cultural exchanges. It is a short but enriching stop.",
+      "travel": "0.5 km, about 10 min by taxi or auto from Leh Main Market.",
+      "dish": "",
+      "price": "",
+      "fee": "approx. ₹50 - ₹100 per person, check at the gate for exact current rates",
+      "tip": "Take your time reading the displays about trade routes and historical artifacts.",
+      "rating": 4.6,
+      "ratingCount": 265,
+      "hr": "10 AM–6:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:35 PM",
+      "start": 1055,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Hotel Padma Ladakh",
+      "name": "Hotel Padma Ladakh (Hotel Padma Ladakh)",
+      "activity": "Return to the hotel to rest and recover from the journey. Enjoy the gardens and rooftop dining area. This downtime is essential to adjust to the high altitude comfortably.",
+      "travel": "1.0 km, about 10 min by taxi or auto from Central Asian Museum.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Stay hydrated with water and avoid heavy exertion to help with altitude acclimatization.",
+      "rating": 4.9,
+      "ratingCount": 2195,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "The Black-Necked Crane Restaurant",
+      "name": "The Black-Necked Crane Restaurant (The Black-Necked Crane Restaurant)",
+      "activity": "Have dinner at this top-rated restaurant known for its excellent service and ambiance. It is a lovely way to end your first day in Leh with a warm meal and good company.",
+      "travel": "0.5 km, about 10 min by taxi or auto from Hotel Padma Ladakh.",
+      "dish": "Veg: Veg Thali, Dal Roti. Non-Veg: Butter Chicken, Lamb Rogan Josh.",
+      "price": "approx. ₹400 - ₹700 per person",
+      "fee": "",
+      "tip": "Reserve a window seat if available to enjoy the evening mountain views.",
+      "rating": 4.9,
+      "ratingCount": 359,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Historic Forts, Museums and Monasteries in Leh",
+    "note": "After a full day of exploring forts and monasteries, enjoy a relaxed dinner at the cafe. The weather may bring light rain, so keep a jacket handy.",
+    "cost": "Approx ₹2,500 to ₹4,000 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Tsas by Dolkhar",
+      "name": "Tsas by Dolkhar (Tsas by Dolkhar)",
+      "activity": "Enjoy a hearty morning meal at this cozy restaurant known for local Ladakhi flavours. It is a great way to fuel up before a full day of sightseeing around Leh. The warm hospitality and simple setting make it a pleasant start to your itinerary.",
+      "travel": "From your hotel in Leh, take a short taxi or auto ride of about 1.0 km, which takes roughly 10 minutes. The approximate fare is ₹200 to ₹400.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Try to arrive a few minutes early to secure a good table with a view.",
+      "rating": 4.7,
+      "ratingCount": 1050,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 105,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Zorawar Fort",
+      "name": "Zorawar Fort (Zorawar Fort)",
+      "activity": "Explore this historic military fort situated on a hill offering commanding views of the Indus River and the town. It provides insight into the region's martial history and is worth visiting for the peaceful atmosphere and panoramic scenery.",
+      "travel": "From Tsas by Dolkhar, travel about 1.0 km by taxi or auto in roughly 10 minutes. The approximate fare is ₹150 to ₹300.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Wear comfortable walking shoes as the fort grounds include uneven terrain.",
+      "rating": 4.1,
+      "ratingCount": 1088,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:20 AM",
+      "start": 680,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Hall of Fame, Leh",
+      "name": "Hall of Fame, Leh (Hall of Fame, Leh)",
+      "activity": "Visit this museum and war memorial run by the Indian Army. It houses an impressive collection of weapons, historical exhibits, and a souvenir shop. Spending about an hour here offers a deep understanding of Ladakh's military heritage and is highly rated by visitors.",
+      "travel": "From Zorawar Fort, cover a distance of 5.0 km by taxi or auto, taking around 15 minutes. The approximate fare is ₹400 to ₹800.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate, as entry details may vary.",
+      "tip": "Carry a light jacket as indoor air conditioning can be quite cool.",
+      "rating": 4.8,
+      "ratingCount": 11036,
+      "hr": "10 AM–12:30 PM, 2–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:35 PM",
+      "start": 755,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "LEHVENDA RESTAURANT & CAFE",
+      "name": "LEHVENDA RESTAURANT & CAFE (LEHVENDA RESTAURANT & CAFE)",
+      "activity": "Take a relaxed lunch break at this popular spot with a solid reputation. The menu caters to varied tastes, making it an ideal midday stop to recharge before heading out to the monasteries in the afternoon.",
+      "travel": "From Hall of Fame, travel 5.0 km by taxi or auto in about 15 minutes. The approximate fare is ₹400 to ₹800.",
+      "dish": "Veg Thukpa, Chicken Momos (Veg)",
+      "price": "₹300 to ₹500 per person",
+      "fee": "",
+      "tip": "Order a refreshing drink to balance the midday Ladakhi sun.",
+      "rating": 4.6,
+      "ratingCount": 908,
+      "hr": "10 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Spituk Monastery",
+      "name": "Spituk Monastery (Spituk Monastery)",
+      "activity": "Discover this ancient Buddhist monastery perched on a hilltop. It features large idols and offers sweeping views of the stark, beautiful mountains surrounding Leh. The serene environment and spiritual ambiance make it a worthwhile stop.",
+      "travel": "From LEHVENDA RESTAURANT & CAFE, travel 8.0 km by taxi or auto, which takes about 25 minutes. The approximate fare is ₹600 to ₹1,200.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Respect the local customs and remove your shoes before entering the prayer halls.",
+      "rating": 4.6,
+      "ratingCount": 442,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:10 PM",
+      "start": 910,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Offside cafe",
+      "name": "Offside cafe (Offside cafe)",
+      "activity": "Visit this hilltop attraction that showcases an ancient Buddhist monastery alongside large idols. The sweeping views of the stark mountains provide a dramatic backdrop, making it a perfect spot for photos and quiet reflection.",
+      "travel": "From Spituk Monastery, travel 2.0 km by taxi or auto in about 10 minutes. The approximate fare is ₹150 to ₹300.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Bring your camera to capture the stunning mountain vistas.",
+      "rating": 4.6,
+      "ratingCount": 977,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "4:40 PM",
+      "start": 1000,
+      "dur": 60,
+      "leg": {
+       "km": 11.0,
+       "min": 30
+      },
+      "en": "Hotel Padma Ladakh",
+      "name": "Hotel Padma Ladakh (Hotel Padma Ladakh)",
+      "activity": "Check in and unwind at this laid-back property offering cozy rooms with balconies and mountain views. The gardens and rooftop dining area provide a perfect place to relax after a long day of sightseeing.",
+      "travel": "From Offside cafe, travel 11.0 km by taxi or auto, taking around 30 minutes. The approximate fare is ₹800 to ₹1,500.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Settle in early to enjoy the evening mountain views from your room balcony.",
+      "rating": 4.9,
+      "ratingCount": 2195,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "LEHVENDA CAFE",
+      "name": "LEHVENDA CAFE (LEHVENDA CAFE)",
+      "activity": "Conclude your evening with dinner at this well-regarded cafe. The relaxed vibe and good food make it a comfortable place to share stories of the day before resting for tomorrow's adventures.",
+      "travel": "From Hotel Padma Ladakh, take a short taxi or auto ride of 1.0 km, taking about 10 minutes. The approximate fare is ₹150 to ₹300.",
+      "dish": "Veg Thukpa, Butter Tea (Veg)",
+      "price": "₹250 to ₹450 per person",
+      "fee": "",
+      "tip": "Reserve a table if you prefer a quieter corner for your dinner.",
+      "rating": 4.6,
+      "ratingCount": 1423,
+      "hr": "10 AM–9 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Palaces, Museums and Monasteries",
+    "note": "After dinner, return to your hotel to rest. The weather will be cool around 0 to 10C, so keep your layers handy for the night.",
+    "cost": "Approx 4500 to 6000 INR",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Crafty Beanz cafe and roastery",
+      "name": "Crafty Beanz cafe and roastery (Crafty Beanz cafe and roastery)",
+      "activity": "Enjoy a hearty morning meal at this cozy cafe. Settle in with freshly brewed coffee and warm local snacks to fuel up for a full day of exploring the beautiful surroundings of Leh.",
+      "travel": "From your hotel in Leh, cover 0.5 km in about 10 min by taxi or auto, costing roughly 100 to 200 INR.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Try their seasonal pastries and ask the barista about the origin of the beans.",
+      "rating": 4.8,
+      "ratingCount": 353,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:55 AM",
+      "start": 595,
+      "dur": 105,
+      "leg": {
+       "km": 16.0,
+       "min": 45
+      },
+      "en": "Shey Palace Ladakh",
+      "name": "Shey Palace Ladakh (Shey Palace Ladakh)",
+      "activity": "Explore this serene 17th-century monastery complex offering panoramic views of the Indus valley. It is worth visiting to appreciate the historic architecture and attend any annual cultural events happening nearby.",
+      "travel": "Travel 16.0 km in about 45 min by taxi or auto, costing roughly 500 to 700 INR.",
+      "dish": "",
+      "price": "",
+      "fee": "25 INR",
+      "tip": "Wear comfortable shoes and carry a light jacket for the breezy hilltop.",
+      "rating": 4.4,
+      "ratingCount": 2335,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:15 PM",
+      "start": 735,
+      "dur": 80,
+      "leg": {
+       "km": 11.5,
+       "min": 35
+      },
+      "en": "Stok Museum",
+      "name": "Stok Museum (Stok Museum)",
+      "activity": "Discover royal artifacts and traditional Ladakhi life at this well-curated museum. It is worth your time to learn about the region's history, royal family, and cultural heritage through the displayed exhibits.",
+      "travel": "Drive 11.5 km in about 35 min by taxi or auto, costing roughly 400 to 600 INR.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Check the opening hours at the gate as they may vary slightly.",
+      "rating": 4.2,
+      "ratingCount": 465,
+      "hr": "10:30 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:45 PM",
+      "start": 825,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Willow Kitchen and Bar",
+      "name": "Willow Kitchen and Bar (Willow Kitchen and Bar)",
+      "activity": "Relax with a delicious midday meal at this highly-rated spot. It is worth stopping here to enjoy fresh local flavors and a welcoming atmosphere before continuing your sightseeing tour in the afternoon.",
+      "travel": "Cover 0.5 km in about 10 min by taxi or auto, costing roughly 100 to 200 INR.",
+      "dish": "Veg Thukpa, Chicken Momos (non-veg)",
+      "price": "600 to 900 INR",
+      "fee": "",
+      "tip": "",
+      "rating": 4.8,
+      "ratingCount": 200,
+      "hr": "12:30–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 34.0,
+       "min": 95
+      },
+      "en": "हेमिस गोम्पा",
+      "name": "हेमिस गोम्पा (Hemis Monastery)",
+      "activity": "Visit this secluded Tibetan Buddhist monastery perched on a hill. It is worth the trip to experience the peaceful prayer rooms, the small museum, and the vibrant atmosphere ahead of the famous June festival.",
+      "travel": "Drive 34.0 km in about 95 min by taxi or auto, costing roughly 1,200 to 1,500 INR.",
+      "dish": "",
+      "price": "",
+      "fee": "100 INR",
+      "tip": "Respect the monks and keep your voice low inside the prayer halls.",
+      "rating": 4.6,
+      "ratingCount": 1381,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "9:05 PM",
+      "start": 1265,
+      "dur": 60,
+      "leg": {
+       "km": 44.5,
+       "min": 125
+      },
+      "en": "Khanaval by Rover's Den",
+      "name": "Khanaval by Rover's Den (Khanaval by Rover's Den)",
+      "activity": "End your evening with authentic Marathi cuisine at this popular restaurant. It is worth dining here to enjoy flavorful regional dishes and a cozy setting after a long day of travel and exploration.",
+      "travel": "Travel 44.5 km in about 125 min by taxi or auto, costing roughly 1,500 to 2,000 INR.",
+      "dish": "Pithla Bhakri, Misal Pav (veg)",
+      "price": "500 to 800 INR",
+      "fee": "",
+      "tip": "",
+      "rating": 4.7,
+      "ratingCount": 417,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Leh Monasteries and City Sights",
+    "note": "After dinner, take a gentle evening stroll around your accommodation to acclimatize. The weather will be cool, so keep your layers handy for the night.",
+    "cost": "₹1,400",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Manna Cafe",
+      "name": "Manna Cafe (Manna Cafe)",
+      "activity": "Enjoy a warm breakfast at this cozy cafe to fuel up for the day. It is a great spot to relax and prepare for exploring the beautiful surroundings of Leh.",
+      "travel": "",
+      "dish": "Veg sandwich and masala chai",
+      "price": "₹300",
+      "fee": "",
+      "tip": "Order a hot beverage to stay warm in the cool morning air.",
+      "rating": 4.7,
+      "ratingCount": 412,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Sankar Gompa",
+      "name": "Sankar Gompa (Sankar Gompa)",
+      "activity": "Visit this beautiful Buddhist monastery complex featuring an ornate, colorful interior and dramatic mountain views. It is worth seeing for its spiritual atmosphere and stunning natural backdrop.",
+      "travel": "Take a taxi or auto for about 10 minutes covering 1.5 km from the previous stop.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate",
+      "tip": "Dress modestly and remove your shoes before entering the main prayer hall.",
+      "rating": 4.5,
+      "ratingCount": 195,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:45 AM",
+      "start": 645,
+      "dur": 60,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "Leh City & Glacier Photography Point",
+      "name": "Leh City & Glacier Photography Point (Leh City & Glacier Photography Point)",
+      "activity": "Explore the local Leh city and head to the Glacier Photography Point for amazing views. It is worth visiting to capture the landscape and experience the local culture.",
+      "travel": "Take a taxi or auto for about 25 minutes covering 8.5 km from the previous stop.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Bring a camera to capture the beautiful mountain and glacier views.",
+      "rating": 4.7,
+      "ratingCount": 176,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:55 PM",
+      "start": 775,
+      "dur": 80,
+      "leg": {
+       "km": 24.5,
+       "min": 70
+      },
+      "en": "Leh Museum",
+      "name": "Leh Museum (Leh Museum)",
+      "activity": "Discover the history and culture of Ladakh at this museum. It is worth visiting to learn about local traditions, royal artifacts, and the region's heritage through informative displays.",
+      "travel": "Take a taxi or auto for about 70 minutes covering 24.5 km from the previous stop.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate",
+      "tip": "Allow plenty of time to read the exhibits and enjoy the peaceful setting.",
+      "rating": 4.8,
+      "ratingCount": 172,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 60,
+      "leg": {
+       "km": 15.5,
+       "min": 45
+      },
+      "en": "FoodyPi",
+      "name": "FoodyPi (FoodyPi)",
+      "activity": "Have a satisfying lunch at this popular restaurant. It is worth stopping here to enjoy delicious local food and rest your legs after a morning of sightseeing.",
+      "travel": "Take a taxi or auto for about 45 minutes covering 15.5 km from the previous stop.",
+      "dish": "Veg momos and thukpa",
+      "price": "₹500",
+      "fee": "",
+      "tip": "Try the local dishes and save some room for dessert.",
+      "rating": 4.8,
+      "ratingCount": 200,
+      "hr": "7 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:00 PM",
+      "start": 1020,
+      "dur": 60,
+      "leg": {
+       "km": 20.5,
+       "min": 60
+      },
+      "en": "Thiksey Monastery",
+      "name": "Thiksey Monastery (Thiksey Monastery)",
+      "activity": "Explore this large hilltop monastery from the mid 1400s, featuring temples, a nunnery, and a variety of Buddhist art. It is worth visiting for the impressive architecture and panoramic valley views.",
+      "travel": "Take a taxi or auto for about 60 minutes covering 20.5 km from the previous stop.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Visit early to avoid crowds and enjoy the serene atmosphere.",
+      "rating": 4.7,
+      "ratingCount": 6729,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "8:00 PM",
+      "start": 1200,
+      "dur": 60,
+      "leg": {
+       "km": 21.0,
+       "min": 60
+      },
+      "en": "Browns Bakery Cafe Kitchen",
+      "name": "Browns Bakery Cafe Kitchen (Browns Bakery Cafe Kitchen)",
+      "activity": "End your evening with a relaxed dinner at this well-liked cafe. It is worth dining here to enjoy a comforting meal and reflect on the day's adventures.",
+      "travel": "Take a taxi or auto for about 60 minutes covering 21.0 km from the previous stop.",
+      "dish": "Veg pasta and chocolate brownie",
+      "price": "₹600",
+      "fee": "",
+      "tip": "Share a dessert to try a variety of sweet treats.",
+      "rating": 4.6,
+      "ratingCount": 511,
+      "hr": "10:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Serene Monasteries and Scenic Drives",
+    "note": "After dinner, take a quiet stroll around the Leh town to enjoy the cool evening breeze before resting at your hotel for the night.",
+    "cost": "Approx ₹1,300 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Osey Cafe",
+      "name": "Osey Cafe (Osey Cafe)",
+      "activity": "Start your morning with a warm breakfast at this charming hillside cafe known for its relaxed vibe and great views. It is a perfect place to recharge before heading out to explore the spiritual and natural highlights of Leh today.",
+      "travel": "From your hotel, it is about 0.5 km away, taking roughly 10 minutes by taxi or auto.",
+      "dish": "Veg pancakes and masala chai",
+      "price": "₹300",
+      "fee": "",
+      "tip": "Try to arrive right at 8:10 AM to enjoy a peaceful seat with a good view.",
+      "rating": 4.9,
+      "ratingCount": 136,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Shanti Stupa",
+      "name": "Shanti Stupa (Shanti Stupa)",
+      "activity": "Visit this beautiful white-domed stupa perched on a hilltop offering panoramic views of Leh town and the surrounding mountains. Built in 1991, it remains an important site of worship and a peaceful spot to reflect.",
+      "travel": "From Osey Cafe, travel 2.0 km, which takes about 10 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "₹25",
+      "tip": "Wear modest clothing and carry a scarf to cover your shoulders respectfully.",
+      "rating": 4.7,
+      "ratingCount": 7799,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:55 AM",
+      "start": 715,
+      "dur": 60,
+      "leg": {
+       "km": 33.0,
+       "min": 95
+      },
+      "en": "Sangam View Point",
+      "name": "Sangam View Point (Sangam View Point)",
+      "activity": "Drive to this scenic confluence point where the Indus and Zanskar rivers meet, marked by an impressive statue of Lord Shiva. The dramatic landscape and the meeting of waters make it a highly rewarding stop for photography and nature lovers.",
+      "travel": "From Shanti Stupa, cover 33.0 km, which takes about 95 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "The road can be winding, so ask your driver to go slowly and safely.",
+      "rating": 4.7,
+      "ratingCount": 1842,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 60,
+      "leg": {
+       "km": 34.5,
+       "min": 95
+      },
+      "en": "Metta Cafe",
+      "name": "Metta Cafe (Metta Cafe)",
+      "activity": "Enjoy a relaxing lunch at this cozy coffee shop after your long drive to the view point. It offers a comfortable setting to rest and refuel before continuing your afternoon exploring local sights around Leh.",
+      "travel": "From Sangam View Point, travel 34.5 km, which takes about 95 minutes by taxi or auto.",
+      "dish": "Veg pasta and fresh lemonade",
+      "price": "₹450",
+      "fee": "",
+      "tip": "Order a warm drink to help you relax after the long scenic journey.",
+      "rating": 4.7,
+      "ratingCount": 326,
+      "hr": "9:30 AM–7:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "3:40 PM",
+      "start": 940,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Hotel Padma Ladakh",
+      "name": "Hotel Padma Ladakh (Hotel Padma Ladakh)",
+      "activity": "Check in and unwind at this laid-back hotel featuring cozy rooms with balconies and mountain views, plus lovely gardens and a rooftop dining area. It is an ideal place to rest and recover from your day of sightseeing.",
+      "travel": "From Metta Cafe, it is 1.0 km away, taking about 10 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Spend some time on the balcony soaking in the fresh mountain air.",
+      "rating": 4.9,
+      "ratingCount": 2195,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Saigon BBQ & Hotpot in Ladakh",
+      "name": "Saigon BBQ & Hotpot in Ladakh (Saigon BBQ & Hotpot in Ladakh)",
+      "activity": "End your day with a delightful dinner at this Vietnamese restaurant offering flavorful BBQ and hotpot dishes. It provides a nice change of pace from local cuisine and a warm, welcoming atmosphere to conclude your evening.",
+      "travel": "From Hotel Padma Ladakh, it is 0.5 km away, taking about 10 minutes by taxi or auto.",
+      "dish": "Grilled chicken and vegetable hotpot",
+      "price": "₹600",
+      "fee": "",
+      "tip": "Make sure to confirm if they serve spicy options according to your preference.",
+      "rating": 4.8,
+      "ratingCount": 182,
+      "hr": "10 AM–10 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Leh Local Heritage and Flavours",
+    "note": "After dinner, take a gentle stroll around the quiet Leh streets to enjoy the cool evening air before resting for your final day.",
+    "cost": "Approx ₹1150 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "The Tibetan Kitchen",
+      "name": "The Tibetan Kitchen (The Tibetan Kitchen)",
+      "activity": "Enjoy a warm traditional Himalayan breakfast to fuel your morning. This eatery serves authentic Ladakhi comfort food in a homely setting, making it a perfect start before exploring the town's historic landmarks.",
+      "travel": "",
+      "dish": "Thukpa, Momos (veg)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "Order early to avoid the mid-morning rush and try the butter tea.",
+      "rating": 4.4,
+      "ratingCount": 3239,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:25 PM",
+      "start": 745,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Naas Cafe",
+      "name": "Naas Cafe (Naas Cafe)",
+      "activity": "Savor a relaxed lunch featuring organic local ingredients and panoramic views. It is an ideal spot to recharge with healthy dishes after spending the morning walking through the historic Leh Palace and its surrounding courtyards.",
+      "travel": "0.5 km, about 10 min by taxi or auto",
+      "dish": "Pasta, Fresh Salad (veg)",
+      "price": "₹450",
+      "fee": "",
+      "tip": "Request a window seat for the best view of the surrounding mountains.",
+      "rating": 4.6,
+      "ratingCount": 475,
+      "hr": "11 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "1:35 PM",
+      "start": 815,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Hotel Padma Ladakh",
+      "name": "Hotel Padma Ladakh (Hotel Padma Ladakh)",
+      "activity": "Take a peaceful rest in your room to recover from the day's sightseeing. The property offers cosy rooms with balconies and mountain views, plus lovely gardens and rooftop dining areas to unwind.",
+      "travel": "0.5 km, about 10 min by taxi or auto",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Use the rooftop to enjoy the cool afternoon breeze.",
+      "rating": 4.9,
+      "ratingCount": 2195,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "De Khambir",
+      "name": "De Khambir (De Khambir)",
+      "activity": "Conclude your evening with a hearty dinner of traditional bread baked in a clay oven. It is a wonderful way to taste local flavours after a full day of exploring Leh's royal palace and market streets.",
+      "travel": "0.5 km, about 10 min by taxi or auto",
+      "dish": "Khambir, Thukpa (veg)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "Pair your meal with a hot cup of local chai.",
+      "rating": 4.6,
+      "ratingCount": 401,
+      "hr": "8:30 AM–8:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Departure from Leh",
+    "note": "After checking out, take a taxi to the bus stand or airport for your return journey to New Delhi. Keep your luggage ready and verify departure timings.",
+    "cost": "Approx 300 INR per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Lamayuru Restaurant",
+      "name": "Lamayuru Restaurant (Lamayuru Restaurant)",
+      "activity": "Begin your final morning with a hearty meal at this highly rated spot. Enjoy the warm hospitality and local flavors before you start your journey back home.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Try to finish your meal on time so you can leave promptly for the afternoon departure.",
+      "rating": 4.4,
+      "ratingCount": 1122,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 105,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Leh Palace",
+      "name": "Leh Palace (Leh Palace)",
+      "activity": "Explore this former royal palace situated on top of a mountain. You can hike up to see the picturesque city views and learn about the region's royal history. It is worth visiting for the stunning architecture and panoramic vistas over Leh.",
+      "travel": "From Lamayuru Restaurant, it is 1.0 km away, about 10 min by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "25",
+      "tip": "Wear comfortable shoes for the hike and carry a water bottle to stay hydrated during your visit.",
+      "rating": 4.4,
+      "ratingCount": 11031,
+      "hr": "7 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:15 AM",
+      "start": 675,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Old Castle (Tsemo Hill)",
+      "name": "Old Castle (Tsemo Hill) (Old Castle (Tsemo Hill))",
+      "activity": "Visit this historical landmark perched on Tsemo Hill. The site offers a glimpse into ancient defense structures and provides great photo opportunities. It is worth the short climb to appreciate the old stone ruins and the surrounding mountain scenery.",
+      "travel": "From Leh Palace, it is 0.5 km away, about 10 min by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Check the opening hours locally as they may vary, and visit early to avoid the afternoon crowds.",
+      "rating": 4.8,
+      "ratingCount": 106,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:25 PM",
+      "start": 745,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Lchangma cafe",
+      "name": "Lchangma cafe (Lchangma cafe)",
+      "activity": "Relax and enjoy a delicious lunch at this cozy cafe known for its excellent food and friendly atmosphere. It is a great place to reflect on your trip and savor local Ladakhi cuisine before you head out.",
+      "travel": "From Old Castle, it is 0.5 km away, about 10 min by taxi or auto.",
+      "dish": "Veg Thukpa, Chicken Momos (non-veg)",
+      "price": "400",
+      "fee": "",
+      "tip": "",
+      "rating": 4.9,
+      "ratingCount": 62,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Hotel Padma Ladakh",
+      "name": "Hotel Padma Ladakh (Hotel Padma Ladakh)",
+      "activity": "Check out from this laid-back hotel offering cosy rooms with balconies and mountain views. Take a final stroll through the gardens and enjoy the rooftop dining area before you depart for your onward journey home.",
+      "travel": "From Lchangma cafe, it is 2.0 km away, about 10 min by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Confirm your checkout time with the front desk and settle any pending bills before leaving.",
+      "rating": 4.9,
+      "ratingCount": 2195,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 14,
+     "lo": 2,
+     "mm": 0.2
+    },
+    {
+     "hi": 12,
+     "lo": 3,
+     "mm": 6.0
+    },
+    {
+     "hi": 10,
+     "lo": 0,
+     "mm": 0.6
+    },
+    {
+     "hi": 12,
+     "lo": 0,
+     "mm": 0.4
+    },
+    {
+     "hi": 10,
+     "lo": 2,
+     "mm": 3.0
+    },
+    {
+     "hi": 12,
+     "lo": 0,
+     "mm": 2.7
+    },
+    {
+     "hi": 13,
+     "lo": 2,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Hotel Padma Ladakh",
+    "rating": 4.9,
+    "ratingCount": 2195,
+    "address": "Library Rd, Shenam, Leh, Ladakh 194101",
+    "phone": "+91 99069 68171",
+    "website": "http://www.padmaladakh.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhkcKSdR6HxkAyRtVCP-wFbxj-6JpK1NBmLdeLo9b-hm8o59f1JS3h6MHB12eUfVKxCbUmqaaKOg6G9Y7-CtV2QSa3g70DnEISlvHC-RXXRoirUfh0kTOHy6d3WVRqmEADM75nz",
+    "type": "Hotel"
+   },
+   {
+    "title": "Pal Hotel",
+    "rating": 4.9,
+    "ratingCount": 2099,
+    "address": "Tukcha, Upper Tukcha Rd, Leh, Ladakh 194101",
+    "phone": "+91 95419 25790",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhnZTmKMDPd6dkQVFCrImVW7JiBpxUPkfcA8Lo5VQ6HAp19g3mBp9I9Th1dSo2vhkH7-Yx7WeAv9RDuRM9XbEkowWKOov977UQJpPEMdl-sp3di-NUN0hpHhzHUkwDEjXUrMwYI",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Abduz",
+    "rating": 4.8,
+    "ratingCount": 1853,
+    "address": "Old Road Sheynam, Leh, Jammu and Kashmir 194101",
+    "phone": "+91 96676 88788",
+    "website": "http://www.theabduz.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCBWPrigEsApPLkwhvMMUgYZ4CQ96admot8tpF3qWj0tUtczo2p3QJv53xFfT6jkxWciflN-9NHWGQBNd6vWBj1Hlo6BZTQmFCfgB7UNu4UudNWpDGkM7PxV8CslZph2omqWIL",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Bodhi Tree Ladakh",
+    "rating": 4.8,
+    "ratingCount": 1047,
+    "address": "Upper Karzoo, Union Territory of, Leh, Ladakh 194101",
+    "phone": "+91 84938 94545",
+    "website": "https://www.thebodhitreeladakh.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAuP_FSe0JClwO3PmuhMKfbIXPhmhQHQ3ZJzc4syGPGxcMSQQGnKAgxd3UbDdxJwFj2lkBE0oB8JuUJN4Qvrnpvp0Ts7Hr0EHdypoioAM30Lp6ZQpsZUaaQSXEF71WzlqeDuIPvkeZSnqQ",
+    "type": "Hotel"
+   },
+   {
+    "title": "Himalayan Retreat karzoo",
+    "rating": 4.7,
+    "ratingCount": 819,
+    "address": "karzoo karzoo, Ladakh 194101",
+    "phone": "+91 84928 29445",
+    "website": "http://www.hotelhimalayanretreat.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wi1Y0J8zUmdSKgbOld1-PEoy5VqmYeMahLu6LcFiafFrnAITOk7BYjzEjtvhzKXrhISV7G6os4a58vVh-LrcQsg2NZ3yX9MpVk0s6JHgA_KA40oI3U-BUMwnK4pRuLUeZjwpT_M9g",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Delhi to Leh - Multiple Options To Reach By Flight, Train, ...",
+    "https://www.makemytrip.com/routeplanner/delhi-leh.html"
+   ],
+   [
+    "New Delhi to Leh - 4 ways to travel via plane, bus, night ...",
+    "https://www.rome2rio.com/s/New-Delhi/Leh"
+   ],
+   [
+    "Delhi to Leh Flight",
+    "https://www.makemytrip.com/flights/new_delhi-leh-cheap-airtickets.html"
+   ],
+   [
+    "Flight tickets from Delhi Indira Gandhi International (DEL) ...",
+    "https://www.skyscanner.co.in/routes/del/ixl/delhi-indira-gandhi-international-to-leh.html"
+   ],
+   [
+    "Delhi to Leh(Ladakh) Bus - Book from 1 Buses, Get Up To ...",
+    "https://www.redbus.in/bus-tickets/delhi-to-leh-ladakh"
+   ],
+   [
+    "Leh Bus Service from Delhi, Manali and Keylong 2024",
+    "https://travellingslacker.com/leh-bus-service-delhi-manali/"
+   ],
+   [
+    "Ladakh taxi rates - 2026: Route-wise - fares and car",
+    "https://lazyatra.com/blog/ladakh/blog-ladakh-ladakh-taxi-rates/"
+   ],
+   [
+    "Leh Taxi & Cab Service 2026 | Ladakh Taxi Union Rate List",
+    "https://www.travelhimalayas.in/transportation/taxi-rental/316-leh-local-taxi-rates-2015.html"
+   ],
+   [
+    "Festivals of Ladakh 2026-2027",
+    "https://www.ju-lehadventure.com/ladakh-information/festivals-of-ladakh"
+   ],
+   [
+    "Ladakh in September 2027: Weather, Festival & 7-Day Plan",
+    "https://suzutravels.com/ladakh-in-september/?srsltid=AY6E9608-sj-e0NhH-8vKdLYYwiboKrvJZ8XBm5uTfdxKs-IHHIhaaPn"
+   ],
+   [
+    "Leh Palace - Timings, Entry Fee, Best Time to Visit",
+    "https://vargiskhan.com/log/leh-palace/"
+   ],
+   [
+    "Things to Do in Leh: Local Attractions and Day Trips",
+    "https://www.airasia.com/blog/india/leh/things-to-do-in-leh/"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "10470",
+    "12464"
+   ]
+  },
+  "road_km": 802
+ }
+}

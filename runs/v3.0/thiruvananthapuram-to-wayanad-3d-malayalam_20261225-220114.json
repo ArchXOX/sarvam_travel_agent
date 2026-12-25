@@ -1,0 +1,675 @@
+{
+ "case": "Thiruvananthapuram to Wayanad 3d Malayalam",
+ "version": "v3.0",
+ "at": "2026-12-25T22:01:14",
+ "ok": true,
+ "seconds": 7.5,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 94.3,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 2,
+  "far_meals": 3,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"GReaT trails Wayanad by GRT Hotels\", \"Puzhakkal, Padinjarathara Road, Post, Pinangode, Keralam 673122, India\", \"\"], [\"Jungle Beats Resorts\", \"Thanjilod, Via Soojipara Waterfalls, Meppadi P.O, Meppadi, Keralam 673577, India\", \"Simple treehouse-style cottages in a casual jungle resort offering a restaurant & an Ayurvedic spa.\"], [\"Earthitects Holiday Experiences\", \"Old Padmaprabha Public Library Kainatty Junction, North, Kalpetta, Keralam 673121, India\", \"\"], [\"Morickap Resort Wayanad\", \"Banasura Sagar Dam Road Pinangode P O, Vengapally Village Vythiri, Kalpetta, Keralam 673122, India\", \"Warm suites & villas in an upscale mountain resort offering a restaurant, an outdoor pool & hiking.\"], [\"FEZINN Hotel, Wayanad\", \"Markaz Knowledge City, Kaithappoyil, Adivaram, Keralam 673580, India\", \"Bright rooms & suites in an upmarket hotel offering mountain views & dining, plus a spa & a pool.\"], [\"Oshin Resort & Hotels\", \"opp. Civil Station, Civil Station, Madathumpadi, Kalpetta, Keralam 673122, India\", \"Refined hotel featuring an outdoor pool, an international eatery & a spa, plus a gym & Wi-Fi.\"], [\"Crystal Kuruva Nature Resort & Spa\", \"19/65 , Mananthavady - Pulpally Road, Pakkom - Kuruva Road, near Kuruva Island, Pulpally, Keralam 673579, India\", \"\"], [\"Coffee Greens Resort Wayanad\", \"Coffee Greens Resort Kolavayal ,Muttil, PO, Kalpetta, Keralam 673122, India\", \"\"], [\"Kings Flora Organic Farm Resort\", \"Madakunnu, Kottathara, Keralam 673575, India\", \"\"], [\"Wayanad Coffee Trail Resort\", \"Peak, Muttil - Ambukuthi Rd, Kalpetta, Keralam 673122, India\", \"Plantation resort featuring refined cottages & a restaurant, plus a zip line & guided hikes.\"], [\"Niyatma Resort\", \"Pariyaram, Muttil North, Muttil, Keralam 673122, India\", \"\"], [\"Rippon Mount Resorts Wayanad\", \"Valathoor, Rippon, PO, Meppadi, Keralam 673577, India\", \"\"], [\"Iron Bridge Cove\", \"Chulka School Padi Stop, palam, Nellimunda, Meppadi, Kottappadi part, Keralam 673577, India\", \"\"], [\"Safari Hills Vythiri\", \"Charity Road, Old Vythiri, Vythiri, Keralam 673576, India\", \"\"], [\"HOTEL INDRIYA WAYANAD\", \"J34M+FH5, near New Bus Terminal, Mandayapuram, Kalpetta, Keralam 673121, India\", \"Upscale property with free WiFi, breakfast & parking, plus an outdoor pool & an Indian restaurant.\"], [\"Wetlands Boutique Pool Resort Banasura\", \"MWHQ+8X8, Padinjarathara, Keralam 673575, India\", \"\"], [\"Olives Home Stay and Resort\", \"Carolina Gardens, near State Ware House, Subhash Nagar, Kalpetta, Keralam 673121, India\", \"\"], [\"Hiliya Resort Wayanad\", \"Near, Kenichira, Sultan Bathery, Keralam 673596, India\", \"No-frills dorms, rooms & a tree house on a serene all-inclusive property offering meals & a shuttle.\"], [\"Wayanad Mace Mansion\", \"454/ A, Nadavayal, Keralam 670721, India\", \"\"], [\"Wildside Wayanad Resort | Jungle Resorts In Wayanad\", \"Odappallam, Moolankave, PO, Sultan Bathery, Keralam 673592, India\", \"\"], [\"GReaT trails Wayanad by GRT Hotels\", \"Puzhakkal, Padinjarathara Road, Post, Pinangode, Keralam 673122, India\", \"\"], [\"Vythiri Resort Wayanad\", \"Kunnathidavaka, Vythiri Lakkidi, Vythiri, Keralam 673576, India\", \"Laid-back treehouses & villas in a tranquil rainforest resort with a restaurant & a spa.\"], [\"Morickap Resort Wayanad\", \"Banasura Sagar Dam Road Pinangode P O, Vengapally Village Vythiri, Kalpetta, Keralam 673122, India\", \"Warm suites & villas in an upscale mountain resort offering a restaurant, an outdoor pool & hiking.\"], [\"Storii By ITC Hotels, Wayanad\", \"1/164, Vythiri Tharuvana Rd, Manjoora Padinjarathara, Kalpetta, Keralam 673575, India\", \"Warm villas with balconies & mountain views in an upscale resort offering a spa & a pool.\"], [\"Arayal Resorts\", \"Bible Land P.O, Manjoora, Keralam 673575, India\", \"Tranquil lakeside retreat with free breakfast & a garden, plus 3 casual cottages.\"], [\"Jungle Beats Resorts\", \"Thanjilod, Via Soojipara Waterfalls, Meppadi P.O, Meppadi, Keralam 673577, India\", \"Simple treehouse-style cottages in a casual jungle resort offering a restaurant & an Ayurvedic spa.\"], [\"Crystal Kuruva Nature Resort & Spa\", \"19/65 , Mananthavady - Pulpally Road, Pakkom - Kuruva Road, near Kuruva Island, Pulpally, Keralam 673579, India\", \"\"], [\"Raindrops Resorts Wayanad\", \"Sultan Bathery Rd, Nenmeni, Keralam 673592, India\", \"Airy cottages with balconies & plantation views in a polished hotel with a pool & an Ayurvedic spa.\"], [\"Morickap Lord's 83, Trademark Collection by Wyndham\", \"Krishnagiri Stadium Entrance Rd, Krishnagiri, Meenangadi, Keralam 673591, India\", \"\"], [\"LakeRose Wayanad Resort\", \"Karapuzha Dam, Kalpetta, Muttil South, Keralam 673122, India\", \"\"], [\"FEZINN Hotel, Wayanad\", \"Markaz Knowledge City, Kaithappoyil, Adivaram, Keralam 673580, India\", \"Bright rooms & suites in an upmarket hotel offering mountain views & dining, plus a spa & a pool.\"], [\"MANJOORA SADDLES RESORTS & SPA\", \"St Peter and paul, Manjoora, church road, Padinjarathara, Keralam 673575, India\", \"\"], [\"Coffee Greens Resort Wayanad\", \"Coffee Greens Resort Kolavayal ,Muttil, PO, Kalpetta, Keralam 673122, India\", \"\"], [\"Kings Flora Organic Farm Resort\", \"Madakunnu, Kottathara, Keralam 673575, India\", \"\"], [\"Wayanad Coffee Trail Resort\", \"Peak, Muttil - Ambukuthi Rd, Kalpetta, Keralam 673122, India\", \"Plantation resort featuring refined cottages & a restaurant, plus a zip line & guided hikes.\"], [\"Rippon Mount Resorts Wayanad\", \"Valathoor, Rippon, PO, Meppadi, Keralam 673577, India\", \"\"], [\"Lakkidi Village Resort\", \"Lakkidi, near Veterinary College, Wayanad, Keralam 673576, India\", \"Unfussy cottages in a serene resort featuring an artificial waterfall & an outdoor pool.\"], [\"Niyatma Resort\", \"Pariyaram, Muttil North, Muttil, Keralam 673122, India\", \"\"], [\"Karapuzha Village Resort\", \"2, Vazhavatta Post, Pakkam, Cheepramkunnu, Wayanad, Keralam 673122, India\", \"Casual rooms, cottages & villas, plus a rooftop restaurant, an outdoor pool & spa treatments.\"], [\"Wetlands Boutique Pool Resort Banasura\", \"MWHQ+8X8, Padinjarathara, Keralam 673575, India\", \"\"], [\"OLAN RESTAURANT WAYANAD\", \"Muttil, Muttil North, Keralam 673122, India\", \"\"], [\"VEYCHO RESTAURANT & CAFE WAYANAD\", \"Veycho Restaurant and Cafe, near MCF School Road, Gudalai, Mandayapuram, Kalpetta, Keralam 673121, India\", \"\"], [\"Copper Kitchen Wayanad\", \"J4V7+932, Muttil South, Muttil, Keralam 673122, India\", \"\"], [\"WILTON HOTEL & RESTAURANT\", \"Dhottappankulam, NH 766, Sultan Bathery, Keralam 673592, India\", \"Unassuming hotel offering casual quarters, as well as a restaurant, a coffee shop & a rooftop deck.\"], [\"jami restaurant vythiri, banasura dam road thaye achoor wayanad\", \"thazhe achoor, vythiri banasura road, Keralam 673575, India\", \"\"], [\"Mathai’s Restocafe\", \"1st floor, M66V+2QQ AE Tower, Dhottappankulam, Sultan Bathery, Keralam 673592, India\", \"\"], [\"Wilton Restaurant\", \"near Wayanad Gateway, Lakkidi, Kunnathidavaka, Keralam 673576, India\", \"\"], [\"Nchef Restaurant Kalpetta\", \"Mazarine Hotel Building, 25/952-1A, Pinangode Rd, Subhash Nagar, Kalpetta, Keralam 673121, India\", \"\"], [\"FOODBAE Restaurant\", \"NH 766, near Sulthan Bathery, Krishnagiri, Meenangadi, Keralam 673591, India\", \"\"], [\"Wild Pepper Restaurant Wayanad\", \"Muttil-Meppadi Rd, peak, Muttil, Kalpetta, Keralam 673122, India\", \"\"], [\"Grill'nCo Resto Cafe Muttil\", \"TVA tower, Main road, Muttil South, Muttil, Keralam 673122, India\", \"\"], [\"MOOSAS MULTI CUISINE RESTAURANT\", \"KUNNAMANGALAM, Peechamkode, Mananthavady, Keralam 670645, India\", \"\"], [\"Travelicious Restaurant\", \"Edakkal Caves Road, Ambalavayal, Nenmeni, Keralam 673593, India\", \"\"], [\"Oshin Restaurant\", \"opp. Civil Station, Civil Station, Madathumpadi, Kalpetta, Keralam 673122, India\", \"\"], [\"Dine and Celebrate Restaurant\", \"Kalpetta Bypass Rd, Civil Station, Gudalai, Kairali Nagar, Kalpetta, Keralam 673121, India\", \"\"], [\"1980's A Nostalgic Restaurant (Kalpetta)\", \"Kalpetta Bypass Road, Gudalai, Kairali Nagar, Kalpetta, Keralam 673122, India\", \"Relaxed, retro-inspired kitchen in a converted house offering Malabari dishes & '80s music.\"], [\"Theeram Restaurant\", \"NH766, Kakkavayal, Muttil North, Kalpetta, Keralam 673122, India\", \"\"], [\"Anna Bhavan\", \"Near, Wayanad Rd, Lakkidi, Kunnathidavaka, Keralam 673576, India\", \"\"], [\"Kabab Shack Restaurant\", \"Kalpetta Bypass Rd, Gudalai, Kairali Nagar, Kalpetta, Keralam 673121, India\", \"\"], [\"Benjoz Restaurant\", \"Kalpetta Bypass Rd, Civil Station, Kairali Nagar, Kalpetta, Keralam 673122, India\", \"\"], [\"VEYCHO RESTAURANT & CAFE WAYANAD\", \"Veycho Restaurant and Cafe, near MCF School Road, Gudalai, Mandayapuram, Kalpetta, Keralam 673121, India\", \"\"], [\"WANTON CAFE & RESTAURANT\", \"SH29, Koottamundu, Kottappadi part, Kunnampetta, Keralam 673123, India\", \"\"], [\"WILTON HOTEL & RESTAURANT\", \"Dhottappankulam, NH 766, Sultan Bathery, Keralam 673592, India\", \"Unassuming hotel offering casual quarters, as well as a restaurant, a coffee shop & a rooftop deck.\"], [\"Wilton Restaurant\", \"near Wayanad Gateway, Lakkidi, Kunnathidavaka, Keralam 673576, India\", \"\"], [\"FOODBAE Restaurant\", \"NH 766, near Sulthan Bathery, Krishnagiri, Meenangadi, Keralam 673591, India\", \"\"], [\"Copper Kitchen Wayanad\", \"J4V7+932, Muttil South, Muttil, Keralam 673122, India\", \"\"], [\"OLAN RESTAURANT WAYANAD\", \"Muttil, Muttil North, Keralam 673122, India\", \"\"], [\"1980's A Nostalgic Restaurant (Kalpetta)\", \"Kalpetta Bypass Road, Gudalai, Kairali Nagar, Kalpetta, Keralam 673122, India\", \"Relaxed, retro-inspired kitchen in a converted house offering Malabari dishes & '80s music.\"], [\"Mathai’s Restocafe\", \"1st floor, M66V+2QQ AE Tower, Dhottappankulam, Sultan Bathery, Keralam 673592, India\", \"\"], [\"jami restaurant vythiri, banasura dam road thaye achoor wayanad\", \"thazhe achoor, vythiri banasura road, Keralam 673575, India\", \"\"], [\"CAFE CORNER HOUSE\", \"near St. Mary's College, Game Village, Kuppady, Sultan Bathery, Keralam 673592, India\", \"\"], [\"Travelicious Restaurant\", \"Edakkal Caves Road, Ambalavayal, Nenmeni, Keralam 673593, India\", \"\"], [\"Dosa Cafe\", \"Chalil arcade, Pallithazhe, Subhash Nagar, Kalpetta, Keralam 673121, India\", \"\"], [\"Thoufeeque Restaurant\", \"Near Juma Mazjid Meenangadi Wayanad Meenangadi, NH212, Meenangadi, Keralam 673591, India\", \"\"], [\"Jubilee Restaurant\", \"Jubilee Complex, Sulthan Bathery - Thaloor Rd, Sultan Bathery, Keralam 673592, India\", \"\"], [\"WEST MOUNT COFFEE CLUB CAFÉ\", \"kinfra complex, Chundale, Keralam 673123, India\", \"\"], [\"Coffee Klatch Wayanad\", \"Oppo, Civil Station, Madathumpadi, Kalpetta, Keralam 673122, India\", \"\"], [\"Benjoz Restaurant\", \"Kalpetta Bypass Rd, Civil Station, Kairali Nagar, Kalpetta, Keralam 673122, India\", \"\"], [\"Solo Cafe\", \"NH 766, Sultan Bathery, Keralam 673592, India\", \"\"], [\"Regal Food Restaurant Vythiri wayanad\", \"Kunnathidavaka, Keralam 673576, India\", \"\"], [\"Lakkidi View Point\", \"G269+VHF, Kozhikode-Mysore-Kollegal Highway, Lakkidi, Keralam 673586, India\", \"Monkeys frequent this compact lookout point along a highway with mountain & valley views.\"], [\"Wayanad Churam View Point\", \"G269+28J, SH29, Keralam 673586, India\", \"\"], [\"Kurumbalakotta Mala\", \"Kurumbalakotta, Wayanad, Keralam 670721, India\", \"Wooded hike to a hill summit, popular for sunrise vistas over a mist-filled valley.\"], [\"Karinthandan Temple\", \"NH 766, Lakkidi, Kunnathidavaka, Keralam 673576, India\", \"Tourist spot with a storied ficus tree known for the steel chain hanging from its upper branches.\"], [\"Makkiyad Meenmutty Water Falls\", \"Korome- Karimbil Rd, Thondernad, Kanjirangad, Keralam 670731, India\", \"Natural setting with a 3-tiered waterfall accessible by challenging hike on muddy terrain.\"], [\"Manjappara View Point\", \"J662+JRC, Ambalavayal, Manjapaara, Keralam 673593, India\", \"\"], [\"Kurchiarmala Waterfalls\", \"HXVW+33C, Pozhuthana, Keralam 673575, India\", \"\"], [\"Kurumbalakotta View Point\", \"Kurumbalakkotta, Kalpetta, Keralam 670721, India\", \"\"], [\"Kurumbalakotta Hill Top\", \"Kottathara, Vythiri, Keralam 670721, India\", \"\"], [\"Kaduvakuzhi View Point\", \"cheengeri rock adventure Tourism, Keralam 673593, India\", \"\"], [\"Edakkal Caves\", \"Nenmeni, Keralam 673593, India\", \"Reached by hiking, these remote caves feature petroglyphs from the Stone Age, plus scenic views.\"], [\"Tholpetty Wildlife Sanctuary\", \"Tholpetty, Keralam 670646, India\", \"\"], [\"Kanthanpara Waterfalls\", \"G5F3+H3G, Meppadi, Keralam 673577, India\", \"Small waterfall with a shallow pool popular for swimming, family picnics & natural scenery.\"], [\"Karapuzha Dam, Adventure Park & Garden\", \"Kakkavayal - Karapuzha Road, Kalpetta, Muttil South, Keralam 673591, India\", \"Gyroscopes, trampolining & a high-speed zip line at a family activity center with reservoir views.\"], [\"Phantom Rock\", \"J6P3+JV6, Ambalavayal Bypass Rd, Kumbaleri, Keralam 673593, India\", \"Popular tourist site in the mountains with a large natural rock formation accessed by trekking.\"], [\"Wayanad Adventure Camp\", \"JXXM+X46, Keralam 673575, India\", \"Boasting a zip-line that runs across a lake, this camp also offers kayaking, rock-climbing & more.\"], [\"Wayanad Guide\", \"Meppadi, Natham Kuni, Kalpetta, Keralam 673577, India\", \"\"], [\"Sentinel Rock\", \"F5W6+38G, Unnamed Road, Chooralmala, Vellarimala, Keralam 673577, India\", \"\"], [\"Myladippara\", \"Civil Station, Madathumpadi, Kalpetta, Keralam 673122, India\", \"\"], [\"The Sky Park\", \"900 Kandi, Meppadi, Keralam 673577, India\", \"\"], [\"Lakkidi View Point\", \"G269+VHF, Kozhikode-Mysore-Kollegal Highway, Lakkidi, Keralam 673586, India\", \"Monkeys frequent this compact lookout point along a highway with mountain & valley views.\"], [\"Wayanad Churam View Point\", \"G269+28J, SH29, Keralam 673586, India\", \"\"], [\"HONEY MUSEUM WAYANAD\", \"Beecraft World, Pookode Lake Rd, Vythiri, Kunnathidavaka, Keralam 673576, India\", \"\"], [\"Karapuzha Dam, Adventure Park & Garden\", \"Kakkavayal - Karapuzha Road, Kalpetta, Muttil South, Keralam 673591, India\", \"Gyroscopes, trampolining & a high-speed zip line at a family activity center with reservoir views.\"], [\"Wayanad Heritage Museum, Ambalavayal\", \"J697+C5G, Ambalavayal, Keralam 673593, India\", \"Archaeological museum offering exhibits of tools, weapons & pottery dating from the 2nd century CE.\"], [\"Sree Seetha Devi Temple\", \"M9QR+3XC, NH 766, Ponkuzhi, Keralam 673592, India\", \"Famous place of worship honoring the goddess Sita, plus Lava & Kusha, her twin sons with Lord Rama.\"], [\"Edakkal Caves\", \"Nenmeni, Keralam 673593, India\", \"Reached by hiking, these remote caves feature petroglyphs from the Stone Age, plus scenic views.\"], [\"Phantom Rock\", \"J6P3+JV6, Ambalavayal Bypass Rd, Kumbaleri, Keralam 673593, India\", \"Popular tourist site in the mountains with a large natural rock formation accessed by trekking.\"], [\"Wayanad Glass Bridge\", \"G2HF+XWP, Lakkidi, Kunnathidavaka, Keralam 673576, India\", \"\"], [\"Nettara View point\", \"WX4V+M8J Priya Niwas, Eruvakky, Thirunelly, Keralam 670646, India\", \"\"], [\"Kaduvakuzhi View Point\", \"cheengeri rock adventure Tourism, Keralam 673593, India\", \"\"], [\"Churam View Point\", \"G27C+54C, Lakkidi, Kunnathidavaka, Keralam 673586, India\", \"\"], [\"Nellarachal\", \"J52G+GQ9, Wayanad, Keralam 673593, India\", \"\"], [\"Mini view point\", \"F2VC+V8J, Wayanad Rd, Keralam 673586, India\", \"\"], [\"Wayanad Wildlife Sanctuary\", \"M9C9+JFV, Bathery- Puthupally Road, Sultan Bathery, Keralam 673592, India\", \"Lush sanctuary with a diverse array of mammals, birds & amphibians, including elephants & tigers.\"], [\"Kottavayal view point\", \"Koodal Kadavu Kottavayal Bridge Rd, Varadoor, Wayanad, Keralam 673596, India\", \"\"], [\"Thirunelli Sree Maha Vishnu Temple\", \"Post, Thirunelly, Keralam 670646, India\", \"Venerable temple, accessible only to Hindus, with intricately carved pillars & a nearby holy stream.\"], [\"Wayanad Honey Museum LLP\", \"Building No -18, Old Vythiri, Kunnathidavaka, Vythiri, Keralam 673576, India\", \"\"], [\"Glass Bridge 900 Kandi Wayanad\", \"Puthumala, Thollayiram estate road, po, Kalladi, Meppadi, Keralam 673577, India\", \"\"], [\"Muneeswaran Kunnu Eco tourism centre\", \"Makkimala, Thavinhal, Keralam 670644, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Thiruvananthapuram to Wayanad train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Thiruvananthapuram to Wayanad\", \"link\": \"https://www.makemytrip.com/routeplanner/thiruvananthapuram-wayanad.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › thiruvana...\", \"snippet\": \"Time8hr 7min Thiruvananthapuram Calicut Wayanad Via Calicut Starting at₹499. Time6hr 35min. Time5hr 37min. It takes approximately 6 hours to reach Wayanad from ...\", \"position\": 1}, {\"title\": \"Wayanad Tour Packages from Trivandrum - 3D | Book Now offer\", \"link\": \"https://touristplacesinwayanad.com/wayanad-tour-packages/wayanad-tour-packages-from-trivandrum/\", \"displayedLink\": \"https://touristplacesinwayanad.com › wayanad-tour-pack...\", \"snippet\": \"Ideally, book a train arriving at Calicut early morning and departing late evening, so that you can have 3 full days of sightseeing. Trivandrum to Wayanad Bus.\", \"position\": 2}, {\"title\": \"Distance Between Thiruvananthapuram to Wayanad\", \"link\": \"https://www.yatra.com/distance-between/distance-from-thiruvananthapuram-to-wayanad.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"The first train from Thiruvananthapuram to Wayanad is Rajya Rani Express departure at 22:30 from Trivandrum Cntl. Showing fares for next 30 days from your ...\", \"position\": 3}, {\"title\": \"Thiruvananthapuram to Wayanad - 9 ways to travel via ...\", \"link\": \"https://www.rome2rio.com/s/Thiruvananthapuram/Wayanad\", \"displayedLink\": \"https://www.rome2rio.com › Thiruvananthapuram › W...\", \"snippet\": \"The cheapest way to get from Thiruvananthapuram to Wayanad costs only $7, and the quickest way takes just 4¼ hours. Services depart every three hours, and ...\", \"position\": 4}, {\"title\": \"Varkala to Wayanad Trains - Book from 39 Trains\", \"link\": \"https://www.goibibo.com/trains/varkala-to-wayanad-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The fastest train from Varkala to Wayanad is Tvc Maq Vb Exp (26660). It departs from Varkala at 16:55 and arrives at Wayanad at 21:32. It takes only 4h 37m to ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Trivandrum To BFR Trains | Book From 2 Trains, Timetable, ...\", \"link\": \"https://www.makemytrip.com/railways/trivandrum-bfr-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Some of the trains that run on this route are Hwh MANGALORE EXP (16347),MALABAR EXPRESS (16629) etc. Time taken by different trains is approximately 12h 54m to ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 6}, {\"title\": \"Trains from Thiruvananthapuram to Kochi\", \"link\": \"https://www.confirmtkt.com/trains/thiruvananthapuram-to-kochi-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › thiruvananthapura...\", \"snippet\": \"train fare priced between ₹110 and ₹1690, with the lowest price starting at ₹110. 5 weekly trains running between Thiruvananthapuram and Kochi.\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 7}, {\"title\": \"Trivandrum to Mayyanad Trains - 4 Trains Ticket Price, ...\", \"link\": \"https://www.ixigo.com/by-train-rail/trivandrum-to-mayyanad-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › trivandrum-to-...\", \"snippet\": \"The fastest train from Trivandrum to MAYYANAD is 16342 TVC GUV EXP. It takes about 00:47 hours to reach MAYYANAD. This train leaves Trivandrum (TVC) at 17:30 ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 8}, {\"title\": \"Trivandrum to Wayanad Distance by Train\", \"link\": \"https://www.facebook.com/fb-answers/trivandrum-to-wayanad-distance-by-train/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › trivandrum-t...\", \"snippet\": \"It will depart from Kasaragod at 2.30 pm. Vande Bharat Kerala Timetable Thiruvananthapuram - Kasaragod (Train No: 20634) Thiruvananthapuram: 5.20 am Kollam ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Thiruvananthapuram to Wayanad flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Distance Between Thiruvananthapuram to Wayanad\", \"link\": \"https://www.yatra.com/distance-between/distance-from-thiruvananthapuram-to-wayanad.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Thiruvananthapuram to Wayanad by Flight is 362 Kms. Nearest Airport in Thiruvananthapuram Trivandrum International Airport (8.52, 76.94) Lowest Fare Rs. 3594\", \"position\": 1}, {\"title\": \"Trivandrum Airport (TRV) to Wayanad - 9 ways to travel via ...\", \"link\": \"https://www.rome2rio.com/s/Trivandrum-Airport-TRV/Wayanad\", \"displayedLink\": \"https://www.rome2rio.com › Trivandrum-Airport-TRV\", \"snippet\": \"The cheapest way to get from Trivandrum Airport (TRV) to Wayanad costs only $16, and the quickest way takes just 2¾ hours.\", \"position\": 2}, {\"title\": \"Thiruvananthapuram to Wayanad\", \"link\": \"https://www.makemytrip.com/routeplanner/thiruvananthapuram-wayanad.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › thiruvana...\", \"snippet\": \"Time8hr 7min Thiruvananthapuram Calicut Wayanad Via Calicut Starting at₹499. Time6hr 35min. Starting at₹4,192. It takes approximately 6 hours to reach Wayanad ...\", \"position\": 3}, {\"title\": \"Trivandrum to Wayanad Flight Options\", \"link\": \"https://www.facebook.com/fb-answers/trivandrum-to-wayanad-flight/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › trivandrum-t...\", \"snippet\": \"There aren&#39;t any direct flights from Trivandrum to Wayanad right now. The nearest airport to Wayanad is Calicut (Kozhikode) economy fares around ₹1,400 ...\", \"position\": 4}, {\"title\": \"Flight tickets from Thiruvananthapuram (TRV) to Santa Ana ...\", \"link\": \"https://www.skyscanner.co.in/routes/trv/sna/thiruvananthapuram-to-santa-ana-john-wayne.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Thiruvananthapuram\", \"snippet\": \"Flight tickets from Thiruvananthapuram (TRV) to Santa Ana John Wayne (SNA) from ₹ 87,047 · Compare Thiruvananthapuram to Santa Ana John Wayne flight deals · Find ...\", \"position\": 5}, {\"title\": \"How to Reach Wayanad: Travel via Flight, Train, or Road\", \"link\": \"https://www.stayvista.com/blog/how-to-reach-wayanad/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"The nearest airport to Wayanad is the Calicut International Airport, located in Karipur, Kozhikode, approximately 65 km from Wayanad.\", \"date\": \"2 Sept 2024\", \"rating\": 5, \"ratingCount\": 1, \"position\": 6}, {\"title\": \"Thiruvananthapuram To Wayanad Cab Booking\", \"link\": \"https://www.easemytrip.com/cabs/thiruvananthapuram-to-wayanad-cab-booking/\", \"displayedLink\": \"https://www.easemytrip.com › Cabs › Outstation Cabs\", \"snippet\": \"A one-way Thiruvananthapuram to Wayanad cab on EaseMyTrip starts from ₹9967. The road distance is about 473 km, and the drive usually takes 7 to 8 hours ...\", \"rating\": 4.7, \"ratingCount\": 996000, \"position\": 7}, {\"title\": \"Nearest Airport to Wayanad: Kozhikode (CCJ), About ...\", \"link\": \"https://www.happyfares.in/flights/flights-to-wayanad\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-wayanad\", \"snippet\": \"The nearest airport to Wayanad is Calicut International Airport (CCJ) near Kozhikode, about 90 km away. It has flights every day from Delhi, ...\", \"date\": \"17 Dec 2026\", \"position\": 8}, {\"title\": \"Thiruvananthapuram (Trivandrum) International Airport (TRV)\", \"link\": \"https://thiruvananthapuram.adaniairports.com/en\", \"displayedLink\": \"https://thiruvananthapuram.adaniairports.com › ...\", \"snippet\": \"Official website of Thiruvananthapuram International Airport. Complete guide to flight arrival and departure status. All information on airport services and ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Thiruvananthapuram to Wayanad bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Thiruvananthapuram to Wayanad - Bus Ticket\", \"link\": \"https://www.makemytrip.com/bus-tickets/trivandrum-wayanad-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 362 Km. The journey typically takes around 11h 18m. This popular route offers over 17 daily options. The first bus departs ...\", \"rating\": 4.6, \"ratingCount\": 136, \"position\": 1}, {\"title\": \"Thiruvananthapuram to Wayanad Bus\", \"link\": \"https://www.redbus.in/bus-tickets/thiruvananthapuram-to-wayanad\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 477 kms, in around 11 hrs 28 mins. starting from INR 571 - INR 3999.00. The distance between Thiruvananthapuram and Wayanad ...\", \"position\": 2}, {\"title\": \"KSRTC Trivandrum to Wayanad Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/ksrtc-kerala-state-road-transport-corporation-from-trivandrum-to-wayanad-online-bus-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"362 km route, taking about 11 hr 23 mins (appx.). buses depart from 04:00 AM to 11:00 PM, The average journey duration is 11 hr 8 mins (appx.), depending on ...\", \"rating\": 3.7, \"ratingCount\": 140, \"position\": 3}, {\"title\": \"Thiruvananthapuram to Wayanad Bus\", \"link\": \"https://www.goibibo.com/bus/thiruvananthapuram-to-wayanad-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"₹1229 Onwards First Bus : 04:45 PM. Duration : 12Hrs 35Mins. Distance 362 Km Avg. Bus Duration 12h 7m. Bus Ticket Rs.\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Distance Between Thiruvananthapuram to Wayanad\", \"link\": \"https://www.yatra.com/distance-between/distance-from-thiruvananthapuram-to-wayanad.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Thiruvananthapuram to Wayanad by Flight is, 362 Kms ; Travel Time from Thiruvananthapuram to Wayanad by Road is, 10:52 hrs ; Nearest Airport in ...\", \"position\": 5}, {\"title\": \"Thiruvananthapuram to Wayanad - 9 ways to travel via ...\", \"link\": \"https://www.rome2rio.com/s/Thiruvananthapuram/Wayanad\", \"displayedLink\": \"https://www.rome2rio.com › Thiruvananthapuram › W...\", \"snippet\": \"The road distance is 443.8 km. costs ₹450 - ₹2,100. Tickets cost ₹550–900 and the journey takes 10h 35m.\", \"position\": 6}, {\"title\": \"Thiruvananthapuram to Wayanad Bus Ticket\", \"link\": \"https://www.cleartrip.com/bus/thiruvananthapuram-to-wayanad-bus-tickets\", \"displayedLink\": \"https://www.cleartrip.com › Bus\", \"snippet\": \"Starts at ₹1300. It takes around 11 hours … first bus from Thiruvananthapuram leaves at 04:45 pm and the last bus at 07:30 pm. Ticket prices for this route may ...\", \"position\": 7}, {\"title\": \"Thiruvananthapuram to Wayanad\", \"link\": \"https://www.makemytrip.com/routeplanner/thiruvananthapuram-wayanad.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › thiruvana...\", \"snippet\": \"Bus which would take approximately 11 hours. The journey takes approximately 6 hours, depending on traffic, road conditions and the time of travel. Starting at ...\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Wayanad local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Vehicle Rental in Wayanad | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/wayanad\", \"displayedLink\": \"https://transrentals.in › wayanad\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Wayanad. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 1}, {\"title\": \"Bike Rental in Wayanad from ₹299/day\", \"link\": \"https://sukuto.com/bike-rental-in-wayanad/\", \"displayedLink\": \"https://sukuto.com › bike-rental-in-wayanad\", \"snippet\": \"Rent bikes & scooters in Wayanad from ₹299/day — Activa, Pulsar, Royal Enfield & more. ✓Zero deposit ✓Doorstep delivery ✓Instant booking on Sukuto.\", \"position\": 2}, {\"title\": \"I need a two-wheeler rent in Wayanad, Kalpetta to explore ...\", \"link\": \"https://www.quora.com/I-need-a-two-wheeler-rent-in-Wayanad-Kalpetta-to-explore-for-1-day-Can-you-give-some-insight\", \"displayedLink\": \"30+ answers  ·  3 years ago\", \"snippet\": \"Rent bikes in Wayanad. There is no authorised rent a bike service in wayanad. For full day jeep rent should come around 1200-1500. Tariff ...\", \"date\": \"3 years ago\", \"position\": 3}, {\"title\": \"Vehicle Rental Price List of Wayanad Empire Bike ...\", \"link\": \"https://www.justdial.com/Wayanad/Wayanad-Empire-Bike-Rentals-Behind-Burger-Lounghnear-Kalyan-Silks-Green-Land-Nagar/9999P4936-4936-260509002421-Y5F9_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Wayanad › service-catalog-ve...\", \"snippet\": \"Cost of Vehicle on Rent by Wayanad Empire Bike Rentals in Green Land Nagar, Wayanad. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and ...\", \"rating\": 4.5, \"ratingCount\": 58, \"position\": 4}, {\"title\": \"Cabs in Wayanad — Book Bike, Auto & Cab\", \"link\": \"https://19cabs.com/cities/wayanad/\", \"displayedLink\": \"https://19cabs.com › Cities\", \"snippet\": \"Book cabs in Wayanad on 19Cabs — bike, auto & cab in Kerala. Upfront fares, live GPS & verified drivers. Wayanad City Centre & popular areas covered.\", \"position\": 5}, {\"title\": \"Book Tempo Traveller on Rent in Wayanad\", \"link\": \"https://www.makemytrip.com/car-rental/tempo-traveller-in-wayanad.html\", \"displayedLink\": \"https://www.makemytrip.com › ... › Tempo Traveller\", \"snippet\": \"The starting price for a tempo traveller in Wayanad ranges from Rs.22.25/Km depending on seater capacity, vehicle type (Type of TT like Maharaja, Deluxe, Non-AC ...\", \"position\": 6}, {\"title\": \"Bike rental tariffs in Wayanad\", \"link\": \"https://www.royalbrothers.com/wayanad/bike-rentals/tariff\", \"displayedLink\": \"https://www.royalbrothers.com › bike-rentals › tariff\", \"snippet\": \"Bike rental tariffs in Wayanad ; Honda Grazia · ₹ 25/hr · 5.0 · ₹ 4.0/km ; Yamaha Fascino · ₹ 23/hr · 5.0 · ₹ 4.0/km ; Honda Unicorn 150 · ₹ 33/hr · 10.0 · ₹ 6.0/km.\", \"position\": 7}, {\"title\": \"THE 10 BEST Wayanad District Taxis & Shuttles (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g3841232-Activities-c59-t182-Wayanad_District_Kerala.html\", \"displayedLink\": \"https://www.tripadvisor.in › Attractions-g3841232-Acti...\", \"snippet\": \"Taxis & Shuttles in Wayanad District ; 1. Wayanad Tourist Taxi Namshi ; 2. Wayanad auto taxi (tuk tuk) ; 3. Wayanad tourist taxi ; 4. Wayanad ...\", \"position\": 8}, {\"title\": \"kozhikode to wayanad Bike Ride | Bike Rental | Karthick Shiva\", \"link\": \"https://www.youtube.com/watch?v=IuRmhGTVMXY\", \"displayedLink\": \"21.6K+ views  ·  3 years ago\", \"snippet\": \"kozhikode to wayanad Bike Ride | Bike Rental | Karthick Shiva | 4k Kerala From chennai get a train and reach Kozhikode, from Kozhikode get a ...\", \"date\": \"3 years ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Wayanad festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Kerala in March 2027: Weather, Best Places & 5-Day Plan\", \"link\": \"https://suzutravels.com/kerala-in-march/?srsltid=AY6E9611Il4MSnEo6J2RpZmwuxvuA3wrHJIlasbUqRf12GxLApJZBrMY\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Wayanad Warm Mild … or Wayanad, Festivals and busy dates in March 2027 Date. Maha Shivaratri is on Saturday 6 March 2027, Eid al-Fitr is ...\", \"date\": \"12 Dec 2026\", \"position\": 1}, {\"title\": \"Kerala in March: Weather, Crowds, Costs and Festivals\", \"link\": \"https://trip2keralam.com/blogs/kerala-in-march/\", \"displayedLink\": \"https://trip2keralam.com › blogs › kerala-in-march\", \"snippet\": \"Wayanad. Warmer than Munnar, with days near 30°C and nights around 19°C. March carries a run of temple festivals … on 6 March in 2027. This ...\", \"date\": \"23 Oct 2026\", \"position\": 2}, {\"title\": \"Best Time to Visit Wayanad: A Month-by-Month Guide\", \"link\": \"https://www.tranquilresort.com/blogs/when-to-visit-wayanad-a-month-by-month-guide-to-weather-coffee-harvest-and-crowds.html\", \"displayedLink\": \"https://www.tranquilresort.com › blogs › when-to-visit-w...\", \"snippet\": \"December to March is the strongest window in Wayanad, combining dry weather after the monsoon withdraws, the active coffee harvest on working estates, ...\", \"position\": 3}, {\"title\": \"Wayanad Weather: Best Time to Visit by Season\", \"link\": \"https://www.journeynook.in/blog/wayanad-weather\", \"displayedLink\": \"https://www.journeynook.in › blog › wayanad-weather\", \"snippet\": \"Wayanad Weather in Summer (March to May): Warm but Bearable. Although summer is hot across much of India, it is far gentler in Wayanad than in ...\", \"date\": \"5 days ago\", \"position\": 4}, {\"title\": \"Wayanad Weather in March 2026 - Temperature & Climate\", \"link\": \"https://www.makemytrip.com/tripideas/wayanad/wayanad-weather-in-march\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › wayanad-weat...\", \"snippet\": \"March marks the onset of summer, with temperatures rising to 18°C–32°C. The weather remains dry, and the forests and plantations are still lush.\", \"position\": 5}, {\"title\": \"Best time to visit Wayanad: a month-by-month guide\", \"link\": \"https://www.lushearth.in/guides/best-time-to-visit-wayanad/\", \"displayedLink\": \"https://www.lushearth.in › Wayanad guides\", \"snippet\": \"March, Warmer afternoons, first summer showers, Coffee blossom after the first rain, birdwatching, Safaris may close for fire risk around March ...\", \"date\": \"19 Nov 2026\", \"position\": 6}, {\"title\": \"Kalpetta, Kerala, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/kalpetta/891968/march-weather/891968\", \"displayedLink\": \"https://www.accuweather.com › kalpetta › march-weather\", \"snippet\": \"Get the monthly weather forecast for Kalpetta, Kerala, India, including daily high/low, historical averages, to help you plan ahead.\", \"position\": 7}, {\"title\": \"Best Time To Visit Kerala In 2027: Month-by- ...\", \"link\": \"https://irisholidays.com/keralatourism/best-time-to-visit-kerala/\", \"displayedLink\": \"https://irisholidays.com › Blog\", \"snippet\": \"March can be hot and humid in coastal areas. Wayanad are popular alternatives, reach around 32–36°C, March are also possible, although rainfall ...\", \"date\": \"4 days ago\", \"position\": 8}, {\"title\": \"Best Time to Visit Wayanad\", \"link\": \"https://www.thomascook.in/india-tourism/wayanad-tourism/best-time-to-visit-wayanad\", \"displayedLink\": \"https://www.thomascook.in › india tourism\", \"snippet\": \"Best time to visit Wayanad ; March to May. 25-35°C · Summer- Hot and humid ; June to September. 24-31°C · Monsoon - Heavy rainfall ; October to February. 20-30°C.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Wayanad attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Tourist Attractions in Wayanad: A Complete Travel Guide\", \"link\": \"https://www.abadhotels.com/blogs/tourist-attractions-in-wayanad.html\", \"displayedLink\": \"https://www.abadhotels.com › blogs › tourist-attractions...\", \"snippet\": \"Timing: 7:00 AM to 10:00 AM | 3:00 PM to 5:00 PM (Closed from mid-March to late April) · Entry Fee: INR 2,100 for Indians | INR 4,200 for foreigners · Safari ...\", \"position\": 1}, {\"title\": \"THE 30 BEST Places to Visit in Wayanad District (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g3841232-Activities-Wayanad_District_Kerala.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Wayanad District\", \"snippet\": \"Like most families, we made a long list of places to visit, watched YouTube videos, read travel blogs and kept changing our itinerary every other day.\", \"position\": 2}, {\"title\": \"Are Wayanad tourist places open or closed?\", \"link\": \"https://www.facebook.com/groups/183158772374361/posts/1407007416656151/\", \"displayedLink\": \"5 comments  ·  2 years ago\", \"snippet\": \"Wayanad is open for tourism, with many tourist spots reopening after a period of closure. However, some attractions like the Wayanad wildlife ...\", \"date\": \"2 years ago\", \"position\": 3}, {\"title\": \"Wayanad Adventure Park, Chellotte Tickets [2026]\", \"link\": \"https://uk.trip.com/travel-guide/attraction/wayanad/wayanad-adventure-park-chellotte-147613800\", \"displayedLink\": \"https://uk.trip.com › travel-guide › attraction › wayana...\", \"snippet\": \"Wayanad Adventure Park, Chellotte. Wayanad Adventure Park, Chellotte. 󰺂3.5. Opening hours. Open today at 9:30–18:30.\", \"position\": 4}, {\"title\": \"8 Top Places to Visit In Wayanad\", \"link\": \"https://traveltriangle.com/kerala-tourism/wayanad/places-to-visit\", \"displayedLink\": \"https://traveltriangle.com › India › Kerala › Wayanad\", \"snippet\": \"Listings 1-10 | Pookode Lake is open daily 9 AM to 6 PM, boating 9 AM to 5 PM. Entry Rs 40, boats from Rs 300, open on Mondays and holidays, rain closures, ...\", \"position\": 5}, {\"title\": \"Wayanad Timings & Entry Fees 2026: Every Place in One Table\", \"link\": \"https://coffeehaven.in/guide/wayanad-timings-entry-fees\", \"displayedLink\": \"https://coffeehaven.in › Wayanad guide\", \"snippet\": \"Typical hours: 9 AM to 5–6 PM ; Typical entry: ₹30–100 per adult (DTPC sites) ; Closed on Mondays: Edakkal Caves ; Morning only: Chembra trek (7 AM to noon).\", \"position\": 6}, {\"title\": \"10 Places to Visit in Wayanad in 1 Day\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-wayanad-in-1-day\", \"displayedLink\": \"https://www.thrillophilia.com › India › Kerala › Wayanad\", \"snippet\": \"Timings: 7.00 am – 5.00 pm. Price: Rs. 10/- for adults, Rs. 5/- for children, and Rs. 100/- for foreigners. Also Checkout: Wayanad ...\", \"position\": 7}, {\"title\": \"Edakkal Caves Wayanad Timings, Entry Fee - 2025 New\", \"link\": \"https://touristplacesinwayanad.com/wayanad-tourist-places/edakkal-caves-wayanad/\", \"displayedLink\": \"https://touristplacesinwayanad.com › edakkal-caves-waya...\", \"snippet\": \"Edakkal Cave opening time is 8 AM. · Closing time is 4 PM (1600 h) · *However, entry will be closed after 1920 visitors each day.\", \"position\": 8}, {\"title\": \"Wayanad and its tourist Attractions\", \"link\": \"https://www.keralatourism.org/destination/wayanad-district/373/\", \"displayedLink\": \"https://www.keralatourism.org › wayanad-district\", \"snippet\": \"Major attractions in the district of Wayanad in Kerala, India. Chembra Peak, Neelimala, Meenmutty, Chethalayam falls, Pakshipathalam and Banasurasagar dam ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Kerala",
+   "city": "Thiruvananthapuram",
+   "dest": "Wayanad",
+   "lang": "Malayalam",
+   "d1": "2027-03-05",
+   "d2": "2027-03-07",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "തിരുവനന്തപുരം മുതൽ വയനാട് 3 ദിവസത്തെ യാത്ര",
+   "summary": "ഈ യാത്ര തിരുവനന്തപുരത്ത് നിന്ന് വയനാട്ടിലേക്കുള്ള മനോഹരമായ ഒരു അനുഭവമാണ്. 2027 മാർച്ച് 5 മുതൽ 7 വരെ 3 ദിവസം നീണ്ടുനിൽക്കുന്ന ഈ യാത്രയിൽ ക്രിസ്റ്റൽ കുറുവ നേച്ചർ റിസോർട്ട് ആൻഡ് സ്പാ (Crystal Kuruva Nature Resort & Spa) എന്ന ഹോട്ടലിൽ താമസിക്കാം. കാടുകളും ഡാമുകളും ക്ഷേത്രങ്ങളും ഉൾപ്പെടുന്ന ഈ യാത്ര പ്രകൃതിസ്നേഹികൾക്ക് വളരെ അനുയോജ്യമാണ്.",
+   "why_visit": "വയനാട്ടിലെ കാടുകളും മലകളും ഡാമുകളും അഡ്വഞ്ചർ പാർക്കുകളും കാണാൻ ഈ യാത്ര മികച്ചതാണ്. കുറുബലക്കോട്ട മല, കോട്ടവയൽ വ്യൂ പോയിന്റ്, ഹണി മ്യൂസിയം വയനാട്, വയനാട് ചുരം വ്യൂ പോയിന്റ്, ലക്കിടി വ്യൂ പോയിന്റ്, വയനാട് ഗ്ലാസ് ബ്രിഡ്ജ്, കരിന്തണ്ടൻ ക്ഷേത്രം, കരപ്പുഴ ഡാം, അഡ്വഞ്ചർ പാർക്ക് ആൻഡ് ഗാർഡൻ എന്നിവ സന്ദർശിക്കാം.",
+   "weather": "കഴിഞ്ഞ വർഷത്തെ കണക്കനുസരിച്ച് മാർച്ച് മാസത്തിൽ 20°C നും 33°C നും ഇടയിലാണ് താപനില. മഴ 0mm ആണ്. ചൂട് കുറയ്ക്കാൻ കോട്ടൺ വസ്ത്രങ്ങൾ ധരിക്കുക. കഴിഞ്ഞ വർഷത്തെ ഡാറ്റയാണ് ഇവിടെ നൽകിയിരിക്കുന്നത്.",
+   "packing": [
+    "ചൂട് കുറയ്ക്കാൻ കോട്ടൺ വസ്ത്രങ്ങൾ",
+    "മലകയറാൻ സുഖപ്രദമായ ഷൂസ്",
+    "ക്യാമറയും പവർ ബാങ്കും",
+    "മഴ പെയ്യുമ്പോഴുള്ള ജാക്കറ്റ്",
+    "സൺഗ്ലാസ്സും തൊപ്പിയും",
+    "വ്യക്തിഗത മരുന്നുകൾ",
+    "യാത്രാ രേഖകളും ടിക്കറ്റുകളും"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "ട്രെയിൻ വഴി കാൽക്കട്ടിലേക്ക്",
+     "from": "തിരുവനന്തപുരം",
+     "to": "വയനാട്",
+     "duration": "6 മണിക്കൂർ 35 മിനിറ്റ്",
+     "fare": "₹499",
+     "how": "തിരുവനന്തപുരത്ത് നിന്ന് കാൽക്കട്ടിലേക്ക് ഒരു ട്രെയിൻ കയറുക. കാൽക്കട്ടിൽ ഇറങ്ങിയ ശേഷം അവിടെ നിന്ന് റോഡ് മാർഗ്ഗം വയനാട്ടിലേക്ക് പോകാം. അവസാനത്തെ റോഡ് യാത്രയ്ക്ക് ടാക്സിയോ ബസ്സോ ഉപയോഗിക്കാം."
+    },
+    {
+     "mode": "flight",
+     "option": "വിമാനം വഴി കാൽക്കട്ട് വിമാനത്താവളത്തിലേക്ക്",
+     "from": "തിരുവനന്തപുരം",
+     "to": "വയനാട്",
+     "duration": "3 മണിക്കൂർ 30 മിനിറ്റ്",
+     "fare": "₹3594",
+     "how": "തിരുവനന്തപുരം അന്താരാഷ്ട്ര വിമാനത്താവളത്തിൽ നിന്ന് കാൽക്കട്ട് അന്താരാഷ്ട്ര വിമാനത്താവളത്തിലേക്ക് വിമാനം കയറുക. കാൽക്കട്ടിൽ ഇറങ്ങിയ ശേഷം ഏകദേശം 65 കിലോമീറ്റർ റോഡ് മാർഗ്ഗം വയനാട്ടിലേക്ക് ടാക്സിയിൽ യാത്ര ചെയ്യുക."
+    },
+    {
+     "mode": "bus",
+     "option": "കെഎസ്ആർടിസി ബസ്",
+     "from": "തിരുവനന്തപുരം",
+     "to": "വയനാട്",
+     "duration": "11 മണിക്കൂർ",
+     "fare": "₹571",
+     "how": "തിരുവനന്തപുരത്ത് നിന്ന് വയനാട്ടിലേക്ക് കെഎസ്ആർടിസി ബസ്സിൽ കയറുക. ബസ് യാത്രയ്ക്ക് ശേഷം വയനാട് ബസ് സ്റ്റാൻഡിൽ ഇറങ്ങി ഹോട്ടലിലേക്ക് ടാക്സിയിൽ പോകാം."
+    }
+   ],
+   "recommended_mode": "ട്രെയിൻ മാർഗ്ഗം തിരഞ്ഞെടുക്കുന്നതാണ് ഏറ്റവും നല്ലത്. കാരണം ഇത് ബജറ്റ് ഫ്രണ്ട്ലി ആണ്, കൂടാതെ യാത്ര ആസ്വദിക്കാനും സാധിക്കും. കാൽക്കട്ടിൽ ഇറങ്ങിയ ശേഷം റോഡ് മാർഗ്ഗം എളുപ്പത്തിൽ വയനാട്ടിൽ എത്താം.",
+   "return_trip": "മാർച്ച് 7 ന് വയനാട്ടിൽ നിന്ന് തിരുവനന്തപുരത്തേക്ക് മടങ്ങുക. ട്രെയിൻ അല്ലെങ്കിൽ ബസ് മാർഗ്ഗം തിരികെ പോകാം. യാത്ര തിരിച്ച് ഏകദേശം 6 മുതൽ 11 മണിക്കൂർ വരെ സമയമെടുക്കും.",
+   "hotel_reason": "ക്രിസ്റ്റൽ കുറുവ നേച്ചർ റിസോർട്ട് ആൻഡ് സ്പാ (Crystal Kuruva Nature Resort & Spa) പ്രകൃതിയുടെ മടിത്തട്ടിൽ നിൽക്കുന്ന മികച്ച റിസോർട്ടാണ്. 4.9 റേറ്റിംഗ് ഉള്ള ഇവിടെ താമസിക്കുന്നത് വയനാട്ടിലെ യാത്ര കൂടുതൽ സുഖകരമാക്കും.",
+   "local_transport": [
+    {
+     "mode": "കാർ വാടകയ്ക്ക് എടുക്കൽ",
+     "best_for": "കുടുംബ യാത്രകൾക്കും സൈറ്റ് സീയിങ്ങിനും",
+     "cost": "₹1200 - 1500"
+    },
+    {
+     "mode": "ബൈക്ക് വാടകയ്ക്ക് എടുക്കൽ",
+     "best_for": "സ്വതന്ത്രമായി ചുറ്റിക്കാണാൻ",
+     "cost": "₹299"
+    },
+    {
+     "mode": "ഓട്ടോറിക്ഷ",
+     "best_for": "ചെറിയ ദൂര യാത്രകൾക്ക്",
+     "cost": "₹100 - 200"
+    }
+   ],
+   "costs": [
+    {
+     "item": "യാത്രാ ചിലവ്",
+     "amount": 2200
+    },
+    {
+     "item": "താമസം",
+     "amount": 4000
+    },
+    {
+     "item": "ഭക്ഷണം",
+     "amount": 2000
+    },
+    {
+     "item": "ലോക്കൽ ട്രാൻസ്പോർട്ട്",
+     "amount": 1500
+    },
+    {
+     "item": "എൻട്രി ഫീസ്",
+     "amount": 500
+    }
+   ],
+   "festivals": "മാർച്ച് 6 ന് മഹാ ശിവരാത്രി ആഘോഷിക്കുന്നു. ഈ സമയത്ത് വയനാട്ടിലെ ക്ഷേത്രങ്ങളിൽ പ്രത്യേക പൂജകൾ ഉണ്ടാകും. ഇത് യാത്രയ്ക്ക് കൂടുതൽ ആത്മീയ അനുഭവം നൽകും.",
+   "tips": [
+    "മഹാ ശിവരാത്രി ആയതിനാൽ ക്ഷേത്രങ്ങളിൽ തിരക്ക് ഉണ്ടാകാൻ സാധ്യതയുണ്ട്, അതിനാൽ നേരത്തെ പ്ലാൻ ചെയ്യുക.",
+    "വയനാട്ടിലെ അഡ്വഞ്ചർ പാർക്കുകളിൽ പോകുമ്പോൾ സുരക്ഷാ നിയമങ്ങൾ പാലിക്കുക.",
+    "ഗ്ലാസ് ബ്രിഡ്ജിൽ പോകുമ്പോൾ ഫോട്ടോ എടുക്കാൻ മറക്കരുത്.",
+    "ഹണി മ്യൂസിയം സന്ദർശിക്കാൻ രാവിലെ തന്നെ എത്തുന്നതാണ് നല്ലത്.",
+    "കരിന്തണ്ടൻ ക്ഷേത്രത്തിൽ പോകുമ്പോൾ മാന്യമായ വസ്ത്രങ്ങൾ ധരിക്കുക.",
+    "യാത്രയ്ക്ക് മുൻപ് കാലാവസ്ഥാ റിപ്പോർട്ട് പരിശോധിച്ച് ആവശ്യമായ സാധനങ്ങൾ കരുതുക."
+   ]
+  },
+  "days": [
+   {
+    "title": "വാണാട് എത്തിച്ചേരലും പ്രകൃതിദൃശ്യങ്ങളും",
+    "note": "വൈകുന്നേരം പ്രകൃതിഭംഗി ആസ്വദിച്ച ശേഷം നല്ലൊരു അത്താഴം കഴിക്കാം. നാളത്തെ യാത്രയ്ക്കായി വിശ്രമിക്കുക.",
+    "cost": "INR 2600",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Crystal Kuruva Nature Resort & Spa",
+      "name": "ക്രിസ്റ്റൽ കുരുവ നേച്ചർ റിസോർട്ട് ആൻഡ് സ്പാ (Crystal Kuruva Nature Resort & Spa)",
+      "activity": "തിരുവനന്തപുരത്ത് നിന്നുള്ള ദീർഘദൂര യാത്രയ്ക്ക് ശേഷം ഈ റിസോർട്ടിൽ എത്തിച്ചേർന്ന് വിശ്രമിക്കുക. പ്രകൃതിയുടെ ശാന്തത ആസ്വദിക്കാൻ പറ്റിയ മികച്ച സ്ഥലമാണിത്.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ചെക്ക് ഇൻ ചെയ്ത ശേഷം റിസോർട്ടിലെ സൗകര്യങ്ങൾ ആസ്വദിക്കുക.",
+      "rating": 4.9,
+      "ratingCount": 1663,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:10 PM",
+      "start": 850,
+      "dur": 60,
+      "leg": {
+       "km": 19.0,
+       "min": 55
+      },
+      "en": "MOOSAS MULTI CUISINE RESTAURANT",
+      "name": "മൂസാസ് മൾട്ടി ക്യൂസിൻ റെസ്റ്റോറന്റ് (MOOSAS MULTI CUISINE RESTAURANT)",
+      "activity": "റിസോർട്ടിൽ നിന്ന് 19 കിലോമീറ്റർ അകലെയുള്ള ഈ റെസ്റ്റോറന്റിൽ പോയി ഉച്ചഭക്ഷണം കഴിക്കുക. വിവിധ തരം വിഭവങ്ങൾ ലഭ്യമായതിനാൽ എല്ലാവർക്കും ഇഷ്ടപ്പെടുന്ന ഒരിടമാണിത്.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 19.0 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 55 മിനിറ്റ് യാത്ര.",
+      "dish": "വെജ് ബിരിയാണി (വെജിറ്റേറിയൻ), ചിക്കൻ ബിരിയാണി (നോൺ-വെജിറ്റേറിയൻ)",
+      "price": "INR 400",
+      "fee": "",
+      "tip": "ഉച്ചയ്ക്ക് വിശ്രമിക്കാൻ പറ്റിയ നല്ലൊരു സ്ഥലമാണിത്.",
+      "rating": 4.6,
+      "ratingCount": 791,
+      "hr": "8 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:40 PM",
+      "start": 940,
+      "dur": 60,
+      "leg": {
+       "km": 10.5,
+       "min": 30
+      },
+      "en": "Kurumbalakotta Mala",
+      "name": "കുരുമ്പാലക്കോട്ട മല (Kurumbalakotta Mala)",
+      "activity": "മരങ്ങൾ നിറഞ്ഞ വഴിയിലൂടെ മലമുകളിലേക്ക് നടക്കുക. കോടമഞ്ഞ് നിറഞ്ഞ താഴ്‌വരയുടെ സൂര്യോദയ ദൃശ്യങ്ങൾ കാണാൻ കഴിയുന്നതിനാൽ പ്രകൃതിസ്നേഹികൾക്ക് ഇത് വളരെ മികച്ച അനുഭവമായിരിക്കും.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 10.5 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 30 മിനിറ്റ് യാത്ര.",
+      "dish": "",
+      "price": "",
+      "fee": "INR 2100",
+      "tip": "നടക്കാൻ സൗകര്യപ്രദമായ ഷൂസ് ധരിക്കാൻ ശ്രദ്ധിക്കുക.",
+      "rating": 4.5,
+      "ratingCount": 4984,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:15 PM",
+      "start": 1035,
+      "dur": 60,
+      "leg": {
+       "km": 12.0,
+       "min": 35
+      },
+      "en": "Kottavayal view point",
+      "name": "കൊട്ടവയൽ വ്യൂ പോയിന്റ് (Kottavayal view point)",
+      "activity": "ഈ മനോഹരമായ വ്യൂ പോയിന്റിൽ നിന്ന് ചുറ്റുമുള്ള പ്രകൃതിഭംഗി ആസ്വദിക്കുക. വൈകുന്നേരങ്ങളിലെ കാഴ്ചകൾ വളരെ മനോഹരമാണ്.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 12.0 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 35 മിനിറ്റ് യാത്ര.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ക്യാമറയിൽ ഫോട്ടോകൾ എടുക്കാൻ മറക്കരുത്.",
+      "rating": 4.4,
+      "ratingCount": 63,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:35 PM",
+      "start": 1175,
+      "dur": 60,
+      "leg": {
+       "km": 11.0,
+       "min": 35
+      },
+      "en": "OLAN RESTAURANT WAYANAD",
+      "name": "ഒലാൻ റെസ്റ്റോറന്റ് വാണാട് (OLAN RESTAURANT WAYANAD)",
+      "activity": "വൈകുന്നേരം 7:35 ന് ഈ കേരള റെസ്റ്റോറന്റിൽ എത്തി അത്താഴം കഴിക്കുക. പരമ്പരാഗത രുചികൾ ആസ്വദിക്കാൻ പറ്റിയ മികച്ച സ്ഥലമാണിത്.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 11.0 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 35 മിനിറ്റ് യാത്ര.",
+      "dish": "അപ്പവും സ്റ്റ്യൂവും (വെജിറ്റേറിയൻ), ബീഫ് റോസ്റ്റും (നോൺ-വെജിറ്റേറിയൻ)",
+      "price": "INR 500",
+      "fee": "",
+      "tip": "നല്ല രുചികരമായ ഭക്ഷണം ഇവിടെ ലഭിക്കും.",
+      "rating": 4.7,
+      "ratingCount": 8253,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "വയനാട്ടിലെ കാഴ്ചകളും രുചികളും",
+    "note": "വൈകുന്നേരം വയനാട് നഗരത്തിലെ കാഴ്ചകൾ കണ്ട് രാത്രി വിൽട്ടൺ റെസ്റ്റോറന്റിൽ നിന്ന് ഭക്ഷണം കഴിക്കാം. അടുത്ത ദിവസത്തെ യാത്രയ്ക്കായി നേരത്തെ ഉറങ്ങാൻ ശ്രദ്ധിക്കുക.",
+    "cost": "ഒരു വ്യക്തിക്ക് ഏകദേശം ₹2500 മുതൽ ₹3500 വരെ",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 28.5,
+       "min": 80
+      },
+      "en": "Oshin Restaurant",
+      "name": "ഓഷിൻ റെസ്റ്റോറന്റ് (Oshin Restaurant)",
+      "activity": "രാവിലെ 9:20-ന് വയനാട്ടിലെ ഓഷിൻ റെസ്റ്റോറന്റിൽ നിന്ന് പ്രഭാതഭക്ഷണം കഴിക്കാം. 726 അവലോകനങ്ങളിൽ നിന്ന് 4.7 റേറ്റിംഗ് ലഭിച്ച ഈ സ്ഥലം നല്ല രുചികരമായ പ്രഭാതഭക്ഷണം നൽകുന്നു. യാത്രയുടെ തുടക്കത്തിൽ തന്നെ വിശ്രമിക്കാനും ഊർജ്ജം നേടാനും ഇത് വളരെ നല്ലതാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 28.5 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 80 മിനിറ്റ് യാത്ര. ഏകദേശം ₹800 മുതൽ ₹1200 വരെ ചിലവ് വരും.",
+      "dish": "ഇഡ്ഡലിയും ചമ്മന്തിയും (വെജ്), ദോശ (വെജ്)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "രാവിലെ തന്നെ എത്താൻ ശ്രദ്ധിക്കുക, നല്ല തിരക്ക് അനുഭവപ്പെടാൻ സാധ്യതയുണ്ട്.",
+      "rating": 4.7,
+      "ratingCount": 726,
+      "hr": "7 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:05 AM",
+      "start": 665,
+      "dur": 80,
+      "leg": {
+       "km": 16.5,
+       "min": 45
+      },
+      "en": "HONEY MUSEUM WAYANAD",
+      "name": "ഹണി മ്യൂസിയം വയനാട് (Honey Museum Wayanad)",
+      "activity": "രാവിലെ 11:05-ന് ഹണി മ്യൂസിയം വയനാട് സന്ദർശിക്കുക. 42658 അവലോകനങ്ങളിൽ നിന്ന് 4.9 റേറ്റിംഗ് ഉള്ള ഈ മ്യൂസിയം തേനീച്ച വളർത്തലിനെക്കുറിച്ചും തേനിന്റെ ചരിത്രത്തെക്കുറിച്ചും അറിയാൻ മികച്ചതാണ്. വയനാട്ടിലെ തേൻ വ്യവസായത്തെക്കുറിച്ച് ആഴത്തിൽ മനസ്സിലാക്കാൻ ഇത് നിങ്ങളെ സഹായിക്കും.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 16.5 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 45 മിനിറ്റ് യാത്ര. ഏകദേശം ₹400 മുതൽ ₹600 വരെ ചിലവ് വരും.",
+      "dish": "",
+      "price": "",
+      "fee": "₹100 മുതൽ ₹200 വരെ ആകാം, ഗേറ്റിൽ പരിശോധിക്കുക.",
+      "tip": "മ്യൂസിയത്തിനുള്ളിൽ ഫോട്ടോഗ്രാഫി അനുവദനീയമാണോ എന്ന് മുൻകൂട്ടി അന്വേഷിക്കുക.",
+      "rating": 4.9,
+      "ratingCount": 42658,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:40 PM",
+      "start": 760,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "Anna Bhavan",
+      "name": "അന്ന ഭവൻ (Anna Bhavan)",
+      "activity": "ഉച്ചയ്ക്ക് 12:40-ന് കർണാടക ശൈലിയിലുള്ള അന്ന ഭവനിൽ ഉച്ചഭക്ഷണം കഴിക്കാം. 1400 അവലോകനങ്ങളിൽ നിന്ന് 4.7 റേറ്റിംഗ് ലഭിച്ച ഈ റെസ്റ്റോറന്റ് വയനാട്ടിൽ മികച്ച കർണാടക ഭക്ഷണം നൽകുന്നു. പ്രാദേശിക രുചികൾ ആസ്വദിക്കാൻ ഇതൊരു നല്ല അവസരമാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 5.5 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 15 മിനിറ്റ് യാത്ര. ഏകദേശം ₹200 മുതൽ ₹300 വരെ ചിലവ് വരും.",
+      "dish": "ബിസിളേ ബാത്ത് (വെജ്), ദോശ (വെജ്)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "ഉച്ചഭക്ഷണത്തിന് നല്ല തിരക്ക് ഉണ്ടാകാം, അതിനാൽ നേരത്തെ ഓർഡർ ചെയ്യുക.",
+      "rating": 4.7,
+      "ratingCount": 1400,
+      "hr": "7:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:50 PM",
+      "start": 830,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Wayanad Churam View Point",
+      "name": "വയനാട് ചുരം വ്യൂ പോയിന്റ് (Wayanad Churam View Point)",
+      "activity": "ഉച്ചതിരിഞ്ഞ് 1:50-ന് വയനാട് ചുരം വ്യൂ പോയിന്റ് സന്ദർശിക്കുക. 2960 അവലോകനങ്ങളിൽ നിന്ന് 4.6 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം ചുരം റോഡിന്റെ മനോഹരമായ കാഴ്ചകൾ നൽകുന്നു. മലനിരകളുടെ ഭംഗി ആസ്വദിക്കാനും ഫോട്ടോകൾ എടുക്കാനും ഇത് വളരെ അനുയോജ്യമാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 1.0 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 10 മിനിറ്റ് യാത്ര. ഏകദേശം ₹100 മുതൽ ₹150 വരെ ചിലവ് വരും.",
+      "dish": "",
+      "price": "",
+      "fee": "₹30 മുതൽ ₹100 വരെ ആകാം, ഗേറ്റിൽ പരിശോധിക്കുക.",
+      "tip": "കാഴ്ചകൾ വ്യക്തമായി കാണാൻ ബൈനോക്കുലർ കൊണ്ടുവരുന്നത് നന്നായിരിക്കും.",
+      "rating": 4.6,
+      "ratingCount": 2960,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Lakkidi View Point",
+      "name": "ലക്കിടി വ്യൂ പോയിന്റ് (Lakkidi View Point)",
+      "activity": "വൈകുന്നേരം 3:00-ന് ലക്കിടി വ്യൂ പോയിന്റ് സന്ദർശിക്കുക. 21902 അവലോകനങ്ങളിൽ നിന്ന് 4.5 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം ഹൈവേയോരത്തുള്ള ഒരു ചെറിയ ലുക്ക്ഔട്ടാണ്. മലനിരകളുടെയും താഴ്‌വരകളുടെയും മനോഹരമായ കാഴ്ചകൾ ഇവിടെ നിന്ന് കാണാം. കുരങ്ങുകളെ കാണാനും പ്രകൃതിഭംഗി ആസ്വദിക്കാനും ഇത് മികച്ചതാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 0.5 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 10 മിനിറ്റ് യാത്ര. ഏകദേശം ₹100 മുതൽ ₹150 വരെ ചിലവ് വരും.",
+      "dish": "",
+      "price": "",
+      "fee": "₹30 മുതൽ ₹100 വരെ ആകാം, ഗേറ്റിൽ പരിശോധിക്കുക.",
+      "tip": "കുരങ്ങുകൾ ശല്യം ചെയ്യാതിരിക്കാൻ ഭക്ഷണം പുറത്ത് വെക്കാതിരിക്കുക.",
+      "rating": 4.5,
+      "ratingCount": 21902,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:10 PM",
+      "start": 970,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Wayanad Glass Bridge",
+      "name": "വയനാട് ഗ്ലാസ് ബ്രിഡ്ജ് (Wayanad Glass Bridge)",
+      "activity": "വൈകുന്നേരം 4:10-ന് വയനാട് ഗ്ലാസ് ബ്രിഡ്ജ് സന്ദർശിക്കുക. 2127 അവലോകനങ്ങളിൽ നിന്ന് 4.8 റേറ്റിംഗ് ലഭിച്ച ഈ പാർക്ക് സാഹസികത ഇഷ്ടപ്പെടുന്നവർക്ക് മികച്ചതാണ്. ഗ്ലാസ് കൊണ്ട് നിർമ്മിച്ച പാലത്തിലൂടെ നടക്കുമ്പോൾ ലഭിക്കുന്ന അനുഭവം മറക്കാനാവാത്തതാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 3.0 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 10 മിനിറ്റ് യാത്ര. ഏകദേശം ₹200 മുതൽ ₹300 വരെ ചിലവ് വരും.",
+      "dish": "",
+      "price": "",
+      "fee": "₹50 മുതൽ ₹100 വരെ ആകാം, ഗേറ്റിൽ പരിശോധിക്കുക.",
+      "tip": "പാലത്തിൽ നിൽക്കുമ്പോൾ സുരക്ഷാ നിർദ്ദേശങ്ങൾ കർശനമായി പാലിക്കുക.",
+      "rating": 4.8,
+      "ratingCount": 2127,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:20 PM",
+      "start": 1040,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Karinthandan Temple",
+      "name": "കരിന്തണ്ടന് ക്ഷേത്രം (Karinthanandan Temple)",
+      "activity": "വൈകുന്നേരം 5:20-ന് കരിന്തണ്ടന് ക്ഷേത്രം സന്ദർശിക്കുക. 2739 അവലോകനങ്ങളിൽ നിന്ന് 4.2 റേറ്റിംഗ് ഉള്ള ഈ വിനോദസഞ്ചാര കേന്ദ്രത്തിൽ മരച്ചില്ലകളിൽ തൂങ്ങിക്കിടക്കുന്ന ഇരുമ്പ് ചങ്ങല കാണാം. പ്രാദേശിക ഐതിഹ്യങ്ങളെക്കുറിച്ച് അറിയാനും ശാന്തമായ അന്തരീക്ഷം ആസ്വദിക്കാനും ഇത് നല്ലതാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 2.0 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 10 മിനിറ്റ് യാത്ര. ഏകദേശം ₹200 മുതൽ ₹300 വരെ ചിലവ് വരും.",
+      "dish": "",
+      "price": "",
+      "fee": "₹20 മുതൽ ₹50 വരെ ആകാം, ഗേറ്റിൽ പരിശോധിക്കുക.",
+      "tip": "ക്ഷേത്രത്തിൽ പ്രവേശിക്കുമ്പോൾ മാന്യമായ വസ്ത്രം ധരിക്കാൻ ശ്രദ്ധിക്കുക.",
+      "rating": 4.2,
+      "ratingCount": 2739,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Wilton Restaurant",
+      "name": "വിൽട്ടൺ റെസ്റ്റോറന്റ് (Wilton Restaurant)",
+      "activity": "രാത്രി 7:10-ന് വിൽട്ടൺ റെസ്റ്റോറന്റിൽ അത്താഴം കഴിക്കാം. 8290 അവലോകനങ്ങളിൽ നിന്ന് 4.6 റേറ്റിംഗ് ലഭിച്ച ഈ റെസ്റ്റോറന്റ് വയനാട്ടിൽ മികച്ച ഭക്ഷണം നൽകുന്നു. ദിവസം മുഴുവൻ യാത്ര ചെയ്തതിന്റെ ക്ഷീണം മാറ്റാൻ നല്ലൊരു അത്താഴം ഇവിടെ ആസ്വദിക്കാം.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 0.5 കിലോമീറ്റർ ദൂരം, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 10 മിനിറ്റ് യാത്ര. ഏകദേശം ₹100 മുതൽ ₹200 വരെ ചിലവ് വരും.",
+      "dish": "ചിക്കൻ ബിരിയാണി (നോൺ-വെജ്), പനീർ ബട്ടർ മസാല (വെജ്)",
+      "price": "₹600",
+      "fee": "",
+      "tip": "രാത്രി ഭക്ഷണം നേരത്തെ ഓർഡർ ചെയ്യുന്നത് തിരക്ക് ഒഴിവാക്കാൻ സഹായിക്കും.",
+      "rating": 4.6,
+      "ratingCount": 8290,
+      "hr": "12:30–10:45 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "വിടുതൽ ദിനം",
+    "note": "യാത്ര തിരിക്കുന്നതിന് മുൻപ് റിസോർട്ടിൽ അല്പനേരം വിശ്രമിക്കുക. വീട്ടിലേക്കുള്ള ദീർഘദൂര യാത്രയ്ക്ക് ആവശ്യമായ സാധനങ്ങൾ എല്ലാം ബാഗിൽ ഉണ്ടെന്ന് ഉറപ്പുവരുത്തുക.",
+    "cost": "INR 2,400",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 32.5,
+       "min": 90
+      },
+      "en": "WILTON HOTEL & RESTAURANT",
+      "name": "വിൽട്ടൺ ഹോട്ടൽ ആൻഡ് റെസ്റ്റോറന്റ് (WILTON HOTEL & RESTAURANT)",
+      "activity": "രാവിലെ ഭക്ഷണം കഴിക്കാൻ ഈ ഹോട്ടലിൽ എത്തുക. ശാന്തമായ അന്തരീക്ഷത്തിൽ നല്ല ഭക്ഷണം ആസ്വദിക്കാം. വിശ്രമിക്കാൻ റൂമും റൂഫ് ടോപ്പും ഇവിടെയുണ്ട്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 32.5 കി.മീ ദൂരം ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 90 മിനിറ്റ് യാത്ര ചെയ്യാം.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "രാവിലെ തന്നെ ഭക്ഷണം കഴിക്കാൻ ശ്രമിക്കുക, തിരക്ക് ഒഴിവാക്കാൻ മുൻകൂട്ടി ബുക്ക് ചെയ്യുന്നത് നല്ലതാണ്.",
+      "rating": 4.6,
+      "ratingCount": 27610,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:10 AM",
+      "start": 670,
+      "dur": 150,
+      "leg": {
+       "km": 14.5,
+       "min": 40
+      },
+      "en": "Karapuzha Dam, Adventure Park & Garden",
+      "name": "കറപുഴ ഡാം, അഡ്വഞ്ചർ പാർക്ക് ആൻഡ് ഗാർഡൻ",
+      "activity": "കുടുംബത്തോടൊപ്പം ആസ്വദിക്കാൻ പറ്റിയ സ്ഥലമാണിത്. ഗൈറോസ്കോപ്പ്, ട്രാംപോളിനിംഗ്, ഹൈ-സ്പീഡ് സിപ്പ് ലൈൻ എന്നിവ ഇവിടെയുണ്ട്. അണക്കെട്ടിന്റെ ഭംഗിയും കാണാം.",
+      "travel": "ഹോട്ടലിൽ നിന്ന് 14.5 കി.മീ ദൂരം ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 40 മിനിറ്റ് യാത്ര ചെയ്യാം.",
+      "dish": "",
+      "price": "",
+      "fee": "INR 2,100 (ഇന്ത്യക്കാർക്ക്)",
+      "tip": "സഫാരി സമയത്തിന് മുൻപായി എത്തി പ്രവർത്തനങ്ങൾ ആസ്വദിക്കാൻ സമയം കണ്ടെത്തുക.",
+      "rating": 4.5,
+      "ratingCount": 28332,
+      "hr": "9 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:10 PM",
+      "start": 850,
+      "dur": 60,
+      "leg": {
+       "km": 10.0,
+       "min": 30
+      },
+      "en": "Copper Kitchen Wayanad",
+      "name": "കോപ്പർ കിച്ചൺ വയനാട് (Copper Kitchen Wayanad)",
+      "activity": "ഉച്ചഭക്ഷണത്തിനായി ഈ റെസ്റ്റോറന്റിൽ കയറാം. നല്ല റേറ്റിംഗ് ഉള്ള സ്ഥലമായതിനാൽ വയനാടൻ രുചികൾ ആസ്വദിക്കാൻ മികച്ചതാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 10.0 കി.മീ ദൂരം ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 30 മിനിറ്റ് യാത്ര ചെയ്യാം.",
+      "dish": "വെജ് ബിരിയാണി (വെജ്), ചിക്കൻ റോസ്റ്റ് (നോൺ-വെജ്)",
+      "price": "INR 300",
+      "fee": "",
+      "tip": "ഉച്ചഭക്ഷണത്തിന് ശേഷം ബാക്കി സമയം വിശ്രമിക്കാൻ ശ്രമിക്കുക.",
+      "rating": 4.7,
+      "ratingCount": 6261,
+      "hr": "11:30 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:25 PM",
+      "start": 985,
+      "dur": 30,
+      "leg": {
+       "km": 25.5,
+       "min": 75
+      },
+      "en": "Crystal Kuruva Nature Resort & Spa",
+      "name": "ക്രിസ്റ്റൽ കുരുവ നേച്ചർ റിസോർട്ട് ആൻഡ് സ്പാ (Crystal Kuruva Nature Resort & Spa)",
+      "activity": "പുറപ്പെടുന്നതിന് മുൻപ് ഈ റിസോർട്ടിൽ എത്തി വിശ്രമിക്കുക. പ്രകൃതിഭംഗി ആസ്വദിക്കാൻ ചെറിയ സമയം ചിലവഴിക്കാം. സ്പാ സൗകര്യങ്ങളും ഇവിടെ ലഭ്യമാണ്.",
+      "travel": "മുമ്പത്തെ സ്ഥലത്ത് നിന്ന് 25.5 കി.മീ ദൂരം ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 75 മിനിറ്റ് യാത്ര ചെയ്യാം.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ചെക്ക് ഔട്ട് ചെയ്ത ശേഷം വീട്ടിലേക്കുള്ള യാത്രയ്ക്ക് ആവശ്യമായ സാധനങ്ങൾ എടുക്കാൻ മറക്കരുത്.",
+      "rating": 4.9,
+      "ratingCount": 1663,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 33,
+     "lo": 20,
+     "mm": 0
+    },
+    {
+     "hi": 33,
+     "lo": 20,
+     "mm": 0
+    },
+    {
+     "hi": 32,
+     "lo": 20,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Crystal Kuruva Nature Resort & Spa",
+    "rating": 4.9,
+    "ratingCount": 1663,
+    "address": "19/65 , Mananthavady - Pulpally Road, Pakkom - Kuruva Road, near Kuruva Island, Pulpally, Keralam 673579, India",
+    "phone": "+91 80755 91313",
+    "website": "https://www.crystalkuruva.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgAr0M8WY04kmUIFGrLt1L89U566nYwaKS2K0EqMFFRMdne_D8mzb__3pVk0-hd5ep0oO0eCwjl48H1aVvTDkNmmBT3InuLPBquxqrXAdvY8f_8jH39_8aM_BH6n2MpEnDPZ6Qb_Q",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Morickap Lord's 83, Trademark Collection by Wyndham",
+    "rating": 4.8,
+    "ratingCount": 1932,
+    "address": "Krishnagiri Stadium Entrance Rd, Krishnagiri, Meenangadi, Keralam 673591, India",
+    "phone": "+91 75919 85985",
+    "website": "https://lords83.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhEFUg32V7jsKydWgS8UHs7-dIhAkeEZToAxdzKwjLKlAu6Isxz4D9fJ_4UGjJoejmlcwzGMThdYCGRBqh3s8W_AgyU1fzN1yb9c2EJ86DLtcV_Vjd7VB9Zh4J17tCFYdm0XCDR-mYLT3-u",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "GReaT trails Wayanad by GRT Hotels",
+    "rating": 4.8,
+    "ratingCount": 1830,
+    "address": "Puzhakkal, Padinjarathara Road, Post, Pinangode, Keralam 673122, India",
+    "phone": "+91 80 6925 0555",
+    "website": "http://grthotels.com/wayanad",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjkOIeZEric7ksdHFG-kmFtDlCtj4wGxVMMwSIyA0f5IBG_lb7f4Bz43lW5lHzS1jUaTEdxQt7Tnyisc2_P7hQDGtw19iZxai55jqQdWhnnrIO42Gn5p6pCE3jVgvgWQsvDzdFnbQ",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "LakeRose Wayanad Resort",
+    "rating": 4.8,
+    "ratingCount": 1284,
+    "address": "Karapuzha Dam, Kalpetta, Muttil South, Keralam 673122, India",
+    "phone": "+91 96562 90141",
+    "website": "https://www.lakerosewayanad.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgR0_keJbJQFpILphGX6EIO6mVvAJENMpvT85b72wNy0-rL0VWjNQn5ZA6oRhP-krRDEJryrM8sFEKiG21rzVMjYGCTNxLm480LXlbbVnx6pxClN9MP6sld6D3RjNTowHhYThb_Uw",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Morickap Resort Wayanad",
+    "rating": 4.7,
+    "ratingCount": 5763,
+    "address": "Banasura Sagar Dam Road Pinangode P O, Vengapally Village Vythiri, Kalpetta, Keralam 673122, India",
+    "phone": "+91 80 4718 7082",
+    "website": "https://morickapresort.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-qvbWDr41RNgAL0oI8CVB7z8SMgOloxIo-uu6hkK1EeoByEERJl3dkE-rinOeAaNQoz8qTSnL1N4oGNQB_wv_MdghhtW40fCA6jFwpJcQ_Jo27us3OR9T8uVXyuAy1SdZ5vxY",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Thiruvananthapuram to Wayanad",
+    "https://www.makemytrip.com/routeplanner/thiruvananthapuram-wayanad.html"
+   ],
+   [
+    "Wayanad Tour Packages from Trivandrum - 3D | Book Now offer",
+    "https://touristplacesinwayanad.com/wayanad-tour-packages/wayanad-tour-packages-from-trivandrum/"
+   ],
+   [
+    "Distance Between Thiruvananthapuram to Wayanad",
+    "https://www.yatra.com/distance-between/distance-from-thiruvananthapuram-to-wayanad.html"
+   ],
+   [
+    "Trivandrum Airport (TRV) to Wayanad - 9 ways to travel via ...",
+    "https://www.rome2rio.com/s/Trivandrum-Airport-TRV/Wayanad"
+   ],
+   [
+    "Thiruvananthapuram to Wayanad - Bus Ticket",
+    "https://www.makemytrip.com/bus-tickets/trivandrum-wayanad-bus-ticket-booking.html"
+   ],
+   [
+    "Thiruvananthapuram to Wayanad Bus",
+    "https://www.redbus.in/bus-tickets/thiruvananthapuram-to-wayanad"
+   ],
+   [
+    "Vehicle Rental in Wayanad | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/wayanad"
+   ],
+   [
+    "Bike Rental in Wayanad from ₹299/day",
+    "https://sukuto.com/bike-rental-in-wayanad/"
+   ],
+   [
+    "Kerala in March 2027: Weather, Best Places & 5-Day Plan",
+    "https://suzutravels.com/kerala-in-march/?srsltid=AY6E9611Il4MSnEo6J2RpZmwuxvuA3wrHJIlasbUqRf12GxLApJZBrMY"
+   ],
+   [
+    "Kerala in March: Weather, Crowds, Costs and Festivals",
+    "https://trip2keralam.com/blogs/kerala-in-march/"
+   ],
+   [
+    "Tourist Attractions in Wayanad: A Complete Travel Guide",
+    "https://www.abadhotels.com/blogs/tourist-attractions-in-wayanad.html"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Wayanad District (2026)",
+    "https://www.tripadvisor.in/Attractions-g3841232-Activities-Wayanad_District_Kerala.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "21902",
+    "42658"
+   ]
+  },
+  "road_km": 494
+ }
+}

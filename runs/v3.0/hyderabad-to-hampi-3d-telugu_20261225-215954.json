@@ -1,0 +1,755 @@
+{
+ "case": "Hyderabad to Hampi 3d Telugu",
+ "version": "v3.0",
+ "at": "2026-12-25T21:59:54",
+ "ok": true,
+ "seconds": 5.1,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 90.0,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 6,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Vijayshree Resort, Hampi\", \"Hampi Road, V R Bhurat Nagari, Malpangudi, Hampi, Karnataka 583239, India\", \"Laid-back resort in a historic spot, offering cottages, a spa & vegetarian dining.\"], [\"Tungabhadra Resort Hampi\", \"Naranayanapete Road, Village - Ayodhya D. Post - Shivapur Tq, Ayodhya, Karnataka 583234, India\", \"\"], [\"Leo wooden Resorts\", \"dist, opp. Ganesh temple, Narayanpet, Karnataka 583234, India\", \"\"], [\"Mountain View Guesthouse Hampi\", \"Basapur, Bandiharlapur.Post, Koppal.Tq, Koppal.Di, Karnataka.State, Hampi, Karnataka 583234, India\", \"\"], [\"Golden Chariot Resort Hampi\", \"Golden Chariot Resort, 71/65, Golden Chariot Resort, Basapur, next to Mahee's Cafe Bandiharalapur, Hampi, Karnataka-5832349C65+FP5, 71/65, next to Nirvana Cafe, Basapur, Karnataka 583234, India\", \"\"], [\"NANDANAVANA HOMESTAY HAMPI\", \"Hampi Rd, opp. : sangam pizza restaurant, Malpangudi, Karnataka 583239, India\", \"\"], [\"Osho's Organic Resort Hampi\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Namaste Homestay Hampi\", \"2nd ward, janata plot, Hampi, Karnataka 583239, India\", \"\"], [\"Hampi Trails\", \"Huligi - Gangavathi Rd, near Anjanadri Hills, Hanmanhalli, Karnataka 583227, India\", \"\"], [\"Hampi TravellersNest\", \"kishkinda hanuman mandir, No. 227, New Hampi Rd, near swarna, Hampi, Malpangudi, Karnataka 583239, India\", \"\"], [\"Serene Boulders cafe and guesthouse\", \"river coracle point, Huligi - Gangavathi Rd, near sanapur, Sanapur, Karnataka 583234, India\", \"\"], [\"Saptami Hampi\", \"saptami home stay, Hampi Rd, Hampi, Kadirampura, Karnataka 583239, India\", \"\"], [\"Avishai Homestay Hampi\", \"Sanapur, Karnataka 583234, India\", \"\"], [\"Waterfall Guesthouse\", \"273 Sanapur, State Highway 13, Hampi, Karnataka 583234, India\", \"\"], [\"The King On The Rocks\", \"Anegundi, Huligi - Gangavathi Rd, Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Archana Guesthouse riverview & Roof Restaurant\", \"Tq, Janata Plot, Hampi, Karnataka 583239, India\", \"Colourful rooms, some with a/c, in a simple property featuring a laid-back rooftop restaurant.\"], [\"Tutti Cafe\", \"D. Post, Naranayanapete Road, Tq, Ayodhya, Shivapur, Karnataka 583234, India\", \"\"], [\"Monkey Paradise cafe\", \"Virapapura Gaddi, opposite Tutti Tents & Cafe, Sanapur, Karnataka 583234, India\", \"\"], [\"Mahee's Cafe and Stay\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Mowgli's Cafe Hampi & Guest house\", \"9C2Q+GJ, Sanapur, Basapur, Karnataka 583234, India\", \"\"], [\"Vijayshree Resort, Hampi\", \"Hampi Road, V R Bhurat Nagari, Malpangudi, Hampi, Karnataka 583239, India\", \"Laid-back resort in a historic spot, offering cottages, a spa & vegetarian dining.\"], [\"Tungabhadra Resort Hampi\", \"Naranayanapete Road, Village - Ayodhya D. Post - Shivapur Tq, Ayodhya, Karnataka 583234, India\", \"\"], [\"Leo wooden Resorts\", \"dist, opp. Ganesh temple, Narayanpet, Karnataka 583234, India\", \"\"], [\"Golden Chariot Resort Hampi\", \"Golden Chariot Resort, 71/65, Golden Chariot Resort, Basapur, next to Mahee's Cafe Bandiharalapur, Hampi, Karnataka-5832349C65+FP5, 71/65, next to Nirvana Cafe, Basapur, Karnataka 583234, India\", \"\"], [\"Osho's Organic Resort Hampi\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"The King On The Rocks\", \"Anegundi, Huligi - Gangavathi Rd, Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Hampi Trails\", \"Huligi - Gangavathi Rd, near Anjanadri Hills, Hanmanhalli, Karnataka 583227, India\", \"\"], [\"Vanya the exotic world\", \"8CX2+9VM, Basapur, Karnataka 583234, India\", \"\"], [\"Mowgli's Cafe Hampi & Guest house\", \"9C2Q+GJ, Sanapur, Basapur, Karnataka 583234, India\", \"\"], [\"Hippie land Hampi\", \"Anjanalli ,Jungli road, behind Anjanadri hills, Hampi, Chickrampur, Karnataka 583234, India\", \"\"], [\"Tutti Cafe\", \"D. Post, Naranayanapete Road, Tq, Ayodhya, Shivapur, Karnataka 583234, India\", \"\"], [\"Heritage Resort Hampi\", \"48/C & 4B, Hosamalapanagudi, Hospet Taluk, SH 49, Hampi, Karnataka 583239, India\", \"Unfussy villas, some with pools, in a serene resort offering casual dining, an outdoor pool & a spa.\"], [\"Yuvarathna Hampi Stay\", \"5th ward , Kaddirampura Hampi Karnataka Hosapete Vijaynagara, Hosapete, Karnataka 583239, India\", \"\"], [\"Goutham Guest House & Restaurant\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Happy Place\", \"I. B Rd, Sanapur, Karnataka 583234, India\", \"\"], [\"Leo Comforts River Side\", \"Narayanpet, Hampi, Karnataka 583234, India\", \"\"], [\"RKS INTERNATIONAL HAMPI\", \"Hampi, Malpangudi, Karnataka 583239, India\", \"\"], [\"Hampi Inn Homestay\", \"old busstand, behind sathyama temple, Kamalapura, Karnataka 583221, India\", \"\"], [\"MEENAKSHI GUEST INN\", \"Hosapete, Malpangudi, Karnataka 583239, India\", \"\"], [\"Hampis Boulders Resort\", \"Narayanpet, Bandiharlapur, Karnataka 583234, India\", \"Modest riverside resort offering stone cottages, a natural rock pool & breakfast.\"], [\"Taste of Brahmins\", \"Janatha Plot, Hampi, Karnataka 583239, India\", \"\"], [\"MANGO TREE RESTAURANT\", \"Old Busstand, behind sathyama Temple, Kamalapura, Karnataka 583221, India\", \"Lights hang low over the tables of this funky eclectic dining room for thalis & Indian dishes.\"], [\"Panchamukhi Restaurant Hampi\", \"opp. Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Ravi’s Rose Restaurant\", \"janatha plot, Hampi, Karnataka 583239, India\", \"\"], [\"Annapurna Cafe And Restaurant\", \"Janatha Plot, River Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Prince Indian food court Junction\", \"Janatha Plot, near Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Appu Tiffin Center Hampi\", \"Janatha Plot, near gopi guest house, Hampi, Karnataka 583239, India\", \"\"], [\"The Nest – Lakefront Restaurant || Hampi\", \"Feathers Resort, Tirumalapur Village, Hampi, Rajarampet, Karnataka 583234, India\", \"\"], [\"Hampi Trails\", \"Huligi - Gangavathi Rd, near Anjanadri Hills, Hanmanhalli, Karnataka 583227, India\", \"\"], [\"Sagar Hotel hampi\", \"Janatha Plot, 2, Cross, near Virupaksha Temple Road, Hampi, Karnataka 583239, India\", \"\"], [\"Island Vibes Hampi\", \"Wine Shop Rd, Sanapur, Karnataka 583234, India\", \"\"], [\"Gopi Guesthouse And Roof Restaurant\", \"Janatha Plot, near Virupaksha temple, Hampi, Karnataka 583239, India\", \"Rooftop restaurant overlooking the river & serving special thalis at a budget guesthouse.\"], [\"Ganesh RESTAURANT\", \"Janta flat roof top, Hampi Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Laughing Buddha Restaurant Hampi\", \"Main road, Basapur, Karnataka 583234, India\", \"\"], [\"Wanderlust Hampi\", \"Rushimukh, parvat road, Hanmanhalli, Karnataka 583234, India\", \"\"], [\"Dream Catcher Restaurant and Guesthouse\", \"Janatha Plot, and, Virupaksha Temple Rd, near Hampi Bazaar Street, opposite Hampi, Nijielimana Gudi, Hampi, Karnataka 583239, India\", \"\"], [\"Mahee's Cafe and Stay\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Pushpa - Home Cooked Food (Puhspa Guest House) Restaurant in Hampi\", \"janatha plot, Puhspa Guest house, 103, Hampi, Karnataka 583239, India\", \"\"], [\"Shiva Cafe & Megha Guest House\", \"Hampi, Karnataka 583239, India\", \"\"], [\"Ganesh Roof top Restaurant\", \"8FP6+C34, Hampi, Karnataka 583239, India\", \"\"], [\"Annapurna Cafe And Restaurant\", \"Janatha Plot, River Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Ravi’s Rose Restaurant\", \"janatha plot, Hampi, Karnataka 583239, India\", \"\"], [\"MANGO TREE RESTAURANT\", \"Old Busstand, behind sathyama Temple, Kamalapura, Karnataka 583221, India\", \"Lights hang low over the tables of this funky eclectic dining room for thalis & Indian dishes.\"], [\"Shiva Cafe & Megha Guest House\", \"Hampi, Karnataka 583239, India\", \"\"], [\"Funky Monkey restaurant hampi\", \"River Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Taste of Brahmins\", \"Janatha Plot, Hampi, Karnataka 583239, India\", \"\"], [\"Panchamukhi Restaurant Hampi\", \"opp. Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Rasta Cafe Hampi\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Laughing Buddha Restaurant Hampi\", \"Main road, Basapur, Karnataka 583234, India\", \"\"], [\"Mowgli\\\"s Cafe Hampi\", \"Basapur, Hampi, Basapur, Karnataka 583234, India\", \"\"], [\"Appu Tiffin Center Hampi\", \"Janatha Plot, near gopi guest house, Hampi, Karnataka 583239, India\", \"\"], [\"Sagar Hotel hampi\", \"Janatha Plot, 2, Cross, near Virupaksha Temple Road, Hampi, Karnataka 583239, India\", \"\"], [\"Prince Indian food court Junction\", \"Janatha Plot, near Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Ganesh RESTAURANT\", \"Janta flat roof top, Hampi Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Om cafe and restaurant\", \"Janatha Plot, Hampi, Karnataka 583239, India\", \"\"], [\"Dream Catcher Restaurant and Guesthouse\", \"Janatha Plot, and, Virupaksha Temple Rd, near Hampi Bazaar Street, opposite Hampi, Nijielimana Gudi, Hampi, Karnataka 583239, India\", \"\"], [\"Happy Hampi Cafe\", \"near Canara Bank, Kadirampura, Karnataka 583239, India\", \"\"], [\"Brown Elephant cafe\", \"to, Huligi - Gangavathi Rd, Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Lee Cafe Hampi\", \"Hampi Rd, near Gori, Kamalapura, Karnataka 583239, India\", \"\"], [\"Cami's Coffee | Hampi\", \"117, Janatha plot, Hampi, Karnataka 583239, India\", \"\"], [\"Group of Monuments at Hampi\", \"Hampi, Karnataka 583239, India\", \"Ancient ruins are the focus of this UNESCO site featuring the remains of a grand 14th-century city.\"], [\"Sunset point - Hippie Island\", \"8FR6+WFM, Anjanhalli, Virupapuragaddi, Karnataka 583234, India\", \"\"], [\"King’s Balance\", \"8FRF+9M2, Hampi, Nimbapura, Karnataka 583221, India\", \"15th-century stone scale that supposedly weighed the king against gold that he gave to the priests.\"], [\"Tungabhadra River Ghats\", \"8FP5+PHG, Hampi, Karnataka 583239, India\", \"\"], [\"Mathanga Hill\", \"8FJ9+M83, Nimbapura, Karnataka 583239, India\", \"Set on top of a hill, this ancient Hindu temple offers panoramic views of the town & valleys below.\"], [\"The Stone Chariot (Hampi)\", \"Nimbapura, Karnataka 583221, India\", \"Ornate carving of a divine, Hindu vehicle situated on the grounds of the Vijaya Vitthala Temple.\"], [\"Temples on Hemakuta Hill\", \"8FM5+MWH, Hampi, Karnataka 583239, India\", \"\"], [\"Nandi(Yeduru Basavanna)\", \"8FM8+HP8, Hampi, Karnataka 583239, India\", \"Massive monolithic sculpture of a bull, set in a 2-story pavilion framed by huge boulders.\"], [\"Coracle Ride Hampi\", \"8FP9+F47, Nimbapura, Karnataka 583239, India\", \"\"], [\"Ravi tourist guide hampi tour service\", \"Virupaksha Temple Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Hampi Vijayanagara\", \"8FP6+229, Hampi Bazaar St, Hampi, Karnataka 583239, India\", \"\"], [\"Lotus Mahal\", \"8FCC+4G8, SH 131, Hampi, Kamalapura, Karnataka 583221, India\", \"Ancient stone palace structure with tranquil gardens, arches & elaborate carvings.\"], [\"Hampi Bazaar\", \"8FM7+JPX, Hampi, Karnataka 583239, India\", \"Historic market stalls, some with 2 stories, lining the street in front of Virupaksha Temple.\"], [\"Ancient Hampi Shri Lakshmi Narasimha Temple\", \"Hampi, Krishnapura, Karnataka 583239, India\", \"\"], [\"Hampi trackingviru\", \"Virupaksha Temple Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Chakra Tirtha\", \"8FP9+F6R, Nimbapura, Karnataka 583239, India\", \"\"], [\"Shri Achyutarāya Swami Temple (Hampi)\", \"8FJC+Q26, Nimbapura, Karnataka 583239, India\", \"Striking 16th-century temple ruins with ornamental details, carvings & sculpted pillars.\"], [\"Hampi water Falls\", \"Tungabhadra, Kampasagar, Sanapur, Karnataka 583234, India\", \"\"], [\"Elephant Stables\", \"8FCF+C3X, Hampi, Kamalapura, Karnataka 583221, India\", \"Indo-Islamic style structure used as the stables for the royal elephants of the Vijayanagara Empire.\"], [\"Hampi Shri Krishna Temple\", \"8FJ6+454, Krishnapura, Karnataka 583239, India\", \"16th-century temple ruins with elaborately carved stone pillars & towers & a sacred water tank.\"], [\"Group of Monuments at Hampi\", \"Hampi, Karnataka 583239, India\", \"Ancient ruins are the focus of this UNESCO site featuring the remains of a grand 14th-century city.\"], [\"Shri Vijayavitthala Swamy Temple\", \"Hampi, Nimbapura, Karnataka 583221, India\", \"Ruins of a temple known for creative architecture such as a moving stone chariot & musical pillars.\"], [\"Virupaksha Temple, Hampi\", \"Hampi, Karnataka 583239, India\", \"A UNESCO Heritage Site, this 7th-century Hindu temple has a gateway tower, courtyards & dining hall.\"], [\"Elephant Stables\", \"8FCF+C3X, Hampi, Kamalapura, Karnataka 583221, India\", \"Indo-Islamic style structure used as the stables for the royal elephants of the Vijayanagara Empire.\"], [\"Mathanga Hill\", \"8FJ9+M83, Nimbapura, Karnataka 583239, India\", \"Set on top of a hill, this ancient Hindu temple offers panoramic views of the town & valleys below.\"], [\"Queen's Bathhouse\", \"8F7C+9X9, Kamalapura, Karnataka 583221, India\", \"Ruins of an ornate, historic bathing chamber used by the king & his wives, with an outdoor pool.\"], [\"Underground Shiva Temple\", \"8F97+4JV, Hampi, Kamalapura, Karnataka 583239, India\", \"Remains of a 14th-century Hindu temple built below ground level with pillared halls & a courtyard.\"], [\"Ancient Hampi Shri Lakshmi Narasimha Temple\", \"Hampi, Krishnapura, Karnataka 583239, India\", \"\"], [\"The Stone Chariot (Hampi)\", \"Nimbapura, Karnataka 583221, India\", \"Ornate carving of a divine, Hindu vehicle situated on the grounds of the Vijaya Vitthala Temple.\"], [\"Hampi Shri Krishna Temple\", \"8FJ6+454, Krishnapura, Karnataka 583239, India\", \"16th-century temple ruins with elaborately carved stone pillars & towers & a sacred water tank.\"], [\"Lotus Mahal\", \"8FCC+4G8, SH 131, Hampi, Kamalapura, Karnataka 583221, India\", \"Ancient stone palace structure with tranquil gardens, arches & elaborate carvings.\"], [\"Hampi Archeological Museum (Kamalapura)\", \"Daroji-Kamlapura Rd, Kamalapura, Karnataka 583221, India\", \"\"], [\"Royal Palace\", \"The Great Platform, Kamalapura, Karnataka 583221, India\", \"Historic site with remnants of the royal complex where the king of the Vijayanagara empire lived.\"], [\"Coracle Ride Hampi\", \"8FP9+F47, Nimbapura, Karnataka 583239, India\", \"\"], [\"Shri Achyutarāya Swami Temple (Hampi)\", \"8FJC+Q26, Nimbapura, Karnataka 583239, India\", \"Striking 16th-century temple ruins with ornamental details, carvings & sculpted pillars.\"], [\"Temples on Hemakuta Hill\", \"8FM5+MWH, Hampi, Karnataka 583239, India\", \"\"], [\"Hampi Vijayanagara\", \"8FP6+229, Hampi Bazaar St, Hampi, Karnataka 583239, India\", \"\"], [\"Sunset point - Hippie Island\", \"8FR6+WFM, Anjanhalli, Virupapuragaddi, Karnataka 583234, India\", \"\"], [\"Vittalaraya Kola (Hampi)\", \"8FRH+PR5, Hampi, Nimbapura, Karnataka 583221, India\", \"\"], [\"Hampi Bazaar\", \"8FM7+JPX, Hampi, Karnataka 583239, India\", \"Historic market stalls, some with 2 stories, lining the street in front of Virupaksha Temple.\"]], [{\"searchParameters\": {\"q\": \"Hyderabad to Hampi train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hyderabad To Hospet Trains\", \"link\": \"https://www.makemytrip.com/railways/hyderabad-hospet-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Typical entries include trains like HYB VSG EXPRESS, departing at 09:55 and arriving at 20:20 on Thursday with a travel time of around 10:25hrs.\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Hyderabad to Hampi Trains - Book from 5 Trains\", \"link\": \"https://www.goibibo.com/trains/hyderabad-to-hampi-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The first train from Hyderabad to Hampi is 12650 - YPR S KRANTI departing at 08:30 AM from Hyderabad Kacheguda Railway Station(KCG).Some popular weekly trains ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 2}, {\"title\": \"Hyderabad to Hampi by Train\", \"link\": \"https://hampi.in/hyderabad-to-hampi-by-train\", \"displayedLink\": \"https://hampi.in › hyderabad-to-hampi-by-train\", \"snippet\": \"Trains On Mondays,Wednesdays, Fridays, Saturdays and Sundays, Rickshaw fare Hospet Railway station to Hampi : ₹150 to 200\", \"position\": 3}, {\"title\": \"Hyderabad to Hospet Trains\", \"link\": \"https://www.redbus.in/train-tickets/hyderabad-to-hospet-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Train Name Departure Time Arrival Time Duration Starting Ticket Price HYB VSG EXPRESS (17021) 10:05 19:50 09 hrs 45 mins ₹290 JSME VSG EXP (17322) 18:25 05:15 ...\", \"position\": 4}, {\"title\": \"Hyderabad to Hosapete Trains: Book from 1 Trains, Check ...\", \"link\": \"https://www.confirmtkt.com/trains/hyderabad-to-hosapete-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › hyderabad-to-hosa...\", \"snippet\": \"17075 CHZ BGM EXPRESS departs Hyderabad at 16:30 and reaches Hosapete at 03:55 Running days: Sat. How do I book Hyderabad to Hosapete train tickets? Booking ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 5}, {\"title\": \"HYDERABAD DECCAN (HYB) to HOSPET JN (HPT) Trains\", \"link\": \"https://www.railyatri.in/hyderabad-deccan-to-hospet-jn-trains\", \"displayedLink\": \"https://www.railyatri.in › hyderabad-deccan-to-hospet-j...\", \"snippet\": \"The fastest train from Hyderabad Deccan to Hospet Jn is the Charlapalli - Belagavi Express which covers a distance of 525 kilometres in approximately 11 Hours ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 6}, {\"title\": \"Weekend Getaway from Hyderabad to Hampi without taking ...\", \"link\": \"https://www.instagram.com/reel/C2AFcy9yp6E/?hl=en\", \"displayedLink\": \"38.6K+ likes  ·  2 years ago\", \"snippet\": \"Friday Night 10PM start from Hyderabad by Train (07336) . Saturday Morning 9:30AM. Auto usually will charge 600₹ to drop there. 6PM start from ...\", \"date\": \"2 years ago\", \"position\": 7}, {\"title\": \"Hyderabad to Hampi - 5 ways to travel via train, bus, car ...\", \"link\": \"https://www.rome2rio.com/s/Hyderabad/Hampi\", \"displayedLink\": \"https://www.rome2rio.com › Hyderabad › Hampi\", \"snippet\": \"Indian Railways operates a train from Kacheguda to Hospet Jn once daily. Tickets cost ₹290–2,200 and the journey takes 9h. Alternatively, Vijayanand Travels ...\", \"position\": 8}, {\"title\": \"Hyderabad to Hospet Trains - 1 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/hyderabad-to-hospet-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › hyderabad-to-h...\", \"snippet\": \"17075 CHZ BGM EXPRESS leaves Hyderabad SC at 16:30 and reaches Hospet HPT at 03:55. The price of CHZ BGM EXPRESS ticket is 330 INR. The train operates on Sat.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hyderabad to Hampi flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hyderabad Airport (HYD) to Hampi - 11 ways to travel ...\", \"link\": \"https://www.rome2rio.com/s/Hyderabad-Airport-HYD/Hampi\", \"displayedLink\": \"https://www.rome2rio.com › Hyderabad-Airport-HYD\", \"snippet\": \"The fastest way to get from Hyderabad Airport (HYD) to Hampi is to fly and taxi which takes 3h 44m and costs ₹5,500 - ₹18,000.\", \"position\": 1}, {\"title\": \"Hyderabad Airport to Hampi Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/hyderabad_airport-hampi-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"The journey typically takes around 8h 13m. The first bus departs around 11:30 PM, while the last bus leaves near 11:59 PM.\", \"rating\": 4.3, \"ratingCount\": 45000, \"position\": 2}, {\"title\": \"Distance Between Hyderabad to Hampi Is 373 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-hyderabad-to-hampi.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Hyderabad to Hampi by Flight is 314 Kms Travel Time from Hyderabad to Hampi by Road is 8:29 hrs Nearest Airport in Hyderabad Rajiv Gandhi ...\", \"position\": 3}, {\"title\": \"Hyderabad Airport to Hampi Bus\", \"link\": \"https://www.redbus.in/bus-tickets/hyderabad-airport-to-hampi\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Bus Duration : 8 hrs 13 mins. The Hyderabad Airport to Hampi bus route covers approximately 354 kms and takes about 8 hrs 13 mins. The average time taken to ...\", \"position\": 4}, {\"title\": \"Hyderabad to Hampi\", \"link\": \"https://hampi.in/hyderabad-to-hampi\", \"displayedLink\": \"https://hampi.in › hyderabad-to-hampi\", \"snippet\": \"VJD - HYD flight is about about an hour. Fare are typically in the range of Rs2000 - Rs3000. Search for flight number 2T-623 ( HYD to VJD ) and 2T-623 (VJD to ...\", \"position\": 5}, {\"title\": \"Flight tickets from Hyderabad (HYD) to Vidyanagar (VDY) ...\", \"link\": \"https://www.skyscanner.co.in/routes/hyd/vdy/hyderabad-to-vidyanagar.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Hyderabad\", \"snippet\": \"Flight tickets from Hyderabad (HYD) to Vidyanagar (VDY) from ₹ 11,958 · Compare Hyderabad to Vidyanagar flight deals · Find the cheapest month or even day of the ...\", \"position\": 6}, {\"title\": \"Nearest Airport to Hampi: Vidyanagar (VDY)\", \"link\": \"https://www.happyfares.in/flights/flights-to-hampi\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-hampi\", \"snippet\": \"The nearest airport to Hampi is Vidyanagar (VDY), also called Jindal Vijayanagar Airport. It has a flight from Bengaluru every day. Hubballi ( ...\", \"date\": \"17 Dec 2026\", \"position\": 7}, {\"title\": \"How to reach Hampi from Hyderabad - Raahi\", \"link\": \"https://raahinow.in/route/hyderabad-to-hampi\", \"displayedLink\": \"https://raahinow.in › Popular routes › From Hyderabad\", \"snippet\": \"Door-to-door guide from Hyderabad to Hampi (~383 km): fastest 7h 15m (Outstation Cab (Door to Door)), cheapest from ₹480.\", \"date\": \"3 days ago\", \"position\": 8}, {\"title\": \"Trip from Hyderabad to Group of Monuments at Hampi\", \"link\": \"https://www.google.com/travel/flights/flights-from-hyderabad-to-group-of-monuments-at-hampi.html\", \"displayedLink\": \"https://www.google.com › travel › flights › flights-from...\", \"snippet\": \"Use Google Flights to find cheap flights from Hyderabad to Group of Monuments at Hampi, and book tickets for your next trip.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hyderabad to Hampi bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hyderabad to Hampi Bus – Book from 4 Buses, Get Up ... - redBus\", \"link\": \"https://www.redbus.in/bus-tickets/hyderabad-to-hampi?fromCityId=124&fromCityName=Hyderabad&toCityId=69526&toCityName=Hampi&onward=03-Aug-2025\", \"displayedLink\": \"https://www.redbus.in › bus-tickets › hyderabad-to-hampi\", \"snippet\": \"The distance from Hyderabad to Hampi by road is approximately 369 kms. Whether it is an early morning journey or late-night travel, choose the best bus from Hyderabad to Hampi by comparing bus types, price, ratings, and reviews.\", \"date\": \"16 hours ago\", \"position\": 1}, {\"title\": \"Hyderabad to Hampi Bus Tickets Booking Online - MakeMyTrip\", \"link\": \"https://www.makemytrip.com/bus-tickets/hyderabad-hampi-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › bus-tickets › hyderabad-hampi\", \"snippet\": \"Book comfortable and affordable bus tickets from Hyderabad to Hampi on MakeMyTrip. Covering a distance of approximately 314 Km. The journey typically takes around 9h 18m. This popular route offers over 4 daily options. The first bus departs around 08:40 PM, while the last bus leaves near 11:45 PM.\", \"date\": \"Dec 26, 2026\", \"position\": 2}, {\"title\": \"Hyderabad to Hampi Bus: 4 + Buses from ₹1199 | EaseMyTrip\", \"link\": \"https://www.easemytrip.com/bus/hyderabad-to-hampi-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › bus › hyderabad-to-hampi-bus\", \"snippet\": \"Compare bus operators, bus types, starting fares, journey duration, departure timings and boarding points for Hyderabad to Hampi. First Bus and Last Bus show the earliest and latest departure from Hyderabad for each operator.\", \"position\": 3}, {\"title\": \"Hyderabad to Hampi Buses | 7-Day Timetable - Rome2rio\", \"link\": \"https://www.rome2rio.com/Bus/Hyderabad/Hampi\", \"displayedLink\": \"https://www.rome2rio.com › Bus › Hyderabad\", \"snippet\": \"Tickets cost ₹600–1,100 and the journey takes 9h. Two other operators also service this route. Bus tickets from Hyderabad to Hampi start at ₹1,199, and the quickest route takes just 12h 49m. Check timetables and book your tickets with Rome2Rio.\", \"position\": 4}, {\"title\": \"Hyderabad to Hampi Bus from ₹880 - Save up to ₹500 | AbhiBus\", \"link\": \"https://www.abhibus.com/buses/35810/Hyderabad-Hampi\", \"displayedLink\": \"https://www.abhibus.com › buses › 35810\", \"snippet\": \"The first bus from Hyderabad to Hampi starts at 21:50 and the last bus leaves from Hyderabad at 23:45. The minimum bus ticket prices starts from Rs 880 and goes upto Rs 3000 based on the bus type and operator you select.\", \"position\": 5}, {\"title\": \"Hyderabad to Hampi: 375 km, Fares & Trip Cost (2026)\", \"link\": \"https://travelit.in/routes/hyderabad-to-hampi\", \"displayedLink\": \"https://travelit.in › routes › hyderabad-to-hampi\", \"snippet\": \"Hyderabad to Hampi distance: about 375 km by road, 7–8 hrs by overnight train/bus. Cheapest way: Kacheguda-Hosapete Express (Sleeper ₹260, 3AC ₹710). Adjust your duration, group size, and travel style to calculate your exact trip budget. Ready to travel? Lock in rates below ↓.\", \"position\": 6}, {\"title\": \"Hyderabad to Hampi by train or bus: Cost & Time\", \"link\": \"https://tourisma.app/routes/hyderabad-to-hampi\", \"displayedLink\": \"https://tourisma.app › routes › hyderabad-to-hampi\", \"snippet\": \"Hyderabad to Hampi, 380 km by road: fastest is the bus (8 h), cheapest the train from ₹300 per person. Compare every option, with totals for 2 and 4.\", \"position\": 7}], \"relatedSearches\": [{\"query\": \"hyderabad to hampi bus and road distance duration fare calculator\"}, {\"query\": \"hyderabad to hampi bus and road distance duration fare chart\"}, {\"query\": \"hyderabad to hampi bus and road distance duration fare list\"}, {\"query\": \"hyderabad to hampi bus and road distance duration fare table\"}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hampi local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Getting Around Hampi & Hosapete — Local Transport Guide\", \"link\": \"https://hosapete.in/getting-around.html\", \"displayedLink\": \"https://hosapete.in › getting-around\", \"snippet\": \"Bike / Scooter Rental ... Best for: Most travelers — freedom to explore at your own pace. Cost: ₹400–600/day (Activa-style scooter). Fuel extra (~₹200 for a ...\", \"position\": 1}, {\"title\": \"Vehicle Rental in Hampi | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/hampi\", \"displayedLink\": \"https://transrentals.in › hampi\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Hampi. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 2}, {\"title\": \"Best Scooter & Bike Rentals in Hampi | Starting @ ₹599/day!\", \"link\": \"https://gowheelo.com/in/hampi/bike-rentals\", \"displayedLink\": \"https://gowheelo.com › hampi › bike-rentals\", \"snippet\": \"What is the cost of scooter rental in Hampi? A. Scooters typically start from ₹300–₹600 per day. Q. Is bike rental the best way to explore Hampi? A ...\", \"rating\": 5, \"ratingCount\": 2, \"position\": 3}, {\"title\": \"Hampi Tour Cost and Budget\", \"link\": \"https://hampi.in/hampi-tour-cost-and-budget\", \"displayedLink\": \"https://hampi.in › hampi-tour-cost-and-budget\", \"snippet\": \"Bicycle & Moped Rental Bicycle @ Rs100 per day, Moped (50cc) @ Rs250 per day and Scooter/Motorbike (100cc) @ 400 per day. Petrol costs Rs100 per liter locally ...\", \"position\": 4}, {\"title\": \"Bike On Rent in Hampi, Hampi: Hire a Bike Now\", \"link\": \"https://www.justdial.com/Hampi/Bike-On-Rent/nct-10045668\", \"displayedLink\": \"https://www.justdial.com › ... › 2+ Listings\", \"snippet\": \"Bike On Rent In Hampi: Rental Price Guide ; Weekend rides, Rs. 900–1,800 per day ; Touring Or Adventure Bike, Long road trips, Rs. 1,500–3,500 per day ; Electric ...\", \"position\": 5}, {\"title\": \"Hampi Local Transport Options\", \"link\": \"https://www.facebook.com/fb-answers/hampi-local-transport-options/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › hampi-local-t...\", \"snippet\": \"Rates are typically Rs 1200-1500 per day for the main sites, and you can also arrange a taxi. Cycles go for about Rs 150 per day, while two-wheelers on Hippie ...\", \"position\": 6}, {\"title\": \"Bike Rental in Hampi from ₹299/day\", \"link\": \"https://sukuto.com/bike-rental-in-hampi/\", \"displayedLink\": \"https://sukuto.com › bike-rental-in-hampi\", \"snippet\": \"Hampi from ₹299/day. Our fleet of two-wheelers and Bikes are available on rent at Hampi can hire for a low price starting at Rs. 11/KM,\", \"position\": 7}, {\"title\": \"Taxi Services In Hampi Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/hampi-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Fares start at ₹1597, with options available up to ₹13196. Use promo code CABTRIP to save up to ₹500. + ₹993 (Taxes & Charges)\", \"rating\": 4.5, \"ratingCount\": 83360, \"position\": 8}, {\"title\": \"Getting Around Hampi 2027: Local Cab vs Auto vs Scooter\", \"link\": \"https://hampicabsandtourism.com/guides/getting-around-hampi-cab-vs-auto\", \"displayedLink\": \"https://hampicabsandtourism.com › guides › getting-aro...\", \"snippet\": \"Cost Comparison for Full-Day Sightseeing (2027 Fares) ; ₹1,200 – ₹1,800, 3 Passengers, ≈ ₹400 – ₹600 / person, Yes, but requires negotiation ...\", \"date\": \"21 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hampi festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit Hampi: Month by Month (Updated 2026)\", \"link\": \"https://vijayshreeresort.com/best-time-to-visit-hampi-month-by-month-updated-2026/\", \"displayedLink\": \"https://vijayshreeresort.com › Blog\", \"snippet\": \"Still comfortable, warming toward the end of the month. Hampi Utsav was held on 13 to 15 February in 2026. ... Afternoons get hot. Do the sites ...\", \"date\": \"13 Oct 2026\", \"position\": 1}, {\"title\": \"Hampi Weather in February 2026 - Temperature & Climate\", \"link\": \"https://www.makemytrip.com/tripideas/hampi/hampi-weather-in-february\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › hampi-weathe...\", \"snippet\": \"February continues the mild weather, with temperatures between 17°C and 32°C. The dry, sunny days are perfect for sightseeing and outdoor activities like ...\", \"position\": 2}, {\"title\": \"Best Time to Visit Hampi: Weather, Crowds, Festival Guide ...\", \"link\": \"https://5senseswalks.com/2026/02/22/best-time-to-visit-hampi/\", \"displayedLink\": \"https://5senseswalks.com › 2026/02/22 › best-time-to-vis...\", \"snippet\": \"February brings Hampi's most comfortable weather, with daytime temperatures hovering between 20-30°C (68-86°F). Mornings start crisp at around ...\", \"date\": \"22 Feb 2026\", \"position\": 3}, {\"title\": \"Best Time to Visit Hampi: Heat, River and Festival by Month\", \"link\": \"https://vibrant.holiday/best-time-to-visit-hampi\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"The best time to visit Hampi is November to February. Days are 29 to 33°C, mornings are cool. Afternoons of 40 to 42°C have been reported at ...\", \"date\": \"6 days ago\", \"position\": 4}, {\"title\": \"Best Time To Visit Hampi\", \"link\": \"https://www.stayvista.com/blog/best-time-to-visit-hampi/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"Temperatures ranging from 16-32°C. Yes! Not only it is milder in terms of climate – October to March offers many festivals. For example, Vijaya ...\", \"date\": \"3 Oct 2024\", \"position\": 5}, {\"title\": \"Best Time to Visit Hampi in 2027: Don't Book Before Reading\", \"link\": \"https://www.starscapes.zone/best-time-to-visit-hampi/\", \"displayedLink\": \"https://www.starscapes.zone › Blog\", \"snippet\": \"The best time to visit Hampi is November through February, when daytime temperatures sit between 20-30°C and monsoon dust has settled into clear ...\", \"date\": \"31 Jul 2026\", \"position\": 6}, {\"title\": \"Hampi, Karnataka, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/hampi/203986/february-weather/203986\", \"displayedLink\": \"https://www.accuweather.com › february-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 86°. 57°. 2. 86°. 60°. 3. 87° ... Temperatures giving a complete picture of how February weather will actually feel in ...\", \"position\": 7}, {\"title\": \"Hampi Utsav 2026-27: Dates, Latest Update and Travel Guide\", \"link\": \"https://tripmyindia.in/hampi-utsav/\", \"displayedLink\": \"https://tripmyindia.in › HERITAGE\", \"snippet\": \"Plan your trip for November to February. Even if you miss the festival, it's the best weather for Hampi. Why Hampi Is So Special. Hampi was ...\", \"date\": \"19 Nov 2026\", \"position\": 8}, {\"title\": \"Best Places to Visit in India in January & February 2027\", \"link\": \"https://www.myfairholidays.com/blog/best-places-to-visit-in-india-in-january-february-2027\", \"displayedLink\": \"https://www.myfairholidays.com › blog › best-places-to...\", \"snippet\": \"Real snow: January and February are among the best months for snowfall and winter sports in the Himalayas. Wildlife season: Cooler weather and ...\", \"date\": \"15 Dec 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hampi attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hampi Monument Timings\", \"link\": \"https://hampi.in/hampi-monument-timings\", \"displayedLink\": \"https://hampi.in › hampi-monument-timings\", \"snippet\": \"I. n general Hampi is open to visit and explore from sunrise to sunset. Except the museums, the rest of the attractions are open on all days of the week.\", \"position\": 1}, {\"title\": \"Hampi Entry Fee & Timings 2026: Every Monument\", \"link\": \"https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings\", \"displayedLink\": \"https://hampicabsandtourism.com › guides › hampi-entr...\", \"snippet\": \"Hampi timings ; 6 am – 6 pm, daily · 6 am – 6 pm, daily · Sunrise to sunset · 10 am – 5 pm, closed Fridays.\", \"date\": \"5 Oct 2026\", \"position\": 2}, {\"title\": \"Tourist Places To Visit In Hampi (2026)\", \"link\": \"https://www.tripcrafters.com/travel/tourist-places-to-visit-in-hampi\", \"displayedLink\": \"https://www.tripcrafters.com › travel › tourist-places-to-...\", \"snippet\": \"There is no entry fee for entering Hampi. A nominal fee is however charged for three monuments, namely, Vitthala temple, Elephant Stables and Zenana Enclosure\", \"rating\": 4.5, \"ratingCount\": 167, \"position\": 3}, {\"title\": \"Places to Visit in Hampi: Virupaksha, the Vittala Temple, ...\", \"link\": \"https://www.mangocabs.in/travel/hampi\", \"displayedLink\": \"https://www.mangocabs.in › Travel\", \"snippet\": \"Entry fee ₹35 a person Open sunrise to sunset Go in between 9 am and 4:30 pm: some gates may open later than sunrise and shut before sunset. Go ...\", \"date\": \"1 Dec 2026\", \"rating\": 4.8, \"ratingCount\": 4810, \"position\": 4}, {\"title\": \"places to visit in Karnataka - Hampi\", \"link\": \"https://www.thomascook.in/places-to-visit/hampi-in-karnataka-16390\", \"displayedLink\": \"https://www.thomascook.in › places-to-visit › hampi-in-k...\", \"snippet\": \"Entry fee free for. Hampi Bazaar 10 AM to 1 PM 3 PM to 6 PM No entry fee Queen's Bath 6 AM to 6 PM No entry fee Zenana Enclosure, Lotus Mahal and Elephant ...\", \"position\": 5}, {\"title\": \"Vijaya Vittala temple , Hampi Timing: 8:30 AM to 5:00 PM on all ...\", \"link\": \"https://www.instagram.com/reel/DD4gkc4TNmH/?hl=en\", \"displayedLink\": \"40+ likes  ·  2 years ago\", \"snippet\": \"Hampi Timing: 8:30 AM to 5:00 PM on all days of the week Entry Fee: No entry fee required. Duration: About 3 hours Best time to visit: From ...\", \"date\": \"2 years ago\", \"position\": 6}, {\"title\": \"Hampi Local Sight Seeing\", \"link\": \"https://kstdc.co/en/tour_packages/hampi-local-sight-seeing/\", \"displayedLink\": \"https://kstdc.co › tour_packages › hampi-local-sight-see...\", \"snippet\": \"Hampi Local Sight Seeing Time … 08:00 am to 08:30 am. The ticket fares are inclusive of applicable Goods & Service Tax (GST). Mysore Zoo will be closed on ...\", \"position\": 7}, {\"title\": \"Group Of Monuments At Hampi Admission Karnataka\", \"link\": \"https://staybook.in/things-to-do/group-of-monuments-at-hampi-admission\", \"displayedLink\": \"https://staybook.in › things-to-do › group-of-monumen...\", \"snippet\": \"Get instant entry tickets for Group of Monuments at Hampi. No hidden fees, trusted booking. Admission is a 1-day trip covering India. The listed duration is 1 ...\", \"position\": 8}, {\"title\": \"THE 30 BEST Places to Visit in Hampi (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g319725-Activities-Hampi_Bellary_District_Karnataka.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Bellary District › Hampi\", \"snippet\": \"Day Trips. English. from. ₹11,525. per adult (price varies by group size) · Hampi Full‑Day Private Guided Tour with Lunch & Entry fee Option. 5.0. 5 of 5 ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Telangana",
+   "city": "Hyderabad",
+   "dest": "Hampi",
+   "lang": "Telugu",
+   "d1": "2027-02-19",
+   "d2": "2027-02-21",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "హైదరాబాద్ నుండి హంపి 3 రోజుల పర్యటన",
+   "summary": "ఈ 3 రోజుల పర్యటనలో మీరు హంపిలోని చారిత్రక కట్టడాలను చూడవచ్చు. హైదరాబాద్ నుండి బయలుదేరి హొసపేట చేరుకుని, అక్కడ నుండి హంపికి ప్రయాణిస్తారు. శ్రీ లక్ష్మీ నరసింహ ఆలయం, రాయల్ ప్యాలెస్, విఠల స్వామి ఆలయం వంటి ప్రదేశాలను సందర్శిస్తారు. ఈ యాత్ర ప్రకృతి మరియు చరిత్రను ఆస్వాదించడానికి ఒక అద్భుతమైన అవకాశం.",
+   "why_visit": "హంపి యునెస్కో ప్రపంచ వారసత్వ ప్రదేశం. ఇక్కడి రాతి రథం, విజయనగర రాజుల కట్టడాలు మరియు పురాతన దేవాలయాలు మిమ్మల్ని గత కాలానికి తీసుకువెళతాయి. ప్రకృతి రమణీయతతో పాటు సాంస్కృతిక వైభవాన్ని ఇక్కడ కళ్ళారా చూడవచ్చు.",
+   "weather": "ఫిబ్రవరిలో హంపిలో పగటిపూట 21°C నుండి 33°C వరకు ఉష్ణోగ్రత ఉంటుంది. రాత్రి పూట 21°C వరకు ఉంటుంది. వర్షం పడదు. ఈ ఉష్ణోగ్రతలు గత సంవత్సరం గమనించినవి. తేలికపాటి పత్తి బట్టలు వేసుకోవడం మంచిది.",
+   "packing": [
+    "తేలికపాటి పత్తి దుస్తులు వేసుకోవడానికి",
+    "నడవడానికి సౌకర్యవంతమైన చెప్పులు",
+    "ఎండ నుండి రక్షణ కోసం టోపీ",
+    "ఎండలో నీరు త్రాగడానికి బాటిల్",
+    "కెమెరా మరియు పవర్ బ్యాంక్",
+    "సూర్యరశ్మి నుండి చర్మాన్ని కాపాడుకునే క్రీమ్",
+    "రాత్రి పూట చల్లదనం కోసం చిన్న జాకెట్"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "హైదరాబాద్ కచేగూడ నుండి హొసపేట వరకు రైలు ప్రయాణం",
+     "from": "హైదరాబాద్",
+     "to": "హంపి",
+     "duration": "10 గంటల 25 నిమిషాలు",
+     "fare": 290,
+     "how": "ముందుగా హైదరాబాద్ కచేగూడ రైల్వే స్టేషన్ కు చేరుకోండి. అక్కడ నుండి హొసపేట రైల్వే స్టేషన్ కు HYB VSG EXPRESS రైలులో ప్రయాణించండి. రైలు ప్రయాణం ముగిసిన తర్వాత, హొసపేట స్టేషన్ నుండి హంపికి చేరుకోవడానికి ఆటో లేదా టాక్సీ తీసుకోండి. ఈ చివరి దశకు సుమారు ₹150 నుండి ₹200 వరకు ఖర్చు అవుతుంది."
+    },
+    {
+     "mode": "flight",
+     "option": "హైదరాబాద్ విమానాశ్రయం నుండి హంపి వరకు",
+     "from": "హైదరాబాద్",
+     "to": "హంపి",
+     "duration": "3 గంటల 44 నిమిషాలు",
+     "fare": 8000,
+     "how": "ముందుగా హైదరాబాద్ రాజీవ్ గాంధీ అంతర్జాతీయ విమానాశ్రయానికి చేరుకోండి. అక్కడి నుండి విద్యాનગર విమానాశ్రయానికి విమానం ఎక్కండి. విమాన ప్రయాణం తర్వాత, విద్యాnagar నుండి హంపికి రోడ్డు మార్గంలో టాక్సీ లేదా బస్సులో ప్రయాణించాలి. ఈ మొత్తం ప్రయాణానికి సుమారు ₹5,500 నుండి ₹18,000 వరకు ఖర్చు అవుతుంది."
+    }
+   ],
+   "recommended_mode": "రైలు ప్రయాణాన్ని ఎంచుకోవడం ఉత్తమం. ఎందుకంటే ఇది తక్కువ ఖర్చుతో కూడుకున్నది మరియు రాత్రిపూట సౌకర్యవంతంగా ఉంటుంది. హొసపేట చేరుకున్న తర్వాత రోడ్డు మార్గంలో హంపికి సులభంగా చేరుకోవచ్చు.",
+   "return_trip": "మూడు రోజుల తర్వాత తిరిగి హైదరాబాద్ చేరుకోవడానికి కూడా అదే రైలు మార్గాన్ని ఎంచుకోవచ్చు. హొసపేట నుండి రైలులో తిరిగి హైదరాబాద్ కచేగూడ చేరుకుని, అక్కడి నుండి మీ తదుపరి ప్రయాణం కొనసాగించవచ్చు.",
+   "hotel_reason": "Saptami Hampi (సప్తమి హంపి) హోమ్‌స్టేలో ఉండటం వల్ల మీకు స్థానిక ఆతిథ్యం లభిస్తుంది. ఇది మంచి రేటింగ్ కలిగి ఉండి, పర్యాటకులకు అనుకూలమైన ప్రదేశంలో ఉంది. దీని వలన మీరు హంపిలోని ప్రదేశాలను సులభంగా సందర్శించవచ్చు.",
+   "local_transport": [
+    {
+     "mode": "స్కూటర్ అద్దె",
+     "best_for": "స్వంతంగా ప్రదేశాలను అన్వేషించడానికి",
+     "cost": 500
+    },
+    {
+     "mode": "సైకిల్",
+     "best_for": "తక్కువ దూర ప్రయాణాలకు మరియు పర్యావరణ అనుకూల ప్రయాణానికి",
+     "cost": 150
+    },
+    {
+     "mode": "టాక్సీ",
+     "best_for": "కుటుంబంతో కలిసి అన్ని ప్రదేశాలను ఒకే రోజులో చూడటానికి",
+     "cost": 1500
+    }
+   ],
+   "costs": [
+    {
+     "item": "ప్రయాణ ఖర్చులు రెండు వైపులా",
+     "amount": 600
+    },
+    {
+     "item": "హోటల్ గది ధర రెండు మందికి",
+     "amount": 4000
+    },
+    {
+     "item": "భోజనం",
+     "amount": 2000
+    },
+    {
+     "item": "స్థానిక రవాణా",
+     "amount": 1000
+    },
+    {
+     "item": "ప్రవేశ రుసుములు",
+     "amount": 500
+    }
+   ],
+   "festivals": "ఫిబ్రవరిలో హంపి ఉత్సవం జరుగుతుంది. 2026లో ఇది ఫిబ్రవరి 13 నుండి 15 వరకు జరిగింది. 2027లో కూడా ఇదే సమయంలో ఈ సాంస్కృతిక కార్యక్రమాలు జరిగే అవకాశం ఉంది. స్థానిక కళలు మరియు సంగీతాన్ని ఆస్వాదించడానికి ఇది మంచి సమయం.",
+   "tips": [
+    "హొసపేట స్టేషన్ నుండి హంపికి ఆటోలో వెళ్లడానికి ముందుగానే ధర మాట్లాడుకోండి.",
+    "ఎండ ఎక్కువగా ఉంటుంది కాబట్టి ఉదయం పూట ఆలయాలను సందర్శించడం మంచిది.",
+    "స్థానిక రవాణా కోసం స్కూటర్ అద్దెకు తీసుకుంటే ప్రదేశాలను సులభంగా చూడవచ్చు.",
+    "హోమ్‌స్టేలో భోజనం ముందుగానే ప్లాన్ చేసుకోండి.",
+    "చారిత్రక ప్రదేశాల్లో ఫోటోలు తీసేటప్పుడు నియమాలను పాటించండి.",
+    "తాగునీరు ఎల్లప్పుడూ మీ వెంట ఉంచుకోండి."
+   ]
+  },
+  "days": [
+   {
+    "title": "హంపి చేరుకోవడం మరియు చారిత్రక ప్రదేశాల సందర్శన",
+    "note": "సాయంత్రం హంపిలోని చారిత్రక ప్రదేశాలను సందర్శించిన తర్వాత అన్నపూర్ణ కేఫ్‌లో భోజనం చేయండి. రాత్రి పూట ప్రశాంతమైన వాతావరణంలో విశ్రాంతి తీసుకోండి.",
+    "cost": "₹1200",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Saptami Hampi",
+      "name": "సప్తమి హంపి (Saptami Hampi)",
+      "activity": "హైదరాబాద్ నుండి హంపి చేరుకుని ఈ హోమ్‌స్టేలో చెక్ ఇన్ చేయండి. ఇక్కడ ప్రశాంతమైన వాతావరణం మరియు మంచి ఆతిథ్యం లభిస్తాయి కాబట్టి విశ్రాంతి తీసుకోవడానికి ఇది చాలా అనుకూలంగా ఉంటుంది.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "హోమ్‌స్టేలో చెక్ ఇన్ చేసిన తర్వాత కాసేపు విశ్రాంతి తీసుకోండి మరియు సిబ్బందిని స్థానిక ప్రదేశాల గురించి అడగండి.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Prince Indian food court Junction",
+      "name": "ప్రిన్స్ ఇండియన్ ఫుడ్ కోర్ట్ జంక్షన్ (Prince Indian food court Junction)",
+      "activity": "హోమ్‌స్టే నుండి టాక్సీ లేదా ఆటోలో వెళ్లి ఈ రెస్టారెంట్‌లో భోజనం చేయండి. విభిన్న రకాల వంటకాలు ఇక్కడ లభిస్తాయి, కాబట్టి స్థానిక రుచులను ఆస్వాదించడానికి ఇది మంచి ఎంపిక.",
+      "travel": "మునుపటి స్థలం నుండి 3.5 కి.మీ, సుమారు 10 నిమిషాలు టాక్సీ లేదా ఆటోలో ప్రయాణించాలి. స్థానిక ఆటో ఛార్జీ సుమారు ₹50 నుండి ₹80 వరకు ఉంటుంది.",
+      "dish": "వెజ్ బిర్యానీ (Veg Biryani), పంజాబీ పనీర్ టిక్కా (Paneer Tikka) - వెజ్",
+      "price": "₹300",
+      "fee": "",
+      "tip": "మధ్యాహ్నం రద్దీకి ముందే భోజనం పూర్తి చేయండి, తద్వారా తదుపరి ప్రదేశాలకు సమయానికి చేరుకోవచ్చు.",
+      "rating": 4.7,
+      "ratingCount": 656,
+      "hr": "7 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Ancient Hampi Shri Lakshmi Narasimha Temple",
+      "name": "ప్రాచీన హంపి శ్రీ లక్ష్మీ నరసింహ స్వామి ఆలయం (Ancient Hampi Shri Lakshmi Narasimha Temple)",
+      "activity": "ఈ పురాతన ఆలయాన్ని సందర్శించండి. ఇది అద్భుతమైన శిల్పకళకు ప్రసిద్ధి చెందింది మరియు హంపి చరిత్రను అర్థం చేసుకోవడానికి ఇది చాలా ముఖ్యం, కాబట్టి తప్పక చూడవలసిన ప్రదేశం.",
+      "travel": "మునుపటి స్థలం నుండి 1.0 కి.మీ, సుమారు 10 నిమిషాలు టాక్సీ లేదా ఆటోలో ప్రయాణించాలి. ఛార్జీ సుమారు ₹30 నుండి ₹50 వరకు ఉంటుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "ఆలయ ప్రాంగణంలో ఫోటోలు తీయడానికి అనుమతి ఉందో లేదో ముందుగా స్థానిక వారిని అడిగి తెలుసుకోండి.",
+      "rating": 4.7,
+      "ratingCount": 3813,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:45 PM",
+      "start": 945,
+      "dur": 105,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Royal Palace",
+      "name": "రాయల్ ప్యాలెస్ (Royal Palace)",
+      "activity": "విజయనగర సామ్రాజ్యపు రాజులు నివసించిన ఈ చారిత్రక ప్రదేశాన్ని చూడండి. ఇక్కడి శిథిలాలు ఆనాటి గొప్ప జీవనశైలిని మరియు నిర్మాణ శైలిని కళ్ళకు కడతాయి, ఇది చరిత్ర ప్రేమికులకు అద్భుతంగా ఉంటుంది.",
+      "travel": "మునుపటి స్థలం నుండి 3.0 కి.మీ, సుమారు 10 నిమిషాలు టాక్సీ లేదా ఆటోలో ప్రయాణించాలి. ఛార్జీ సుమారు ₹80 నుండి ₹100 వరకు ఉంటుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ఈ ప్రదేశంలో చాలా సమయం గడపాలి కాబట్టి తగినన్ని నీటి బాటిళ్లు మరియు స్నాక్స్ వెంట ఉంచుకోండి.",
+      "rating": 4.6,
+      "ratingCount": 6844,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Hampi Vijayanagara",
+      "name": "హంపి విజయనగర (Hampi Vijayanagara)",
+      "activity": "ఈ చారిత్రక ప్రదేశాన్ని అన్వేషించండి. ఇది విజయనగర సామ్రాజ్యానికి కేంద్రంగా ఉండి అనేక పురాతన కట్టడాలను కలిగి ఉంది, కాబట్టి హంపి సంస్కృతిని పూర్తిగా అనుభవించడానికి ఇది ఉత్తమమైనది.",
+      "travel": "మునుపటి స్థలం నుండి 3.5 కి.మీ, సుమారు 10 నిమిషాలు టాక్సీ లేదా ఆటోలో ప్రయాణించాలి. ఛార్జీ సుమారు ₹90 నుండి ₹110 వరకు ఉంటుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "సూర్యాస్తమయం సమయానికి ఈ ప్రదేశాన్ని సందర్శించడం వల్ల అద్భుతమైన దృశ్యాలు కనిపిస్తాయి, కాబట్టి తగిన సమయం కేటాయించండి.",
+      "rating": 4.6,
+      "ratingCount": 1135,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Annapurna Cafe And Restaurant",
+      "name": "అన్నపూర్ణ కేఫ్ అండ్ రెస్టారెంట్ (Annapurna Cafe And Restaurant)",
+      "activity": "సాయంత్రం వేళ ఈ కర్ణాటక రెస్టారెంట్‌లో భోజనం చేయండి. ఇక్కడి స్థానిక వంటకాలు చాలా రుచిగా ఉంటాయి మరియు రోజు మొత్తం తిరిగి తిరిగి అలసిపోయిన తర్వాత ప్రశాంతంగా భోజనం చేయడానికి ఇది సరైన ప్రదేశం.",
+      "travel": "మునుపటి స్థలం నుండి 0.5 కి.మీ, సుమారు 10 నిమిషాలు టాక్సీ లేదా ఆటోలో ప్రయాణించాలి. ఛార్జీ సుమారు ₹20 నుండి ₹30 వరకు ఉంటుంది.",
+      "dish": "మసాలా దోశ (Masala Dosa), బిసిలె బియ్యం (Bisi Bele Bath) - వెజ్",
+      "price": "₹400",
+      "fee": "",
+      "tip": "రాత్రి భోజనం తర్వాత వాతావరణాన్ని ఆస్వాదించడానికి రెస్టారెంట్ బయట కొద్దిసేపు నడవండి.",
+      "rating": 4.8,
+      "ratingCount": 358,
+      "hr": "7:30 AM–9:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "హంపి చారిత్రక ప్రదేశాల అన్వేషణ",
+    "note": "ఈ రోజు హంపి లోని చారిత్రక ప్రదేశాలను సందర్శించి సాయంత్రం హోమ్‌స్టే లో విశ్రాంతి తీసుకోండి. రాత్రి భోజనం చేసి ప్రశాంతమైన రాత్రిని గడపండి.",
+    "cost": "₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Taste of Brahmins",
+      "name": "టెస్ట్ ఆఫ్ బ్రాహ్మిన్స్ (Taste of Brahmins)",
+      "activity": "ఈ ప్రసిద్ధ బ్రేక్ ఫాస్ట్ రెస్టారెంట్ లో వేడి వేడి ఇడ్లీ, దోసెలు మరియు సాంబారును ఆస్వాదించండి. స్థానిక రుచులను తెలుసుకోవడానికి మరియు రోజును ఉత్సాహంగా ప్రారంభించడానికి ఇది సరైన ప్రదేశం.",
+      "travel": "మునుపటి స్టాప్ నుండి 3.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "ఇడ్లీ, దోసె (శాకాహారం)",
+      "price": "₹200",
+      "fee": "",
+      "tip": "రద్దీగా ఉండే సమయం కాబట్టి ముందుగానే చేరుకోండి మరియు స్థానిక రుచులను ఆస్వాదించండి.",
+      "rating": 4.7,
+      "ratingCount": 1500,
+      "hr": "7:30–11:30 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Mathanga Hill",
+      "name": "మాతంగ హిల్ (Mathanga Hill)",
+      "activity": "ఈ పురాతన హిందూ ఆలయం కొండపై ఉంది. ఇక్కడి నుండి పట్టణం మరియు లోయల అద్భుతమైన దృశ్యాలను చూడవచ్చు. చారిత్రక ప్రాముఖ్యత మరియు ప్రకృతి సౌందర్యం కలగలిసిన ఈ ప్రదేశం సందర్శించడానికి చాలా విలువైనది.",
+      "travel": "మునుపటి స్టాప్ నుండి 1.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "చెక్ చేయండి",
+      "tip": "మంచి ఫోటోల కోసం ఉదయం వెలుతురు ఉన్నప్పుడే పైకి వెళ్లండి.",
+      "rating": 4.8,
+      "ratingCount": 2156,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "The Stone Chariot (Hampi)",
+      "name": "ది స్టోన్ ఛారియట్ (The Stone Chariot)",
+      "activity": "విజయ విఠల ఆలయ మైదానంలో ఉన్న ఈ అద్భుతమైన శిల్పం దైవిక వాహనాన్ని సూచిస్తుంది. దీని అలంకరణలు మరియు కళాత్మకత పర్యాటకులను విశేషంగా ఆకర్షిస్తాయి. ఇది హంపిలోని అత్యంత ప్రసిద్ధ ప్రదేశాలలో ఒకటి.",
+      "travel": "మునుపటి స్టాప్ నుండి 2.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "శిల్పాల దగ్గర నిలబడి వాటి అందాన్ని ఆస్వాదించండి.",
+      "rating": 4.8,
+      "ratingCount": 15464,
+      "hr": "8:30 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Shri Vijayavitthala Swamy Temple",
+      "name": "శ్రీ విజయ విఠల స్వామి ఆలయం (Shri Vijayavitthala Swamy Temple)",
+      "activity": "ఈ ఆలయ శిథిలాలు వాటి సృజనాత్మక వాస్తుశిల్పానికి ప్రసిద్ధి చెందాయి. కదిలే రాతి రథం మరియు సంగీత స్తంభాలు ఇక్కడ ప్రధాన ఆకర్షణలు. ఈ ఆలయ చరిత్రను తెలుసుకోవడం ఒక అద్భుతమైన అనుభవం.",
+      "travel": "మునుపటి స్టాప్ నుండి 0.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "సంగీత స్తంభాల వద్ద శబ్దాలను పరీక్షించి చూడండి.",
+      "rating": 4.8,
+      "ratingCount": 17220,
+      "hr": "8:30 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Wanderlust Hampi",
+      "name": "వాండర్‌లస్ట్ హంపి (Wanderlust Hampi)",
+      "activity": "ఈ రెస్టారెంట్ లో స్థానిక మరియు అంతర్జాతీయ వంటకాలను ఆస్వాదించండి. ప్రశాంతమైన వాతావరణంలో భోజనం చేస్తూ హంపి అందాలను గుర్తుచేసుకోండి. ఇది మధ్యాహ్న భోజనానికి అనువైన ప్రదేశం.",
+      "travel": "మునుపటి స్టాప్ నుండి 1.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "పప్పు, రైస్ (శాకాహారం)",
+      "price": "₹350",
+      "fee": "",
+      "tip": "మధ్యాహ్నం రద్దీకి ముందే టేబుల్ బుక్ చేసుకోండి.",
+      "rating": 4.6,
+      "ratingCount": 955,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Group of Monuments at Hampi",
+      "name": "గ్రూప్ ఆఫ్ మాన్యుమెంట్స్ ఎట్ హంపి (Group of Monuments at Hampi)",
+      "activity": "ఈ యునెస్కో సైట్ 14వ శతాబ్దపు గొప్ప నగర శిథిలాలను కలిగి ఉంది. పురాతన కట్టడాలు మరియు చారిత్రక అవశేషాలను అన్వేషించడం ద్వారా భారతదేశ గొప్ప చరిత్రను అర్థం చేసుకోవచ్చు.",
+      "travel": "మునుపటి స్టాప్ నుండి 2.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "చెక్ చేయండి",
+      "tip": "గైడ్ సహాయం తీసుకుంటే చరిత్ర మరింత బాగా తెలుస్తుంది.",
+      "rating": 4.7,
+      "ratingCount": 6257,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:10 PM",
+      "start": 910,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Hampi Shri Krishna Temple",
+      "name": "హంపి శ్రీ కృష్ణ ఆలయం (Hampi Shri Krishna Temple)",
+      "activity": "ఈ 16వ శతాబ్దపు ఆలయ శిథిలాలు అందంగా చెక్కబడిన రాతి స్తంభాలు మరియు టవర్లను కలిగి ఉన్నాయి. పవిత్ర జల ట్యాంక్ కూడా ఇక్కడ ఉంది. ఈ ప్రదేశం యొక్క ప్రశాంతత మరియు శిల్పకళ పర్యాటకులను ఆకర్షిస్తాయి.",
+      "travel": "మునుపటి స్టాప్ నుండి 1.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "చెక్ చేయండి",
+      "tip": "ఆలయ ప్రాంగణంలో ప్రశాంతంగా కొంత సమయం గడపండి.",
+      "rating": 4.7,
+      "ratingCount": 2079,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Saptami Hampi",
+      "name": "సప్తమి హంపి (Saptami Hampi)",
+      "activity": "ఈ హోమ్‌స్టే లో విశ్రాంతి తీసుకోండి. సాయంత్రం వేళ ప్రశాంతమైన వాతావరణంలో కూర్చుని హంపి అందాలను ఆస్వాదించండి. ఇది రోజు పర్యటన తర్వాత విశ్రాంతి తీసుకోవడానికి సరైన ప్రదేశం.",
+      "travel": "మునుపటి స్టాప్ నుండి 2.5 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "హోమ్‌స్టే సిబ్బందిని స్థానిక ప్రదేశాల గురించి అడగండి.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Lee Cafe Hampi",
+      "name": "లీ కేఫ్ హంపి (Lee Cafe Hampi)",
+      "activity": "ఈ శాఖాహార రెస్టారెంట్ లో స్థానిక వంటకాలను ఆస్వాదించండి. రాత్రి భోజనం చేస్తూ హంపి రాత్రి జీవితం మరియు ప్రశాంతతను ఆస్వాదించండి. ఇది భోజనానికి మంచి ప్రదేశం.",
+      "travel": "మునుపటి స్టాప్ నుండి 1.0 కి.మీ, టాక్సీ లేదా ఆటో ద్వారా సుమారు 10 నిమిషాలు పడుతుంది.",
+      "dish": "పులుసు, అన్నం (శాకాహారం)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "రాత్రి భోజనం తర్వాత ప్రశాంతంగా విశ్రాంతి తీసుకోండి.",
+      "rating": 4.5,
+      "ratingCount": 350,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "హంపిలో చివరి రోజు",
+    "note": "ఈ రోజు హంపిలోని ముఖ్యమైన ప్రదేశాలను సందర్శించి, మధ్యాహ్నం భోజనం తర్వాత హోమ్ స్టే నుండి చెక్ అవుట్ చేసి హైదరాబాద్ కు తిరుగు ప్రయాణం ప్రారంభించండి.",
+    "cost": "₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Ravi’s Rose Restaurant",
+      "name": "రవిస్ రోజ్ రెస్టారెంట్ (Ravi’s Rose Restaurant)",
+      "activity": "ఈ రోజు ఉదయం రుచికరమైన అల్పాహారం కోసం ఈ రెస్టారెంట్ కు వెళ్లండి. ఇక్కడి వాతావరణం చాలా ప్రశాంతంగా ఉండి, స్థానిక వంటకాలను ఆస్వాదించడానికి ఇది సరైన ప్రదేశం. మీ ప్రయాణానికి మంచి శక్తిని ఇస్తుంది.",
+      "travel": "మునుపటి ప్రదేశం నుండి 3.5 కి.మీ, సుమారు 10 నిమిషాల పాటు టాక్సీ లేదా ఆటో ద్వారా వెళ్లవచ్చు. సుమారు ₹100 నుండి ₹150 వరకు అద్దె అవుతుంది.",
+      "dish": "వెజ్ బిర్యానీ (Veg Biryani), ఇడ్లీ సాంబార్ (Idli Sambar)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "అల్పాహారం పూర్తయ్యాక బిల్లు చెల్లించి వెంటనే టాక్సీని పిలవండి.",
+      "rating": 4.5,
+      "ratingCount": 891,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Lotus Mahal",
+      "name": "లోటస్ మహల్ (Lotus Mahal)",
+      "activity": "ఈ పురాతన రాతి ప్యాలెస్ నిర్మాణాన్ని మరియు దాని చుట్టూ ఉన్న ప్రశాంతమైన తోటలను చూడండి. అందమైన కమానులు మరియు చెక్కడాలు Vijayanagara సామ్రాజ్యం నాటి కళను ప్రతిబింబిస్తాయి. చరిత్రను ఆస్వాదించడానికి ఇది చాలా బాగుంటుంది.",
+      "travel": "మునుపటి ప్రదేశం నుండి 3.0 కి.మీ, సుమారు 10 నిమిషాల పాటు టాక్సీ లేదా ఆటో ద్వారా వెళ్లవచ్చు. సుమారు ₹80 నుండి ₹120 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "చెక్ చేయడానికి గేట్ వద్ద అడగండి",
+      "tip": "ఫోటోలు తీసుకునేటప్పుడు చుట్టూ ఉన్న తోటలలో నడవండి.",
+      "rating": 4.6,
+      "ratingCount": 11148,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Virupaksha Temple, Hampi",
+      "name": "విరూపాక్ష టెంపుల్, హంపి (Virupaksha Temple, Hampi)",
+      "activity": "ఇది యునెస్కో వారసత్వ ప్రదేశం మరియు 7వ శతాబ్దపు హిందూ దేవాలయం. ఇక్కడ ఉన్న ప్రవేశ ద్వారం, ప్రాంగణాలు మరియు భోజన మందిరాన్ని సందర్శించండి. ఆధ్యాత్మిక వాతావరణం మరియు చారిత్రక ప్రాముఖ్యత దీనిని తప్పక చూడాల్సిన ప్రదేశంగా మారుస్తాయి.",
+      "travel": "మునుపటి ప్రదేశం నుండి 3.0 కి.మీ, సుమారు 10 నిమిషాల పాటు టాక్సీ లేదా ఆటో ద్వారా వెళ్లవచ్చు. సుమారు ₹80 నుండి ₹120 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "గుడి లోపల ప్రశాంతంగా ఉండి దర్శనం చేసుకుని బయటకు రండి.",
+      "rating": 4.7,
+      "ratingCount": 14222,
+      "hr": "6 AM–1 PM, 5–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Elephant Stables",
+      "name": "ఎలిఫెంట్ స్టేబుల్స్ (Elephant Stables)",
+      "activity": "విజయనగర సామ్రాజ్యపు రాజ ఏనుగులను ఉంచే ఈ Indo-Islamic శైలి నిర్మాణాన్ని చూడండి. దీని ప్రత్యేకమైన గోపురాలు మరియు పెద్ద ప్రాంగణం ఆనాటి రాజ వైభవాన్ని కళ్లకు కడతాయి. వాస్తుశిల్పాన్ని ఆరాధించడానికి ఇది మంచి ప్రదేశం.",
+      "travel": "మునుపటి ప్రదేశం నుండి 3.5 కి.మీ, సుమారు 10 నిమిషాల పాటు టాక్సీ లేదా ఆటో ద్వారా వెళ్లవచ్చు. సుమారు ₹100 నుండి ₹150 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "లోపలి నిర్మాణ వివరాలను దగ్గరగా చూసి ఫోటోలు తీసుకోండి.",
+      "rating": 4.6,
+      "ratingCount": 2739,
+      "hr": "6 AM–5:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Panchamukhi Restaurant Hampi",
+      "name": "పంచముఖి రెస్టారెంట్ హంపి (Panchamukhi Restaurant Hampi)",
+      "activity": "మధ్యాహ్నం భోజనం కోసం ఈ కాఫీ షాప్ కు వెళ్లండి. స్థానిక మరియు సాధారణ భోజనాన్ని ఇక్కడ ఆస్వాదించవచ్చు. ప్రయాణ అలసటను పోగొట్టి, తదుపరి ప్రయాణానికి ముందు కాస్త విశ్రాంతి తీసుకోవడానికి ఇది మంచి ఎంపిక.",
+      "travel": "మునుపటి ప్రదేశం నుండి 3.0 కి.మీ, సుమారు 10 నిమిషాల పాటు టాక్సీ లేదా ఆటో ద్వారా వెళ్లవచ్చు. సుమారు ₹80 నుండి ₹120 వరకు అద్దె అవుతుంది.",
+      "dish": "వెజ్ పులావ్ (Veg Pulao), దాల్ రైస్ (Dal Rice)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "భోజనం తర్వాత బిల్లు చెల్లించి వెంటనే బయలుదేరడానికి సిద్ధంగా ఉండండి.",
+      "rating": 4.5,
+      "ratingCount": 335,
+      "hr": "7:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Saptami Hampi",
+      "name": "సప్తమి హంపి (Saptami Hampi)",
+      "activity": "హోమ్ స్టే నుండి చెక్ అవుట్ చేసి హైదరాబాద్ కు తిరుగు ప్రయాణం ప్రారంభించండి. ఈ హోమ్ స్టే రేటింగ్ చాలా బాగుంది మరియు సిబ్బంది సేవలు అద్భుతంగా ఉంటాయి. ఇంటికి తిరిగి వెళ్లే ముందు చివరిసారిగా ఈ ప్రదేశాన్ని వీడ్కోలుగా చూడండి.",
+      "travel": "మునుపటి ప్రదేశం నుండి 3.5 కి.మీ, సుమారు 10 నిమిషాల పాటు టాక్సీ లేదా ఆటో ద్వారా వెళ్లవచ్చు. సుమారు ₹100 నుండి ₹150 వరకు అద్దె అవుతుంది.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "హోమ్ స్టే సిబ్బందికి ధన్యవాదాలు చెప్పి మీ బస్సు లేదా రైలు ఎక్కండి.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 33,
+     "lo": 21,
+     "mm": 0
+    },
+    {
+     "hi": 33,
+     "lo": 22,
+     "mm": 0
+    },
+    {
+     "hi": 33,
+     "lo": 22,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Saptami Hampi",
+    "rating": 4.9,
+    "ratingCount": 608,
+    "address": "saptami home stay, Hampi Rd, Hampi, Kadirampura, Karnataka 583239, India",
+    "phone": "+91 94834 75566",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgY49XZt5UQ-f2hZfkefRhOXXACHmE2a8DYWeX5T0IvSHRlV7Rpaojxwu97cAYRWs2ej5FbpEhy2Jq_kxJP3MFjSajobZ7ufs_9C1HmIvfvJSg8TBv98ZHqV09z8le_xljND-gmZQ",
+    "type": "Homestay"
+   },
+   {
+    "title": "Yuvarathna Hampi Stay",
+    "rating": 4.9,
+    "ratingCount": 220,
+    "address": "5th ward , Kaddirampura Hampi Karnataka Hosapete Vijaynagara, Hosapete, Karnataka 583239, India",
+    "phone": "+91 70266 71147",
+    "website": "https://www.booking.com/Pulse-EQCmU1",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgOCn17QpjbRH73OSpKahGegNzWpDDjGUKItNB8bP21H-i13n7xsiX3To22XNSqIfkPfiQg2qvLM1gNHAQHtDsINWK2g_7j9VdxjTUJC634MjAPU65UG6abteoHwbZ3YH0eatUn9YuC9eM",
+    "type": "Hotel"
+   },
+   {
+    "title": "Osho's Organic Resort Hampi",
+    "rating": 4.6,
+    "ratingCount": 374,
+    "address": "Basapur, Hampi, Karnataka 583234, India",
+    "phone": "+91 72079 52299",
+    "website": "http://oshosorganicresorthampi.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgInBI4dTmSrbfSXOlNdsrfoG8mnwhq6ndSy-tEp_nkVaqhRF8JipuuHwpf_gRCS4bXGV1htHwXz2kFIuOBAq9OPT2HncvY87RXD_DhKs12HJxTHwFsNlr95r1lkqt106AGjRs",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Mountain View Guesthouse Hampi",
+    "rating": 4.7,
+    "ratingCount": 237,
+    "address": "Basapur, Bandiharlapur.Post, Koppal.Tq, Koppal.Di, Karnataka.State, Hampi, Karnataka 583234, India",
+    "phone": "+91 63603 08775",
+    "website": "https://www.instagram.com/mountainviewguesthousehampi/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIxjac0gdAcVBcc0A_PH3JV5jLmZEFWOzS_lRfJWB9P4c8NBjTJA-PB1A21boA4Rsg0tD-51lG9D2vC90j9y8QkGVL37DHuziJ3m0eCT1b7MUUR9PXO6mkfsUNVYq-C9ArDao5bQ",
+    "type": "Guest house"
+   },
+   {
+    "title": "Hampis Boulders Resort",
+    "rating": 4.5,
+    "ratingCount": 769,
+    "address": "Narayanpet, Bandiharlapur, Karnataka 583234, India",
+    "phone": "+91 76196 71890",
+    "website": "http://hampisboulders.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHG7Tlgc6AByvKXgXHR3nx8YliWOSTzaUr4vXbZmEY9upr-YkuM2aiuxJcMCrAPkq9fc_0zQHlNtK9lkqR3SvMxCmtGNI5VrObAB302p4t-I6YsPp8MTM4u4zzhHWrV75B2SR5sdpXthk",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Hyderabad To Hospet Trains",
+    "https://www.makemytrip.com/railways/hyderabad-hospet-train-tickets.html"
+   ],
+   [
+    "Hyderabad to Hampi Trains - Book from 5 Trains",
+    "https://www.goibibo.com/trains/hyderabad-to-hampi-trains/"
+   ],
+   [
+    "Hyderabad Airport (HYD) to Hampi - 11 ways to travel ...",
+    "https://www.rome2rio.com/s/Hyderabad-Airport-HYD/Hampi"
+   ],
+   [
+    "Hyderabad Airport to Hampi Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/hyderabad_airport-hampi-bus-ticket-booking.html"
+   ],
+   [
+    "Hyderabad to Hampi Bus – Book from 4 Buses, Get Up ... - redBus",
+    "https://www.redbus.in/bus-tickets/hyderabad-to-hampi?fromCityId=124&fromCityName=Hyderabad&toCityId=69526&toCityName=Hampi&onward=03-Aug-2025"
+   ],
+   [
+    "Hyderabad to Hampi Bus Tickets Booking Online - MakeMyTrip",
+    "https://www.makemytrip.com/bus-tickets/hyderabad-hampi-bus-ticket-booking.html"
+   ],
+   [
+    "Getting Around Hampi & Hosapete — Local Transport Guide",
+    "https://hosapete.in/getting-around.html"
+   ],
+   [
+    "Vehicle Rental in Hampi | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/hampi"
+   ],
+   [
+    "Best Time to Visit Hampi: Month by Month (Updated 2026)",
+    "https://vijayshreeresort.com/best-time-to-visit-hampi-month-by-month-updated-2026/"
+   ],
+   [
+    "Hampi Weather in February 2026 - Temperature & Climate",
+    "https://www.makemytrip.com/tripideas/hampi/hampi-weather-in-february"
+   ],
+   [
+    "Hampi Monument Timings",
+    "https://hampi.in/hampi-monument-timings"
+   ],
+   [
+    "Hampi Entry Fee & Timings 2026: Every Monument",
+    "https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 408
+ }
+}

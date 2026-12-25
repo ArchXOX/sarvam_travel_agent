@@ -1,0 +1,989 @@
+{
+ "case": "Mumbai to Hampi 4d Marathi",
+ "version": "v3.0",
+ "at": "2026-12-25T22:02:01",
+ "ok": true,
+ "seconds": 6.1,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 80.8,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 2,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Vijayshree Resort, Hampi\", \"Hampi Road, V R Bhurat Nagari, Malpangudi, Hampi, Karnataka 583239, India\", \"Laid-back resort in a historic spot, offering cottages, a spa & vegetarian dining.\"], [\"Tungabhadra Resort Hampi\", \"Naranayanapete Road, Village - Ayodhya D. Post - Shivapur Tq, Ayodhya, Karnataka 583234, India\", \"\"], [\"Leo wooden Resorts\", \"dist, opp. Ganesh temple, Narayanpet, Karnataka 583234, India\", \"\"], [\"Mountain View Guesthouse Hampi\", \"Basapur, Bandiharlapur.Post, Koppal.Tq, Koppal.Di, Karnataka.State, Hampi, Karnataka 583234, India\", \"\"], [\"Golden Chariot Resort Hampi\", \"Golden Chariot Resort, 71/65, Golden Chariot Resort, Basapur, next to Mahee's Cafe Bandiharalapur, Hampi, Karnataka-5832349C65+FP5, 71/65, next to Nirvana Cafe, Basapur, Karnataka 583234, India\", \"\"], [\"NANDANAVANA HOMESTAY HAMPI\", \"Hampi Rd, opp. : sangam pizza restaurant, Malpangudi, Karnataka 583239, India\", \"\"], [\"Osho's Organic Resort Hampi\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Namaste Homestay Hampi\", \"2nd ward, janata plot, Hampi, Karnataka 583239, India\", \"\"], [\"Hampi Trails\", \"Huligi - Gangavathi Rd, near Anjanadri Hills, Hanmanhalli, Karnataka 583227, India\", \"\"], [\"Hampi TravellersNest\", \"kishkinda hanuman mandir, No. 227, New Hampi Rd, near swarna, Hampi, Malpangudi, Karnataka 583239, India\", \"\"], [\"Serene Boulders cafe and guesthouse\", \"river coracle point, Huligi - Gangavathi Rd, near sanapur, Sanapur, Karnataka 583234, India\", \"\"], [\"Saptami Hampi\", \"saptami home stay, Hampi Rd, Hampi, Kadirampura, Karnataka 583239, India\", \"\"], [\"Avishai Homestay Hampi\", \"Sanapur, Karnataka 583234, India\", \"\"], [\"Waterfall Guesthouse\", \"273 Sanapur, State Highway 13, Hampi, Karnataka 583234, India\", \"\"], [\"The King On The Rocks\", \"Anegundi, Huligi - Gangavathi Rd, Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Archana Guesthouse riverview & Roof Restaurant\", \"Tq, Janata Plot, Hampi, Karnataka 583239, India\", \"Colourful rooms, some with a/c, in a simple property featuring a laid-back rooftop restaurant.\"], [\"Tutti Cafe\", \"D. Post, Naranayanapete Road, Tq, Ayodhya, Shivapur, Karnataka 583234, India\", \"\"], [\"Monkey Paradise cafe\", \"Virapapura Gaddi, opposite Tutti Tents & Cafe, Sanapur, Karnataka 583234, India\", \"\"], [\"Mahee's Cafe and Stay\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Mowgli's Cafe Hampi & Guest house\", \"9C2Q+GJ, Sanapur, Basapur, Karnataka 583234, India\", \"\"], [\"Vijayshree Resort, Hampi\", \"Hampi Road, V R Bhurat Nagari, Malpangudi, Hampi, Karnataka 583239, India\", \"Laid-back resort in a historic spot, offering cottages, a spa & vegetarian dining.\"], [\"Tungabhadra Resort Hampi\", \"Naranayanapete Road, Village - Ayodhya D. Post - Shivapur Tq, Ayodhya, Karnataka 583234, India\", \"\"], [\"Leo wooden Resorts\", \"dist, opp. Ganesh temple, Narayanpet, Karnataka 583234, India\", \"\"], [\"Golden Chariot Resort Hampi\", \"Golden Chariot Resort, 71/65, Golden Chariot Resort, Basapur, next to Mahee's Cafe Bandiharalapur, Hampi, Karnataka-5832349C65+FP5, 71/65, next to Nirvana Cafe, Basapur, Karnataka 583234, India\", \"\"], [\"Osho's Organic Resort Hampi\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"The King On The Rocks\", \"Anegundi, Huligi - Gangavathi Rd, Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Hampi Trails\", \"Huligi - Gangavathi Rd, near Anjanadri Hills, Hanmanhalli, Karnataka 583227, India\", \"\"], [\"Vanya the exotic world\", \"8CX2+9VM, Basapur, Karnataka 583234, India\", \"\"], [\"Mowgli's Cafe Hampi & Guest house\", \"9C2Q+GJ, Sanapur, Basapur, Karnataka 583234, India\", \"\"], [\"Hippie land Hampi\", \"Anjanalli ,Jungli road, behind Anjanadri hills, Hampi, Chickrampur, Karnataka 583234, India\", \"\"], [\"Tutti Cafe\", \"D. Post, Naranayanapete Road, Tq, Ayodhya, Shivapur, Karnataka 583234, India\", \"\"], [\"Heritage Resort Hampi\", \"48/C & 4B, Hosamalapanagudi, Hospet Taluk, SH 49, Hampi, Karnataka 583239, India\", \"Unfussy villas, some with pools, in a serene resort offering casual dining, an outdoor pool & a spa.\"], [\"Yuvarathna Hampi Stay\", \"5th ward , Kaddirampura Hampi Karnataka Hosapete Vijaynagara, Hosapete, Karnataka 583239, India\", \"\"], [\"Goutham Guest House & Restaurant\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Happy Place\", \"I. B Rd, Sanapur, Karnataka 583234, India\", \"\"], [\"Leo Comforts River Side\", \"Narayanpet, Hampi, Karnataka 583234, India\", \"\"], [\"RKS INTERNATIONAL HAMPI\", \"Hampi, Malpangudi, Karnataka 583239, India\", \"\"], [\"Hampi Inn Homestay\", \"old busstand, behind sathyama temple, Kamalapura, Karnataka 583221, India\", \"\"], [\"MEENAKSHI GUEST INN\", \"Hosapete, Malpangudi, Karnataka 583239, India\", \"\"], [\"Hampis Boulders Resort\", \"Narayanpet, Bandiharlapur, Karnataka 583234, India\", \"Modest riverside resort offering stone cottages, a natural rock pool & breakfast.\"], [\"Taste of Brahmins\", \"Janatha Plot, Hampi, Karnataka 583239, India\", \"\"], [\"MANGO TREE RESTAURANT\", \"Old Busstand, behind sathyama Temple, Kamalapura, Karnataka 583221, India\", \"Lights hang low over the tables of this funky eclectic dining room for thalis & Indian dishes.\"], [\"Panchamukhi Restaurant Hampi\", \"opp. Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Ravi’s Rose Restaurant\", \"janatha plot, Hampi, Karnataka 583239, India\", \"\"], [\"Annapurna Cafe And Restaurant\", \"Janatha Plot, River Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Prince Indian food court Junction\", \"Janatha Plot, near Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Appu Tiffin Center Hampi\", \"Janatha Plot, near gopi guest house, Hampi, Karnataka 583239, India\", \"\"], [\"The Nest – Lakefront Restaurant || Hampi\", \"Feathers Resort, Tirumalapur Village, Hampi, Rajarampet, Karnataka 583234, India\", \"\"], [\"Hampi Trails\", \"Huligi - Gangavathi Rd, near Anjanadri Hills, Hanmanhalli, Karnataka 583227, India\", \"\"], [\"Sagar Hotel hampi\", \"Janatha Plot, 2, Cross, near Virupaksha Temple Road, Hampi, Karnataka 583239, India\", \"\"], [\"Island Vibes Hampi\", \"Wine Shop Rd, Sanapur, Karnataka 583234, India\", \"\"], [\"Gopi Guesthouse And Roof Restaurant\", \"Janatha Plot, near Virupaksha temple, Hampi, Karnataka 583239, India\", \"Rooftop restaurant overlooking the river & serving special thalis at a budget guesthouse.\"], [\"Ganesh RESTAURANT\", \"Janta flat roof top, Hampi Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Laughing Buddha Restaurant Hampi\", \"Main road, Basapur, Karnataka 583234, India\", \"\"], [\"Wanderlust Hampi\", \"Rushimukh, parvat road, Hanmanhalli, Karnataka 583234, India\", \"\"], [\"Dream Catcher Restaurant and Guesthouse\", \"Janatha Plot, and, Virupaksha Temple Rd, near Hampi Bazaar Street, opposite Hampi, Nijielimana Gudi, Hampi, Karnataka 583239, India\", \"\"], [\"Mahee's Cafe and Stay\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Pushpa - Home Cooked Food (Puhspa Guest House) Restaurant in Hampi\", \"janatha plot, Puhspa Guest house, 103, Hampi, Karnataka 583239, India\", \"\"], [\"Shiva Cafe & Megha Guest House\", \"Hampi, Karnataka 583239, India\", \"\"], [\"Ganesh Roof top Restaurant\", \"8FP6+C34, Hampi, Karnataka 583239, India\", \"\"], [\"Annapurna Cafe And Restaurant\", \"Janatha Plot, River Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Ravi’s Rose Restaurant\", \"janatha plot, Hampi, Karnataka 583239, India\", \"\"], [\"MANGO TREE RESTAURANT\", \"Old Busstand, behind sathyama Temple, Kamalapura, Karnataka 583221, India\", \"Lights hang low over the tables of this funky eclectic dining room for thalis & Indian dishes.\"], [\"Shiva Cafe & Megha Guest House\", \"Hampi, Karnataka 583239, India\", \"\"], [\"Funky Monkey restaurant hampi\", \"River Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Taste of Brahmins\", \"Janatha Plot, Hampi, Karnataka 583239, India\", \"\"], [\"Panchamukhi Restaurant Hampi\", \"opp. Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Rasta Cafe Hampi\", \"Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Laughing Buddha Restaurant Hampi\", \"Main road, Basapur, Karnataka 583234, India\", \"\"], [\"Mowgli\\\"s Cafe Hampi\", \"Basapur, Hampi, Basapur, Karnataka 583234, India\", \"\"], [\"Appu Tiffin Center Hampi\", \"Janatha Plot, near gopi guest house, Hampi, Karnataka 583239, India\", \"\"], [\"Sagar Hotel hampi\", \"Janatha Plot, 2, Cross, near Virupaksha Temple Road, Hampi, Karnataka 583239, India\", \"\"], [\"Prince Indian food court Junction\", \"Janatha Plot, near Virupaksha Temple, Hampi, Karnataka 583239, India\", \"\"], [\"Ganesh RESTAURANT\", \"Janta flat roof top, Hampi Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Om cafe and restaurant\", \"Janatha Plot, Hampi, Karnataka 583239, India\", \"\"], [\"Dream Catcher Restaurant and Guesthouse\", \"Janatha Plot, and, Virupaksha Temple Rd, near Hampi Bazaar Street, opposite Hampi, Nijielimana Gudi, Hampi, Karnataka 583239, India\", \"\"], [\"Happy Hampi Cafe\", \"near Canara Bank, Kadirampura, Karnataka 583239, India\", \"\"], [\"Brown Elephant cafe\", \"to, Huligi - Gangavathi Rd, Basapur, Hampi, Karnataka 583234, India\", \"\"], [\"Lee Cafe Hampi\", \"Hampi Rd, near Gori, Kamalapura, Karnataka 583239, India\", \"\"], [\"Cami's Coffee | Hampi\", \"117, Janatha plot, Hampi, Karnataka 583239, India\", \"\"], [\"Group of Monuments at Hampi\", \"Hampi, Karnataka 583239, India\", \"Ancient ruins are the focus of this UNESCO site featuring the remains of a grand 14th-century city.\"], [\"Sunset point - Hippie Island\", \"8FR6+WFM, Anjanhalli, Virupapuragaddi, Karnataka 583234, India\", \"\"], [\"King’s Balance\", \"8FRF+9M2, Hampi, Nimbapura, Karnataka 583221, India\", \"15th-century stone scale that supposedly weighed the king against gold that he gave to the priests.\"], [\"Tungabhadra River Ghats\", \"8FP5+PHG, Hampi, Karnataka 583239, India\", \"\"], [\"Mathanga Hill\", \"8FJ9+M83, Nimbapura, Karnataka 583239, India\", \"Set on top of a hill, this ancient Hindu temple offers panoramic views of the town & valleys below.\"], [\"The Stone Chariot (Hampi)\", \"Nimbapura, Karnataka 583221, India\", \"Ornate carving of a divine, Hindu vehicle situated on the grounds of the Vijaya Vitthala Temple.\"], [\"Temples on Hemakuta Hill\", \"8FM5+MWH, Hampi, Karnataka 583239, India\", \"\"], [\"Nandi(Yeduru Basavanna)\", \"8FM8+HP8, Hampi, Karnataka 583239, India\", \"Massive monolithic sculpture of a bull, set in a 2-story pavilion framed by huge boulders.\"], [\"Coracle Ride Hampi\", \"8FP9+F47, Nimbapura, Karnataka 583239, India\", \"\"], [\"Ravi tourist guide hampi tour service\", \"Virupaksha Temple Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Hampi Vijayanagara\", \"8FP6+229, Hampi Bazaar St, Hampi, Karnataka 583239, India\", \"\"], [\"Lotus Mahal\", \"8FCC+4G8, SH 131, Hampi, Kamalapura, Karnataka 583221, India\", \"Ancient stone palace structure with tranquil gardens, arches & elaborate carvings.\"], [\"Hampi Bazaar\", \"8FM7+JPX, Hampi, Karnataka 583239, India\", \"Historic market stalls, some with 2 stories, lining the street in front of Virupaksha Temple.\"], [\"Ancient Hampi Shri Lakshmi Narasimha Temple\", \"Hampi, Krishnapura, Karnataka 583239, India\", \"\"], [\"Hampi trackingviru\", \"Virupaksha Temple Rd, Hampi, Karnataka 583239, India\", \"\"], [\"Chakra Tirtha\", \"8FP9+F6R, Nimbapura, Karnataka 583239, India\", \"\"], [\"Shri Achyutarāya Swami Temple (Hampi)\", \"8FJC+Q26, Nimbapura, Karnataka 583239, India\", \"Striking 16th-century temple ruins with ornamental details, carvings & sculpted pillars.\"], [\"Hampi water Falls\", \"Tungabhadra, Kampasagar, Sanapur, Karnataka 583234, India\", \"\"], [\"Elephant Stables\", \"8FCF+C3X, Hampi, Kamalapura, Karnataka 583221, India\", \"Indo-Islamic style structure used as the stables for the royal elephants of the Vijayanagara Empire.\"], [\"Hampi Shri Krishna Temple\", \"8FJ6+454, Krishnapura, Karnataka 583239, India\", \"16th-century temple ruins with elaborately carved stone pillars & towers & a sacred water tank.\"], [\"Group of Monuments at Hampi\", \"Hampi, Karnataka 583239, India\", \"Ancient ruins are the focus of this UNESCO site featuring the remains of a grand 14th-century city.\"], [\"Shri Vijayavitthala Swamy Temple\", \"Hampi, Nimbapura, Karnataka 583221, India\", \"Ruins of a temple known for creative architecture such as a moving stone chariot & musical pillars.\"], [\"Virupaksha Temple, Hampi\", \"Hampi, Karnataka 583239, India\", \"A UNESCO Heritage Site, this 7th-century Hindu temple has a gateway tower, courtyards & dining hall.\"], [\"Elephant Stables\", \"8FCF+C3X, Hampi, Kamalapura, Karnataka 583221, India\", \"Indo-Islamic style structure used as the stables for the royal elephants of the Vijayanagara Empire.\"], [\"Mathanga Hill\", \"8FJ9+M83, Nimbapura, Karnataka 583239, India\", \"Set on top of a hill, this ancient Hindu temple offers panoramic views of the town & valleys below.\"], [\"Queen's Bathhouse\", \"8F7C+9X9, Kamalapura, Karnataka 583221, India\", \"Ruins of an ornate, historic bathing chamber used by the king & his wives, with an outdoor pool.\"], [\"Underground Shiva Temple\", \"8F97+4JV, Hampi, Kamalapura, Karnataka 583239, India\", \"Remains of a 14th-century Hindu temple built below ground level with pillared halls & a courtyard.\"], [\"Ancient Hampi Shri Lakshmi Narasimha Temple\", \"Hampi, Krishnapura, Karnataka 583239, India\", \"\"], [\"The Stone Chariot (Hampi)\", \"Nimbapura, Karnataka 583221, India\", \"Ornate carving of a divine, Hindu vehicle situated on the grounds of the Vijaya Vitthala Temple.\"], [\"Hampi Shri Krishna Temple\", \"8FJ6+454, Krishnapura, Karnataka 583239, India\", \"16th-century temple ruins with elaborately carved stone pillars & towers & a sacred water tank.\"], [\"Lotus Mahal\", \"8FCC+4G8, SH 131, Hampi, Kamalapura, Karnataka 583221, India\", \"Ancient stone palace structure with tranquil gardens, arches & elaborate carvings.\"], [\"Hampi Archeological Museum (Kamalapura)\", \"Daroji-Kamlapura Rd, Kamalapura, Karnataka 583221, India\", \"\"], [\"Royal Palace\", \"The Great Platform, Kamalapura, Karnataka 583221, India\", \"Historic site with remnants of the royal complex where the king of the Vijayanagara empire lived.\"], [\"Coracle Ride Hampi\", \"8FP9+F47, Nimbapura, Karnataka 583239, India\", \"\"], [\"Shri Achyutarāya Swami Temple (Hampi)\", \"8FJC+Q26, Nimbapura, Karnataka 583239, India\", \"Striking 16th-century temple ruins with ornamental details, carvings & sculpted pillars.\"], [\"Temples on Hemakuta Hill\", \"8FM5+MWH, Hampi, Karnataka 583239, India\", \"\"], [\"Hampi Vijayanagara\", \"8FP6+229, Hampi Bazaar St, Hampi, Karnataka 583239, India\", \"\"], [\"Sunset point - Hippie Island\", \"8FR6+WFM, Anjanhalli, Virupapuragaddi, Karnataka 583234, India\", \"\"], [\"Vittalaraya Kola (Hampi)\", \"8FRH+PR5, Hampi, Nimbapura, Karnataka 583221, India\", \"\"], [\"Hampi Bazaar\", \"8FM7+JPX, Hampi, Karnataka 583239, India\", \"Historic market stalls, some with 2 stories, lining the street in front of Virupaksha Temple.\"]], [{\"searchParameters\": {\"q\": \"Mumbai to Hampi train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Mumbai To Hospet Trains | Book From 2 Trains, Timetable, ...\", \"link\": \"https://www.makemytrip.com/railways/mumbai-hospet-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Typical entries include trains like AII departing at 01:05 and arriving at 19:30 on Tuesday with a travel time of around 18:25hrs. is 18h 25m. Time taken by ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"MUMBAI CST (CSTM) to HOSPET JN (HPT) Trains\", \"link\": \"https://www.railyatri.in/mumbai-cst-to-hospet-jn-trains\", \"displayedLink\": \"https://www.railyatri.in › mumbai-cst-to-hospet-jn-trains\", \"snippet\": \"A) The fastest train from Mumbai Cst to Hospet Jn is Mumbai CSMT - Hosapete SF Express which covers a distance of 844 Kilometers in approximately 15H 30M hours.\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Mumbai to Hospet Trains - Book from 5 Trains\", \"link\": \"https://www.goibibo.com/trains/mumbai-to-hospet-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 11139 - CSMT HPT EXP is the quickest option, taking just 15 hrs 17 mins ; it departs from Mumbai Dadar Central Railway Station(DR) at 09:33 PM. For early ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 3}, {\"title\": \"Trains from Mumbai to Hosapete\", \"link\": \"https://www.confirmtkt.com/trains/mumbai-to-hosapete-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › mumbai-to-hosape...\", \"snippet\": \"Train Name (No.) Day of Departure Time of Departure Time. EXP (11139) Daily 21:20 12:50 Mumbai Csmt Hospet Junction 15:30 hrs. It takes only 15:30 hours to ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 4}, {\"title\": \"Mumbai to Hospet Trains | 3 Trains with Timings, Price and ...\", \"link\": \"https://www.redbus.in/train-tickets/mumbai-to-hospet-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Train Name Departure Time. The average train ticket price is ₹430.0, while the maximum ticket price is ₹2795.0. Get timely updates about train names & numbers, ...\", \"position\": 5}, {\"title\": \"Mumbai to Hospet Trains - 1 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/mumbai-to-hospet-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › mumbai-to-hos...\", \"snippet\": \"The fastest train from Mumbai to Hospet is 11139 CSMT HPT EXP. It takes about 15:30 hours to reach Hospet. This train leaves Mumbai (CSTM) at 21:20 and reaches ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 6}, {\"title\": \"Mumbai to Hampi\", \"link\": \"https://hampi.in/mumbai-to-hampi\", \"displayedLink\": \"https://hampi.in › mumbai-to-hampi\", \"snippet\": \"There are two direct trains a week connecting Mumbai with. Direct Train On Mondays and Wednesdays. Take a train to Hubli from Mumbai (15 to 17 hours travel).\", \"position\": 7}, {\"title\": \"Here's how to reach Hampi   From Mumbai and Pune ...\", \"link\": \"https://www.instagram.com/reel/C_dq_PxMYgF/?hl=en\", \"displayedLink\": \"130+ likes  ·  2 years ago\", \"snippet\": \"Price: ₹400-₹2900. Multiple trains are available - Duration: ~7-9 hours. Cost:~₹2,000-₹3,000 for fuel (one way). Train: ₹290 – ₹1,780 (Direct ...\", \"date\": \"2 years ago\", \"position\": 8}, {\"title\": \"Mumbai to Hampi - 9 ways to travel via train, plane, bus ...\", \"link\": \"https://www.rome2rio.com/s/Mumbai/Hampi\", \"displayedLink\": \"https://www.rome2rio.com › Mumbai › Hampi\", \"snippet\": \"The cheapest way to get from Mumbai to Hampi costs only $24, and the quickest way takes just 5 hours. Find the travel option that best suits you.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mumbai to Hampi flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"TRAVEL | Evolve Back, Hampi\", \"link\": \"https://www.evolveback.com/evolve-back-hampi/travel.html\", \"displayedLink\": \"https://www.evolveback.com › evolve-back-hampi › travel\", \"snippet\": \"Mumbai (BOM) Hampi is just a 330 km drive (5 hours) from Bengaluru city. accessible via the following airports: Mumbai (BOM) Frequency: Daily Operating Airline ...\", \"position\": 1}, {\"title\": \"Mumbai to Hampi - Multiple Options To Reach By Flight, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/mumbai-hampi.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › mumbai-...\", \"snippet\": \"The journey takes approximately 5 hours, depending on traffic, road conditions and the time of travel. Starting at₹7,511. It takes approximately 5 hours to ...\", \"position\": 2}, {\"title\": \"Flight tickets from Mumbai (BOM) to Hanimaadhoo (HAQ) ...\", \"link\": \"https://www.skyscanner.co.in/routes/bom/haq/mumbai-to-hanimaadhoo.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Mumbai\", \"snippet\": \"return fares start from ₹ 55,208. Find the lowest prices on one-way and return tickets right here. approximately 18 kilometres from the airport to the city ...\", \"position\": 3}, {\"title\": \"Mumbai to Hampi Flight Options and Travel Time\", \"link\": \"https://www.facebook.com/fb-answers/mumbai-to-hampi-flight-options-and-travel-time/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › mumbai-to-h...\", \"snippet\": \"There are no direct flights from Mumbai to Hampi — 6-8 hours to Hampi. There's no non-stop Mumbai-Hampi flight. the last 4-5 hours.\", \"position\": 4}, {\"title\": \"Cheap Flights to Hampi - Book your flight tickets to Hampi\", \"link\": \"https://www.expedia.co.in/Cheap-Flights-To-Hampi.d6345163.Travel-Guide-Flights\", \"displayedLink\": \"https://www.expedia.co.in › ... › Karnataka › Hospet\", \"snippet\": \"Those departing from Mumbai can expect to be on the plane for 1 hour and 45 minutes. Fares often differ depending on which airport you pick.\", \"position\": 5}, {\"title\": \"Mumbai to Hampi -> Distance, Car, Road, Train, Flight, Bus\", \"link\": \"https://www.holidify.com/places/hampi/how-to-reach/mumbai-to-hampi-625.html\", \"displayedLink\": \"https://www.holidify.com › hampi › how-to-reach › mu...\", \"snippet\": \"no direct flights connect Mumbai and. All of them are indirect ones with the flight time anything between 25 to 27 hours. Air India is the only airline that ...\", \"position\": 6}, {\"title\": \"Nearest Airport to Hampi: Vidyanagar (VDY)\", \"link\": \"https://www.happyfares.in/flights/flights-to-hampi\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-hampi\", \"snippet\": \"The nearest airport to Hampi is Vidyanagar (VDY), also called Jindal Vijayanagar Airport. It has a flight from Bengaluru every day. Hubballi ( ...\", \"date\": \"17 Dec 2026\", \"position\": 7}, {\"title\": \"How to reach Hampi ?\", \"link\": \"https://hampi.in/how-to-reach-hampi\", \"displayedLink\": \"https://hampi.in › how-to-reach-hampi\", \"snippet\": \"[#flight]Vidyanagar (VDY) also called Jindal Vijaynagar Airport is the neareset airstip for Hampi (35km). Mumbai to Hampi distance about 700km. airports nearby ...\", \"position\": 8}, {\"title\": \"Nearest Airport to Hampi 2027: Routes & Per-KM Cab Guide\", \"link\": \"https://hampicabsandtourism.com/guides/nearest-airport-to-hampi\", \"displayedLink\": \"https://hampicabsandtourism.com › guides › nearest-air...\", \"snippet\": \"You are flying from Mumbai, Delhi, Pune, Chennai, or Kochi. A 1.5-hour flight followed by a smooth 3-hour AC cab on NH 67 gets you to Hampi by ...\", \"date\": \"21 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mumbai to Hampi bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Mumbai to Hosapete Bus Tickets\", \"link\": \"https://www.redbus.in/bus-tickets/mumbai-to-hospet\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The first bus leaves at 06:45 and the last one at 17:30. Ticket prices start at INR 1010 and go up to INR 3999.00, depending on the bus type and ...\", \"date\": \"26 Dec 2025\", \"position\": 1}, {\"title\": \"Mumbai to Hospet Sleeper Bus Ticket Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/sleeper-buses-from-mumbai-to-hospet-online-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › bus-tickets › sleeper-bus...\", \"snippet\": \"The journey spans nearly 564 km and usually takes 17 hr 45 mins (appx.), The Road Journey from Mumbai bus takes around 17 hr 4 mins (appx.). The cheapest bus ...\", \"rating\": 3.5, \"ratingCount\": 302, \"position\": 2}, {\"title\": \"Mumbai to Hampi Bus Tickets - upto Rs. 200 Cashback\", \"link\": \"https://tickets.paytm.com/bus/mumbai-to-hampi-booking\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"It take about 15:05 hours to reach Hampi from Mumbai. First bus from Mumbai to Hampi is 2+1, SLEEPER, AC, NON-VIDEO bus, run by Hey Mahadev Travels samdari, ...\", \"position\": 3}, {\"title\": \"Mumbai to Hospet Bus from ₹1669 - Save up to ₹500\", \"link\": \"https://www.abhibus.com/buses/11394/Mumbai-Hospet\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"Book Mumbai to Hospet bus tickets online fares starting from ₹1669. Explore 8+ Bus options on Mumbai to Hospet bus route and Get ✓ Free Cancellation.\", \"position\": 4}, {\"title\": \"Mumbai to Hampi -> Distance, Car, Road, Train, Flight, Bus\", \"link\": \"https://www.holidify.com/places/hampi/how-to-reach/mumbai-to-hampi-625.html\", \"displayedLink\": \"https://www.holidify.com › hampi › how-to-reach › mu...\", \"snippet\": \"The road distance from Mumbai to Hampi is around 685 kms, covered in a span of 13.5 to 14 hours. Hence, the most preferred way to travel to Hampi from Mumbai is\", \"position\": 5}, {\"title\": \"Mumbai to Hampi Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/mumbai-to-hampi-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Route Information for Mumbai to Hampi Bus ; Earliest Bus, 16:00 ; Last Bus, 16:00 ; Avg. Bus Duration, 17h 40m ; Cheapest Bus Ticket, Rs. 2200 ; Bus Operators, Sea ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 6}, {\"title\": \"Mumbai to Hampi - Multiple Options To Reach By Flight, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/mumbai-hampi.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › mumbai-...\", \"snippet\": \"The recommended way to reach Hampi from Mumbai is by Flight, Bus Via Belgaum which would take approximately 5 hours. The fastest way to reach Hampi from ...\", \"position\": 7}, {\"title\": \"Mumbai to Hampi Bus Tickets Booking Online\", \"link\": \"https://www.ixigo.com/buses/mumbai-hampi-sts\", \"displayedLink\": \"https://www.ixigo.com › buses › mumbai-hampi-sts\", \"snippet\": \"Mumbai to Hampi by bus, the distance is around 561 km and buses usually take between 17 to 18 hours with more than 1 buses operating daily.\", \"rating\": 4.8, \"ratingCount\": 298648, \"position\": 8}, {\"title\": \"Mumbai to Hampi Bus Booking Online: Tickets, Fare & ...\", \"link\": \"https://www.railyatri.in/bus-booking/mumbai-to-hampi-buses\", \"displayedLink\": \"https://www.railyatri.in › Bus Tickets\", \"snippet\": \"A SmartBus fare between Mumbai and Hampi starts at 899 rupees. So, if you need to safely travel but can't find train tickets from Mumbai to Hampi, don't panic!\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hampi local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Getting Around Hampi & Hosapete — Local Transport Guide\", \"link\": \"https://hosapete.in/getting-around.html\", \"displayedLink\": \"https://hosapete.in › getting-around\", \"snippet\": \"Bike / Scooter Rental ... Best for: Most travelers — freedom to explore at your own pace. Cost: ₹400–600/day (Activa-style scooter). Fuel extra (~₹200 for a ...\", \"position\": 1}, {\"title\": \"Vehicle Rental in Hampi | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/hampi\", \"displayedLink\": \"https://transrentals.in › hampi\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Hampi. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 2}, {\"title\": \"Best Scooter & Bike Rentals in Hampi | Starting @ ₹599/day!\", \"link\": \"https://gowheelo.com/in/hampi/bike-rentals\", \"displayedLink\": \"https://gowheelo.com › hampi › bike-rentals\", \"snippet\": \"Flexible daily plans, budget pricing and quick confirmation. Cheaper than hiring taxis for the day. GoWheelo offers multiple scooter and bike rental options in ...\", \"rating\": 5, \"ratingCount\": 2, \"position\": 3}, {\"title\": \"Bike On Rent in Hampi, Hampi: Hire a Bike Now\", \"link\": \"https://www.justdial.com/Hampi/Bike-On-Rent/nct-10045668\", \"displayedLink\": \"https://www.justdial.com › ... › 2+ Listings\", \"snippet\": \"Bike On Rent In Hampi: Rental Price Guide ; Weekend rides, Rs. 900–1,800 per day ; Touring Or Adventure Bike, Long road trips, Rs. 1,500–3,500 per day ; Electric ...\", \"position\": 4}, {\"title\": \"Hampi Tour Cost and Budget\", \"link\": \"https://hampi.in/hampi-tour-cost-and-budget\", \"displayedLink\": \"https://hampi.in › hampi-tour-cost-and-budget\", \"snippet\": \"Bicycle & Moped Rental Bicycle @ Rs100 per day, Moped (50cc) @ Rs250 per day and Scooter/Motorbike (100cc) @ 400 per day. Petrol costs Rs100 per liter locally ...\", \"position\": 5}, {\"title\": \"Hampi Local Transport Options\", \"link\": \"https://www.facebook.com/fb-answers/hampi-local-transport-options/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › hampi-local-t...\", \"snippet\": \"Rates are typically Rs 1200-1500 per day for the main sites, and you can also arrange a taxi. Cycles go for about Rs 150 per day, while two-wheelers on Hippie ...\", \"position\": 6}, {\"title\": \"Taxi Services In Hampi Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/hampi-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Fares start at ₹1597, with options available up to ₹13196. Use promo code CABTRIP to save up to ₹500. ₹9846 ₹8440 + ₹993 (Taxes & Charges) (Taxes & Charges)\", \"rating\": 4.5, \"ratingCount\": 83360, \"position\": 7}, {\"title\": \"Bike Rental in Hampi from ₹299/day\", \"link\": \"https://sukuto.com/bike-rental-in-hampi/\", \"displayedLink\": \"https://sukuto.com › bike-rental-in-hampi\", \"snippet\": \"Hampi from ₹299/day. Our fleet of two-wheelers and Bikes are available on rent at Hampi can hire for a low price starting at Rs. 11/KM,\", \"position\": 8}, {\"title\": \"Getting Around Hampi 2027: Local Cab vs Auto vs Scooter\", \"link\": \"https://hampicabsandtourism.com/guides/getting-around-hampi-cab-vs-auto\", \"displayedLink\": \"https://hampicabsandtourism.com › guides › getting-aro...\", \"snippet\": \"Cost Comparison for Full-Day Sightseeing (2027 Fares) ; ₹1,200 – ₹1,800, 3 Passengers, ≈ ₹400 – ₹600 / person, Yes, but requires negotiation ...\", \"date\": \"21 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hampi festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit Hampi: Month by Month (Updated 2026)\", \"link\": \"https://vijayshreeresort.com/best-time-to-visit-hampi-month-by-month-updated-2026/\", \"displayedLink\": \"https://vijayshreeresort.com › Blog\", \"snippet\": \"October and March are workable shoulder months. Mar About 35 to 38°C Very little Afternoons get hot. rest at midday. We couldn't find dates for ...\", \"date\": \"13 Oct 2026\", \"position\": 1}, {\"title\": \"Hampi Weather in March 2026 - Temperature & Climate\", \"link\": \"https://www.makemytrip.com/tripideas/hampi/hampi-weather-in-march\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › hampi-weathe...\", \"snippet\": \"Hampi weather in March. Weather Opinion. Off. Temp (Max/Min). 35° / 20°. Rain (mm). 10. March marks the onset of summer, with temperatures rising to 20°C–35°C.\", \"position\": 2}, {\"title\": \"Best Time to Visit Hampi: Weather, Crowds, Festival Guide ...\", \"link\": \"https://5senseswalks.com/2026/02/22/best-time-to-visit-hampi/\", \"displayedLink\": \"https://5senseswalks.com › 2026/02/22 › best-time-to-vis...\", \"snippet\": \"We'll break around 25-35°C (77-95°F) and decreasing humidity levels, 10 AM and 4 PM. and late afternoon emerge\", \"date\": \"22 Feb 2026\", \"position\": 3}, {\"title\": \"Best Time To Visit Hampi\", \"link\": \"https://www.stayvista.com/blog/best-time-to-visit-hampi/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"Yes! Not only it is milder in terms of climate – October to March offers many festivals. For example, Vijaya Utsav and Purandara Festival have ...\", \"date\": \"3 Oct 2024\", \"position\": 4}, {\"title\": \"Best Time to Visit Hampi in 2027: Don't Book Before Reading\", \"link\": \"https://www.starscapes.zone/best-time-to-visit-hampi/\", \"displayedLink\": \"https://www.starscapes.zone › Blog\", \"snippet\": \"Summer runs March through May, with temperatures climbing from 32°C in March to over 40°C by April and May. Shade is scarce across most ...\", \"date\": \"31 Jul 2026\", \"position\": 5}, {\"title\": \"Hampi, Karnataka, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/hampi/203986/march-weather/203986\", \"displayedLink\": \"https://www.accuweather.com › hampi › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 95°. 65°. 2. 96°. 68°. 3. 95° ... Temperatures giving a complete picture of how March weather will actually feel in Hampi.\", \"position\": 6}, {\"title\": \"When Is Hampi Utsav 2027\", \"link\": \"https://www.facebook.com/fb-answers/when-is-hampi-utsav-2027/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › when-is-ham...\", \"snippet\": \"There isn't an official date announced yet for Hampi Utsav 2027. The festival is usually held in the first week of January or November, and the most recent ...\", \"position\": 7}, {\"title\": \"Best Time To Visit Hampi > Weather, Temperature & Season\", \"link\": \"https://www.holidify.com/places/hampi/best-time-to-visit.html\", \"displayedLink\": \"https://www.holidify.com › India › Karnataka › Hampi\", \"snippet\": \"Hampi is mostly moderate and dry throughout the year. The summers bring soaring high temperatures and therefore, March to June is a bad time to visit. Monsoons ...\", \"position\": 8}, {\"title\": \"Hampi Utsav 2026-27: Dates, Latest Update and Travel Guide\", \"link\": \"https://tripmyindia.in/hampi-utsav/\", \"displayedLink\": \"https://tripmyindia.in › HERITAGE\", \"snippet\": \"The best time to visit Hampi is from November to February, when the weather is pleasant for walking around the ruins. This is also when Hampi ...\", \"date\": \"19 Nov 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Hampi attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Hampi Monument Timings\", \"link\": \"https://hampi.in/hampi-monument-timings\", \"displayedLink\": \"https://hampi.in › hampi-monument-timings\", \"snippet\": \"I. n general Hampi is open to visit and explore from sunrise to sunset. Except the museums, the rest of the attractions are open on all days of the week.\", \"position\": 1}, {\"title\": \"Hampi Entry Fee & Timings 2026: Every Monument\", \"link\": \"https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings\", \"displayedLink\": \"https://hampicabsandtourism.com › guides › hampi-entr...\", \"snippet\": \"Hampi timings ; 6 am – 6 pm, daily · 6 am – 6 pm, daily · Sunrise to sunset · 10 am – 5 pm, closed Fridays.\", \"date\": \"5 Oct 2026\", \"position\": 2}, {\"title\": \"Tourist Places To Visit In Hampi (2026)\", \"link\": \"https://www.tripcrafters.com/travel/tourist-places-to-visit-in-hampi\", \"displayedLink\": \"https://www.tripcrafters.com › travel › tourist-places-to-...\", \"snippet\": \"Entry Fees: There is no entry fee for entering Hampi. A nominal fee is however charged for three monuments, namely, Vitthala temple, Elephant Stables and Zenana ...\", \"rating\": 4.5, \"ratingCount\": 167, \"position\": 3}, {\"title\": \"Places to Visit in Hampi: Virupaksha, the Vittala Temple, ...\", \"link\": \"https://www.mangocabs.in/travel/hampi\", \"displayedLink\": \"https://www.mangocabs.in › Travel\", \"snippet\": \"What is the entry fee for Hampi? The ASI's ticket for its ticketed monuments is ₹35 a person. The monuments are open sunrise to sunset ...\", \"date\": \"1 Dec 2026\", \"rating\": 4.8, \"ratingCount\": 4810, \"position\": 4}, {\"title\": \"places to visit in Karnataka - Hampi\", \"link\": \"https://www.thomascook.in/places-to-visit/hampi-in-karnataka-16390\", \"displayedLink\": \"https://www.thomascook.in › places-to-visit › hampi-in-k...\", \"snippet\": \"Heritage Museum in Hampi Bazaar. 10 AM to 1 PM. 3 PM to 6 PM. No entry fee ; Queen's Bath. 6 AM to 6 PM. No entry fee ; Zenana Enclosure, Lotus Mahal and Elephant ...\", \"position\": 5}, {\"title\": \"Hampi Local Sight Seeing\", \"link\": \"https://kstdc.co/en/tour_packages/hampi-local-sight-seeing/\", \"displayedLink\": \"https://kstdc.co › tour_packages › hampi-local-sight-see...\", \"snippet\": \"Mysore Zoo will be closed on every Tuesday. Please note: For Trip code MSS, during Special Pooja Days in Dussehra, will not be possible to enter Chamundi Hills ...\", \"position\": 6}, {\"title\": \"Vijaya Vittala temple , Hampi Timing: 8:30 AM to 5:00 PM on all ...\", \"link\": \"https://www.instagram.com/reel/DD4gkc4TNmH/?hl=en\", \"displayedLink\": \"40+ likes  ·  2 years ago\", \"snippet\": \"Timing: 8:30 AM to 5:00 PM on all days of the week. Entry Fee: No entry fee required. Photography: Allowed Video camera: Allowed Visit Duration: ...\", \"date\": \"2 years ago\", \"position\": 7}, {\"title\": \"THE 30 BEST Places to Visit in Hampi (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g319725-Activities-Hampi_Bellary_District_Karnataka.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Bellary District › Hampi\", \"snippet\": \"Day Trips. English. from. ₹11,525. per adult (price varies by group size) · Hampi Full‑Day Private Guided Tour with Lunch & Entry fee Option. 5.0. 5 of 5 ...\", \"position\": 8}, {\"title\": \"Virupaksha Temple Darshan & Aarti Timings - Hampi Tourism\", \"link\": \"https://hampitourism.co.in/virupaksha-temple-hampi\", \"displayedLink\": \"https://hampitourism.co.in › virupaksha-temple-hampi\", \"snippet\": \"Entry fee Free · ₹25 special darshan · ₹50 camera · Timings 6:00 am – 1:00 pm 5:00 pm – 9:00 pm · Time needed 2 hours · Best time to visit November – February ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Maharashtra",
+   "city": "Mumbai",
+   "dest": "Hampi",
+   "lang": "Marathi",
+   "d1": "2027-03-11",
+   "d2": "2027-03-14",
+   "n": 4,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "मुंबई ते हम्पी प्रवास योजना",
+   "summary": "हा ४ दिवसांचा प्रवास मुंबईपासून हम्पीपर्यंत आहे. येथे तुम्ही प्राचीन मंदिरे, रॉयल पॅलेस आणि स्टोन चॅरियट पाहू शकता. हा प्रवास ११ मार्च २०२७ रोजी सुरू होईल. Saptami Hampi (होटेल) मध्ये तुम्ही मुक्काम कराल. हे ठिकाण युनेस्को जागतिक वारसा स्थळ म्हणून प्रसिद्ध आहे.",
+   "why_visit": "हम्पी हे विजयनगर साम्राज्याचे ऐतिहासिक केंद्र आहे. येथे प्राचीन मंदिरे, रॉयल एन्क्लोजर आणि सुंदर वास्तुकला पाहायला मिळते. निसर्ग आणि इतिहासाचा आनंद घेण्यासाठी हे एक उत्तम ठिकाण आहे.",
+   "weather": "मार्चमध्ये हम्पीचे तापमान २३°C ते ३७°C दरम्यान असते. गेल्या वर्षी याच तारखांना पाऊस ० मिमी पडला होता. दुपारी ऊन जास्त असते, त्यामुळे हलके सुती कपडे घाला. हे तापमान गेल्या वर्षीचे प्रत्यक्ष आकडे आहेत.",
+   "packing": [
+    "हलके सुती कपडे घालण्यासाठी, कारण दुपारचे ऊन खूप असते.",
+    "चालण्यासाठी आरामदायक सँडल्स, कारण दगडी रस्त्यांवर चालणे आवश्यक आहे.",
+    "सूर्यापासून संरक्षण करण्यासाठी टोपी आणि सनग्लासेस.",
+    "पाणी पिण्यासाठी पाण्याची बाटली, कारण उन्हाळ्यात डिहायड्रेशन होऊ शकते.",
+    "रात्रीसाठी हलकी जॅकेट, कारण रात्रीचे तापमान २३°C पर्यंत खाली येते.",
+    "कॅमेरा आणि पॉवर बँक, फोटो काढण्यासाठी आणि नेव्हिगेशनसाठी.",
+    "सनस्क्रीन आणि मॉइश्चरायझर, कोरड्या हवामानामुळे त्वचेच्या संरक्षणासाठी."
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "11139 CSMT HPT EXP",
+     "from": "मुंबई",
+     "to": "हॉस्पेट",
+     "duration": "15h 30m",
+     "fare": 430,
+     "how": "प्रथम मुंबई (CSTM) स्टेशनवर जा. तेथून 11139 CSMT HPT EXP ट्रेन पकडा. ही ट्रेन रात्री २१:२० वाजता सुटते आणि १५ तास ३० मिनिटांनी हॉस्पेटला पोहोचते. त्यानंतर हॉस्पेट स्टेशनवरून हम्पीला जाण्यासाठी टॅक्सी किंवा बस घ्या."
+    },
+    {
+     "mode": "flight",
+     "option": "BOM to BLR",
+     "from": "मुंबई",
+     "to": "हम्पी",
+     "duration": "6h 30m",
+     "fare": 7511,
+     "how": "प्रथम मुंबई (BOM) विमानतळावर जा. तिथून बंगळुरू (BLR) ला जाण्यासाठी फ्लाईट घ्या. बंगळुरू विमानतळावरून हम्पीसाठी टॅक्सी किंवा बस पकडा. बंगळुरू ते हम्पी हे अंतर ३३० किमी असून प्रवासाला सुमारे ५ तास लागतात."
+    },
+    {
+     "mode": "bus",
+     "option": "Hey Mahadev Travels",
+     "from": "मुंबई",
+     "to": "हम्पी",
+     "duration": "15h 05m",
+     "fare": 2200,
+     "how": "मुंबई बस स्थानकावरून हम्पीला जाणाऱ्या बसमध्ये बसा. ही बस Hey Mahadev Travels द्वारे चालवली जाते. प्रवासाला सुमारे १५ तास लागतात. बसमधून उतरल्यानंतर हम्पी बस स्टँडवरून तुमच्या हॉटेलला जाण्यासाठी ऑटो रिक्षा घ्या."
+    }
+   ],
+   "recommended_mode": "ट्रेनने प्रवास करणे सर्वात सोयीचे आहे, कारण ट्रेनचे तिकीट स्वस्त आहे आणि प्रवासात आराम मिळतो. हॉस्पेटला पोहोचल्यानंतर हम्पीला जाणे सोपे आहे.",
+   "return_trip": "परतीच्या प्रवासासाठी तुम्ही ट्रेनने मुंबईला परत येऊ शकता. हॉस्पेटवरून मुंबईला जाण्यासाठी पुन्हा ट्रेन पकडा. प्रवासाचा वेळ साधारण १५ तास असेल.",
+   "hotel_reason": "Saptami Hampi (होटेल) हे ४.९ रेटिंग असलेले होमस्टे आहे. येथे राहिल्याने तुम्हाला स्थानिक संस्कृतीचा अनुभव मिळेल आणि सर्व प्रमुख स्थळांना भेट देणे सोपे जाईल.",
+   "local_transport": [
+    {
+     "mode": "स्कूटर भाड्याने घेणे",
+     "best_for": "स्वतःच्या वेगाने स्थळे पाहण्यासाठी",
+     "cost": 500
+    },
+    {
+     "mode": "सायकल",
+     "best_for": "कमी अंतरासाठी आणि शांततेसाठी",
+     "cost": 150
+    },
+    {
+     "mode": "टॅक्सी",
+     "best_for": "मोठ्या गटासाठी किंवा पूर्ण दिवसाच्या टूरसाठी",
+     "cost": 1500
+    }
+   ],
+   "costs": [
+    {
+     "item": "प्रवास",
+     "amount": 640
+    },
+    {
+     "item": "राहणे",
+     "amount": 3000
+    },
+    {
+     "item": "अन्न",
+     "amount": 1500
+    },
+    {
+     "item": "स्थानिक वाहतूक",
+     "amount": 500
+    },
+    {
+     "item": "प्रवेश शुल्क",
+     "amount": 500
+    }
+   ],
+   "festivals": "मार्च महिन्यात हम्पीमध्ये विजया उत्सव आणि पुरंदर उत्सव साजरा केला जातो. या काळात शहरात सांस्कृतिक कार्यक्रम आणि पारंपरिक नृत्य पाहायला मिळते.",
+   "tips": [
+    "हम्पीच्या दगडी रस्त्यांवर चालण्यासाठी आरामदायक सँडल्स नक्की घाला.",
+    "उन्हाळ्यामुळे दुपारी १२ ते ४ या वेळेत घराबाहेर पडणे टाळा.",
+    "सर्व मंदिरे आणि संग्रहालये पाहण्यासाठी किमान ३ दिवस लागतात.",
+    "स्थानिक वाहतुकीसाठी स्कूटर भाड्याने घेणे हा सर्वात स्वस्त पर्याय आहे.",
+    "पिण्याच्या पाण्याची बाटली नेहमी सोबत ठेवा.",
+    "सूर्यास्तासाठी हिप्पी आयलंडला लवकर पोहोचा."
+   ]
+  },
+  "days": [
+   {
+    "title": "हंपी आगमन आणि दर्शन",
+    "note": "आजचा दिवस हंपीच्या ऐतिहासिक स्थळांना भेट देण्यात गेला. उद्या आपण विठ्ठल मंदिर आणि इतर परिसरांची पाहणी करणार आहोत, त्यामुळे लवकर झोप घ्या.",
+    "cost": "अंदाजे INR १५००",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Saptami Hampi",
+      "name": "Saptami Hampi (सप्तमी हंपी)",
+      "activity": "मुंबईहून प्रवास करून हंपी येथे पोहोचल्यावर सप्ती हंपी या होमस्टेमध्ये चेक-इन करा. हे ठिकाण अतिशय स्वच्छ आणि शांत आहे, ज्यामुळे दिवसभराच्या प्रवासाच्या थकव्यावर आरामदायी विश्रांती मिळते आणि स्थानिक आदरातिथ्याचा अनुभव घेता येतो.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होमस्टेमध्ये चेक-इन करताना स्वच्छतेची काळजी घ्या आणि मालकांशी आदराने वागा.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Prince Indian food court Junction",
+      "name": "Prince Indian food court Junction (प्रिन्स इंडियन फूड कोर्ट जंक्शन)",
+      "activity": "दुपारी येथे जेवणासाठी या इलेक्ट्रीक रेस्टॉरंटमध्ये जा. येथील विविध प्रकारचे भारतीय पदार्थ चवीला उत्तम आहेत. स्थानिक लोकांशी संवाद साधून येथील खाद्यसंस्कृतीचा आनंद घेणे हा यामागचा उद्देश आहे.",
+      "travel": "मागील थांब्यापासून ३.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने.",
+      "dish": [
+       "व्हेज बिर्याणी - व्हेज",
+       "चिकन टिक्का - नॉन-व्हेज"
+      ],
+      "price": "INR ४००",
+      "fee": "",
+      "tip": "",
+      "rating": 4.7,
+      "ratingCount": 656,
+      "hr": "7 AM–9:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Ancient Hampi Shri Lakshmi Narasimha Temple",
+      "name": "Ancient Hampi Shri Lakshmi Narasimha Temple (प्राचीन हंपी श्री लक्ष्मी नरसिंह मंदिर)",
+      "activity": "दुपारी या प्रसिद्ध पर्यटन स्थळाला भेट द्या. हे मंदिर विजयनगर साम्राज्याच्या काळातील शिल्पकलेचे उत्तम उदाहरण आहे. येथील दगडांवरील कोरीव काम आणि ऐतिहासिक महत्त्व पाहणे खरोखरच अविस्मरणीय अनुभव आहे.",
+      "travel": "मागील थांब्यापासून १.० किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने.",
+      "dish": "",
+      "price": "",
+      "fee": "तपासा",
+      "tip": "मंदिराच्या परिसरात शांतता राखा आणि ऐतिहासिक वास्तूंचे फोटो काढताना काळजी घ्या.",
+      "rating": 4.7,
+      "ratingCount": 3813,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:45 PM",
+      "start": 945,
+      "dur": 105,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Royal Palace",
+      "name": "Royal Palace (रॉयल पॅलेस)",
+      "activity": "यानंतर रॉयल पॅलेस या ऐतिहासिक स्थळाला भेट द्या. येथे विजयनगर साम्राज्याच्या राजाचे अवशेष पाहायला मिळतात. या वास्तूचे अवशेष पाहून त्या काळातील भव्य जीवनशैलीची कल्पना येते, जे इतिहासप्रेमींसाठी खूप महत्त्वाचे आहे.",
+      "travel": "मागील थांब्यापासून ३.० किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने.",
+      "dish": "",
+      "price": "",
+      "fee": "तपासा",
+      "tip": "अवशेषांजवळ जास्त वेळ थांबू नका आणि मार्गदर्शक माहिती ऐकून घ्या.",
+      "rating": 4.6,
+      "ratingCount": 6844,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Hampi Vijayanagara",
+      "name": "Hampi Vijayanagara (हंपी विजयनगर)",
+      "activity": "संध्याकाळी हंपी विजयनगर या ऐतिहासिक स्थळाला भेट द्या. हे ठिकाण संपूर्ण हंपी परिसराचा मुख्य भाग असून येथील प्राचीन मंदिरे आणि बाजारपेठ पाहणे रोमांचक आहे. सूर्यास्ताच्या वेळी येथील वातावरण अतिशय सुंदर दिसते.",
+      "travel": "मागील थांब्यापासून ३.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ऐतिहासिक स्थळाची काळजी घ्या आणि कचरा न पसरवता परिसर स्वच्छ ठेवा.",
+      "rating": 4.6,
+      "ratingCount": 1135,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Annapurna Cafe And Restaurant",
+      "name": "Annapurna Cafe And Restaurant (अन्नपूर्णा कॅफे अँड रेस्टॉरंट)",
+      "activity": "रात्रीच्या जेवणासाठी या कर्नाटक रेस्टॉरंटमध्ये जा. येथील स्थानिक खाद्यपदार्थ अतिशय चविष्ट आणि अस्सल आहेत. दिवसभराच्या फिरण्यातून मिळालेल्या ऊर्जेची पूर्तता करण्यासाठी हे जेवण परिपूर्ण ठरते.",
+      "travel": "मागील थांब्यापासून ०.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने.",
+      "dish": [
+       "बस्सी भाजी - व्हेज",
+       "मटण करी - नॉन-व्हेज"
+      ],
+      "price": "INR ५००",
+      "fee": "",
+      "tip": "",
+      "rating": 4.8,
+      "ratingCount": 358,
+      "hr": "7:30 AM–9:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "हंपीचे प्राचीन वैभव आणि सूर्यास्त",
+    "note": "संध्याकाळी विश्रांतीनंतर रात्रीच्या जेवणाचा आनंद घ्या. उद्याच्या प्रवासासाठी सर्व तयारी करून शांत झोप घ्या.",
+    "cost": "₹1500 ते ₹2000",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Taste of Brahmins",
+      "name": "टेस्ट ऑफ ब्राह्मिन्स (Taste of Brahmins)",
+      "activity": "येथे तुम्ही अस्सल स्थानिक नाश्त्याचा आनंद घेऊ शकता. हे ठिकाण त्याच्या पारंपरिक चवीसाठी आणि स्वच्छ वातावरणासाठी प्रसिद्ध आहे, ज्यामुळे दिवसाची सुरुवात अतिशय सुखद आणि स्वादिष्ट होते.",
+      "travel": "मागील ठिकाणाहून ३.५ किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "इडली आणि फिल्टर कॉफी",
+      "price": "₹150",
+      "fee": "",
+      "tip": "सकाळचा नाश्ता वेळेवर पूर्ण करा जेणेकरून पुढच्या ठिकाणांना भेट देण्यासाठी पुरेसा वेळ मिळेल.",
+      "rating": 4.7,
+      "ratingCount": 1500,
+      "hr": "7:30–11:30 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Elephant Stables",
+      "name": "एलिफंट स्टेबल (Elephant Stables)",
+      "activity": "हे इंडो-इस्लामिक शैलीतील भव्य वास्तू असून विजयनगर साम्राज्यातील राजघराण्यातील हत्तींच्या राहण्याची जागा होती. येथील सुंदर कमानी आणि ऐतिहासिक महत्त्व पाहण्यासारखे आहे.",
+      "travel": "मागील ठिकाणाहून ३.० किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35 प्रति व्यक्ती",
+      "tip": "कॅमेरा सोबत ठेवा कारण या वास्तूचे फोटो खूप आकर्षक येतात, विशेषतः सकाळच्या प्रकाशात.",
+      "rating": 4.6,
+      "ratingCount": 2739,
+      "hr": "9 AM–5:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Shri Achyutarāya Swami Temple (Hampi)",
+      "name": "श्री अच्युतराय स्वामी मंदिर (Shri Achyutarāya Swami Temple)",
+      "activity": "१६ व्या शतकातील या मंदिराचे अवशेष अतिशय आकर्षक आहेत. येथे तुम्हाला सुंदर कोरीव काम, शिल्पे आणि सजवलेले खांब पाहायला मिळतील जे विजयनगर काळातील कलेची साक्ष देतात.",
+      "travel": "मागील ठिकाणाहून २.० किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35 प्रति व्यक्ती",
+      "tip": "मंदिरातील कोरीव कामाचे बारकाईने निरीक्षण करा आणि शांततेचा अनुभव घ्या.",
+      "rating": 4.7,
+      "ratingCount": 1023,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Mathanga Hill",
+      "name": "मठंगा हिल (Mathanga Hill)",
+      "activity": "टेकडीवर वसलेले हे प्राचीन हिंदू मंदिर शहराचे आणि आजूबाजूच्या दऱ्यांचे विहंगम दृश्य देते. येथील निसर्गरम्य परिसर आणि शांतता मनाला शांती देते.",
+      "travel": "मागील ठिकाणाहून ०.५ किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35 प्रति व्यक्ती",
+      "tip": "सूर्यास्ताच्या वेळी येथील दृश्य अतिशय सुंदर दिसते, त्यामुळे चांगला वेळ राखून ठेवा.",
+      "rating": 4.8,
+      "ratingCount": 2156,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Wanderlust Hampi",
+      "name": "वांडरलास्ट हंपी (Wanderlust Hampi)",
+      "activity": "दुपारच्या जेवणासाठी हे उत्तम रेस्टॉरंट आहे. येथील स्थानिक आणि आंतरराष्ट्रीय पदार्थांची चव अप्रतिम आहे. जेवणानंतर थोडा आराम करण्यासाठी हे ठिकाण सुयोग्य आहे.",
+      "travel": "मागील ठिकाणाहून २.५ किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "व्हेज बिर्याणी आणि दाल तडका",
+      "price": "₹300",
+      "fee": "",
+      "tip": "दुपारच्या उन्हापासून बचाव करण्यासाठी हलके जेवण निवडा.",
+      "rating": 4.6,
+      "ratingCount": 955,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Sunset point - Hippie Island",
+      "name": "सनसेट पॉईंट - हिप्पी आयलंड (Sunset point - Hippie Island)",
+      "activity": "दुपारनंतर येथे जाऊन सूर्यास्ताचे अद्भुत दृश्य अनुभवा. हिप्पी बेटावरील वातावरण अतिशय निवांत आणि कलात्मक आहे, ज्यामुळे प्रवासातील थकवा दूर होतो.",
+      "travel": "मागील ठिकाणाहून १.५ किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35 प्रति व्यक्ती",
+      "tip": "सूर्यास्ताची वेळ जवळ आल्यावर लवकर पोहोचा जेणेकरून चांगली जागा मिळेल.",
+      "rating": 4.6,
+      "ratingCount": 899,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:10 PM",
+      "start": 910,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Nandi(Yeduru Basavanna)",
+      "name": "नंदी (Nandi)",
+      "activity": "येथे एका महाकाय एकाश्म बैलाची मूर्ती आहे जी २ मजली मंडपात ठेवली आहे. आजूबाजूला असलेले मोठे खडक या दृश्याला अधिक भव्य बनवतात.",
+      "travel": "मागील ठिकाणाहून १.५ किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35 प्रति व्यक्ती",
+      "tip": "या मूर्तीचे आकारमान पाहून थक्क व्हाल, फोटो काढण्यासाठी पुरेसा वेळ घ्या.",
+      "rating": 4.6,
+      "ratingCount": 687,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Saptami Hampi",
+      "name": "सप्तमी हंपी (Saptami Hampi)",
+      "activity": "दिवसभराच्या भटकंतीनंतर येथे विश्रांती घ्या. हे होमस्टे अतिशय स्वच्छ आणि शांत वातावरणासाठी प्रसिद्ध आहे. येथील आदरातिथ्य प्रवासाला सुखद शेवट देते.",
+      "travel": "मागील ठिकाणाहून ३.५ किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "चेक इन केल्यानंतर थोडा वेळ आराम करा आणि संध्याकाळच्या तयारीसाठी ऊर्जा साठवा.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Lee Cafe Hampi",
+      "name": "ली कॅफे हंपी (Lee Cafe Hampi)",
+      "activity": "रात्रीच्या जेवणासाठी हे शाकाहारी रेस्टॉरंट उत्तम आहे. येथील शांत वातावरण आणि स्वादिष्ट जेवण दिवसभराच्या प्रवासाचा एक छान शेवट करते.",
+      "travel": "मागील ठिकाणाहून १.० किमी अंतरावर सुमारे १० मिनिटांच्या टॅक्सी किंवा ऑटो प्रवासाने येथे पोहोचता येते.",
+      "dish": "पनीर बटर मसाला आणि नान",
+      "price": "₹400",
+      "fee": "",
+      "tip": "रात्रीच्या जेवणासाठी लवकर पोहोचा कारण हे ठिकाण पर्यटकांमध्ये लोकप्रिय आहे.",
+      "rating": 4.5,
+      "ratingCount": 350,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "हंपीचे ऐतिहासिक मंदिर आणि स्मारके",
+    "note": "संध्याकाळी होमस्टेमध्ये विश्रांती घ्या आणि रात्री हॅप्पी हंपी कॅफेमध्ये स्वादिष्ट जेवणाचा आनंद घ्या. हवामान उष्ण असल्याने भरपूर पाणी प्या.",
+    "cost": "अंदाजे ₹१५०० ते ₹२००० प्रति व्यक्ती",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Sagar Hotel hampi",
+      "name": "सगर हॉटेल हंपी (Sagar Hotel hampi)",
+      "activity": "सकाळच्या नाश्त्यासाठी या कर्नाटक रेस्टॉरंटमध्ये जा. येथील स्थानिक चवीचा आनंद घ्या आणि पुढील फिरतीसाठी ऊर्जा मिळवा. येथील वातावरण शांत आणि स्वागतार्ह आहे.",
+      "travel": "मागील थांब्यावरून ३.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹१५०.",
+      "dish": "इडली, डोसा (व्हेज)",
+      "price": "₹150",
+      "fee": "",
+      "tip": "नाश्ता लवकर संपवा जेणेकरून पुढच्या ठिकाणी वेळेवर पोहोचता येईल.",
+      "rating": 4.8,
+      "ratingCount": 466,
+      "hr": "7 AM–12:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "The Stone Chariot (Hampi)",
+      "name": "द स्टोन चॅरिअट (हंपी) (The Stone Chariot (Hampi))",
+      "activity": "विजया विठ्ठल मंदिराच्या आवारात असलेल्या या भव्य दगडी रथाचे कोरीव काम पहा. हे हिंदू पौराणिक वाहनाचे उत्तम उदाहरण असून येथील वास्तुकला पाहण्यासारखी आहे.",
+      "travel": "मागील थांब्यावरून २.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹१००.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "रथाचे फोटो काढण्यासाठी चांगला प्रकाश असणारा वेळ निवडा.",
+      "rating": 4.8,
+      "ratingCount": 15464,
+      "hr": "8:30 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Shri Vijayavitthala Swamy Temple",
+      "name": "श्री विजयविठ्ठल स्वामी मंदिर (Shri Vijayavitthala Swamy Temple)",
+      "activity": "या मंदिराच्या अवशेषांमध्ये जा आणि हलणारे दगड तसेच संगीतमय खांब पहा. येथील सर्जनशील वास्तुकला प्राचीन काळातील कारागिरीची साक्ष देते.",
+      "travel": "मागील थांब्यावरून ०.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹५०.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "खांबांजवळ आवाज करून संगीतमय अनुभव घ्या.",
+      "rating": 4.8,
+      "ratingCount": 17220,
+      "hr": "8:30 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Group of Monuments at Hampi",
+      "name": "ग्रुप ऑफ मॉन्युमेंट्स ॲट हंपी (Group of Monuments at Hampi)",
+      "activity": "हे युनेस्को जागतिक वारसा स्थळ असून १४ व्या शतकातील महान शहराचे अवशेष येथे पाहायला मिळतात. प्राचीन वास्तूंचे अवशेष पाहून इतिहासाची माहिती घ्या.",
+      "travel": "मागील थांब्यावरून २.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹१००.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "अवशेषांचे फोटो काढण्यासाठी पुरेसा वेळ द्या.",
+      "rating": 4.7,
+      "ratingCount": 6257,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Ravi’s Rose Restaurant",
+      "name": "रवीज रोझ रेस्टॉरंट (Ravi’s Rose Restaurant)",
+      "activity": "दुपारच्या जेवणासाठी या निवडक रेस्टॉरंटमध्ये थांबा. येथील विविध पदार्थांचा आस्वाद घ्या आणि विश्रांती घ्या. येथील रेटिंग चांगले असल्याने जेवणाचा अनुभव सुखद होईल.",
+      "travel": "मागील थांब्यावरून ०.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹५०.",
+      "dish": "बिर्याणी, करी (नॉन-व्हेज)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "दुपारच्या उष्णतेत बाहेर जाण्यापूर्वी येथे शांतपणे जेवण करा.",
+      "rating": 4.5,
+      "ratingCount": 891,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Underground Shiva Temple",
+      "name": "अंडरग्राउंड शिवा मंदिर (Underground Shiva Temple)",
+      "activity": "१४ व्या शतकातील हे भूमिगत मंदिर पहा. येथील स्तंभयुक्त हॉल आणि अंगण पाहून प्राचीन बांधकामाची रचना समजून घ्या.",
+      "travel": "मागील थांब्यावरून ३.० किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹१००.",
+      "dish": "",
+      "price": "",
+      "fee": "₹35",
+      "tip": "मंदिराच्या आत शांतपणे निरीक्षण करा.",
+      "rating": 4.5,
+      "ratingCount": 2618,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:10 PM",
+      "start": 910,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Queen's Bathhouse",
+      "name": "क्वीन्स बाथहाऊस (Queen's Bathhouse)",
+      "activity": "राजा आणि त्याच्या पत्नींसाठी बांधलेल्या या ऐतिहासिक स्नानगृहाच्या अवशेषांना भेट द्या. बाहेरील तलाव आणि सुंदर रचना पाहून आश्चर्य वाटेल.",
+      "travel": "मागील थांब्यावरून १.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹७५.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "बाहेरच्या तलावाजवळ वेळ घालवा आणि फोटो काढा.",
+      "rating": 4.4,
+      "ratingCount": 6989,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Saptami Hampi",
+      "name": "सप्तमी हंपी (Saptami Hampi)",
+      "activity": "विश्रांतीसाठी या होमस्टेमध्ये जा. येथील शांत वातावरण आणि आरामदायी सुविधांमुळे दिवसभराच्या भटकंतीनंतर चांगली विश्रांती मिळेल.",
+      "travel": "मागील थांब्यावरून ३.० किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹१००.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "विश्रांती घेऊन संध्याकाळच्या कार्यक्रमासाठी ताजेतवाने व्हा.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Happy Hampi Cafe",
+      "name": "हॅप्पी हंपी कॅफे (Happy Hampi Cafe)",
+      "activity": "रात्रीच्या जेवणासाठी या रेस्टॉरंटमध्ये जा. येथील स्थानिक आणि आंतरराष्ट्रीय पदार्थांचा आस्वाद घ्या. दिवसभराच्या प्रवासाचा शेवट चांगल्या जेवणाने करा.",
+      "travel": "मागील थांब्यावरून ०.५ किमी, सुमारे १० मिनिटे टॅक्सी किंवा ऑटोने. अंदाजे ₹५०.",
+      "dish": "पनीर बटर मसाला, नान (व्हेज)",
+      "price": "₹250",
+      "fee": "",
+      "tip": "रात्रीच्या जेवणासाठी येथे लवकर पोहोचा.",
+      "rating": 4.3,
+      "ratingCount": 1515,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "हम्पीतील शेवटचा दिवस आणि परतीचा प्रवास",
+    "note": "आजचा दिवस हम्पीतील ऐतिहासिक स्थळांना भेट देऊन संपवा. संध्याकाळी होमस्टेमधून चेक आउट केल्यानंतर मुंबईकडे परतीच्या प्रवासाला सुरुवात करा. प्रवासासाठी पुरेसे पाणी आणि स्नॅक्स सोबत ठेवा.",
+    "cost": "₹500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Panchamukhi Restaurant Hampi",
+      "name": "पंचामुखी रेस्टॉरंट (Panchamukhi Restaurant)",
+      "activity": "सकाळची सुरुवात करण्यासाठी या कॉफी शॉपला भेट द्या. येथील शांत वातावरणात बसून गरम कॉफी आणि नाश्ता केल्याने दिवसभराच्या प्रवासासाठी उत्साह येतो. स्थानिक लोकांशी गप्पा मारून हम्पीतील सकाळचा अनुभव अधिक आनंददायी होतो.",
+      "travel": "",
+      "dish": "इडली आणि फिल्टर कॉफी",
+      "price": "₹150",
+      "fee": "",
+      "tip": "सकाळच्या नाश्त्यासाठी येथे लवकर पोहोचा, कारण दिवसभर फिरताना वेळ कमी पडू शकतो.",
+      "rating": 4.5,
+      "ratingCount": 335,
+      "hr": "7:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Hampi Shri Krishna Temple",
+      "name": "हम्पी श्री कृष्ण मंदिर (Hampi Shri Krishna Temple)",
+      "activity": "हे १६ व्या शतकातील मंदिर त्याच्या सुंदर कोरीव दगडी खांबांसाठी आणि टॉवर्ससाठी प्रसिद्ध आहे. येथील पवित्र पाण्याच्या टाकीजवळ शांत वेळ घालवणे मनाला शांती देते. ऐतिहासिक वास्तुकलेचा हा एक उत्तम नमुना आहे जो पाहण्यासारखा आहे.",
+      "travel": "मागील ठिकाणापासून १.० किमी, टॅक्सी किंवा ऑटोने सुमारे १० मिनिटे",
+      "dish": "",
+      "price": "",
+      "fee": "₹35 (ASI तिकीट, इतर स्मारकांसाठी तपासा)",
+      "tip": "मंदिराच्या परिसरातील दगडी कोरीव काम बारकाईने पहा आणि शांततेचा अनुभव घ्या.",
+      "rating": 4.7,
+      "ratingCount": 2079,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Lotus Mahal",
+      "name": "लोटस महाल (Lotus Mahal)",
+      "activity": "हा प्राचीन दगडी राजवाडा त्याच्या शांत बागा आणि कमानींसाठी ओळखला जातो. येथील कोरीव काम पाहताना इतिहासाची जाणीव होते. बागेत फिरताना छायाचित्रे काढण्यासाठी हे ठिकाण अतिशय सुंदर आणि शांत आहे.",
+      "travel": "मागील ठिकाणापासून २.५ किमी, टॅक्सी किंवा ऑटोने सुमारे १० मिनिटे",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "कमानींच्या पार्श्वभूमीवर फोटो काढण्यासाठी सर्वोत्तम ठिकाण, गर्दी टाळण्यासाठी लवकर भेट द्या.",
+      "rating": 4.6,
+      "ratingCount": 11148,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:40 AM",
+      "start": 700,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Hampi Bazaar",
+      "name": "हम्पी बाजार (Hampi Bazaar)",
+      "activity": "विरूपाक्ष मंदिरासमोर असलेली ही ऐतिहासिक बाजारपेठ दोन मजली दुकानांसाठी प्रसिद्ध आहे. येथील जुन्या बाजारपेठेचे अवशेष पाहून पर्यटकांना प्राचीन काळातील व्यापाराची कल्पना येते. ऐतिहासिक वातावरणाचा अनुभव घेण्यासाठी हे ठिकाण उत्तम आहे.",
+      "travel": "मागील ठिकाणापासून २.५ किमी, टॅक्सी किंवा ऑटोने सुमारे १० मिनिटे",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "बाजारपेठेतील जुन्या वास्तूंचे निरीक्षण करा आणि स्थानिक हस्तकलेच्या वस्तू पहा.",
+      "rating": 4.4,
+      "ratingCount": 1795,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Shiva Cafe & Megha Guest House",
+      "name": "शिवा कॅफे आणि मेघा गेस्ट हाऊस (Shiva Cafe & Megha Guest House)",
+      "activity": "दुपारच्या जेवणासाठी हे रेस्टॉरंट उत्तम आहे. येथील साध्या आणि चविष्ट पदार्थांचा आस्वाद घेतल्यावर प्रवासाची थकवा दूर होते. स्थानिक वातावरणात जेवणाचा अनुभव घेण्यासाठी हे ठिकाण योग्य आहे.",
+      "travel": "मागील ठिकाणापासून ०.५ किमी, टॅक्सी किंवा ऑटोने सुमारे १० मिनिटे",
+      "dish": "दाल भात आणि मसाले भात",
+      "price": "₹300",
+      "fee": "",
+      "tip": "दुपारचे जेवण हलके आणि चविष्ट असावे, त्यामुळे येथील स्थानिक पदार्थ नक्की चाखून पहा.",
+      "rating": 4.5,
+      "ratingCount": 148,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Saptami Hampi",
+      "name": "सप्तमी हम्पी (Saptami Hampi)",
+      "activity": "चेक आउट केल्यानंतर, टॅक्सीने या होमस्टेमध्ये जा. येथे ३० मिनिटे वेळ घालवून प्रवासाची आठवण साठवा. परतीच्या प्रवासाला निघण्यापूर्वी येथील शांत वातावरणाचा आनंद घ्या. मुंबईला जाण्यासाठी तयारी करा.",
+      "travel": "मागील ठिकाणापासून ३.५ किमी, टॅक्सी किंवा ऑटोने सुमारे १० मिनिटे",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होमस्टेमध्ये चेक आउट करताना सामानाची काळजी घ्या आणि प्रवासासाठी वेळेवर निघा.",
+      "rating": 4.9,
+      "ratingCount": 608,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 37,
+     "lo": 23,
+     "mm": 0
+    },
+    {
+     "hi": 37,
+     "lo": 24,
+     "mm": 0
+    },
+    {
+     "hi": 37,
+     "lo": 24,
+     "mm": 0
+    },
+    {
+     "hi": 36,
+     "lo": 24,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Saptami Hampi",
+    "rating": 4.9,
+    "ratingCount": 608,
+    "address": "saptami home stay, Hampi Rd, Hampi, Kadirampura, Karnataka 583239, India",
+    "phone": "+91 94834 75566",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgY49XZt5UQ-f2hZfkefRhOXXACHmE2a8DYWeX5T0IvSHRlV7Rpaojxwu97cAYRWs2ej5FbpEhy2Jq_kxJP3MFjSajobZ7ufs_9C1HmIvfvJSg8TBv98ZHqV09z8le_xljND-gmZQ",
+    "type": "Homestay"
+   },
+   {
+    "title": "Yuvarathna Hampi Stay",
+    "rating": 4.9,
+    "ratingCount": 220,
+    "address": "5th ward , Kaddirampura Hampi Karnataka Hosapete Vijaynagara, Hosapete, Karnataka 583239, India",
+    "phone": "+91 70266 71147",
+    "website": "https://www.booking.com/Pulse-EQCmU1",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgOCn17QpjbRH73OSpKahGegNzWpDDjGUKItNB8bP21H-i13n7xsiX3To22XNSqIfkPfiQg2qvLM1gNHAQHtDsINWK2g_7j9VdxjTUJC634MjAPU65UG6abteoHwbZ3YH0eatUn9YuC9eM",
+    "type": "Hotel"
+   },
+   {
+    "title": "Osho's Organic Resort Hampi",
+    "rating": 4.6,
+    "ratingCount": 374,
+    "address": "Basapur, Hampi, Karnataka 583234, India",
+    "phone": "+91 72079 52299",
+    "website": "http://oshosorganicresorthampi.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgInBI4dTmSrbfSXOlNdsrfoG8mnwhq6ndSy-tEp_nkVaqhRF8JipuuHwpf_gRCS4bXGV1htHwXz2kFIuOBAq9OPT2HncvY87RXD_DhKs12HJxTHwFsNlr95r1lkqt106AGjRs",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Mountain View Guesthouse Hampi",
+    "rating": 4.7,
+    "ratingCount": 237,
+    "address": "Basapur, Bandiharlapur.Post, Koppal.Tq, Koppal.Di, Karnataka.State, Hampi, Karnataka 583234, India",
+    "phone": "+91 63603 08775",
+    "website": "https://www.instagram.com/mountainviewguesthousehampi/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIxjac0gdAcVBcc0A_PH3JV5jLmZEFWOzS_lRfJWB9P4c8NBjTJA-PB1A21boA4Rsg0tD-51lG9D2vC90j9y8QkGVL37DHuziJ3m0eCT1b7MUUR9PXO6mkfsUNVYq-C9ArDao5bQ",
+    "type": "Guest house"
+   },
+   {
+    "title": "Hampis Boulders Resort",
+    "rating": 4.5,
+    "ratingCount": 769,
+    "address": "Narayanpet, Bandiharlapur, Karnataka 583234, India",
+    "phone": "+91 76196 71890",
+    "website": "http://hampisboulders.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjHG7Tlgc6AByvKXgXHR3nx8YliWOSTzaUr4vXbZmEY9upr-YkuM2aiuxJcMCrAPkq9fc_0zQHlNtK9lkqR3SvMxCmtGNI5VrObAB302p4t-I6YsPp8MTM4u4zzhHWrV75B2SR5sdpXthk",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Mumbai To Hospet Trains | Book From 2 Trains, Timetable, ...",
+    "https://www.makemytrip.com/railways/mumbai-hospet-train-tickets.html"
+   ],
+   [
+    "MUMBAI CST (CSTM) to HOSPET JN (HPT) Trains",
+    "https://www.railyatri.in/mumbai-cst-to-hospet-jn-trains"
+   ],
+   [
+    "TRAVEL | Evolve Back, Hampi",
+    "https://www.evolveback.com/evolve-back-hampi/travel.html"
+   ],
+   [
+    "Mumbai to Hampi - Multiple Options To Reach By Flight, ...",
+    "https://www.makemytrip.com/routeplanner/mumbai-hampi.html"
+   ],
+   [
+    "Mumbai to Hosapete Bus Tickets",
+    "https://www.redbus.in/bus-tickets/mumbai-to-hospet"
+   ],
+   [
+    "Mumbai to Hospet Sleeper Bus Ticket Booking Online",
+    "https://www.makemytrip.com/bus-tickets/sleeper-buses-from-mumbai-to-hospet-online-ticket-booking.html"
+   ],
+   [
+    "Getting Around Hampi & Hosapete — Local Transport Guide",
+    "https://hosapete.in/getting-around.html"
+   ],
+   [
+    "Vehicle Rental in Hampi | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/hampi"
+   ],
+   [
+    "Best Time to Visit Hampi: Month by Month (Updated 2026)",
+    "https://vijayshreeresort.com/best-time-to-visit-hampi-month-by-month-updated-2026/"
+   ],
+   [
+    "Hampi Weather in March 2026 - Temperature & Climate",
+    "https://www.makemytrip.com/tripideas/hampi/hampi-weather-in-march"
+   ],
+   [
+    "Hampi Monument Timings",
+    "https://hampi.in/hampi-monument-timings"
+   ],
+   [
+    "Hampi Entry Fee & Timings 2026: Every Monument",
+    "https://hampicabsandtourism.com/guides/hampi-entry-fee-and-timings"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 734
+ }
+}

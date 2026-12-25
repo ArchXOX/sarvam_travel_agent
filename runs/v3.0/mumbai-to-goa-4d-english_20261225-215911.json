@@ -1,0 +1,769 @@
+{
+ "case": "Mumbai to Goa 4d English",
+ "version": "v3.0",
+ "at": "2026-12-25T21:59:11",
+ "ok": true,
+ "seconds": 5.3,
+ "retries": 1,
+ "errors": [
+  "day:5_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 7,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Grand Hyatt Goa\", \"P.O, Goa University, Aldeia de Goa, Bambolim, Goa 403206, India\", \"Upscale rooms with private terraces, plus 3 restaurants, indoor & outdoor pools, a spa & 2 bars.\"], [\"ITC Grand Goa, a Luxury Collection Resort & Spa, Goa\", \"Arossim Beach Rd, Arossim, Goa 403712, India\", \"Unfussy quarters in a premium resort with dining, a spa & an outdoor pool, plus direct beach access.\"], [\"The St. Regis Goa Resort\", \"Mobor, Cavelossim, Goa, 403731, India\", \"Upmarket resort offering a golf course & a spa, plus an outdoor pool & a private beach area.\"], [\"Taj Exotica Resort & Spa, Goa\", \"Beach Road, Calwaddo, Benaulim, Goa 403716, India\", \"High-end hotel offering refined dining, a 9-hole golf course & a pool, plus direct beach access.\"], [\"W Goa\", \"Vagator Beach, Bardez, Goa, 403509, India\", \"Plush, high-end lodging offering restaurants & outdoor bars, a spa & tropical gardens with pools.\"], [\"JW Marriott Goa\", \"Vagator Beach Rd, Vagator, Coutinho Vaddo, Anjuna, Chapora, Goa 403509, India\", \"Upmarket hotel featuring an infinity pool, a fitness centre & a spa, plus 3 restaurants.\"], [\"Ahilya by the Sea\", \"787, Nerul - Reis Margos Rd, Nerul, Goa 403114, India\", \"Genteel seafront hotel featuring outdoor pools, a spa & gardens, plus a restaurant with a terrace.\"], [\"The LaLiT Golf & Spa Resort Goa\", \"Raj Baga, Palolem, Canacona, Goa 403702, India\", \"Plush suites & villas in a luxury property offering beachfront dining, a spa & a 9-hole golf course.\"], [\"Taj Cidade De Goa Heritage, Goa\", \"Dona Paula, Vainguinim Beach, Panaji, Durgavado, Goa 403004, India\", \"Upmarket beach resort with 5 restaurants & 2 bars, plus an outdoor pool & an Ayurvedic spa.\"], [\"Taj Holiday Village Resort and Spa, Goa\", \"Nerul - Candolim Rd, Sinquerim, Candolim, Goa 403515, India\", \"Genteel seafront resort offering elegant villas & cottages, plus a spa, 2 restaurants & a pool.\"], [\"The Postcard Hideaway, Netravali\", \"H.No. 373, Jaquem, Netravali sanguem, Goa, 403704, India\", \"\"], [\"The Postcard Saligao\", \"H.No 5, Bardez, 46, Donvaddo, Saligao, Goa 403511, India\", \"Refined quarters in a genteel hotel offering an outdoor pool & a restaurant, plus all-day breakfast.\"], [\"The Westin Goa\", \"Survey No 204/1, Sub Division 1, Bardez, Dmello Vaddo, Anjuna, Goa 403509, India\", \"Swanky hotel featuring a spa, a 24-hour gym & an outdoor pool, plus 2 polished restaurants & a cafe.\"], [\"Kenilworth Resort & Spa, Goa\", \"Utorda, Goa 403713, India\", \"\"], [\"Bogmallo Beach Resort - 5 Star Hotel in Goa\", \"9R9P+C58 Resort, Bogmalo Road, Bogmalo, Goa 403806, India\", \"Upscale resort offering 2 restaurants & a poolside bar, along with a spa, a gym & a casino.\"], [\"Novotel Goa Resort & Spa\", \"off Candolim Road, Pintos Vaddo, Goa, Candolim, Goa 403515, India\", \"Chic rooms & suites in a high-end resort with 2 restaurants, a spa & an outdoor pool.\"], [\"Le Méridien Goa, Calangute\", \"Aguada - Siolim Rd, Gauravaddo, Calangute, Goa 403516, India\", \"Stylish rooms in a sophisticated hotel with dining, a swim-up bar & an outdoor pool.\"], [\"Avataara Resort & Spa\", \"Vagator Beach Rd, Vagator, Anjuna, Goa 403509, India\", \"\"], [\"Hyatt Place Goa Candolim\", \"Baman Vaddo, Fort Aguada Rd, Candolim, Goa 403515, India\", \"Relaxed rooms & suites with balconies in an elegant hotel offering a restaurant, outdoor pool & gym.\"], [\"Hard Rock Hotel Goa\", \"370/14, Bishop Alex Dias Rd, Porba Vaddo, Bardez, Calangute, Goa 403516, India\", \"Stylish quarters in a trendy hotel with an outdoor pool, a spa & a restaurant, plus live music.\"], [\"Grand Hyatt Goa\", \"P.O, Goa University, Aldeia de Goa, Bambolim, Goa 403206, India\", \"Upscale rooms with private terraces, plus 3 restaurants, indoor & outdoor pools, a spa & 2 bars.\"], [\"ITC Grand Goa, a Luxury Collection Resort & Spa, Goa\", \"Arossim Beach Rd, Arossim, Goa 403712, India\", \"Unfussy quarters in a premium resort with dining, a spa & an outdoor pool, plus direct beach access.\"], [\"The St. Regis Goa Resort\", \"Mobor, Cavelossim, Goa, 403731, India\", \"Upmarket resort offering a golf course & a spa, plus an outdoor pool & a private beach area.\"], [\"Taj Exotica Resort & Spa, Goa\", \"Beach Road, Calwaddo, Benaulim, Goa 403716, India\", \"High-end hotel offering refined dining, a 9-hole golf course & a pool, plus direct beach access.\"], [\"W Goa\", \"Vagator Beach, Bardez, Goa, 403509, India\", \"Plush, high-end lodging offering restaurants & outdoor bars, a spa & tropical gardens with pools.\"], [\"The LaLiT Golf & Spa Resort Goa\", \"Raj Baga, Palolem, Canacona, Goa 403702, India\", \"Plush suites & villas in a luxury property offering beachfront dining, a spa & a 9-hole golf course.\"], [\"Taj Holiday Village Resort and Spa, Goa\", \"Nerul - Candolim Rd, Sinquerim, Candolim, Goa 403515, India\", \"Genteel seafront resort offering elegant villas & cottages, plus a spa, 2 restaurants & a pool.\"], [\"Taj Cidade De Goa Heritage, Goa\", \"Dona Paula, Vainguinim Beach, Panaji, Durgavado, Goa 403004, India\", \"Upmarket beach resort with 5 restaurants & 2 bars, plus an outdoor pool & an Ayurvedic spa.\"], [\"Kenilworth Resort & Spa, Goa\", \"Utorda, Goa 403713, India\", \"\"], [\"Club Mahindra Resort - Assonora, Goa\", \"Survey No 16, Assonora Resorts, 0 & 7/0, near Water treatment plant, Bardez, Goa, Asnode, Goa 403503, India\", \"\"], [\"Novotel Goa Resort & Spa\", \"off Candolim Road, Pintos Vaddo, Goa, Candolim, Goa 403515, India\", \"Chic rooms & suites in a high-end resort with 2 restaurants, a spa & an outdoor pool.\"], [\"Planet Hollywood Beach Resort\", \"30/3, Acsona Waddo, Uttorda Beach, 30/3, Acsona Waddo, Utorda Beach, Utorda, Goa 403713, India\", \"Laid-back beachfront resort offering an outdoor pool & a chic spa, along with 2 restaurants & bars.\"], [\"Azaya Beach Resort Goa\", \"336/0, Village, Calwaddo, Benaulim, Goa 403716, India\", \"Modern villas, some with private pools, plus a spa, multiple cocktail lounges & beachfront cabanas.\"], [\"Golden Tulip Goa, Mandrem (A Luxury Resort & Spa)\", \"H. No. 227, Madhalamaj, Mandrem, Goa 403527, India\", \"Informal hotel in a Colonial-style building featuring an outdoor pool & a spa, plus yoga classes.\"], [\"Hyatt Place Goa Candolim\", \"Baman Vaddo, Fort Aguada Rd, Candolim, Goa 403515, India\", \"Relaxed rooms & suites with balconies in an elegant hotel offering a restaurant, outdoor pool & gym.\"], [\"Mercure Goa Devaaya Resort\", \"Divar Island, São Matias, Goa 403403, India\", \"Tranquil riverfront spa resort with Ayurvedic treatments, yoga & meditation, plus 4 restaurants.\"], [\"The Waterfront Resort by Acron\", \"On the seaward side of the, Baga Brg, Baga, Calangute, Goa 403509, India\", \"Polished rooms in a refined riverside hotel with an infinity pool & a spa, plus fine dining.\"], [\"Fairfield by Marriott Goa Anjuna\", \"Survey No, 11/14, Plot B, C&E, Anjuna, Baga, Goa 403509, India\", \"Laid-back hotel featuring an international restaurant, plus an infinity pool & a gym.\"], [\"Brij Casa Susegad\", \"Orgao, Loutolim, Goa 403718, India\", \"\"], [\"Zone Connect by The Park, Parra, Goa\", \"569/1-A, Bardez, Carrasco Vaddo, Parra, Goa, 403510, India\", \"Down-to-earth hotel featuring an outdoor pool & a spa, plus a restaurant & breakfast.\"], [\"The Fishermans Wharf\", \"At The Riverside, Goa 403723, India\", \"Rustic, shack-style riverside restaurant serving Goan-style seafood with entertainment.\"], [\"The Black Sheep Bistro\", \"The Black Seep Bistro 1st Floor, Villa Braganca, Dr Braganza Pereira Rd, above Fab India Store, Panaji, Goa 403001, India\", \"Vibrant bistro for global plates with seasonal, locally sourced ingredients, plus clever cocktails.\"], [\"Bomras\", \"1152, opp. Our Lady Of Health Chapel, Mazal Waddo, Anjuna, Goa 403509, India\", \"This outdoor restaurant dishes up high-end Burmese cuisine on a hidden terrace, shaded by trees.\"], [\"Martin's Corner\", \"69, Binwaddo, Betalbatim, Goa 403713, India\", \"Indian and Chinese staples, including seafood, served in a vibrant open-air pavilion with a bar.\"], [\"Copperleaf Porvorim\", \"Chogm Rd, SBI Colony, Alto Porvorim, Porvorim, Sangolda, Goa 403501, India\", \"Fine-dining restaurant popular for fish meals, also offering other vegetarian & non-vegetarian fare.\"], [\"Copperleaf Panaji\", \"Ground Floor, Esmeralda Casa de Povo, Santa Inez, Taleigao, Panaji, Goa 403002, India\", \"\"], [\"Adlem Goi\", \"Dauji Road, next to Jamson Wines, Old Goa, Goa 403402, India\", \"\"], [\"Purple Martini\", \"St. Anthony praise waddo, near club, nyex, Dmello Vaddo, Anjuna, Goa 403509, India\", \"Bar & restaurant by the Arabian Sea, with Continental, Italian, Mediterranean & North Indian fare.\"], [\"Pickled Mango\", \"Resort Rio Tambudki, Arpora, Goa 403516, India\", \"\"], [\"Amavi by Sumera\", \"Cottage88, guaravaddo, calangute, behind the art chamber, Calangute, Goa 403516, India\", \"Upscale European cuisine presented in a modern-rustic open-air setting with a cool atmosphere.\"], [\"Palms n Sands Beach Restobar Candolim\", \"Dando, Candolim, Goa 403515, India\", \"Seafood & Goan cuisine served alongside Indian & Chinese fare in a casual beachfront space.\"], [\"Fat Fish\", \"Calangute - Arpora Rd, Agar Vaddo, Bardez, Khobra Waddo, Arpora, Calangute, Goa 403516, India\", \"Airy, modern restaurant preparing signature Goan seafood dishes, plus thalis & tandoori fare.\"], [\"The Coastal Tawa\", \"Ginger Goa Railway Junction, opp. Madgaon, Malbhat, Margao, Goa 403601, India\", \"Casual, bi-level venue focusing on seafood platters, thali meals & other hearty traditional cuisine.\"], [\"Elephant and Co. Anjuna, Goa\", \"House no Survey no. 16/1, Grand Pedder Field 1049/2, Grande Peddem, Anjuna, Goa 403509, India\", \"\"], [\"Cafe de port\", \"HQC4+5M7, Baga, Goa 403509, India\", \"\"], [\"Cavatina\", \"Taj Hotel Road, near Joecons Beach Resort, Benaulim, Goa 403716, India\", \"Contemporary dining room serving a menu of re-imagined Goan dishes & Feni craft cocktails.\"], [\"Pisco - By the Beach\", \"St Michael Vaddo, Flea Market, Anjuna, Goa 403509, India\", \"\"], [\"Sublime Goa\", \"House No. 481, Bouta Waddo, Assagao, Goa 403507, India\", \"\"], [\"Spice Goa\", \"No. 3, Satt Adhar Complex, Mumbai - Goa Hwy, near Karaswada, Junction, Mapusa, Acoi Village, Goa 403526, India\", \"Casual spot for distinctively spiced Goan dishes making use of fish caught nearby each morning.\"], [\"FOLGA GOA\", \"Near, Western Byp Rd, Seraulim, Goa 403601, India\", \"\"], [\"Cafe Cotinga | Bakery | Bar | Restaurant\", \"@ TheTamarind Hotel, opposite Saint Michael's Church Road, Bouta Waddo, Anjuna, Assagao, Goa 403510, India\", \"Boutique hotel's bohemian garden cafe for European, Asian & Indian grub, popular with travellers.\"], [\"Cafe El Mar\", \"Tito's, Lane 2, Saunta Vaddo, Calangute, Goa 403516, India\", \"\"], [\"Baba Au Rhum, Anjuna\", \"Sim Vaddo, House No. 1054, Anjuna, Goa 403509, India\", \"Thin-crust pizzas & craft beer served up in this casual cafe with outdoor seating under trees.\"], [\"Caravela Cafe And Bistro\", \"shop 6,7,8, Laxmi Apartment, 12, Aguada - Siolim Rd, Pintos Vaddo, Candolim, Goa 403515, India\", \"\"], [\"The Royal Cafe\", \"on Flea, H.no 929 peddem,anjuna bardez, Market Rd, Anjuna, Goa 403509, India\", \"\"], [\"Jungle Café - Bistro & Bar\", \"House No 68, Barros Vaddo, Lar Amorosa, Sangolda, Goa 403511, India\", \"\"], [\"Caravela Cafe And Bistro\", \"27, 31st January Road, Rua São Tomé, Panaji, Goa 403001, India\", \"\"], [\"The Black Sheep Bistro\", \"The Black Seep Bistro 1st Floor, Villa Braganca, Dr Braganza Pereira Rd, above Fab India Store, Panaji, Goa 403001, India\", \"Vibrant bistro for global plates with seasonal, locally sourced ingredients, plus clever cocktails.\"], [\"The Bodhi Tree Cafe and Bar\", \"H, No, 1296, A, opposite Chapel, Tembwada, Morjim, Goa 403512, India\", \"\"], [\"Martin's Corner\", \"69, Binwaddo, Betalbatim, Goa 403713, India\", \"Indian and Chinese staples, including seafood, served in a vibrant open-air pavilion with a bar.\"], [\"Caravela Cafe And Bistro\", \"Hall 2, The Venue, off Bishop Rebello Road, near SGPDA Market Complex, Fatorda, Margao, Goa 403601, India\", \"\"], [\"The Fishermans Wharf\", \"At The Riverside, Goa 403723, India\", \"Rustic, shack-style riverside restaurant serving Goan-style seafood with entertainment.\"], [\"Infantaria Restaurant & Bar\", \"5/181, Calangute - Baga Rd, opp. Ticlo Resort, Umtav Vado, Calangute, Goa 403516, India\", \"Breakfast specialties served alongside Goan & Continental mains in a casual cafe with live music.\"], [\"Bomras\", \"1152, opp. Our Lady Of Health Chapel, Mazal Waddo, Anjuna, Goa 403509, India\", \"This outdoor restaurant dishes up high-end Burmese cuisine on a hidden terrace, shaded by trees.\"], [\"PAZ GOA CAFE Vagator\", \"343/21, near Olive, Vagator, Anjuna, Goa 403509, India\", \"\"], [\"Adlem Goi\", \"Dauji Road, next to Jamson Wines, Old Goa, Goa 403402, India\", \"\"], [\"Cafe Tato since 1913 (Patto)\", \"Tato Holdings, Gera Imperium Patto Plaza, 1, patto, EDC Patto Plaza, Patto Centre, Panaji, Goa 403001, India\", \"\"], [\"Cafe Osa Goa\", \"669 B, Malekarwada, Morjim, Goa 403512, India\", \"\"], [\"Mustard Cafe Goa\", \"Calangute - Arpora Road, Arpora, Calangute, Goa 403516, India\", \"\"], [\"Gunpowder\", \"Saunto Waddo, 6, Anjuna Mapusa Rd, Assagao, Goa 403510, India\", \"Colourful, modern eatery with garden-style outdoor seating & a menu focused on South Indian cuisine.\"], [\"Dudhsagar Falls\", \"Sonauli, Goa 403410, India\", \"3-streamed waterfall, named for its milky waters, with swimming pools surrounded by forest.\"], [\"Velsao Beach\", \"9V3M+QG9, Consua, Goa 403712, India\", \"This sizable stretch of sandy beach in a remote, scenic locale offers a tranquil environment.\"], [\"Sinquerim Fort\", \"FQX8+9HJ, Candolim, Goa, India\", \"Remains of an old coastal fortress popular for scenic views of the ocean & sunsets.\"], [\"Candolim Beach\", \"Candolim Beach Rd, Candolim, Goa 403515, India\", \"Sunset views & parasailing on a sandy shore with shacks for beer & seafood, plus a nearby market.\"], [\"Fort Aguada\", \"Fort Aguada Rd, Aguada Fort Area, Candolim, Goa 403515, India\", \"1612 Portuguese fortress offering ocean views & an abandoned lighthouse erected in 1864.\"], [\"Butterfly Beach Goa\", \"2292+RMJ, Main Butterfly Beach Rd, Devalkajjan, Goa 403702, India\", \"\"], [\"Palolem Beach, GOA\", \"225G+83J, Mohanbagh, Palolem, Canacona, Goa 403702, India\", \"\"], [\"Bamanbudo Waterfall\", \"3565+2RC, MDR34, Gaundongren, Goa 403704, India\", \"\"], [\"Reis Magos Fort\", \"beside Three Kings church, Bardez, fort, Verem, Nerul, Goa 403109, India\", \"This restored 16th-century fort offers sweeping river & sea views, along with a cultural center.\"], [\"Harvalem Waterfalls\", \"Rudreshwar Colony, Kudne, Goa 403505, India\", \"This well-known scenic waterfall with a multi-level viewing area is large during monsoon season.\"], [\"Keri Beach\", \"PM6R+VQ5, Querim, Goa 403524, India\", \"\"], [\"Kuske Waterfall\", \"26C5+MFM, Cotigao, Goa 403702, India\", \"\"], [\"Cabo de Rama Fort South Goa\", \"3WQC+GJ8, Taluka Cabo da Rama, Canacona, Goa 403702, India\", \"Tranquil remains of a 1763 Portguese fortress, perched atop a seaside cliff, with a small chapel.\"], [\"Mandrem Beach\", \"MP95+VR7, Near Chopdem, Mandrem, Goa 403527, India\", \"Relaxed, secluded beach accessed by small wooden bridge, with lounge chairs & covered cafes.\"], [\"Shiva Waterfall\", \"3WRF+XJH, Canacona, Gonval, Goa, India\", \"\"], [\"Twin Waterfall\", \"926V+M58, Shirshirem, Borim, Goa 403103, India\", \"Pair of waterfalls falling down a cliff into a natural swimming pool popular for waterside picnics.\"], [\"Heart Shape Lake\", \"Chikolna, Goa 403806, India\", \"\"], [\"Bhagwan Mahavir Wildlife Sanctuary\", \"87MQ+H89, Goa 403410, India\", \"Lush park offering hectares of greenery, walking paths, birds, leopards, elephants & other wildlife.\"], [\"Sadolxem Bridge\", \"48, MDR48, Delem Village, Canacona, Poingunin, Goa 403702, India\", \"\"], [\"Basilica of Bom Jesus\", \"Old Goa Road, Old Goa, Goa 403402, India\", \"Completed in 1605, this Baroque Catholic church contains the tomb of Saint Francis Xavier.\"], [\"Dudhsagar Falls\", \"Sonauli, Goa 403410, India\", \"3-streamed waterfall, named for its milky waters, with swimming pools surrounded by forest.\"], [\"Lower Aguada Fort\", \"FQX8+9GH, Candolim, Goa, India\", \"\"], [\"Big Foot Goa\", \"Cross Museum, Main Road, Salcete District, Loutolim, Goa 403718, India\", \"Open-air museum & theme park dedicated to rural Goan life, plus an art gallery, shop & restaurant.\"], [\"Pandava Caves\", \"7XFC+287, Martires Dias Rd, Margao, Goa 403601, India\", \"This compact, rock-cut cave dating to the 6th century is believed to be Buddhist in origin.\"], [\"Goa Chitra Museum\", \"H.No. 498, near Auxilium High School, Pulvaddo, Benaulim, Goa 403716, India\", \"This ethnographic museum on an organic farm includes displays of ancient agrarian tools & artifacts.\"], [\"Fort Aguada\", \"Fort Aguada Rd, Aguada Fort Area, Candolim, Goa 403515, India\", \"1612 Portuguese fortress offering ocean views & an abandoned lighthouse erected in 1864.\"], [\"Sinquerim Fort\", \"FQX8+9HJ, Candolim, Goa, India\", \"Remains of an old coastal fortress popular for scenic views of the ocean & sunsets.\"], [\"Cabo De Rama Viewpoint\", \"3WXG+5R4, Kola, Canaguinim, Goa 403703, India\", \"\"], [\"Museum Of Christian Art\", \"Monte Santo (Holy Hill, next to St. Augustine Tower, Old Goa, Goa 403402, India\", \"Art museum in a former convent showcasing Christian works from Goa, including paintings & sculpture.\"], [\"Arvalem Caves\", \"H23F+267, Rudreshwar Colony, Harvale, Goa 403505, India\", \"Historic cave dwellings thought to have been carved out of rock in the 6th century.\"], [\"Kadamba Shri Mahadeva Temple, Tambdisurla\", \"C7Q3+J27, Near Bhagwan Mahaveer Wildlife Sanctury, Sanguem, Surla, Goa 403406, India\", \"Archaeological site in a tranquil area consisting of a 12th-century Hindu temple carved from stone.\"], [\"Cabo View Point, Panjim\", \"FQ5X+V23, Raj Bhavan Rd, Dona Paula Jetty, Panaji, Goa 403004, India\", \"\"], [\"Viewing point\", \"Retreat House Road, Baga, Calangute, Goa 403516, Fr Lawry Trinidade, Baga, Goa 403509, India\", \"\"], [\"Reis Magos Fort\", \"beside Three Kings church, Bardez, fort, Verem, Nerul, Goa 403109, India\", \"This restored 16th-century fort offers sweeping river & sea views, along with a cultural center.\"], [\"Naval Aviation Museum\", \"Bogmalo Road, Vasco Da Gama, Bogmalo, Goa 403806, India\", \"Military history museum founded in 1947 offering an outdoor aircraft park & a gallery with exhibits.\"], [\"Museum of Goa, MOG\", \"79, Estate, Pilerne Industrial Estates, Pilern, Goa 403511, India\", \"This modern, 3-story museum offers works by Indian & international artists, plus a cafe & gift shop.\"], [\"Mystic Woods\", \"C2G6+Q47, Ponda, Pisgal, Priol, Goa 403404, India\", \"Photography is popular at this tranquil park with shade trees, seasonal butterflies & a fish pond.\"], [\"Lamgao Buddhist Caves\", \"lamgao bicholim goa, lamgao, Bicholim, Goa 403504, India\", \"\"], [\"Dona Paula View Point\", \"Dona Paula Jetty, Road, Dona Paula, Panaji, Goa 403004, India\", \"Waterfront landing with expansive ocean views, a lookout tower & an area of food & shopping stalls.\"], [\"Japanese Garden\", \"CQ4P+QVJ, Marmugao Port Trust Colony, Mormugao, Goa 403804, India\", \"Small, serene park overlooking the beach & ocean, with a children's playground & many benches.\"]], [{\"searchParameters\": {\"q\": \"Mumbai to Goa train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Mumbai To Goa Trains | Book From 40 Trains, Timetable, ...\", \"link\": \"https://www.makemytrip.com/railways/mumbai-goa-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like NETRAVATI EXP, which departs from Mumbai at 11:40 and reaches Goa by 23:15 in approximately 11:35hrs. Having this daily train timing ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Mumbai to Goa Trains - 23 Trains Ticket Price, Time Table, ...\", \"link\": \"https://www.ixigo.com/by-train-rail/mumbai-to-goa-by-train\", \"displayedLink\": \"https://www.ixigo.com › mumbai-to-goa-by-train\", \"snippet\": \"It takes about 07:45 hours to reach Goa. This train leaves Mumbai (CSTM) at 05:25 and reaches Goa (MAO) at 13:10. ticket is 310 INR.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 2}, {\"title\": \"Mumbai to Goa Trains: Book from 23 ...\", \"link\": \"https://www.confirmtkt.com/trains/mumbai-to-goa-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › mumbai-to-goa-train-tickets\", \"snippet\": \"What are the details of the Mumbai to Goa train time? · 22656 NZM ERS SF EXP departs Mumbai at 00:15 and reaches Goa at 10:10 Running days: Sat · 01151 CSMT MAO ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 3}, {\"title\": \"MUMBAI CST (CSTM) to MADGAON (GOA) (MAO) Trains\", \"link\": \"https://www.railyatri.in/mumbai-cst-to-madgaon-(goa)-trains\", \"displayedLink\": \"https://www.railyatri.in › mumbai-cst-to-madgaon-(goa...\", \"snippet\": \"The Mumbai Cst to Madgaon (Goa) train takes between 7 Hours 45 Minutes to 12 Hours 20 Minutes. can check the correct train timings and fare on the RailYatri ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 4}, {\"title\": \"Mumbai to Goa Trains - Book from 56 Trains\", \"link\": \"https://www.goibibo.com/trains/mumbai-to-goa-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The fastest train from Mumbai to Goa is Mao Vande Bharat (22229). It departs from Mumbai at 05:25 and arrives at Goa at 13:10. It takes only 7h 45m to reach the ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Mumbai to Goa Train — Timings, Ticket Price, Today's Trains\", \"link\": \"https://www.redbus.in/train-tickets/mumbai-to-goa-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Train Name Departure Time Arrival Time Duration Starting Ticket Price VRL TVC EXP (16333) 22:35 10:40 12 hrs 05 mins ₹405 DADAR TEN EXP (22629) 20:40 08:25 11 ...\", \"position\": 6}, {\"title\": \"MAO VANDE BHARAT (22229) - Train Ticket Booking\", \"link\": \"https://www.goibibo.com/trains/22229-detail/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"Regarding MAO VANDE BHARAT timings, this train departs at 05:25 AM from the source station to arrive at the destination station at 01:10 PM . Total duration of ...\", \"position\": 7}, {\"title\": \"Mumbai to Goa Trains: Time Table, Route & Days\", \"link\": \"https://paytmtravel.com/trains/mumbai-to-goa-trains\", \"displayedLink\": \"https://paytmtravel.com › Trains\", \"snippet\": \"Mumbai to Goa trains connect Panvel (PNVL) with Goa in about 13 to 16 hours. 3 weekly trains run on this route, and there is no daily train.\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 8}, {\"title\": \"22229 - Mumbai Csmt Madgaon Vande Bharat Express\", \"link\": \"https://www.railyatri.in/trains/route-22229-mumbai-csmt-madgaon-vande-bharat-expres\", \"displayedLink\": \"https://www.railyatri.in › trains › route-22229-mumbai-...\", \"snippet\": \"The 22229 Mumbai Csmt Madgaon Vande Bharat Express train leaves Mumbai Csmt at 05:25 hours and reaches MAO station at 13:10 hours on the 1st day of departure.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mumbai to Goa flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Mumbai to Goa Flights\", \"link\": \"https://www.makemytrip.com/flights/mumbai-goa-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"the fastest flight duration is 1h 5m. The lowest one-way fare in the next 30 days is ₹2500, available on 12 Jan 2027. The fastest Mumbai to Goa flight duration ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Mumbai to Goa Flight\", \"link\": \"https://www.goibibo.com/flights/mumbai-to-goa-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The fastest flight takes around 1h 5m, with flights available from 04:30 to 22:10. The fastest flight takes 1h 5m, and fares ₹2607. Fastest flight duration 1h ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 2}, {\"title\": \"Mumbai to Goa Distance - 388 km, Flight, Road\", \"link\": \"https://www.ixigo.com/flights/mumbai-bom-to-goa-gox-distance\", \"displayedLink\": \"https://www.ixigo.com › Flights\", \"snippet\": \"direct flights cover this distance in around 1h 10m. Flight fares start as low as ₹6,073, Direct flights from Mumbai to Goa typically take around 1h 10m. ...\", \"rating\": 4.8, \"ratingCount\": 168413, \"position\": 3}, {\"title\": \"Flight tickets from Mumbai (BOM) to Goa Dabolim (GOI) ...\", \"link\": \"https://www.skyscanner.co.in/routes/bom/goi/mumbai-to-goa-dabolim.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Mumbai\", \"snippet\": \"1 hour and 16 minutes is the average flight time from Mumbai to Goa Dabolim. Which airlines fly direct from Mumbai to Goa Dabolim ...\", \"position\": 4}, {\"title\": \"Book Mumbai to Goa Flight Tickets, Fares @₹3511 + ...\", \"link\": \"https://www.cleartrip.com/flight-schedule/mumbai-goa-flights.html\", \"displayedLink\": \"https://www.cleartrip.com › ... › Flights from Mumbai\", \"snippet\": \"The flight distance is 425 KM, with the flight duration ranging from 1h 5m to 18h 10m. arrive at Goa International Airport. Duration 1h 5m - 18h 10m Airport\", \"position\": 5}, {\"title\": \"Mumbai to Goa Flight Schedule: Daily Timings\", \"link\": \"https://www.happyfares.in/flights/mumbai-to-goa-flight-schedule\", \"displayedLink\": \"https://www.happyfares.in › Mumbai to Goa Flights\", \"snippet\": \"A non-stop flight takes about 1h 15m. A non-stop flight from Mumbai to Goa takes about 1h 15m, The fastest is IndiGo 6E-6361 at 1h 5m. It covers about 425 km.\", \"position\": 6}, {\"title\": \"Mumbai to Goa Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/mumbai-to-goa-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Start from INR 3,377 ・ 12 daily flights. 1h 10m (for direct flights) Economy class: 3,377INR ・ prices may vary 48 hours before departure for eligible ...\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 7}, {\"title\": \"Mumbai to Goa Flights\", \"link\": \"https://www.goindigo.in/domestic-flights/mumbai-to-goa-flights.html\", \"displayedLink\": \"https://www.goindigo.in › Flights › Domestic Flights\", \"snippet\": \"The shortest time taken by the direct flight from Mumbai to Goa to traverse the aerial distance is 1 hr. a flight may range between INR 4,554 and INR 11,476.\", \"position\": 8}, {\"title\": \"Mumbai to Goa Air Distance: Km & Miles - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-mumbai-bom-to-goa-goi/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Mumbai To Goa Flight Distance, 424 Km. Mumbai To Goa Flight Time, 1h 09m (For Direct Flights). Mumbai To Goa Flight Cheapest Price, ₹ 3500 *Prices May Vary ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Mumbai to Goa bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Mumbai to Goa Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/mumbai-goa-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Mumbai to Goa Distance and Duration. Goa is at a distance of about 590 km from Mumbai. The Mumbai to Goa bus time is around 12 hours to cover. The journey time ...\", \"rating\": 4.3, \"ratingCount\": 7298, \"position\": 1}, {\"title\": \"Mumbai to Goa Bus – 83+ Buses, Fare Starts @ ₹1100\", \"link\": \"https://www.abhibus.com/buses/45/Mumbai-Goa\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The bus journey from Mumbai to Goa takes approx 14 hours 36 minutes, covering a total distance of 402 km, Ticket prices are about INR 1100.\", \"position\": 2}, {\"title\": \"Mumbai to Goa Bus: 75 + Buses from ₹1100\", \"link\": \"https://www.easemytrip.com/bus/mumbai-to-goa-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"75 buses available, fares from ₹1100 to ₹2000. 440 Km 14h 38m. It takes around 14 hours 38 minutes to travel from Mumbai to Goa by bus. average Mumbai to Goa ...\", \"position\": 3}, {\"title\": \"Mumbai to Goa Bus - Book from 143 Buses, Get Up To ...\", \"link\": \"https://www.redbus.in/bus-tickets/mumbai-to-goa\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The Mumbai to Goa bus covers about 588 kms and takes around 14 hrs 47 mins. Ticket prices start at INR 600 and go up to INR 9999.00, The road ...\", \"date\": \"26 Dec 2025\", \"position\": 4}, {\"title\": \"Mumbai to Goa bus ticket booking\", \"link\": \"https://www.flixbus.in/bus-routes/in-in/mumbai-goa\", \"displayedLink\": \"https://www.flixbus.in › Bus Routes › India › Mumbai\", \"snippet\": \"Bus tickets from Mumbai to Goa start from ₹1,519. Fares vary by date and demand so booking early or travelling midweek usually gets you the best price. How ...\", \"position\": 5}, {\"title\": \"Mumbai to Goa Bus Tickets booking, Fare, Timings ...\", \"link\": \"https://www.yatra.com/bus-tickets/mumbai-to-goa\", \"displayedLink\": \"https://www.yatra.com › Bus Booking › Bus Tickets\", \"snippet\": \"Your journey time is approximately 15-16 hours and can cost you anything to the tune of INR 540 to INR 1330 depending on your bus type. Besides, you have a ...\", \"position\": 6}, {\"title\": \"Mumbai to Goa - Multiple Options To Reach By Train, Flight ...\", \"link\": \"https://www.makemytrip.com/routeplanner/mumbai-goa.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › mumbai-...\", \"snippet\": \"MumbaitoGoa ; Bus, ₹1650+, 15 hours, 450+ km, Best for economical road travel on a tighter budget ; Cab, ₹8900+, 12 hours, 550+ km, Best for door-to-door travel ...\", \"position\": 7}, {\"title\": \"Mumbai to Goa Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/mumbai-to-goa-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Distance 440 Km Avg. Bus Duration 14h 34m Bus. It would take nearly 14h 34m to complete the trip. Prices for bus booking on the route start as low as Rs. 1400, ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 8}, {\"title\": \"Mumbai to Goa Bus Ticket Booking Online\", \"link\": \"https://www.intrcity.com/bus-booking/mumbai-to-goa-buses\", \"displayedLink\": \"https://www.intrcity.com › Bus Tickets\", \"snippet\": \"Book Mumbai to Goa bus tickets online with IntrCity SmartBus. Choose AC, sleeper, and Volvo buses with onboard washrooms, live tracking, and fresh blankets.\", \"rating\": 4.6, \"ratingCount\": 116000, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Goa local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Bike Rental in Goa from ₹470/day | Scooty on Rent\", \"link\": \"https://gowheelo.com/in/goa/bike-rentals\", \"displayedLink\": \"https://gowheelo.com › Goa\", \"snippet\": \"Bike or scooty on rent in Goa from ₹470/day. From₹1,800/day … rates from ₹470/day & ₹13000/month. full deposit returns. local airport taxi fares\", \"rating\": 4.8, \"ratingCount\": 20, \"position\": 1}, {\"title\": \"Bike Rental in Goa | New Year: Flat 100% Cashback\", \"link\": \"https://www.rentrip.in/rent-bike/goa\", \"displayedLink\": \"https://www.rentrip.in › rent-bike › goa\", \"snippet\": \"Rent a bike or scooty in Goa for beach rides and longer stays. Compare daily, weekly and monthly rentals, pickup points and current prices online.\", \"rating\": 4.8, \"ratingCount\": 15966, \"position\": 2}, {\"title\": \"Vehicle Rental Price List of Goa Taxi Service Car and Bike ...\", \"link\": \"https://www.justdial.com/Goa/Goa-Taxi-Service-Car-And-Bike-Rental-Near-Street-Anthony-Hospitalzor-Waddo-Chapora-Bardez-Anjuna/0832PX832-X832-181108033007-X7E7_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Goa › service-catalog-vehicle...\", \"snippet\": \"Goa Taxi Service Car and Bike Rental in Anjuna, Goa. Car on Rent - Local ₹11 - ₹25 / Km. Outstation ₹1,800 - ₹5,000 / Day Outstation car\", \"rating\": 4.9, \"ratingCount\": 129, \"position\": 3}, {\"title\": \"Car and Bike Rental in Goa: Prices, Tips, and What to Know\", \"link\": \"https://www.facebook.com/fb-answers/car-and-bike-rental-in-goa/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › car-and-bike...\", \"snippet\": \"Renting a bike in Goa typically costs ₹250–₹500 per day and a self-drive car runs ₹900–₹1200 per day, with many operators in Calangute, Anjuna, and...\", \"position\": 4}, {\"title\": \"Rental Two Wheeler Per Day Cost in Goa\", \"link\": \"https://www.facebook.com/Rokibuli25/posts/rental-two-wheeler-per-day-cost-goa/122193776240981816/\", \"displayedLink\": \"10+ reactions  ·  2 months ago\", \"snippet\": \"The price range is Rs. 200 to Rs. 350 even Rs 500 per day depending on the kind of bike and season. Geared bikes range from Rs. 400 to Rs. 1000 ...\", \"date\": \"2 months ago\", \"position\": 5}, {\"title\": \"Within Goa – Department of Tourism, Government of Goa\", \"link\": \"https://goatourism.gov.in/within-goa/\", \"displayedLink\": \"https://goatourism.gov.in › within-goa\", \"snippet\": \"The cost of hiring a bike for a day ranges anywhere from Rs 200 to Rs 400. Usually, a down payment as security or deposit of your passport is required at most ...\", \"position\": 6}, {\"title\": \"Best Scooty and Bike Rentals in Goa at Affordable Prices\", \"link\": \"https://freedo.rentals/bike-rentals-in-goa\", \"displayedLink\": \"https://freedo.rentals › bike-rentals-in-goa\", \"snippet\": \"Looking for a bike or scooty on rent in Goa? Choose Freedo for budget-friendly rides, flexible plans and complimentary helmet with your ride. Book Now!!\", \"position\": 7}, {\"title\": \"Goa Trip Budget: How Much Should You Set Aside for Local ...\", \"link\": \"https://rentonow.in/blogs/goa-trip-budget-local-transport\", \"displayedLink\": \"https://rentonow.in › blogs › goa-trip-budget-local-tran...\", \"snippet\": \"... Goa self-drive car rental price guide before booking multiple bikes. Splitting a 5-seater (from ₹1,299/day) or a 7-seater MPV (from ₹1,999/day) often costs ...\", \"position\": 8}, {\"title\": \"Scooter, Bike & Car Rental Price in Goa (2026 Rates)\", \"link\": \"https://gogoaget.com/rental-prices-goa\", \"displayedLink\": \"https://gogoaget.com › Fleet\", \"snippet\": \"With GoGoaGet a scooter starts at ₹500 a day, a motorcycle at ₹800 and a self drive car at ₹900. Those are per-day rates on a minimum 2 days booking; weekly ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Goa festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Goa in February 2027: Weather, Carnival Dates & 4-Day Plan\", \"link\": \"https://suzutravels.com/goa-in-february/?srsltid=AY6E960egIDJ7xmO8Z-udTu7e_WlGxKqWQsIXxUudYLGY82JBv4isdNT\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Goa in February: 32°C days, 20°C nights, almost no rain and a calm sea. Goa Carnival 2027 expected dates, 2026 parade routes, ...\", \"date\": \"7 Dec 2026\", \"position\": 1}, {\"title\": \"Goa in February 2027: Carnival, Weather & Where to Stay\", \"link\": \"https://stayvilmaris.com/blog/goa-in-february\", \"displayedLink\": \"https://stayvilmaris.com › Blog\", \"snippet\": \"Goa in February 2027: Carnival dates (about 6–9 Feb), dry sunny weather, better value after the holiday peak, things to do and where to stay ...\", \"date\": \"28 Sept 2026\", \"position\": 2}, {\"title\": \"Goa in February 2027: Weather, Carnival Week and What ...\", \"link\": \"https://prajyot.com/goa-in-february-2027/\", \"displayedLink\": \"https://prajyot.com › goa-in-february-2027\", \"snippet\": \"1 to 5 February: the quiet week · 6 to 9 February: Carnival week, expected · 10 to 28 February: settled, with two spikes · Is February a good time ...\", \"date\": \"6 days ago\", \"position\": 3}, {\"title\": \"State Festivals\", \"link\": \"https://goatourism.gov.in/wp-content/uploads/2018/12/State-Festival-2026-2027.pdf?utm_\", \"displayedLink\": \"https://goatourism.gov.in › uploads › 2018/12 › S...\", \"snippet\": \"8. Carnaval Festival. February 2027. Porvorim,. Panaji,. Margao,. Vasco,. Mapusa and Morjim. 9. Shiv Jayanti. 19th February 2027 Porvorim,. Panaji,.\", \"position\": 4}, {\"title\": \"Goa Carnival 2027 - Culture Atlas\", \"link\": \"https://cultureatlas.in/festival/goa-carnival\", \"displayedLink\": \"https://cultureatlas.in › Festivals\", \"snippet\": \"Weather. February: excellent Goa weather, 22-32°C, dry, sunny, ideal for street events. Amenities. Food AvailableFamily Friendly. 10. Ecosystem. Atlas Team.\", \"position\": 5}, {\"title\": \"Top 5 Reasons for Visiting Goa in February - Goa Villa\", \"link\": \"https://www.goavilla.in/goa/info/goa-in-february.html\", \"displayedLink\": \"https://www.goavilla.in › ... › Weather in Goa\", \"snippet\": \"Nice and cool weather. Average temperature of 31°C. 10 hours of sunshine daily. Almost no rain. ✓ The famous Goa Carnival ✓ Grape Escapade ✓ Monte Music ...\", \"position\": 6}, {\"title\": \"Goa Beria, West Bengal, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/goa-beria/2880076/february-weather/2880076?year=2027\", \"displayedLink\": \"https://www.accuweather.com › february-weather › yea...\", \"snippet\": \"Goa Beria's February 2027 forecast shows daily high temperatures ranging from 79° to 94°, with overnight lows between 58° and 72°.\", \"position\": 7}, {\"title\": \"Weather in Goa in February\", \"link\": \"https://www.tui.co.uk/holidays/weather/indian-ocean/india/goa/february.html\", \"displayedLink\": \"https://www.tui.co.uk › ... › Weather › India › Goa\", \"snippet\": \"February is typically dry in Goa with rare rainfall, making it unlikely to disrupt planned outdoor activities. The lack of significant rain ensures that ...\", \"position\": 8}, {\"title\": \"Goa Carnival 2027: Dates, Parade, Events & Travel Guide\", \"link\": \"https://www.mintoholidays.com/blog/goa-carnival\", \"displayedLink\": \"https://www.mintoholidays.com › blog › goa-carnival\", \"snippet\": \"Goa Tourism's current 2026–27 festival calendar lists Carnaval for February 2027, but the final centre-wise dates are currently tentative.\", \"date\": \"14 Sept 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Goa attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Goa (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297604-Activities-Goa.html\", \"displayedLink\": \"https://www.tripadvisor.in › Asia › India › Goa\", \"snippet\": \"Splashdown Water Park and Froggyland Water World, both located near Baga. the Snow Park in Calangute and various wildlife sanctuaries. Goa Budget-friendlyFree\", \"position\": 1}, {\"title\": \"North Goa Tour - Full-Day Sightseeing\", \"link\": \"https://letsgoa.co.in/activity/ActivityDetails/ActivityPackageDetail/local-and-heritage-in-goa/full-day-sightseeing\", \"displayedLink\": \"https://letsgoa.co.in › activity › local-and-heritage-in-goa\", \"snippet\": \"9:00AM - 5:30PM. Optional visits to Snow Park, Thunder World, or a museum (Entry fees for each attraction will be applicable - kindly check for the same) 3% ...\", \"position\": 2}, {\"title\": \"Sightseeing Packages | Price List\", \"link\": \"https://goatourspackage.com/sightseeing-tours-goa/\", \"displayedLink\": \"https://goatourspackage.com › sightseeing-tours-goa\", \"snippet\": \"tours start from ₹ 299 per head (Bus Ticket) for a Full Day tour. am - 05:30 pm 3199 am - 07:30 pm (9:30 pm to 7:30 pm) include entry fee to a location.\", \"rating\": 4.6, \"ratingCount\": 36, \"position\": 3}, {\"title\": \"Goa Tourism\", \"link\": \"https://goa-tourism.com/\", \"displayedLink\": \"https://goa-tourism.com\", \"snippet\": \"Explore Goa with GTDC – book budget hotels, holiday packages, water sports & sightseeing tours. Affordable stays and exciting adventures like rafting, ...\", \"position\": 4}, {\"title\": \"Must-Visit Tourist Spots in Goa - Accor\", \"link\": \"https://all.accor.com/a/en/limitless/thematics/top-things-to-do/goa-tourist-spots.html\", \"displayedLink\": \"https://all.accor.com › ... › Thematics › Top things to do\", \"snippet\": \"Opening hours: Monday–Saturday 9am–6:30pm; Sunday 10:30am–6. Opening hours: Tuesday-Sunday 9am-5pm (closed Mondays) Opening hours: Monday–Friday 10am-5:30pm ( ...\", \"position\": 5}, {\"title\": \"Buy Tickets and Opening Hours\", \"link\": \"https://museumofgoa.com/buy-tickets-and-opening-hours/\", \"displayedLink\": \"https://museumofgoa.com › buy-tickets-and-opening-h...\", \"snippet\": \"The Museum of Goa is open Tuesday to Sunday, from 10:00 AM to 6:00 PM. The Museum is closed every Monday of the year and on election day. visitors is at 5:00 ...\", \"position\": 6}, {\"title\": \"Goa - Goa Tourist Places, Best Time to Visit & Things to Do\", \"link\": \"https://www.makemytrip.com/tripideas/places/goa\", \"displayedLink\": \"https://www.makemytrip.com › Where2Go › India\", \"snippet\": \"Popular Attractions in Goa ; Chapora Fort:A historic fort with the Chapora River and Vagator Beach. ; Se Cathedral:It is a 16th-century Portuguese-style church.\", \"position\": 7}, {\"title\": \"55 Places to Visit in Goa 2027, Tourist Places & Attractions\", \"link\": \"https://www.thrillophilia.com/10-best-places-to-visit-in-goa\", \"displayedLink\": \"https://www.thrillophilia.com › India › Goa\", \"snippet\": \"Entry timings- 6 pm. Goa $ 14.07 $ 11.90 per adult … a day time to visit this plantation.\", \"position\": 8}, {\"title\": \"Department of Tourism, Government of Goa\", \"link\": \"https://goatourism.gov.in/\", \"displayedLink\": \"https://goatourism.gov.in\", \"snippet\": \"Welcome To Goa Tourism Department. The Administrative head of the Department is Shri Sandip Jacques, IASÂ Secretary Tourism. The Department has zonal office in ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Maharashtra",
+   "city": "Mumbai",
+   "dest": "Goa",
+   "lang": "English",
+   "d1": "2027-02-11",
+   "d2": "2027-02-14",
+   "n": 4,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "Mumbai to Goa 4-Day Trip",
+   "summary": "Enjoy a 4-day getaway from Mumbai to Goa from 11 Feb to 14 Feb 2027 with 2 travellers. Explore Velsao Beach, Cabo View Point, Heart Shape Lake, Candolim Beach, Sinquerim Fort, and Reis Magos Fort. Stay at ITC Grand Goa, a Luxury Collection Resort & Spa, Goa. Experience dry, sunny weather and the lively Goa Carnival.",
+   "why_visit": "Goa in February offers excellent dry, sunny weather with temperatures around 20°C to 32°C and almost no rain. It is the perfect time to enjoy Carnival, explore pristine beaches like Velsao and Candolim, visit historic forts, and relax at the Heart Shape Lake and Cabo View Point.",
+   "weather": "Daytime highs reach 32°C to 36°C and nights drop to 18°C to 21°C with almost no rain. Wear light cotton clothes, sunscreen, and a hat. These figures are from last year's actual weather.",
+   "packing": [
+    "Light cotton clothes for hot days",
+    "A light jacket for cool 18°C nights",
+    "Sunscreen and sunglasses for strong sun",
+    "Comfortable walking shoes for forts and points",
+    "Swimwear for beach and pool time",
+    "A small umbrella or rain cover just in case",
+    "Moisturizer for dry coastal air"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "train to Madgaon then road",
+     "from": "Mumbai",
+     "to": "Goa",
+     "duration": "7h 45m to 12h 20m",
+     "fare": "310 INR per person",
+     "how": "Board a train from Mumbai CSTM to Madgaon MAO. After arriving at Madgaon, hire a taxi or take a bus from Madgaon to your hotel in North or South Goa depending on your stay location."
+    },
+    {
+     "mode": "flight",
+     "option": "flight to Dabolim then road",
+     "from": "Mumbai",
+     "to": "Goa",
+     "duration": "1h 5m to 1h 16m",
+     "fare": "2500 to 6073 INR per person",
+     "how": "Take a flight from Mumbai BOM to Goa Dabolim GOI. After landing at Dabolim, take a pre-booked taxi or airport shuttle to your resort in Goa."
+    }
+   ],
+   "recommended_mode": "Choose the train because it is highly economical at 310 INR per person and offers scenic coastal views, though it takes longer than flying.",
+   "return_trip": "On 14 Feb 2027, travel back to Mumbai using the same train or flight option. Book return tickets in advance to secure good fares and avoid last-minute rush during the Carnival season.",
+   "hotel_reason": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa is chosen for its premium unfussy quarters, direct beach access, dining, spa, and outdoor pool, making it ideal for a relaxing 4-day stay.",
+   "local_transport": [
+    {
+     "mode": "bike",
+     "best_for": "independent beach and fort exploration",
+     "cost": "200 to 500 INR per day"
+    },
+    {
+     "mode": "taxi",
+     "best_for": "comfortable point-to-point travel",
+     "cost": "11 to 25 INR per km"
+    },
+    {
+     "mode": "bus",
+     "best_for": "budget travel between towns",
+     "cost": "check current local bus fares"
+    }
+   ],
+   "costs": [
+    {
+     "item": "train or flight",
+     "amount": 310
+    },
+    {
+     "item": "stay",
+     "amount": 15000
+    },
+    {
+     "item": "food",
+     "amount": 4000
+    },
+    {
+     "item": "local transport",
+     "amount": 1500
+    },
+    {
+     "item": "entry fees",
+     "amount": 500
+    }
+   ],
+   "festivals": "The Goa Carnival runs from about 6 Feb to 9 Feb 2027 in Panaji, Porvorim, Margao, Vasco, Mapusa, and Morjim. Shiv Jayanti also falls on 19 Feb 2027. Expect street events, music, and vibrant parades.",
+   "tips": [
+    "Book train or flight tickets early to get the best fares before the Carnival peak.",
+    "Carry cash for small beach shacks and local vendors who may not accept cards.",
+    "Wear sunscreen daily as the February sun is strong with almost no cloud cover.",
+    "Check fort entry timings in advance as some close by early afternoon.",
+    "Rent a bike only with a valid ID deposit and helmet for safe coastal riding.",
+    "Confirm your return transport well ahead to avoid sold-out trains during the holiday week."
+   ]
+  },
+  "days": [
+   {
+    "title": "Arrival and Coastal Delights in Goa",
+    "note": "After a relaxing afternoon at the resort, enjoy a sophisticated dinner at Cavatina. The evening will be a perfect way to settle into your Goa holiday.",
+    "cost": "₹4000 - ₹6000",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa)",
+      "activity": "Check in and settle into your premium resort quarters after the journey from Mumbai. Enjoy the direct beach access, unwind by the outdoor pool, and take advantage of the spa and dining facilities to relax completely.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Request a room with beach access during check in for the best experience.",
+      "rating": 4.7,
+      "ratingCount": 12808,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "The Coastal Tawa",
+      "name": "The Coastal Tawa (The Coastal Tawa)",
+      "activity": "Enjoy a hearty lunch at this casual bi-level Goan venue. Savor traditional seafood platters and thali meals in a relaxed setting, which is a great way to taste authentic local flavors after arriving.",
+      "travel": "Take a taxi or auto for about 45 min covering 15.0 km from the hotel.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Try the seafood thali and ask for their daily fresh catch recommendations.",
+      "rating": 4.6,
+      "ratingCount": 4650,
+      "hr": "7:30 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:55 PM",
+      "start": 955,
+      "dur": 105,
+      "leg": {
+       "km": 19.5,
+       "min": 55
+      },
+      "en": "Velsao Beach",
+      "name": "Velsao Beach (Velsao Beach)",
+      "activity": "Visit this sizable and remote sandy stretch for a tranquil environment away from crowded spots. The scenic locale offers a peaceful setting to enjoy the sunset and relax by the waves.",
+      "travel": "Hire a taxi or auto for about 55 min covering 19.5 km from the restaurant.",
+      "dish": "",
+      "price": "",
+      "fee": "Entry is free.",
+      "tip": "Carry water and wear comfortable footwear as the beach area can be sandy.",
+      "rating": 4.4,
+      "ratingCount": 5520,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:55 PM",
+      "start": 1075,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa)",
+      "activity": "Return to the resort to rest and freshen up. Unwind in the premium quarters, take a dip in the outdoor pool, or enjoy the spa facilities before heading out for dinner.",
+      "travel": "Take a taxi or auto for about 15 min covering 5.0 km from the beach.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Use this downtime to relax and prepare for the evening dining experience.",
+      "rating": 4.7,
+      "ratingCount": 12808,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:45 PM",
+      "start": 1185,
+      "dur": 60,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "Cavatina",
+      "name": "Cavatina (Cavatina)",
+      "activity": "Dine at this fine dining restaurant serving re-imagined Goan dishes and Feni craft cocktails. The contemporary setting provides a sophisticated end to your first day in Goa.",
+      "travel": "Take a taxi or auto for about 45 min covering 15.0 km from the hotel.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Make a reservation in advance and try their signature Goan re-imagined dishes.",
+      "rating": 4.6,
+      "ratingCount": 2430,
+      "hr": "12:30–3 PM, 7–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Panjim Sights and Candolim Beach",
+    "note": "Relax after dinner and enjoy the gentle sea breeze at your Candolim accommodation. Rest well to prepare for more sightseeing tomorrow.",
+    "cost": "Approx INR 3300 to 4200 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:45 AM",
+      "start": 585,
+      "dur": 60,
+      "leg": {
+       "km": 38.5,
+       "min": 105
+      },
+      "en": "Caravela Cafe And Bistro",
+      "name": "Caravela Cafe And Bistro (Caravela Cafe And Bistro)",
+      "activity": "Enjoy a relaxed morning meal here to fuel up for the day. The cafe offers a welcoming atmosphere and good local flavors, making it a perfect start to explore Panjim and its nearby attractions.",
+      "travel": "Arrive from your hotel in Goa after the road journey. Check in and relax before heading out.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Try their fresh juices and local breakfast items to start your day right.",
+      "rating": 4.7,
+      "ratingCount": 5157,
+      "hr": "9 AM–2 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:10 AM",
+      "start": 670,
+      "dur": 60,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Viewing point",
+      "name": "Viewing point (Viewing point)",
+      "activity": "Drive to this scenic spot to enjoy panoramic views of the surrounding hills and valleys. It is a peaceful place to take photographs and appreciate the natural beauty of Goa before continuing your sightseeing.",
+      "travel": "Cover the 8.0 km distance in about 25 minutes by taxi or auto, costing approximately INR 300 to 400.",
+      "dish": "",
+      "price": "",
+      "fee": "Entry is free, but check at the gate for any local charges.",
+      "tip": "Bring a camera to capture the beautiful landscape views from this spot.",
+      "rating": 4.6,
+      "ratingCount": 188,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:05 PM",
+      "start": 785,
+      "dur": 60,
+      "leg": {
+       "km": 19.0,
+       "min": 55
+      },
+      "en": "Cabo View Point, Panjim",
+      "name": "Cabo View Point, Panjim (Cabo View Point, Panjim)",
+      "activity": "Visit this iconic viewpoint overlooking the Arabian Sea and the Cabo River. It offers stunning sunset views and a great photo opportunity, showcasing the historic Cabo Raj Bhavan and the dramatic cliffs of Goa.",
+      "travel": "Travel the 19.0 km stretch in about 55 minutes by taxi or auto, costing roughly INR 500 to 700.",
+      "dish": "",
+      "price": "",
+      "fee": "Entry is free, but verify any charges at the gate.",
+      "tip": "Arrive early to avoid crowds and enjoy the best lighting for photos.",
+      "rating": 4.5,
+      "ratingCount": 976,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:20 PM",
+      "start": 860,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Copperleaf Panaji",
+      "name": "Copperleaf Panaji (Copperleaf Panaji)",
+      "activity": "Savor a delicious seafood lunch at this highly rated restaurant. The casual setting serves fresh Goan and coastal dishes, giving you a true taste of the region after a morning of exploring Panjim.",
+      "travel": "Drive 5.0 km in about 15 minutes by taxi or auto, costing around INR 200 to 300.",
+      "dish": "Fish curry rice (Veg), Prawn balchao (Non-Veg)",
+      "price": "INR 600 per person",
+      "fee": "",
+      "tip": "",
+      "rating": 4.6,
+      "ratingCount": 4618,
+      "hr": "11:30 AM–3:30 PM, 7–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 105,
+      "leg": {
+       "km": 20.5,
+       "min": 60
+      },
+      "en": "Heart Shape Lake",
+      "name": "Heart Shape Lake (Heart Shape Lake)",
+      "activity": "Explore this unique natural attraction shaped like a heart. It is a fun and scenic spot to unwind, walk around the water body, and enjoy the peaceful environment away from the busy tourist areas.",
+      "travel": "Take a 20.5 km ride in about 60 minutes by taxi or auto, costing approximately INR 600 to 800.",
+      "dish": "",
+      "price": "",
+      "fee": "Entry is free, but check at the gate for any applicable fees.",
+      "tip": "Wear comfortable shoes as there is walking around the lake area.",
+      "rating": 4.4,
+      "ratingCount": 1201,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "8:15 PM",
+      "start": 1215,
+      "dur": 60,
+      "leg": {
+       "km": 27.0,
+       "min": 75
+      },
+      "en": "Palms n Sands Beach Restobar Candolim",
+      "name": "Palms n Sands Beach Restobar Candolim (Palms n Sands Beach Restobar Candolim)",
+      "activity": "End your evening with a delightful dinner at this popular beachfront restobar. Enjoy fresh seafood and Goan cuisine in a casual setting right by the sand, making for a memorable night.",
+      "travel": "Drive 27.0 km in about 75 minutes by taxi or auto, costing roughly INR 800 to 1000.",
+      "dish": "Grilled prawns (Non-Veg), Goan fish thali (Veg)",
+      "price": "INR 900 per person",
+      "fee": "",
+      "tip": "",
+      "rating": 4.7,
+      "ratingCount": 22924,
+      "hr": "11 AM–1 AM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Beaches and Forts of North Goa",
+    "note": "After a relaxing dinner by the coast, return to your luxurious resort to unwind by the pool and prepare for a peaceful night's rest.",
+    "cost": "Approximately INR 5500 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:50 AM",
+      "start": 590,
+      "dur": 60,
+      "leg": {
+       "km": 39.5,
+       "min": 110
+      },
+      "en": "Jungle Café - Bistro & Bar",
+      "name": "Jungle Café - Bistro & Bar (Jungle Cafe)",
+      "activity": "Enjoy a relaxed morning meal at this cozy cafe surrounded by greenery. Savor fresh coffee and light bites in a laid-back setting before heading out to explore the northern beaches of Goa.",
+      "travel": "From your hotel, cover the 39.5 km distance in about 110 minutes by taxi or auto, costing roughly INR 1500 to 2000.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Try their fresh juices and ask the staff for the best seating area.",
+      "rating": 4.6,
+      "ratingCount": 2429,
+      "hr": "9 AM–12:30 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:15 AM",
+      "start": 675,
+      "dur": 105,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Candolim Beach",
+      "name": "Candolim Beach (Candolim Beach)",
+      "activity": "Spend the late morning at this popular sandy shore enjoying sunset views and parasailing. Relax under beach shacks serving beer and seafood, and browse the nearby local market for souvenirs.",
+      "travel": "Drive 8.0 km in about 25 minutes by taxi or auto, costing approximately INR 400 to 600.",
+      "dish": "",
+      "price": "",
+      "fee": "Free",
+      "tip": "Wear sunscreen and carry cash for beach shacks and market purchases.",
+      "rating": 4.5,
+      "ratingCount": 49669,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Pickled Mango",
+      "name": "Pickled Mango (Pickled Mango)",
+      "activity": "Refuel with a delicious lunch at this highly rated restaurant known for its flavorful dishes. The welcoming atmosphere and tasty menu make it a perfect midday stop after a morning at the beach.",
+      "travel": "Travel 8.0 km in about 25 minutes by taxi or auto, costing around INR 400 to 600.",
+      "dish": "Veg: Goan fish curry rice, Non-veg: Pork vindaloo with rice",
+      "price": "INR 600",
+      "fee": "",
+      "tip": "Order their signature mango pickle to try a local favorite.",
+      "rating": 4.9,
+      "ratingCount": 1206,
+      "hr": "7:30–10:30 AM, 12:30–3 PM, 7:30–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 105,
+      "leg": {
+       "km": 11.0,
+       "min": 35
+      },
+      "en": "Sinquerim Fort",
+      "name": "Sinquerim Fort (Sinquerim Fort)",
+      "activity": "Visit the remains of this old coastal fortress in the late afternoon. It is highly popular for offering stunning scenic views of the ocean and beautiful sunsets from its historic walls.",
+      "travel": "Drive 11.0 km in about 35 minutes by taxi or auto, costing approximately INR 600 to 800.",
+      "dish": "",
+      "price": "",
+      "fee": "Free",
+      "tip": "Bring a camera to capture the ocean views and golden hour light.",
+      "rating": 4.5,
+      "ratingCount": 20688,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:25 PM",
+      "start": 1105,
+      "dur": 60,
+      "leg": {
+       "km": 35.5,
+       "min": 100
+      },
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa)",
+      "activity": "Check into your premium resort quarters featuring direct beach access, a spa, an outdoor pool, and multiple dining options. Unwind in this luxurious setting after a full day of sightseeing.",
+      "travel": "Cover 35.5 km in about 100 minutes by taxi or auto, costing roughly INR 1800 to 2500.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Relax by the outdoor pool and book a spa treatment for the evening.",
+      "rating": 4.7,
+      "ratingCount": 12808,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "8:45 PM",
+      "start": 1245,
+      "dur": 60,
+      "leg": {
+       "km": 29.5,
+       "min": 80
+      },
+      "en": "Adlem Goi",
+      "name": "Adlem Goi (Adlem Goi)",
+      "activity": "Head to this seafood restaurant for a memorable dinner featuring fresh coastal catches. The relaxed ambiance and quality seafood make it an ideal way to end your day in Goa.",
+      "travel": "Drive 29.5 km in about 80 minutes by taxi or auto, costing approximately INR 1500 to 2000.",
+      "dish": "Non-veg: Grilled prawns, Veg: Goan vegetable stew",
+      "price": "INR 800",
+      "fee": "",
+      "tip": "Make a reservation in advance to secure a good table.",
+      "rating": 4.6,
+      "ratingCount": 8946,
+      "hr": "11 AM–2 AM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Final Day in Goa: Breakfast, Fort and Farewell",
+    "note": "After checking out, begin your return journey to Mumbai. The drive covers roughly 559 km and will take around 10 to 12 hours depending on traffic and your chosen mode of transport.",
+    "cost": "Approx ₹1,200 per person for food and local transport.",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "10:15 AM",
+      "start": 615,
+      "dur": 60,
+      "leg": {
+       "km": 48.0,
+       "min": 135
+      },
+      "en": "The Royal Cafe",
+      "name": "The Royal Cafe (The Royal Cafe)",
+      "activity": "Enjoy a relaxed morning meal at this highly rated spot. It is a great way to start your final day with good food and local hospitality before heading out for some last sightseeing in Goa.",
+      "travel": "From your hotel, cover 48.0 km in about 135 min by taxi or auto.",
+      "dish": "Veg Thali, Chicken Xacuti",
+      "price": "₹400",
+      "fee": "",
+      "tip": "Arrive a few minutes early to secure a good table by the window.",
+      "rating": 4.9,
+      "ratingCount": 996,
+      "hr": "7:30 AM–1:30 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:05 PM",
+      "start": 725,
+      "dur": 105,
+      "leg": {
+       "km": 16.5,
+       "min": 50
+      },
+      "en": "Reis Magos Fort",
+      "name": "Reis Magos Fort (Reis Magos Fort)",
+      "activity": "Explore this restored 16th-century fort which offers sweeping river and sea views alongside a cultural center. It is worth visiting to appreciate the historic architecture and peaceful riverside atmosphere.",
+      "travel": "From the cafe, travel 16.5 km in about 50 min by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate",
+      "tip": "Carry your water bottle and wear comfortable walking shoes for the fort grounds.",
+      "rating": 4.4,
+      "ratingCount": 11477,
+      "hr": "9:30 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:10 PM",
+      "start": 850,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Copperleaf Porvorim",
+      "name": "Copperleaf Porvorim (Copperleaf Porvorim)",
+      "activity": "Have a fine-dining lunch at this popular Goan restaurant known for excellent fish meals and other vegetarian and non-vegetarian fare. It is worth it to enjoy quality local cuisine in a pleasant setting.",
+      "travel": "From the fort, travel 7.0 km in about 20 min by taxi or auto.",
+      "dish": "Fish Recheado, Veg Pulao",
+      "price": "₹600",
+      "fee": "",
+      "tip": "Inform the staff about any food allergies before placing your order.",
+      "rating": 4.5,
+      "ratingCount": 12077,
+      "hr": "11:30 AM–3:30 PM, 7–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:55 PM",
+      "start": 1015,
+      "dur": 30,
+      "leg": {
+       "km": 37.5,
+       "min": 105
+      },
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa)",
+      "activity": "Check out from the premium resort after a relaxing stay featuring dining, a spa, an outdoor pool, and direct beach access. It is worth visiting to enjoy the upscale facilities and comfortable farewell before your journey home.",
+      "travel": "From the restaurant, travel 37.5 km in about 105 min by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Confirm your check-out time with the front desk to avoid any delays.",
+      "rating": 4.7,
+      "ratingCount": 12808,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 35,
+     "lo": 21,
+     "mm": 0
+    },
+    {
+     "hi": 35,
+     "lo": 18,
+     "mm": 0
+    },
+    {
+     "hi": 36,
+     "lo": 18,
+     "mm": 0
+    },
+    {
+     "hi": 33,
+     "lo": 18,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+    "rating": 4.7,
+    "ratingCount": 12808,
+    "address": "Arossim Beach Rd, Arossim, Goa 403712, India",
+    "phone": "+91 832 272 1234",
+    "website": "https://www.marriott.com/en-us/hotels/goilc-itc-grand-goa-a-luxury-collection-resort-and-spa-goa/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj7smhOWgQlOAzfeaUBwK0HNQTWSSzqni4LFZkRgmf8NNMNKu493vGl0bpvvGkXnp96uFNSM2GYUD22jfp8vCQ97EkysT-UBinWZ4_8kG4EX5Blba08P3LfPgayx2mhF8o3AXNATdg5wSs",
+    "type": "Hotel"
+   },
+   {
+    "title": "Taj Exotica Resort & Spa, Goa",
+    "rating": 4.7,
+    "ratingCount": 7830,
+    "address": "Beach Road, Calwaddo, Benaulim, Goa 403716, India",
+    "phone": "+91 832 668 3333",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-exotica-goa?utm_medium=local&utm_source=google&utm_campaign=taj-exotica-goa",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh-8r-ArKxiefyHLuhLpjYO4-bo0Nqnnex09Ckna76hRFzJWNO84dFQilNta-8ggrLi6SGWFqfah7R8m8fLnvI02IarCRhMO1RlB0AhnNeOG2Ogb4NfdvRs0gV0nybSMKjc3VA-m9qmj3Ro",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Hard Rock Hotel Goa",
+    "rating": 4.6,
+    "ratingCount": 15027,
+    "address": "370/14, Bishop Alex Dias Rd, Porba Vaddo, Bardez, Calangute, Goa 403516, India",
+    "phone": "+91 832 674 5555",
+    "website": "https://www.hardrockhotels.com/goa",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhuuzHtzbKipnWtF_JcQUwATNI-oGM8TWuEn3uEPX26LLKVIIaduDVZ_nwpgyeyjlXaa1IKTL6pPO6967CerTu4XGO5dhdfyYU6I_Ba_TavwpZJlIot9_4oHj8JgpiylLdfM_Gg",
+    "type": "Hotel"
+   },
+   {
+    "title": "Grand Hyatt Goa",
+    "rating": 4.6,
+    "ratingCount": 14010,
+    "address": "P.O, Goa University, Aldeia de Goa, Bambolim, Goa 403206, India",
+    "phone": "+91 832 664 1234",
+    "website": "https://www.hyatt.com/grand-hyatt/en-US/goagh-grand-hyatt-goa?src=corp_lclb_google_seo_goagh&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh8taun3NISCbgApVScTjdcQzeCWGybYMOBzLZe8nj8TLPNYqek9YITAd_tmHUmnCOwEvw6u29OYRx_hPXJY9seUQnem7uxOhVQ_LTslAXvYjmnACYSTqwbXrJ0_XDEPSWaOOUv",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Avataara Resort & Spa",
+    "rating": 4.7,
+    "ratingCount": 1080,
+    "address": "Vagator Beach Rd, Vagator, Anjuna, Goa 403509, India",
+    "phone": "+91 95552 00600",
+    "website": "http://www.avataara.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgBZWg7UkLcru8AdRDvBDSRvp2EnNa67XhHx_z2W85G1eKK39aQHFdmqX6EFFwVecwKbaWB-Xi__kKx-NzOJgOTh97t3AIvVpxZqKqPCfid4uGN0CbsayUB8_n64IDpYazdaXfO",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Mumbai To Goa Trains | Book From 40 Trains, Timetable, ...",
+    "https://www.makemytrip.com/railways/mumbai-goa-train-tickets.html"
+   ],
+   [
+    "Mumbai to Goa Trains - 23 Trains Ticket Price, Time Table, ...",
+    "https://www.ixigo.com/by-train-rail/mumbai-to-goa-by-train"
+   ],
+   [
+    "Mumbai to Goa Flights",
+    "https://www.makemytrip.com/flights/mumbai-goa-cheap-airtickets.html"
+   ],
+   [
+    "Mumbai to Goa Flight",
+    "https://www.goibibo.com/flights/mumbai-to-goa-flights/"
+   ],
+   [
+    "Mumbai to Goa Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/mumbai-goa-bus-ticket-booking.html"
+   ],
+   [
+    "Mumbai to Goa Bus – 83+ Buses, Fare Starts @ ₹1100",
+    "https://www.abhibus.com/buses/45/Mumbai-Goa"
+   ],
+   [
+    "Bike Rental in Goa from ₹470/day | Scooty on Rent",
+    "https://gowheelo.com/in/goa/bike-rentals"
+   ],
+   [
+    "Bike Rental in Goa | New Year: Flat 100% Cashback",
+    "https://www.rentrip.in/rent-bike/goa"
+   ],
+   [
+    "Goa in February 2027: Weather, Carnival Dates & 4-Day Plan",
+    "https://suzutravels.com/goa-in-february/?srsltid=AY6E960egIDJ7xmO8Z-udTu7e_WlGxKqWQsIXxUudYLGY82JBv4isdNT"
+   ],
+   [
+    "Goa in February 2027: Carnival, Weather & Where to Stay",
+    "https://stayvilmaris.com/blog/goa-in-february"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Goa (2026)",
+    "https://www.tripadvisor.in/Attractions-g297604-Activities-Goa.html"
+   ],
+   [
+    "North Goa Tour - Full-Day Sightseeing",
+    "https://letsgoa.co.in/activity/ActivityDetails/ActivityPackageDetail/local-and-heritage-in-goa/full-day-sightseeing"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 559
+ }
+}

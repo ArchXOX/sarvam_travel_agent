@@ -1,0 +1,1274 @@
+{
+ "case": "Surat to Manali 6d Gujarati",
+ "version": "v3.0",
+ "at": "2026-12-25T22:02:36",
+ "ok": true,
+ "seconds": 8.9,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 78.6,
+  "repeated_sights": 2,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 2,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Sun Park Boutique & Spa, Prini, Manali\", \"Left Bank, Naggar Rd, Prini, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Storii Urvashi's Retreat\", \"Shanag Road, P.O. Bahang, Manali, Himachal Pradesh 175103, India\", \"\"], [\"The Himalayan\", \"Kullu Valley, Hadimba Temple Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Grand rooms & cottages in a Gothic castle-style hotel with mountain views, dining & an outdoor pool.\"], [\"Hotel Piccadily Manali\", \"Mall Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Laid-back hotel offering a restaurant, a coffee shop & a nightclub, as well as a spa with a pool.\"], [\"Hill River Resort by West Western\", \"Left Bank, near Mall Road, Aleo, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Coral Resort and Spa, Manali\", \"Kullu - Naggar - Manali Road, Shuru Rd, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Woodrock Hotel Manali\", \"Log Huts Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Understated rooms in a relaxed hotel with an outdoor pool, a 24-hour restaurant & a garden.\"], [\"Moustache Select Manali\", \"Naggar, near Shaminala, Highway, Jagatsukh, Manali, Himachal Pradesh 175143, India\", \"Down-to-earth rooms & suites, some with balconies, in a rustic hotel featuring a restaurant.\"], [\"Gautam Cottage Manali\", \"New, near Hotel. Trishul. P o, Disstrict, Village. Alleo, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Wander Thrives Inn (Unit of White Petals Cottage)\", \"V.P.O, Tehsil, Burwa, Manali, Himachal Pradesh 175103, India\", \"\"], [\"Mastiff Xanadu, Manali\", \"Hadimba Temple Rd, next to DPS School, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"The Hosteller Old Manali, Manu Temple\", \"Khasra number 336, near Manu temple, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Olgah Manali\", \"Olgah, Burwa, Manali, Himachal Pradesh 175103, India\", \"\"], [\"Elysian Woods (New Devi Dayar)\", \"Hotel Devidyar, Log Huts Area Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Mountain Top Hotel In Manali\", \"Near, Hadimba Temple Rd, Dhungri Village, Manali, Himachal Pradesh 175131, India\", \"Relaxed hotel featuring a casual restaurant, a game room & a rooftop terrace with mountain views.\"], [\"Evoque Hotels\", \"Sajaanu Ville, Rangri, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Manali Heights\", \"Log Huts Area, Old Manali, Manali, Himachal Pradesh 175131, India\", \"Upmarket mountain hotel offering 3 restaurants & a cafe, plus a gym, saunas & a playground.\"], [\"Sparklyn View Luxe\", \"Down Hill Road, Shuru, Naggar Rd, near Tiaraa, Prini, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Hotel Simi Grand\", \"Post Office-Prini, Village, Shuru Rd, Tehsil, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Hotel Green Park At Mall Road\", \"At Mall Road, Gurudwara Rd, near by Government School, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Storii Urvashi's Retreat\", \"Shanag Road, P.O. Bahang, Manali, Himachal Pradesh 175103, India\", \"\"], [\"The Himalayan\", \"Kullu Valley, Hadimba Temple Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Grand rooms & cottages in a Gothic castle-style hotel with mountain views, dining & an outdoor pool.\"], [\"The Whitestone Resorts\", \"Hamta Road, Prini, Manali, Himachal Pradesh 175143, India\", \"Cozy lodging offering warm quarters with valley views, plus yoga, dining & breakfast.\"], [\"Hotel Piccadily Manali\", \"Mall Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Laid-back hotel offering a restaurant, a coffee shop & a nightclub, as well as a spa with a pool.\"], [\"Hill River Resort by West Western\", \"Left Bank, near Mall Road, Aleo, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Moustache Select Manali\", \"Naggar, near Shaminala, Highway, Jagatsukh, Manali, Himachal Pradesh 175143, India\", \"Down-to-earth rooms & suites, some with balconies, in a rustic hotel featuring a restaurant.\"], [\"Wander Thrives Inn (Unit of White Petals Cottage)\", \"V.P.O, Tehsil, Burwa, Manali, Himachal Pradesh 175103, India\", \"\"], [\"Gautam Cottage Manali\", \"New, near Hotel. Trishul. P o, Disstrict, Village. Alleo, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Woodrock Hotel Manali\", \"Log Huts Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Understated rooms in a relaxed hotel with an outdoor pool, a 24-hour restaurant & a garden.\"], [\"Luxury Planet Resort\", \"Shuru Rd, behind Apple Wood Resort and Spa, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Whistling Pines Resorts and Spa\", \"Naggar Highway,, Village Shuru, Near Shaminala, Manali, Himachal Pradesh 175143, India\", \"Warmly decorated rooms & suites in a sophisticated hotel offering a restaurant & mountain views.\"], [\"Sun Park Resort & Spa, Aleo, Manali\", \"Left Bank, Naggar Rd, Aleo, Manali, Himachal Pradesh 175131, India\", \"Picturesque lodging offering informal rooms & suites, plus mountain views & rooftop dining.\"], [\"Hotel Apple Flower\", \"Clubhouse Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"The Katoch Grand Resort\", \"VPO Burwa, Tehsil Manali, Kullu, Himachal Pradesh 175103, India\", \"Casual rooms & suites with views of the mountains, plus a simple restaurant & a lobby lounge.\"], [\"Elysian Woods (New Devi Dayar)\", \"Hotel Devidyar, Log Huts Area Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Olgah Manali\", \"Olgah, Burwa, Manali, Himachal Pradesh 175103, India\", \"\"], [\"Ashapuri Residency Hotel & Spa - Centrally Heated and Air Conditioned\", \"National Highway 3, Kullu - Naggar - Manali Rd, Prini, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Mastiff Xanadu, Manali\", \"Hadimba Temple Rd, next to DPS School, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Manali Heights\", \"Log Huts Area, Old Manali, Manali, Himachal Pradesh 175131, India\", \"Upmarket mountain hotel offering 3 restaurants & a cafe, plus a gym, saunas & a playground.\"], [\"Royal Nest By Terraa Hotels, Manali\", \"Post Office, Chhiyal Rd, Simsa, Simsa Village, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Cafe 1986\", \"1st Floor, State Bank Of India Building, Mall Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Southern Souls ® Cafe (Pure Vegetarian)\", \"Beside Government Primary School, Hadimba Temple Rd / DPS Road, Near, Hadimba Temple, Siyal, Manali, Himachal Pradesh 175131, India\", \"Eatery amid the mountains serving sustainable dishes in a relaxed outdoor dining space.\"], [\"𝗧𝗵𝗲 𝗟𝗮𝘇𝘆 𝗗𝗼𝗴 Lounge\", \"Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"River views & a western-style pub menu draw travellers to this casual venue with a patio.\"], [\"Madras Cafe\", \"1, 65WQ+9R4 Ram Bagh, Log Huts Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Zam Zam Mediterranean\", \"House No 48, WARD No 6, Down Town Manali, near SBI Bank, Manali, Himachal Pradesh 175131, India\", \"\"], [\"The Johnson's Cafe Hotel & Bar\", \"Circuit House Road, Siyal, Manali, Himachal Pradesh 175131, India\", \"Traveller-friendly resort dining room for global food, chic low lighting and an open air terrace.\"], [\"Johnson Bar & Restaurant\", \"Mall Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Restaurant Romany\", \"Rohtang Road Opposite GSS School Goshal, po, vill, Bahang, Manali, Himachal Pradesh 175103, India\", \"\"], [\"Flydining Manali\", \"755Q+C4, Bashisht, Manali, Himachal Pradesh 175103, India\", \"\"], [\"The Kullu Kitchen\", \"Ground Floor, Left Bank Road, near White Mist Cottage, Prini, Manali, Himachal Pradesh 175143, India\", \"\"], [\"𝗠𝗼𝘂𝗻𝘁 𝗩𝗶𝗲𝘄 𝗡𝗼𝗼𝗱𝗹𝗲𝘀 𝗥𝗲𝘀𝘁𝗮𝘂𝗿𝗮𝗻𝘁 - Rooftop Cafe in Manali\", \"Mall Rd, Model Town, Siyal, Manali, Himachal Pradesh 175131, India\", \"Vibrant open air & inside seating restaurant featuring Japanese, Indian & Italian fare.\"], [\"Fat Plate\", \"Shuru, Kullu - Naggar - Manali Rd, Manali, Himachal Pradesh 175143, India\", \"Rustic, cosy cafe featuring garden seating, plus Indian & European fare with homegrown ingredients.\"], [\"BABUMOSHAI MULTI CUISINE FOOD JOINT\", \"Ground floor, of Chandan Hotel, Gompa Rd, PO, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Basho Mud Huts and Restaurant\", \"On the way, Jogni Waterfall Rd, opposite to Yogashala, Vashist, Bashisht, Himachal Pradesh 175103, India\", \"\"], [\"IL Forno\", \"65WM+84V, Hadimba Temple Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Himalaya views complement the Italian cooking at this rustic 19th-century lodge with its own garden.\"], [\"𝗧𝗵𝗲 𝗵𝗲𝗮𝗹𝘁𝗵𝘆 𝗸𝗶𝘁𝗰𝗵𝗲𝗻 pure veg & vegan restaurant & best juices הקפה הטוב ביותר , 𝐛𝐞𝐬𝐭 𝐑𝐨𝐚𝐬𝐭𝐞𝐝 𝐛𝐞𝐚𝐧𝐬 𝐜𝐨𝐟𝐟𝐞𝐞& magic brownies\", \"Manu Temple Rd, opposite to Government School, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Cafe 1947\", \"Near Nehru Kund, Leh Manali Hwy Vpo Bahang, Dist, Manali, Himachal Pradesh 175103, India\", \"Named for the year India gained independence, this low-key eatery offers Italian fare & cocktails.\"], [\"Foodie Forest\", \"Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Backyard Cafe\", \"Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Spice N Ice (Open Garden Cafe)\", \"Dragon Chowk, Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Backyard Cafe\", \"Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Cafe 1986\", \"1st Floor, State Bank Of India Building, Mall Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Sunshine Cafe\", \"Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Madras Cafe\", \"1, 65WQ+9R4 Ram Bagh, Log Huts Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Southern Souls ® Cafe (Pure Vegetarian)\", \"Beside Government Primary School, Hadimba Temple Rd / DPS Road, Near, Hadimba Temple, Siyal, Manali, Himachal Pradesh 175131, India\", \"Eatery amid the mountains serving sustainable dishes in a relaxed outdoor dining space.\"], [\"Old bridge cafe\", \"Old Manali Rd, near bridge, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"𝗧𝗵𝗲 𝗟𝗮𝘇𝘆 𝗗𝗼𝗴 Lounge\", \"Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"River views & a western-style pub menu draw travellers to this casual venue with a patio.\"], [\"Cafe 1947\", \"Near Nehru Kund, Leh Manali Hwy Vpo Bahang, Dist, Manali, Himachal Pradesh 175103, India\", \"Named for the year India gained independence, this low-key eatery offers Italian fare & cocktails.\"], [\"The Johnson's Cafe Hotel & Bar\", \"Circuit House Road, Siyal, Manali, Himachal Pradesh 175131, India\", \"Traveller-friendly resort dining room for global food, chic low lighting and an open air terrace.\"], [\"Cafe Evergreen Manali\", \"Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"𝗧𝗵𝗲 𝗵𝗲𝗮𝗹𝘁𝗵𝘆 𝗸𝗶𝘁𝗰𝗵𝗲𝗻 pure veg & vegan restaurant & best juices הקפה הטוב ביותר , 𝐛𝐞𝐬𝐭 𝐑𝐨𝐚𝐬𝐭𝐞𝐝 𝐛𝐞𝐚𝐧𝐬 𝐜𝐨𝐟𝐟𝐞𝐞& magic brownies\", \"Manu Temple Rd, opposite to Government School, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Macha's Cafe\", \"Bro's Hostel Rooftop, Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Non Stop Cafe Restaurant(stay)\", \"753G+FQ5, Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Fat Plate\", \"Shuru, Kullu - Naggar - Manali Rd, Manali, Himachal Pradesh 175143, India\", \"Rustic, cosy cafe featuring garden seating, plus Indian & European fare with homegrown ingredients.\"], [\"𝗠𝗼𝘂𝗻𝘁 𝗩𝗶𝗲𝘄 𝗡𝗼𝗼𝗱𝗹𝗲𝘀 𝗥𝗲𝘀𝘁𝗮𝘂𝗿𝗮𝗻𝘁 - Rooftop Cafe in Manali\", \"Mall Rd, Model Town, Siyal, Manali, Himachal Pradesh 175131, India\", \"Vibrant open air & inside seating restaurant featuring Japanese, Indian & Italian fare.\"], [\"Dylan's Toasted & Roasted Coffee House\", \"Old Manali, Manali, Himachal Pradesh 175131, India\", \"Global cuisine in vibrant traveller friendly cafe with graffitied walls.\"], [\"Wabi Cafe\", \"opposite shri harihar hospital, Aleo, Manali, Himachal Pradesh 175131, India\", \"\"], [\"The Organic Bowl | Best Cafe In Manali | Coffee Place |\", \"The Organic Bowl, Leela huts, Clubhouse Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Cafe Del 37\", \"Mani temple Road, Manu Temple Rd, near Govt .School, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Rocky's Cafe\", \"Old Manali, Manali, Himachal Pradesh 175131, India\", \"Traditional housemade dishes are offered in this woodsy place with a terrace & mountain views.\"], [\"Old Manali snow point\", \"65XJ+J2W, Hadimba Temple Path, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Hadimba Devi Temple\", \"Regency Road, Siyal Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"This 1500s Hindu temple built of wood in a cedar forest has intricate carvings & a shrine.\"], [\"Van Vihar National Park\", \"65QQ+JJW, Chichoga Rd, Aleo, Manali, Himachal Pradesh 175131, India\", \"National park in a tree-filled riverfront setting with a variety of animals in natural habitats.\"], [\"Nehru Kund\", \"Bashisht, Himachal Pradesh 175103, India\", \"Visitors can drink at this freshwater spring in a picturesque mountain environment.\"], [\"Kharma valley\", \"7539+W6C, Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Jogini Falls\", \"On water fall way V.P.O.-Vashist 5 km.from, Manali, Himachal Pradesh 175103, India\", \"This picturesque waterfall in a remote, tranquil setting has shrines below it & is sacred to locals.\"], [\"Hadimba Himachal\", \"65XH+4RJ, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Manali View Point\", \"65MP+GW, Nasogi, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Stair to reach Hidimba Devi Temple\", \"65XJ+6V8, Hadimba Temple Path, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Himachal PARDESH\", \"65VQ+7MF, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Mini Switzerland Manali\", \"near Nehru park, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Lama Dugh Trek Start Point\", \"65XG+H26, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Shiv Mahadev Temple\", \"Shiv mahadev temple, Siyal, Manali, Himachal Pradesh 175131, India\", \"Historic Hindu temple dedicated to Lord Shiva & featuring unique wooden architecture.\"], [\"Old Manali View point\", \"Stop 1 on Meadows Trek, Top Meadow, 1, Goshal Rd, Himachal Pradesh 175131, India\", \"\"], [\"Sajla Waterfall\", \"Sajla Waterfall Sajla, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Hadimba Forest Block\", \"65PQ+XC7, Hadimba Temple Path, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Manali wildlife sanctuary\", \"Nasogi, Himachal Pradesh 175131, India\", \"\"], [\"Manali Bazaar\", \"65VQ+HQW, Chandigarh-Mandi, Kullu - Naggar - Manali Rd, Dhungri Village, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Himalayan Igloo\", \"Sethan, Village, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Jogini Fall Full View Point\", \"75GR+F39, Goshal Rd, Old Manali, Manali, Bashisht, Himachal Pradesh 175103, India\", \"\"], [\"Hadimba Devi Temple\", \"Regency Road, Siyal Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"This 1500s Hindu temple built of wood in a cedar forest has intricate carvings & a shrine.\"], [\"Museum of Himachal Culture & Folk Art\", \"Utopia Comlex, Hadimba Temple Rd, near Hadimba Temple, Siyal, Manali, Himachal Pradesh 175131, India\", \"Small museum showcasing Himachal heritage with various traditional objects & building models.\"], [\"Nehru Kund\", \"Bashisht, Himachal Pradesh 175103, India\", \"Visitors can drink at this freshwater spring in a picturesque mountain environment.\"], [\"Jogini Falls\", \"On water fall way V.P.O.-Vashist 5 km.from, Manali, Himachal Pradesh 175103, India\", \"This picturesque waterfall in a remote, tranquil setting has shrines below it & is sacred to locals.\"], [\"Shri Vasishtha Temple, Vashisht Village\", \"near, Manali, Vashist, Himachal Pradesh 175103, India\", \"Elaborate Hindu temple made out of wood, featuring sacred hot spring baths.\"], [\"Shiv Mahadev Temple\", \"Shiv mahadev temple, Siyal, Manali, Himachal Pradesh 175131, India\", \"Historic Hindu temple dedicated to Lord Shiva & featuring unique wooden architecture.\"], [\"Manu Temple, Old Manali\", \"754G+CHG, Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"This historical Hindu temple in a serene setting backdropped by mountains is accessible by foot.\"], [\"Gulaba Viewpoint\", \"859Q+5P8, Manali - Leh Hwy, Kothi, Himachal Pradesh 175103, India\", \"\"], [\"Kharma valley\", \"7539+W6C, Manu Temple Rd, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Stair to reach Hidimba Devi Temple\", \"65XJ+6V8, Hadimba Temple Path, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Old Manali View point\", \"Stop 1 on Meadows Trek, Top Meadow, 1, Goshal Rd, Himachal Pradesh 175131, India\", \"\"], [\"Buddhist Monastery, Manali\", \"65RQ+R63, Gompa Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"Buddhist temple housing historic & cultural exhibits as well as a meditation centre & souvenir shop.\"], [\"Manali View Point\", \"65MP+GW, Nasogi, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Mini Switzerland Manali\", \"near Nehru park, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Manali View Point\", \"756V+4JW, Bashisht, Himachal Pradesh 175103, India\", \"\"], [\"Lazymonk Adventure\", \"Shanag, road, near Club house, opposite Treebo Celebrity hotel, Manali, Himachal Pradesh 175143, India\", \"\"], [\"Van Vihar National Park\", \"65QQ+JJW, Chichoga Rd, Aleo, Manali, Himachal Pradesh 175131, India\", \"National park in a tree-filled riverfront setting with a variety of animals in natural habitats.\"], [\"Manali Snow Point\", \"75GJ+886, Bahang, Bashisht, Himachal Pradesh 175103, India\", \"\"], [\"Old Manali snow point\", \"65XJ+J2W, Hadimba Temple Path, Old Manali, Manali, Himachal Pradesh 175131, India\", \"\"], [\"Explore the Himachal\", \"65RQ+W5X, Gompa Rd, Siyal, Manali, Himachal Pradesh 175131, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Surat to Manali train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Surat to Manali - Multiple Options To Reach By Flight, Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/surat-manali.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › surat-man...\", \"snippet\": \"The recommended way to reach Manali from Surat is by Flight, Bus Via Delhi which would take approximately 15 hours. The fastest way to reach Manali from ...\", \"position\": 1}, {\"title\": \"Surat to Shimla Trains - Book from 4 Trains | Ticket Prices & ...\", \"link\": \"https://www.goibibo.com/trains/surat-to-shimla-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The fastest train from Surat to Shimla is Sampark Kranthi (12217). It departs from Surat at 15:28 and arrives at Shimla at 09:50. It takes only 18h 22m to reach ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 2}, {\"title\": \"Surat to Mavalli Trains - 1 Trains Ticket Price, Time Table, ...\", \"link\": \"https://www.ixigo.com/by-train-rail/surat-to-mavalli-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › surat-to-mavalli...\", \"snippet\": \"Surat to MAVALLI Fastest Train. The fastest train from Surat to MAVALLI is 16335 GIMB NCJ EXP. It takes about 15:44 hours to reach MAVALLI.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 3}, {\"title\": \"Surat to Manāli - 7 ways to travel via train, plane, night bus ...\", \"link\": \"https://www.rome2rio.com/s/Surat/Man%C4%81li\", \"displayedLink\": \"https://www.rome2rio.com › Surat › Manāli\", \"snippet\": \"The best way to get from Surat to Manāli without a car is to train and night bus which takes 29h and costs ₹1,300 - ₹6,500. More details.\", \"position\": 4}, {\"title\": \"Manali tour package from Surat 5 Nights 6 Days by Train\", \"link\": \"https://www.imanali.in/packages/manali-tour-package-from-surat-5-nights-6-days-by-train\", \"displayedLink\": \"https://www.imanali.in › packages › manali-tour-package...\", \"snippet\": \"5 Nights 6 Days Surat to Manali itinerary by Train · Day 01 :: Get train from Surat to Delhi/Chandigarh. · Day 02 :: Get a volvo for Manali. · Day 03 :: A car will ...\", \"rating\": 5, \"ratingCount\": 922, \"position\": 5}, {\"title\": \"सूरत से मनाली आप सिर्फ छह सो बीस रुपये में जा सकते है ...\", \"link\": \"https://www.instagram.com/reel/DJ0xmJUMsqI/?hl=en\", \"displayedLink\": \"15.8K+ likes  ·  1 year ago\", \"snippet\": \"Train Details: - Train Name: Paschim Express - Train Number: 12925 - Starting Station: Surat - Surat Departure: दोपहर 3:52 बजे ...\", \"date\": \"1 year ago\", \"position\": 6}, {\"title\": \"Surat to Manali: Travel Cost, Taxi, Bus & Train - Routes\", \"link\": \"https://www.trypdeals.com/route/surat-to-manali/\", \"displayedLink\": \"https://www.trypdeals.com › Routes\", \"snippet\": \"Plan your trip from Surat to Manali with route details, distance and estimated cost. Check taxi, bus and train fares, travel time and key stops.\", \"position\": 7}, {\"title\": \"SURAT (ST) to NEW DELHI (NDLS) Trains\", \"link\": \"https://www.railyatri.in/surat-to-new-delhi-trains\", \"displayedLink\": \"https://www.railyatri.in › surat-to-new-delhi-trains\", \"snippet\": \"A) The fastest train from Surat to New Delhi is Mumbai Central - New Delhi Rajdhani Express which covers a distance of 1114 Kilometers in approximately 12H 44M ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 8}, {\"title\": \"Enter PNR No.\", \"link\": \"https://www.indianrail.gov.in/enquiry/PNR/PnrEnquiry.html?local\", \"displayedLink\": \"https://www.indianrail.gov.in › PNR › PnrEnquiry › local\", \"snippet\": \"Enter the PNR for your booking below to get the current status. You will find it on the top left corner of the ticket. Enter PNR No.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Surat to Manali flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Surat to Manali Flights\", \"link\": \"https://www.makemytrip.com/flights/surat-manali-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"One-way fares on MakeMyTrip start at ₹ for travel on 28 Dec 2026. Booking 3–5 weeks in advance and choosing midweek departures can help you find lower fares.\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Cheap Flights from Surat to Kullu–Manali - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/routes/stv/kuu/surat-to-kullu%E2%80%93manali.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Gujarat › Surat\", \"snippet\": \"Compare and find cheap flight tickets from Surat (STV) to Kulu (KUU). Book directly with no added fees.\", \"position\": 2}, {\"title\": \"Surat to Manali Flight Ticket Price\", \"link\": \"https://www.facebook.com/fb-answers/surat-to-manali-flight-ticket-price/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › surat-to-man...\", \"snippet\": \"Surat doesn't have a direct airport connection to Manali. The nearest airport ... Duration : 04 Nights / 05 Days Detailed Itinerary :- Day 01 : Delhi ...\", \"position\": 3}, {\"title\": \"Surat to Kullu Flight\", \"link\": \"https://www.goibibo.com/flights/surat-to-kullu-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"Airline frequency, flight duration, and fare may vary from day to day. Goibibo helps you compare all available options for a flight from Surat to Kullu so ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 4}, {\"title\": \"Air India Express Surat to Manali Flight Booking\", \"link\": \"https://www.makemytrip.com/flights/surat-manali-air_india_express-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › flights › surat-manali-air...\", \"snippet\": \"Manali To Delhi Flights. Lowest Fare ₹11,168 · Manali To Jaipur Flights. Lowest Fare ₹4,488 · Manali To Amritsar Flights. Lowest Fare ₹24,390 ...\", \"position\": 5}, {\"title\": \"Surat to Manāli - 7 ways to travel via train, plane, night bus ...\", \"link\": \"https://www.rome2rio.com/s/Surat/Man%C4%81li\", \"displayedLink\": \"https://www.rome2rio.com › Surat › Manāli\", \"snippet\": \"Duration: 6h 5m; When: Every day; Estimated price: ₹12,000–28,000. plane. Flights from Surat to Kangra Airport via Delhi. Ave. Duration: 4h 52m; When: Monday, ...\", \"position\": 6}, {\"title\": \"Cheap Flights from Surat (STV) to Kullu (KUU)\", \"link\": \"https://www.expedia.co.in/lp/flights/stv/kuu/surat-to-kullu\", \"displayedLink\": \"https://www.expedia.co.in › ... › Flights to Bhuntar\", \"snippet\": \"Our flexible Surat to Kullu Manali ticket options cater to your travel preferences, with incredible one-way fares and roundtrip prices . Whether you're ...\", \"position\": 7}, {\"title\": \"Cheap Flights from Kullu–Manali to Surat - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/routes/kuu/stv/kullu%E2%80%93manali-to-surat.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Kullu–Manali\", \"snippet\": \"Compare and find cheap flight tickets from Kulu (KUU) to Surat (STV). Book directly with no added fees.\", \"position\": 8}, {\"title\": \"Surat to Manali Travel Guide | Distance, Route, Train & Flight\", \"link\": \"https://joyvacanza.com/travel-guide/surat-to-manali/\", \"displayedLink\": \"https://joyvacanza.com › Travel Guide\", \"snippet\": \"The reviewed flight-assisted planning time is Estimated 1 hr 45 min - 2 hr 40 min (excludes check-in, layovers and delays), with the airport and last-mile cab ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Surat to Manali bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Surat to Manali - Multiple Options To Reach By Flight, Bus, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/surat-manali.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › surat-man...\", \"snippet\": \"The recommended way to reach Manali from Surat is by Flight, Bus Via Delhi which would take approximately 15 hours. The fastest way to reach Manali from ...\", \"position\": 1}, {\"title\": \"Surat to Manāli - 7 ways to travel via train, plane, night bus ...\", \"link\": \"https://www.rome2rio.com/s/Surat/Man%C4%81li\", \"displayedLink\": \"https://www.rome2rio.com › Surat › Manāli\", \"snippet\": \"The cheapest way to get from Surat to Manāli costs only $40, and the quickest way takes just 9 hours. Find the travel option that best suits you.\", \"position\": 2}, {\"title\": \"Book Bus Ticket to Manali\", \"link\": \"https://www.redbus.in/buses/manali-bus-tickets\", \"displayedLink\": \"https://www.redbus.in › Book Bus Ticket\", \"snippet\": \"Book Bus Ticket to Manali. Distance:548 Km. Duration:11 Hr 30 Min (Approx).\", \"position\": 3}, {\"title\": \"Surat to Manali: Travel Cost, Taxi, Bus & Train - Routes\", \"link\": \"https://www.trypdeals.com/route/surat-to-manali/\", \"displayedLink\": \"https://www.trypdeals.com › Routes\", \"snippet\": \"Surat to Manali ; Car / Taxi. Swift Dzire₹58,543 ; Bus. Non-AC Seater₹1,870 ; Train. Sleeper₹1,050.\", \"position\": 4}, {\"title\": \"Manali to Surat: Distance, Travel Time & Best Route\", \"link\": \"https://www.makemytrip.com/routeplanner/manali-surat-distance.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › manali-su...\", \"snippet\": \"Manali to Surat Distance: The road distance between Manali and Surat is approximately 1950+ km, and the drive usually takes around 39 hours by car or taxi, ...\", \"position\": 5}, {\"title\": \"Surat to Manali 9-Day Volvo Bus Tour: Jaipur, Shimla, Pushkar ...\", \"link\": \"https://www.facebook.com/FOODIEADDICTED/videos/surat-to-manaliyour-dream-journey-begins-on-the-first-ever-volvo-bus-surat-jaipu/608408852047283/\", \"displayedLink\": \"40+ reactions  ·  1 year ago\", \"snippet\": \"He explains in Hindi that traveling from Delhi to Manali by Volvo bus is cheapest during the monsoon season, with fares around ₹450-₹960, and ...\", \"date\": \"1 year ago\", \"position\": 6}, {\"title\": \"Bus Services from Udhna, Surat to Manali\", \"link\": \"https://www.justdial.com/Surat/Bus-Services-For-Manali-in-Udhna/nct-10061258\", \"displayedLink\": \"https://www.justdial.com › ... › 9+ Listings\", \"snippet\": \"Several bus operators in Manali offer comfortable services connecting these two vibrant cities. The journey typically takes around 12-14 hours, depending on ...\", \"position\": 7}, {\"title\": \"Distance Between Surat to Manali Is 1722 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-surat-to-manali.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Surat to Manali by Road is, 1722 Kms ; Distance between Surat to Manali by Flight is, 1304 Kms ; Travel Time from Surat to Manali by Road is, 28: ...\", \"position\": 8}, {\"title\": \"Book Surat To Manali Cabs @ 30685 | Upto Rs. ...\", \"link\": \"https://www.goibibo.com/cars/surat-to-manali-cabs/\", \"displayedLink\": \"https://www.goibibo.com › Cab Booking\", \"snippet\": \"With a minimum fare of 61370 and maximum fare of 83980 on round trip, your journey will be quite affordable. Surat to Manali Journey Time and Duration. The ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Manali local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Manali Taxi & Cab Service 2026 | Fare List & 4x4 Rates\", \"link\": \"https://www.travelhimalayas.in/transportation/taxi-rental/285-manali-local-taxi-rates-season.html\", \"displayedLink\": \"https://www.travelhimalayas.in › ... › Taxi Rental\", \"snippet\": \"A Manali taxi costs ₹1,500–₹1,800 for half-day local sightseeing, ₹2,000–₹2,500 for Solang Valley and ₹3,000–₹4,500 for Rohtang Pass with ...\", \"date\": \"4 days ago\", \"position\": 1}, {\"title\": \"Manali Local Transport: Taxi, Bike Rental & Bus Guide\", \"link\": \"https://therouteatlas.com/manali-local-transport-taxi-bike-rental-bus-guide/\", \"displayedLink\": \"https://therouteatlas.com › Local Transportation\", \"snippet\": \"Local sightseeing taxi fare: around ₹1,300 to ₹4,500, depending on the car … around ₹500 to ₹800 per day. Himalayan-class bikes: around ₹1,500 ...\", \"date\": \"23 Oct 2026\", \"position\": 2}, {\"title\": \"Manali Rentals: Bike & Car Rental in Manali from ₹500\", \"link\": \"https://manalirentals.in/\", \"displayedLink\": \"https://manalirentals.in\", \"snippet\": \"₹1,000–₹2,000 refundable depositLocal rides: ₹1,000 for scooty, ₹2,000 for bikes. Spiti, Leh and Zanskar trips need ₹10,000 per bike.. Free delivery ...\", \"position\": 3}, {\"title\": \"Taxi Services In Manali Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/manali-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Manali Rental Cabs Prices ; SEDAN, Dzire, Etios or similar, ₹13 ; SUV, Xylo, Ertiga or similar, ₹35 ; PRIME SEDAN, Etios, Amaze or similar, ₹38.5 ; PRIME SUV ...\", \"rating\": 4.5, \"ratingCount\": 41680, \"position\": 4}, {\"title\": \"Avoid High Charges Taxi in Manali||Save Money\", \"link\": \"https://www.youtube.com/watch?v=dhi0UUY-VXI\", \"displayedLink\": \"1.6K+ views  ·  9 months ago\", \"snippet\": \"In this video, I will show you how to rent a bike or scooty in Manali and share all the important details every traveler should know. Cheap ...\", \"date\": \"9 months ago\", \"position\": 5}, {\"title\": \"Bike Taxi in Manali — fares from ₹95 | Local Taxi\", \"link\": \"https://localtaxi.in/bike-taxi-in-manali/\", \"displayedLink\": \"https://localtaxi.in › India › Himachal Pradesh › Manali\", \"snippet\": \"Book a bike taxi in Manali: ₹80 base + ₹15/km, minimum ₹95. no bargaining. Base fare ₹80 plus ₹15 per km, with a minimum of ₹95. Rides between ...\", \"date\": \"15 Dec 2026\", \"position\": 6}, {\"title\": \"Bike Rental Manali | New Year: Flat 100% Cashback\", \"link\": \"https://www.rentrip.in/rent-bike/manali\", \"displayedLink\": \"https://www.rentrip.in › rent-bike › manali\", \"snippet\": \"Expected daily rental range: Commuter bikes: ₹700 to ₹1,200 Standard cruisers: ₹1,200 to ₹2,000 Premium bikes: ₹1,800 to ₹3,000 Adventure and touring bikes: ₹2 ...\", \"rating\": 4.8, \"ratingCount\": 15966, \"position\": 7}, {\"title\": \"Bike and Scooty Rental in Manali 2026: Full Guide\", \"link\": \"https://travelcoffee.in/blog/bike-and-scooty-rental-in-manali\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"expect roughly ₹500 to ₹800 per day as a working 2026 market range. For ordinary local motorcycle rentals, deposits often sit around ₹2,000 to ...\", \"date\": \"23 Sept 2026\", \"position\": 8}, {\"title\": \"Manali Taxi Union Fare List 2026\", \"link\": \"https://www.manaliworldtravel.com/manali-taxi-union-rate-list.php\", \"displayedLink\": \"https://www.manaliworldtravel.com › manali-taxi-union-...\", \"snippet\": \"1. Manali Local Sightseeing Taxi Fare ; SUV Luxury, ₹2999, 7+1 ; Sedan Highest Booking, ₹2199, 4+1 ; Hatchback, ₹1999, 4+1 ; 4X4, Tempo, Contact us, 4+1 ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Manali festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Manali in March 2027: Snow, Weather and What's Open\", \"link\": \"https://suzutravels.com/manali-in-march/?srsltid=AY6E961iGUKMv26zZH1Nw5rHqDcfM0CJHm4DdArZ84gZnKPAhZXcwJ-6\", \"displayedLink\": \"https://suzutravels.com › Himachal\", \"snippet\": \"Manali in March is the changeover month. normals give 17°C days and 3°C nights; Manali: 17.1°C days, 3.3°C nights, 154.9 mm of rain and snow ...\", \"date\": \"30 Oct 2026\", \"position\": 1}, {\"title\": \"Best Time to Visit Manali (2026–2027): Snowfall Months ...\", \"link\": \"https://awarabanjara.in/postcards/best-time-to-visit-manali\", \"displayedLink\": \"https://awarabanjara.in › Postcards\", \"snippet\": \"The best time to visit Manali is March to June for pleasant weather, A late snow spell in March is not unusual. 6°C to 21°C)\", \"date\": \"25 Nov 2026\", \"position\": 2}, {\"title\": \"Best Time and Season to Visit Manali in 2027\", \"link\": \"https://www.thrillophilia.com/best-time-to-visit-manali\", \"displayedLink\": \"https://www.thrillophilia.com › ... › Manali\", \"snippet\": \"... Manali is the summer season ranging from March to June. The summers here are pleasant throughout the day and night. But if you are a devotee of some snow ...\", \"position\": 3}, {\"title\": \"Best Time to Visit Manali 2027: Month-by-Month Guide\", \"link\": \"https://travelcoffee.in/blog/best-time-to-visit-manali\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"Manali in March The transition month. Snow starts pulling back from the lower areas while the high points still hold it. Weather turns pleasant ...\", \"date\": \"7 Aug 2026\", \"position\": 4}, {\"title\": \"172001, Himachal Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/172001/172001/march-weather/545269_pc?year=2027\", \"displayedLink\": \"https://www.accuweather.com › march-weather › year=...\", \"snippet\": \"March 2027 forecast shows daily high temperatures ranging from 54° to 67°, with overnight lows between 37° and 47°. The average high for March is 59° with an ...\", \"position\": 5}, {\"title\": \"Weather in Manali in March 2027\", \"link\": \"https://www.meteospace.in/en/ind/bez-regiona/manali/march-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Manali\", \"snippet\": \"The highest temperature in Manali in March 2027 is +7°C, The average temperature in Manali in March 2027 is +3°C during the day and -6°C at night.\", \"position\": 6}, {\"title\": \"MANALI CLIMATOLOGICAL TABLE\", \"link\": \"https://mausam.imd.gov.in/shimla/mcdata/manali_mar.pdf\", \"displayedLink\": \"https://mausam.imd.gov.in › mcdata › manali_mar\", \"snippet\": \"MANALI. EXTREME WEATHER EVENTS IN THE MONTH OF. MARCH. Year. Temperature( o. C). Rainfall (mm). Highest. Maximum(Date). Lowest. Minimum(Date). 24 Hours Highest.\", \"position\": 7}, {\"title\": \"Manali in March, April & May: Worth Visiting?\", \"link\": \"https://www.escape2explore.com/blog/tours/manali-in-march/1082\", \"displayedLink\": \"https://www.escape2explore.com › Blogs\", \"snippet\": \"March has a bit of winter and spring; Here's all the information regarding the weather, sightseeing, snow, activities, and travel tips. you could be skiing or ...\", \"position\": 8}, {\"title\": \"Best Time to Visit in Manali | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/manali/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Manali\", \"snippet\": \"The temperatures usually range between 15 to 30 degrees Celsius, with days being warmer and nights pleasantly cool. These months are perfect for adventure ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Manali attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Manali, Kullu Manali | Timings, Entry Fee, Travel Guide ...\", \"link\": \"https://www.travelladda.com/place/manali-2494\", \"displayedLink\": \"https://www.travelladda.com › Kullu Manali\", \"snippet\": \"Open: Throughout the year Different attractions may have separate timings depending on weather conditions. Entry Fee: Free for town sightseeing (Some adventure ...\", \"position\": 1}, {\"title\": \"Untitled\", \"link\": \"https://tourism.gov.in/node/5213\", \"displayedLink\": \"https://tourism.gov.in › node\", \"snippet\": \"/node/5213.\", \"position\": 2}, {\"title\": \"Old Manali - Manali | Timings, Entry Fee, Best Time To Visit\", \"link\": \"https://traveleva.in/kasol-d30/old-manali-a1607?srsltid=AY6E9619t3OjLfOQpridmTDrMVQlnowXzva4d9U8SpbdBHXAQ8YJdc0g\", \"displayedLink\": \"https://traveleva.in › kasol-d30 › old-manali-a1607\", \"snippet\": \"Sightseeing Closing Days: Open all days Suitable for: Old People, Young People, Ladies, Children Timings: 06:00-18:00 Time Required: 2 Best Time to Visit: All ...\", \"position\": 3}, {\"title\": \"Untitled\", \"link\": \"https://tourism.gov.in/node/789\", \"displayedLink\": \"https://tourism.gov.in › node\", \"snippet\": \"/node/789.\", \"position\": 4}, {\"title\": \"Old Manali\", \"link\": \"https://traveleva.in/manali-d01J9MCNCNKCP0BRV17E58S02FD/old-manali-a1607?srsltid=AY6E960WZOnZm0rWetfEqnEPhOQbbXOX0nIMbZnJwSOv3427iIcYQVmo\", \"displayedLink\": \"https://traveleva.in › old-manali-a1607\", \"snippet\": \"Sightseeing Closing Days: Open all days Suitable for: Old People, Young People, Ladies, Children Timings: 06:00-18:00 Time Required: 2 Best Time to Visit: All ...\", \"position\": 5}, {\"title\": \"Untitled\", \"link\": \"https://tourism.gov.in/node/1476\", \"displayedLink\": \"https://tourism.gov.in › node\", \"snippet\": \"/node/1476\", \"position\": 6}, {\"title\": \"Untitled\", \"link\": \"https://tourism.gov.in/node/737\", \"displayedLink\": \"https://tourism.gov.in › node\", \"snippet\": \"/node/737\", \"position\": 7}, {\"title\": \"Untitled\", \"link\": \"https://www.tourism.gov.in/node/2446\", \"displayedLink\": \"https://www.tourism.gov.in › node\", \"snippet\": \"/node/2446\", \"position\": 8}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Gujarat",
+   "city": "Surat",
+   "dest": "Manali",
+   "lang": "Gujarati",
+   "d1": "2027-03-15",
+   "d2": "2027-03-20",
+   "n": 6,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "સુરતથી મનાલી પ્રવાસ",
+   "summary": "આ 6 દિવસનો પ્રવાસ સુરતથી મનાલી સુધીનો છે. તમે હિમાચલ પ્રદેશની સુંદરતા અને પ્રકૃતિનો આનંદ માણી શકશો. આ પ્રવાસમાં વિવિધ મંદિરો, ધોધ અને viewpoints ની મુલાકાત લેવામાં આવશે. આ પ્રવાસ પરિવાર કે મિત્રો સાથે કરવા માટે ખૂબ જ સારો છે.",
+   "why_visit": "મનાલી માર્ચ મહિનામાં સુંદર હોય છે જ્યાં બરફ પીગળવાની શરૂઆત થાય છે. અહીંના પહાડો, મંદિરો અને ધોધ પ્રવાસીઓને આકર્ષે છે. તમે પ્રકૃતિની શાંતિ અને રોમાંચક અનુભવ અહીં મેળવી શકો છો.",
+   "weather": "મનાલીમાં માર્ચ મહિનામાં દિવસનું તાપમાન 0 થી 15°C અને રાત્રે 3 થી 8°C ની આસપાસ રહે છે. છેલ્લા વર્ષના આંકડા મુજબ 28mm થી 53.9mm જેટલો વરસાદ થયો હતો. ઠંડીથી બચવા માટે ગરમ કપડાં પહેરવા જરૂરી છે.",
+   "packing": [
+    "ઠંડીથી બચવા માટે ગરમ જેકેટ અને સ્વેટર",
+    "વરસાદથી બચવા માટે વોટરપ્રૂફ જેકેટ અને છત્રી",
+    "ચાલવા માટે આરામદાયક ટ્રેકિંગ શૂઝ",
+    "શિયાળા માટે થર્મલ ઇનરવેર અને મોજાં",
+    "સૂર્યથી બચવા માટે સનગ્લાસ અને ટોપી",
+    "દવાઓ અને પર્સનલ કેરનો સામાન",
+    "પાણીની બોટલ અને નાસ્તો"
+   ],
+   "getting_there": [
+    {
+     "mode": "flight",
+     "option": "flight",
+     "from": "સુરત",
+     "to": "કાંગડા એરપોર્ટ",
+     "duration": "5 કલાક",
+     "fare": 12000,
+     "how": "સૌપ્રથમ સુરતથી દિલ્હી જવા માટે ફ્લાઇટ લો. ત્યારબાદ દિલ્હીથી કાંગડા એરપોર્ટ માટે બીજી ફ્લાઇટ પકડો. એરપોર્ટ પરથી બહાર આવીને પ્રીપેઇડ ટેક્સી કે શેરિંગ કેબ બુક કરો અને મનાલી પહોંચી જાઓ."
+    },
+    {
+     "mode": "train",
+     "option": "train",
+     "from": "સુરત",
+     "to": "ચંદીગઢ",
+     "duration": "18 કલાક",
+     "fare": 2000,
+     "how": "સૌપ્રથમ સુરતથી ચંદીગઢ સુધીની ટ્રેન લો. ટ્રેન સ્ટેશન પર ઉતરીને બહાર આવો અને ત્યાંથી મનાલી માટે વોલ્વો બસ કે ટેક્સી બુક કરો. આ રોડ મુસાફરીમાં લગભગ 12 થી 14 કલાકનો સમય લાગશે."
+    }
+   ],
+   "recommended_mode": "ફ્લાઇટ દ્વારા જવું સૌથી સારું રહેશે કારણ કે તે સમય બચાવે છે. સુરતથી કાંગડા એરપોર્ટની ફ્લાઇટ ઝડપી છે અને ત્યારબાદ રોડ મુસાફરી ટૂંકી રહે છે, જેથી તમે ઝડપથી પ્રવાસ શરૂ કરી શકો.",
+   "return_trip": "પરત ફરવા માટે તમે ટ્રેન કે બસ દ્વારા સુરત પાછા આવી શકો છો. ટ્રેન દ્વારા ચંદીગઢ થઈને દિલ્હી અને ત્યાંથી આગળનો રસ્તો લેવાય છે. રોડ મુસાફરી લાંબી હોવાથી આરામદાયક મુસાફરી માટે વોલ્વો બસ પસંદ કરવી સારી રહેશે.",
+   "hotel_reason": "સન પાર્ક બુટિક એન્ડ સ્પા (Sun Park Boutique & Spa) મનાલીના પ્રિની વિસ્તારમાં આવેલું છે. તેની રેટિંગ 4.9 છે અને તે શાંત વાતાવરણ પૂરું પાડે છે. અહીં સ્પા અને સારી સુવિધાઓ મળવાથી પ્રવાસ પછી આરામ મળે છે.",
+   "local_transport": [
+    {
+     "mode": "taxi",
+     "best_for": "સ્થાનિક સ્થળોની મુલાકાત માટે",
+     "cost": 1500
+    },
+    {
+     "mode": "bike",
+     "best_for": "આસપાસ ફરવા માટે",
+     "cost": 1000
+    },
+    {
+     "mode": "bus",
+     "best_for": "બજાર સુધી જવા માટે",
+     "cost": 50
+    }
+   ],
+   "costs": [
+    {
+     "item": "પ્રવાસ બંને બાજુ",
+     "amount": 14000
+    },
+    {
+     "item": "રહેઠાણ",
+     "amount": 8000
+    },
+    {
+     "item": "ખોરાક",
+     "amount": 4000
+    },
+    {
+     "item": "સ્થાનિક પરિવહન",
+     "amount": 3000
+    },
+    {
+     "item": "પ્રવેશ ફી",
+     "amount": 500
+    }
+   ],
+   "festivals": "માર્ચ મહિનામાં મનાલીમાં પ્રવાસીઓની ભીડ વધે છે. અહીં સ્થાનિક સંસ્કૃતિ અને ઉત્સવો જોવા મળે છે. જોકે કોઈ મોટો તહેવાર ન હોય તો પણ પહાડી વાતાવરણનો આનંદ માણવા માટે આ સમય ઉત્તમ છે.",
+   "tips": [
+    "મનાલીમાં ટેક્સીના ભાડા અગાઉથી નક્કી કરી લેવું જેથી વધારે ચાર્જ ન લાગે.",
+    "રોહતાંગ પાસ જેવા ઊંચાઈવાળા વિસ્તારોમાં જવા માટે સ્થાનિક પરમિટ અગાઉથી લેવી.",
+    "માર્ચમાં વરસાદ અને બરફ પડી શકે છે તેથી વોટરપ્રૂફ બેગ સાથે રાખવી.",
+    "સન પાર્ક બુટિક એન્ડ સ્પા (Sun Park Boutique & Spa) માં વહેલી બુકિંગ કરાવવી કારણ કે માર્ચમાં રૂમ ઝડપથી બુક થઈ જાય છે.",
+    "સ્થાનિક બજારમાં ખરીદી કરવા માટે રોકડ રકમ સાથે રાખવી કારણ કે ત્યાં કાર્ડ સુવિધા મર્યાદિત હોઈ શકે છે.",
+    "હિમાલયન ઇગ્નૂ અને જોગિની ધોધ જેવા સ્થળોએ ટ્રેકિંગ માટે સારા શૂઝ પહેરવા."
+   ]
+  },
+  "days": [
+   {
+    "title": "મનાળીમાં આગમન અને આસપાસની મુલાકાત",
+    "note": "આજે મનાળીમાં તમારું સ્વાગત છે. સાંજે સ્થાનિક વાતાવરણનો આનંદ માણો અને રાત્રિભોજન પછી હોટેલમાં આરામ કરો.",
+    "cost": "₹2500 થી ₹3500",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Sun Park Boutique & Spa, Prini, Manali",
+      "name": "સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિની, મનાળી (Sun Park Boutique & Spa, Prini, Manali)",
+      "activity": "આ સુંદર રિસોર્ટ હોટેલમાં ચેક ઇન કરો અને આરામ કરો. અહીંની સુવિધાઓ ખૂબ જ સરસ છે અને સમીક્ષાઓ પણ ઉત્તમ છે, જે તમારી લાંબી મુસાફરી પછી તાજગી આપવા માટે યોગ્ય છે.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "રિસોર્ટના બગીચામાં શાંતિથી સમય વિતાવો અને સ્ટાફની સેવાનો આનંદ માણો.",
+      "rating": 4.9,
+      "ratingCount": 2630,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Wabi Cafe",
+      "name": "વાબી કાફે (Wabi Cafe)",
+      "activity": "અહીં સ્વાદિષ્ટ ભોજનની મજા માણો. આ કાફે તેની શાનદાર વાનગીઓ અને શાંત વાતાવરણ માટે જાણીતું છે, જે લંચ માટે એક ઉત્તમ સ્થળ છે.",
+      "travel": "હોટેલથી 1.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા.",
+      "dish": "વેજ પાસ્તા, નૂડલ્સ",
+      "price": "₹300 થી ₹500",
+      "fee": "",
+      "tip": "અહીંની કોફી અને પાસ્તા ખૂબ જ લોકપ્રિય છે, તેથી વહેલા ઓર્ડર આપવો સારો રહેશે.",
+      "rating": 4.9,
+      "ratingCount": 1197,
+      "hr": "12–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:35 PM",
+      "start": 875,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Manali View Point",
+      "name": "મનાળી વ્યૂ પોઇન્ટ (Manali View Point)",
+      "activity": "આ સુંદર વ્યૂ પોઇન્ટ પરથી પર્વતો અને ખીણોનો નજારો જુઓ. પ્રકૃતિ પ્રેમીઓ માટે આ સ્થળ ખૂબ જ આકર્ષક છે અને ફોટોગ્રાફી માટે ઉત્તમ છે.",
+      "travel": "કાફેથી 1.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા.",
+      "dish": "",
+      "price": "",
+      "fee": "મફત (Free)",
+      "tip": "સાંજ પડતા પહેલાં અહીંથી સૂર્યાસ્તનો સુંદર નજારો જોવાની મજા લો.",
+      "rating": 4.6,
+      "ratingCount": 90,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:50 PM",
+      "start": 950,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Old Manali View point",
+      "name": "ઓલ્ડ મનાળી વ્યૂ પોઇન્ટ (Old Manali View point)",
+      "activity": "ઓલ્ડ મનાળી વિસ્તારની મુલાકાત લો અને સ્થાનિક સંસ્કૃતિનો અનુભવ કરો. આ સ્થળ શાંતિ અને પ્રકૃતિના સૌંદર્ય માટે જાણીતું છે, જે મુલાકાત લેવા જેવું છે.",
+      "travel": "વ્યૂ પોઇન્ટથી 5.0 કિમી, લગભગ 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા.",
+      "dish": "",
+      "price": "",
+      "fee": "મફત (Free)",
+      "tip": "અહીં સ્થાનિક લોકોની જીવનશૈલી જુઓ અને આસપાસના નાના દુકાનોમાં ફરવાનું ચૂકશો નહીં.",
+      "rating": 4.6,
+      "ratingCount": 50,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:10 PM",
+      "start": 1030,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Sun Park Boutique & Spa, Prini, Manali",
+      "name": "સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિની, મનાળી (Sun Park Boutique & Spa, Prini, Manali)",
+      "activity": "હોટેલ પર પાછા ફરીને થોડો આરામ કરો. સ્પામાં મસાજ કરાવીને થાક દૂર કરો અને આગામી સાંજની તૈયારી કરો.",
+      "travel": "ઓલ્ડ મનાળીથી 7.0 કિમી, લગભગ 20 મિનિટ ટેક્સી અથવા ઓટો દ્વારા.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "આરામ કરવા માટે થોડો સમય કાઢો અને હોટેલની સુવિધાઓનો લાભ લો.",
+      "rating": 4.9,
+      "ratingCount": 2630,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "The Kullu Kitchen",
+      "name": "ધ કુલ્લુ કિચન (The Kullu Kitchen)",
+      "activity": "રાત્રિભોજન માટે આ પ્રખ્યાત રેસ્ટોરન્ટમાં જાઓ. અહીં સ્થાનિક અને આંતરરાષ્ટ્રીય વાનગીઓ પીરસવામાં આવે છે, જે તમારી સફરની યાદગાર સાંજ બનાવશે.",
+      "travel": "હોટેલથી 0.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા.",
+      "dish": "કુલ્લુ દાળ, સિદ્ધ મટન",
+      "price": "₹400 થી ₹700",
+      "fee": "",
+      "tip": "અહીંની સ્થાનિક વાનગીઓ ખાસ કરીને મટન અને દાળ ખૂબ જ સ્વાદિષ્ટ હોય છે.",
+      "rating": 4.9,
+      "ratingCount": 607,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "માનાલીમાં પ્રકૃતિ અને શાંતિનો દિવસ",
+    "note": "આજે તમે પ્રકૃતિના સુંદર સ્થળોની મુલાકાત લીધી. સાંજે આરામ કર્યા પછી રાત્રિભોજનનો આનંદ માણો. આવતીકાલે વધુ સાહસિક સ્થળોની મુલાકાત લેવાશે.",
+    "cost": "આશરે ₹1500 થી ₹2000 પ્રતિ વ્યક્તિ",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Madras Cafe",
+      "name": "મદ્રાઝ કાફે (Madras Cafe)",
+      "activity": "અહીં તમે સવારનું નાસ્તો કરી શકો છો. આ રેસ્ટોરન્ટનો માહોલ ખૂબ જ સારો છે અને સ્થાનિક લોકો તેને પસંદ કરે છે. તાજા ખોરાકનો આનંદ માણવા માટે આ એક ઉત્તમ સ્થળ છે.",
+      "travel": "હોટેલથી 4.0 કિમી, 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "ઇડલી અને ફિલ્ટર કોફી",
+      "price": "₹150",
+      "fee": "",
+      "tip": "સવારના સમયે અહીં ભીડ ઓછી હોય છે, તેથી શાંતિથી બેસીને નાસ્તાની મજા લો.",
+      "rating": 4.7,
+      "ratingCount": 2831,
+      "hr": "7 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Himalayan Igloo",
+      "name": "હિમાલયન ઇગલુ (Himalayan Igloo)",
+      "activity": "આ પ્રવાસી આકર્ષણ જોવા જેવું છે કારણ કે અહીં બરફનું અદભુત દૃશ્ય જોવા મળે છે. સ્થાનિક સંસ્કૃતિ અને શિયાળાનો અનુભવ કરવા માટે આ સ્થળ ખૂબ જ લોકપ્રિય છે.",
+      "travel": "કાફેથી 5.0 કિમી, 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "કોઈ પ્રવેશ ફી નથી.",
+      "tip": "બરફમાં ફોટા પાડવા માટે સારો સમય છે, ગરમ કપડાં પહેરવાનું ભૂલશો નહીં.",
+      "rating": 4.5,
+      "ratingCount": 199,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:55 AM",
+      "start": 655,
+      "dur": 80,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Jogini Falls",
+      "name": "જોગિની ધોધ (Jogini Falls)",
+      "activity": "આ સુંદર ધોધ એક શાંત અને દૂરના સ્થળે આવેલો છે. નીચે મંદિરો આવેલા છે અને તે સ્થાનિક લોકો માટે પવિત્ર છે. પ્રકૃતિ પ્રેમીઓ માટે આ સ્થળ ખૂબ જ ખાસ છે.",
+      "travel": "ઇગલુથી 8.0 કિમી, 25 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹150 થી ₹250.",
+      "dish": "",
+      "price": "",
+      "fee": "કોઈ પ્રવેશ ફી નથી.",
+      "tip": "ધોધ પાસે ચાલવા માટે સારા શૂઝ પહેરો અને પાણીમાં પડવાથી બચો.",
+      "rating": 4.6,
+      "ratingCount": 10971,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Southern Souls ® Cafe (Pure Vegetarian)",
+      "name": "સધર્ન સોલ્સ ® કાફે (Southern Souls ® Cafe)",
+      "activity": "આ દક્ષિણ ભારતીય રેસ્ટોરન્ટ પર્વતોની વચ્ચે આવેલી છે. અહીં બહાર ખુલ્લી જગ્યામાં બેસીને ભોજન કરવાની મજા આવે છે. ટકાઉ અને સ્વાદિષ્ટ વાનગીઓ માટે આ જગ્યા જાણીતી છે.",
+      "travel": "ધોધથી 5.0 કિમી, 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "ડોસા અને ફિલ્ટર કોફી",
+      "price": "₹300",
+      "fee": "",
+      "tip": "બહાર બેસીને ભોજન કરવાની વ્યવસ્થા છે, તેથી હવામાનનો આનંદ માણો.",
+      "rating": 4.9,
+      "ratingCount": 2185,
+      "hr": "10 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:05 PM",
+      "start": 845,
+      "dur": 80,
+      "leg": {
+       "km": 12.5,
+       "min": 35
+      },
+      "en": "Sajla Waterfall",
+      "name": "સજલા ધોધ (Sajla Waterfall)",
+      "activity": "આ બીજો સુંદર ધોધ છે જે પ્રકૃતિ પ્રેમીઓ માટે આકર્ષણનું કેન્દ્ર છે. અહીંનું દૃશ્ય ખૂબ જ મનોહર છે અને આસપાસનું વાતાવરણ શાંત છે. સ્થાનિક લોકો પણ આ સ્થળને ખૂબ પસંદ કરે છે.",
+      "travel": "કાફેથી 12.5 કિમી, 35 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹200 થી ₹300.",
+      "dish": "",
+      "price": "",
+      "fee": "કોઈ પ્રવેશ ફી નથી.",
+      "tip": "ધોધ પાસે જવા માટે રસ્તો થોડો કઠિન હોઈ શકે છે, સાવચેતી રાખવી.",
+      "rating": 4.7,
+      "ratingCount": 1150,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:35 PM",
+      "start": 995,
+      "dur": 60,
+      "leg": {
+       "km": 24.0,
+       "min": 70
+      },
+      "en": "Gulaba Viewpoint",
+      "name": "ગુલાબા વ્યૂપોઇન્ટ (Gulaba Viewpoint)",
+      "activity": "આ વ્યૂપોઇન્ટ પરથી પર્વતો અને બરફનું અદભુત દૃશ્ય જોવા મળે છે. અહીંનું વાતાવરણ ખૂબ જ શાંત છે અને સાંજના સમયે સૂર્યાસ્ત જોવાની મજા આવે છે. પ્રવાસીઓ માટે આ એક યાદગાર સ્થળ છે.",
+      "travel": "ધોધથી 24.0 કિમી, 70 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹300 થી ₹450.",
+      "dish": "",
+      "price": "",
+      "fee": "કોઈ પ્રવેશ ફી નથી.",
+      "tip": "અહીં પવન ખૂબ જ ઝડપી હોઈ શકે છે, તેથી ગરમ કપડાં સાથે રાખો.",
+      "rating": 4.5,
+      "ratingCount": 3638,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:20 PM",
+      "start": 1100,
+      "dur": 60,
+      "leg": {
+       "km": 16.0,
+       "min": 45
+      },
+      "en": "Sun Park Boutique & Spa, Prini, Manali",
+      "name": "સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિની, માનાલી (Sun Park Boutique & Spa, Prini, Manali)",
+      "activity": "અહીં તમે આરામ કરી શકો છો અને સ્પાની મજા માણી શકો છો. આ રિસોર્ટનો માહોલ ખૂબ જ શાંત છે અને દિવસભરની મુસાફરી પછી આરામ કરવા માટે ઉત્તમ છે. સ્થાનિક લોકો પણ અહીં આવવાનું પસંદ કરે છે.",
+      "travel": "વ્યૂપોઇન્ટથી 16.0 કિમી, 45 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹250 થી ₹350.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ચેક ઇન કર્યા પછી સ્પા બુક કરાવી શકો છો, અગાઉથી જાણ કરવી સારી રહેશે.",
+      "rating": 4.9,
+      "ratingCount": 2630,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:40 PM",
+      "start": 1180,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Old bridge cafe",
+      "name": "ઓલ્ડ બ્રિજ કાફે (Old bridge cafe)",
+      "activity": "રાત્રિભોજન માટે આ કાફે ખૂબ જ સારો વિકલ્પ છે. અહીંનો માહોલ હૂંફાળો છે અને સ્થાનિક વાનગીઓ પીરસવામાં આવે છે. દિવસભરની મુસાફરી પછી પરિવાર સાથે ભોજન કરવા માટે આ સ્થળ ઉત્તમ છે.",
+      "travel": "રિસોર્ટથી 5.5 કિમી, 20 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "મોમોસ અને થુક્પા",
+      "price": "₹400",
+      "fee": "",
+      "tip": "રાત્રિભોજન માટે અગાઉથી ટેબલ બુક કરાવવું સારું રહેશે.",
+      "rating": 4.9,
+      "ratingCount": 734,
+      "hr": "9 AM–2 AM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "મનਾਲੀમાં સ્થાનિક દર્શન",
+    "note": "આ સાંજે તમે સ્પામાં આરામ કરી શકો છો અને રાત્રે હેલ્ધી કિચનમાં શાકાહારી ભોજનનો આનંદ માણી શકો છો. હવામાન ઠંડુ હોવાથી ગરમ કપડાં પહેરવાનું ભૂલતા નહીં.",
+    "cost": "આશરે ₹2500 થી ₹3000",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:20 AM",
+      "start": 500,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Cafe Del 37",
+      "name": "Cafe Del 37 (Cafe Del 37)",
+      "activity": "આ સુંદર કાફેમાં નાસ્તો કરો અને ગરમ કોફીની મજા માણો. આ જગ્યા શાંત વાતાવરણ અને સ્વાદિષ્ટ ભોજન માટે જાણીતી છે, જે દિવસની શરૂઆત માટે એકદમ યોગ્ય છે.",
+      "travel": "",
+      "dish": "વેજ સેન્ડવીચ",
+      "price": "₹250",
+      "fee": "",
+      "tip": "સવારના નાસ્તા માટે અહીં વહેલા પહોંચવું સારું રહેશે.",
+      "rating": 4.8,
+      "ratingCount": 1174,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Shri Vasishtha Temple, Vashisht Village",
+      "name": "શ્રી વશિષ્ઠ મંદિર, વશિષ્ઠ ગામ (Shri Vasishtha Temple, Vashisht Village)",
+      "activity": "આ લાકડાનું બનેલું સુંદર હિન્દુ મંદિર જુઓ અને પવિત્ર ગરમ પાણીના કુંડમાં સ્નાન કરો. આ સ્થળની શાંતિ અને ધાર્મિક મહત્વ તેને મુલાકાત લેવા જેવું બનાવે છે.",
+      "travel": "અગાઉના સ્ટોપથી 2.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹100 થી ₹150",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "મંદિરમાં પ્રવેશતા પહેલા પગરખાં બહાર કાઢવા જરૂરી છે.",
+      "rating": 4.5,
+      "ratingCount": 27888,
+      "hr": "7 AM–2 PM, 3–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:40 AM",
+      "start": 640,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Mini Switzerland Manali",
+      "name": "મિની સ્વિટ્ઝર્લેન્ડ મનਾਲੀ (Mini Switzerland Manali)",
+      "activity": "અહીંના લીલાછમ ઘાસના મેદાનો અને આસપાસના પહાડો જુઓ. આ જગ્યા ફોટોગ્રાફી માટે ખૂબ જ સુંદર છે અને પ્રકૃતિ પ્રેમીઓ માટે ઉત્તમ છે.",
+      "travel": "અગાઉના સ્ટોપથી 3.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹120 થી ₹180",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "સારા ફોટા માટે વહેલી સવારે અથવા સાંજે આવો.",
+      "rating": 4.6,
+      "ratingCount": 88,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:55 AM",
+      "start": 715,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Manali Snow Point",
+      "name": "મનਾਲੀ સ્નો પોઇન્ટ (Manali Snow Point)",
+      "activity": "અહીં બરફથી ઢંકાયેલા પહાડોનો નજારો જુઓ. આ સ્થળની ઠંડી હવા અને સુંદરતા તમને રોમાંચક અનુભવ આપશે.",
+      "travel": "અગાઉના સ્ટોપથી 5.0 કિમી, લગભગ 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹200 થી ₹300",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "ઠંડીથી બચવા માટે ગરમ કપડાં સાથે રાખજો.",
+      "rating": 4.6,
+      "ratingCount": 4137,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:05 PM",
+      "start": 785,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Basho Mud Huts and Restaurant",
+      "name": "બાશો મડ હટ્સ એન્ડ રેસ્ટોરન્ટ (Basho Mud Huts and Restaurant)",
+      "activity": "અહીં સ્થાનિક હિમાચલી ભોજનનો આનંદ માણો. આ રેસ્ટોરન્ટની માટીની ઝૂંપડીઓ અને શાંત વાતાવરણ ભોજનને વધુ યાદગાર બનાવે છે.",
+      "travel": "અગાઉના સ્ટોપથી 1.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹80 થી ₹120",
+      "dish": "હિમાચલી થાળી (શાકાહારી)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "અહીંની ખાસ વાનગીઓ અચૂક ચાખવી.",
+      "rating": 4.9,
+      "ratingCount": 559,
+      "hr": "10 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:15 PM",
+      "start": 855,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Nehru Kund",
+      "name": "નેહરુ કુંડ (Nehru Kund)",
+      "activity": "આ તાજા પાણીના ઝરણા પાસે બેસો અને પહાડી વાતાવરણનો આનંદ લો. અહીંનું પાણી પીવાલાયક અને શુદ્ધ છે, જે પ્રકૃતિની નજીક જવાનો અહેસાસ કરાવે છે.",
+      "travel": "અગાઉના સ્ટોપથી 3.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹120 થી ₹180",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "અહીં પાણી પીવાની મજા માણો અને આસપાસ શાંતિથી સમય વિતાવો.",
+      "rating": 4.4,
+      "ratingCount": 7829,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "3:45 PM",
+      "start": 945,
+      "dur": 60,
+      "leg": {
+       "km": 11.0,
+       "min": 30
+      },
+      "en": "Sun Park Boutique & Spa, Prini, Manali",
+      "name": "સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિણી, મનાળી (Sun Park Boutique & Spa, Prini, Manali)",
+      "activity": "આ રિસોર્ટમાં આરામ કરો અને સ્પાની સુવિધાઓનો લાભ લો. આ દિવસની મુસાફરી પછી આરામ કરવા માટે આ એક ઉત્તમ જગ્યા છે.",
+      "travel": "અગાઉના સ્ટોપથી 11.0 કિમી, લગભગ 30 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹300 થી ₹400",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ચેક ઇન કરતા પહેલા રિસેપ્શન પર સામાન જમા કરાવો.",
+      "rating": 4.9,
+      "ratingCount": 2630,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "𝗧𝗵𝗲 𝗵𝗲𝗮𝗹𝘁𝗵𝘆 𝗸𝗶𝘁𝗰𝗵𝗲𝗻 pure veg & vegan restaurant & best juices הקפה הטוב ביותר , 𝐛𝐞𝐬𝐭 𝐑𝐨𝐚𝐬𝐭𝐞𝐝 𝐛𝐞𝐚𝐧𝐬 𝐜𝐨𝐟𝐟𝐞𝐞& magic brownies",
+      "name": "ધ હેલ્ધી કિચન પ્યોર વેજ એન્ડ વીગન રેસ્ટોરન્ટ (The healthy kitchen pure veg & vegan restaurant & best juices הקפה הטוב ביותר , בסט 𝐑𝐨𝐚𝐬𝐭𝐞𝐝 𝐛𝐞𝐚𝐧𝐬 𝐜𝐨𝐟𝐟𝐞𝐞& magic brownies)",
+      "activity": "અહીં શુદ્ધ શાકાહારી ભોજન અને તાજા જ્યુસનો આનંદ માણો. આ રેસ્ટોરન્ટ તેના હેલ્ધી વિકલ્પો અને સ્વાદિષ્ટ બ્રાઉની માટે પ્રખ્યાત છે.",
+      "travel": "અગાઉના સ્ટોપથી 6.0 કિમી, લગભગ 20 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું ₹150 થી ₹250",
+      "dish": "રોસ્ટેડ બીન્સ કોફી અને મેજિક બ્રાઉની (શાકાહારી)",
+      "price": "₹500",
+      "fee": "",
+      "tip": "રાત્રિભોજન માટે રિઝર્વેશન કરાવવું હિતાવહ છે.",
+      "rating": 4.9,
+      "ratingCount": 634,
+      "hr": "10 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "જૂના મનાલીના મંદિરો અને આરામ",
+    "note": "આજે વરસાદની શક્યતા છે તેથી છત્રી સાથે રાખો. સાંજે કેફે 1986 માં જમ્યા પછી હોટેલમાં આરામ કરો અને આવતીકાલની તૈયારી કરો.",
+    "cost": "આશરે ₹1500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:20 AM",
+      "start": 500,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Foodie Forest",
+      "name": "Foodie Forest (Foodie Forest)",
+      "activity": "અહીં સવારે નાસ્તો કરો અને સ્થાનિક સ્વાદની મજા લો. આ જગ્યા તેના સારા વાતાવરણ અને સ્વાદિષ્ટ વાનગીઓ માટે ખૂબ જાણીતી છે, જે દિવસની શરૂઆત માટે ઉત્તમ છે.",
+      "travel": "",
+      "dish": "શાકાહારી થાળી",
+      "price": "₹300",
+      "fee": "",
+      "tip": "અહીંના સ્ટાફ સાથે નમ્રતાથી વાત કરો અને સ્થાનિક વાનગીઓનો આનંદ માણો.",
+      "rating": 4.8,
+      "ratingCount": 430,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Shiv Mahadev Temple",
+      "name": "શિવ મહાદેવ મંદિર (Shiv Mahadev Temple)",
+      "activity": "આ ઐતિહાસિક હિન્દુ મંદિર ભગવાન શિવને સમર્પિત છે અને તેમાં અનોખી લાકડાની સ્થાપત્ય શૈલી જોવા મળે છે. શાંત વાતાવરણ અને ધાર્મિક મહત્વને કારણે આ સ્થળ મુલાકાત લેવા જેવું છે.",
+      "travel": "અગાઉના સ્ટોપથી 2.0 km, આશરે 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹50 થી ₹80",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "મંદિરમાં શાંતિ જાળવો અને લાકડાના કામની સુંદરતા નિહાળો.",
+      "rating": 4.6,
+      "ratingCount": 365,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:40 AM",
+      "start": 640,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Hadimba Devi Temple",
+      "name": "હડિમ્બા દેવી મંદિર (Hadimba Devi Temple)",
+      "activity": "1500 ના દાયકામાં દેવદારના જંગલમાં બનેલું આ લાકડાનું મંદિર તેની જટિલ કોતરણી અને પવિત્ર ગર્ભગૃહ માટે પ્રખ્યાત છે. પર્વતો વચ્ચેનું આ મંદિર પ્રકૃતિ પ્રેમીઓ માટે આકર્ષણનું કેન્દ્ર છે.",
+      "travel": "અગાઉના સ્ટોપથી 0.5 km, આશરે 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹30 થી ₹50",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "જંગલ વિસ્તારમાં ચાલતી વખતે સાવચેતી રાખો અને ફોટા પાડવાની મજા માણો.",
+      "rating": 4.6,
+      "ratingCount": 51003,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:50 AM",
+      "start": 710,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Manu Temple, Old Manali",
+      "name": "મનુ મંદિર, ઓલ્ડ મનાલી (Manu Temple, Old Manali)",
+      "activity": "પર્વતોની પૃષ્ઠભૂમિમાં આવેલા આ ઐતિહાસિક હિન્દુ મંદિરે શાંત વાતાવરણનો અનુભવ કરો. તે પગપાળા પહોંચી શકાય તેવું છે અને આધ્યાત્મિક શાંતિ માટે ખૂબ જ યોગ્ય જગ્યા છે.",
+      "travel": "અગાઉના સ્ટોપથી 1.5 km, આશરે 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹40 થી ₹60",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "પગપાળા જતા સમયે સારા શૂઝ પહેરો અને પર્વતોના નજારા માણો.",
+      "rating": 4.5,
+      "ratingCount": 4787,
+      "hr": "6 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:00 PM",
+      "start": 780,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Spice N Ice (Open Garden Cafe)",
+      "name": "સ્પાઈસ એન આઈસ (ઓપન ગાર્ડન કાફે) (Spice N Ice (Open Garden Cafe))",
+      "activity": "બપોરના ભોજન માટે આ ઓપન ગાર્ડન કાફેમાં જાઓ. અહીંનું વાતાવરણ ખૂબ જ સુંદર છે અને ભોજનની ગુણવત્તા ઉત્તમ છે, જે આરામ કરવા માટે યોગ્ય સ્થળ છે.",
+      "travel": "અગાઉના સ્ટોપથી 0.5 km, આશરે 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹30 થી ₹50",
+      "dish": "વેજ મોમોસ, નોન-વેજ તંદૂરી પ્લેટર",
+      "price": "₹400",
+      "fee": "",
+      "tip": "બગીચામાં બેસીને જમવાની મજા લો અને સ્થાનિક વાનગીઓનો સ્વાદ ચાખો.",
+      "rating": 4.8,
+      "ratingCount": 305,
+      "hr": "8:30 AM–12 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:10 PM",
+      "start": 850,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Old Manali snow point",
+      "name": "ઓલ્ડ મનાલી સ્નો પોઈન્ટ (Old Manali snow point)",
+      "activity": "અહીં બરફનો આનંદ માણો અને આસપાસના પર્વતોનો નજારો જુઓ. શિયાળા અને વસંત ઋતુમાં અહીં બરફ જોવા મળે છે, જે પ્રવાસીઓ માટે આકર્ષક સ્થળ છે.",
+      "travel": "અગાઉના સ્ટોપથી 1.0 km, આશરે 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹40 થી ₹60",
+      "dish": "",
+      "price": "",
+      "fee": "મફત",
+      "tip": "ઠંડીથી બચવા ગરમ કપડાં પહેરો અને બરફમાં ફોટા પાડો.",
+      "rating": 4.6,
+      "ratingCount": 439,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "3:25 PM",
+      "start": 925,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Sun Park Boutique & Spa, Prini, Manali",
+      "name": "સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિની (Sun Park Boutique & Spa, Prini, Manali)",
+      "activity": "આ રિસોર્ટ હોટેલમાં આરામ કરો અને સ્પાની સુવિધાઓનો લાભ લો. દિવસભરના ફર્યા પછી આરામ કરવા અને તાજગી મેળવવા માટે આ એક ઉત્તમ સ્થળ છે.",
+      "travel": "અગાઉના સ્ટોપથી 5.0 km, આશરે 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹150 થી ₹250",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "સ્પા બુક કરાવતા પહેલા કિંમત વિશે પૂછી લેવું સારું રહેશે.",
+      "rating": 4.9,
+      "ratingCount": 2630,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Cafe 1986",
+      "name": "કેફે 1986 (Cafe 1986)",
+      "activity": "સાંજે અહીં રાત્રિભોજન કરો. આ ભારતીય રેસ્ટોરન્ટ તેના સ્વાદિષ્ટ ભોજન અને સારા વાતાવરણ માટે પ્રખ્યાત છે, જે દિવસનો અંત યાદગાર બનાવશે.",
+      "travel": "અગાઉના સ્ટોપથી 3.5 km, આશરે 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા, ભાડું આશરે ₹100 થી ₹150",
+      "dish": "શાકાહારી દાળ મખની, નોન-વેજ બટર ચિકન",
+      "price": "₹500",
+      "fee": "",
+      "tip": "રાત્રિભોજન પહેલાં રિઝર્વેશન કરાવી લેવું હિતાવહ છે.",
+      "rating": 4.6,
+      "ratingCount": 13038,
+      "hr": "10 AM–3:30 AM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ફ્રિજ માર્ચમાં મનાલીની સંસ્કૃતિ અને પ્રકૃતિ",
+    "note": "આજે મનાલીમાં સાંજે ખારમા વેલીની મુલાકાત લો અને ત્યારબાદ રોમની રેસ્ટોરન્ટમાં સ્વાદિષ્ટ રાત્રિભોજનનો આનંદ માણો. હવામાન ઠંડુ હોઈ ગરમ કપડાં પહેરજો.",
+    "cost": "આજના દિવસનો કુલ ખર્ચ આશરે ₹3000 થી ₹4000 પ્રતિ વ્યક્તિ છે.",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "The Organic Bowl | Best Cafe In Manali | Coffee Place |",
+      "name": "ધ ઓર્ગેનિક બોલ (The Organic Bowl)",
+      "activity": "આ કાફેમાં તાજો અને સ્વાદિષ્ટ નાસ્તો કરો. અહીંનું વાતાવરણ ખૂબ જ શાંત અને સુંદર છે, જે દિવસની શરૂઆત માટે એકદમ યોગ્ય છે. સ્થાનિક કોફી અને નાસ્તાનો આનંદ માણવા માટે આ જગ્યા ઉત્તમ છે.",
+      "travel": "અગાઉના સ્ટોપથી 5.5 કિમી, લગભગ 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹150 છે.",
+      "dish": "શાકાહારી પાનકેક અને ફ્રેશ કોફી",
+      "price": "₹400",
+      "fee": "",
+      "tip": "અહીં વહેલા પહોંચો જેથી સારી જગ્યા મળી રહે અને શાંતિથી નાસ્તો કરી શકાય.",
+      "rating": 4.9,
+      "ratingCount": 261,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:25 AM",
+      "start": 565,
+      "dur": 80,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Museum of Himachal Culture & Folk Art",
+      "name": "મ્યુઝિયમ ઓફ હિમાચલ કલ્ચર એન્ડ ફોક આર્ટ (Museum of Himachal Culture & Folk Art)",
+      "activity": "આ નાના મ્યુઝિયમમાં હિમાચલ પ્રદેશની સમૃદ્ધ સંસ્કૃતિ અને લોકકળા પ્રદર્શિત કરવામાં આવી છે. અહીં તમને વિવિધ પરંપરાગત વસ્તુઓ અને ઇમારતોના મોડેલ્સ જોવા મળશે. આ વારસાને સમજવા માટે આ સ્થળ ખૂબ જ ઉપયોગી છે.",
+      "travel": "અગાઉના સ્ટોપથી 1.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 છે.",
+      "dish": "",
+      "price": "",
+      "fee": "પ્રવેશ ફી મફત છે.",
+      "tip": "મ્યુઝિયમની અંદર ફોટા પાડવાની મનાઈ હોઈ શકે છે, તેથી નિયમોનું પાલન કરો.",
+      "rating": 4.1,
+      "ratingCount": 1174,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:55 AM",
+      "start": 655,
+      "dur": 150,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Lama Dugh Trek Start Point",
+      "name": "લામા દૂઘ ટ્રેક સ્ટાર્ટ પોઈન્ટ (Lama Dugh Trek Start Point)",
+      "activity": "અહીંથી પ્રખ્યાત લામા દૂઘ ટ્રેકની શરૂઆત થાય છે. આ સ્થળ પ્રકૃતિ પ્રેમીઓ માટે સ્વર્ગ સમાન છે. અહીંથી આસપાસના પર્વતો અને ખીણોનો અદભૂત નજારો જોવા મળે છે, જે ટ્રેકિંગ માટે ખૂબ જ રોમાંચક છે.",
+      "travel": "અગાઉના સ્ટોપથી 1.0 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 છે.",
+      "dish": "",
+      "price": "",
+      "fee": "પ્રવેશ ફી મફત છે.",
+      "tip": "ટ્રેકિંગ માટે યોગ્ય શૂઝ પહેરો અને પાણીની બોટલ સાથે રાખો.",
+      "rating": 4.6,
+      "ratingCount": 305,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:35 PM",
+      "start": 815,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Zam Zam Mediterranean",
+      "name": "ઝમ ઝમ મેડિટેરેનિયન (Zam Zam Mediterranean)",
+      "activity": "બપોરના ભોજન માટે આ રેસ્ટોરન્ટમાં જાઓ. અહીંનું વાતાવરણ ખૂબ જ સરસ છે અને ભોજન સ્વાદિષ્ટ છે. પરિવાર કે મિત્રો સાથે શાંતિથી ભોજન માણવા માટે આ સ્થળ શ્રેષ્ઠ છે.",
+      "travel": "અગાઉના સ્ટોપથી 2.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹250 છે.",
+      "dish": "શાકાહારી પિઝા અને ગ્રીલ સેન્ડવિચ",
+      "price": "₹800",
+      "fee": "",
+      "tip": "અહીં ભીડ હોય છે, તેથી ટેબલ અગાઉથી બુક કરાવવું સારું રહેશે.",
+      "rating": 4.6,
+      "ratingCount": 1520,
+      "hr": "12–11:45 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:45 PM",
+      "start": 885,
+      "dur": 150,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Manali wildlife sanctuary",
+      "name": "મનાલી વાઇલ્ડલાઇફ સેન્ચ્યુરી (Manali wildlife sanctuary)",
+      "activity": "આ વન્યજીવ અભયારણ્યમાં સ્થાનિક પ્રાણીઓ અને પક્ષીઓનું નિરીક્ષણ કરો. પ્રકૃતિની નજીક જવા અને શાંતિનો અનુભવ કરવા માટે આ જગ્યા ખૂબ જ સુંદર છે. જંગલની વચ્ચે ચાલવાની મજા જ કંઈક અલગ છે.",
+      "travel": "અગાઉના સ્ટોપથી 3.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹350 છે.",
+      "dish": "",
+      "price": "",
+      "fee": "પ્રવેશ ફી મફત છે.",
+      "tip": "પ્રાણીઓને ખવડાવવાનો પ્રયાસ ન કરો અને અવાજ ઓછો રાખો.",
+      "rating": 4.3,
+      "ratingCount": 214,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:25 PM",
+      "start": 1045,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Kharma valley",
+      "name": "ખારમા વેલી (Kharma valley)",
+      "activity": "સાંજના સમયે ખારમા વેલીની મુલાકાત લો. અહીંની હરિયાળી અને પર્વતોનો નજારો મન મોહી લે તેવો છે. ફોટોગ્રાફી માટે આ સ્થળ ખૂબ જ લોકપ્રિય છે અને પ્રકૃતિનો આનંદ માણવા માટે ઉત્તમ છે.",
+      "travel": "અગાઉના સ્ટોપથી 0.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹50 છે.",
+      "dish": "",
+      "price": "",
+      "fee": "પ્રવેશ ફી મફત છે.",
+      "tip": "સાંજના સમયે ઠંડી વધી શકે છે, તેથી ગરમ કપડાં સાથે રાખો.",
+      "rating": 4.8,
+      "ratingCount": 156,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:15 PM",
+      "start": 1155,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Restaurant Romany",
+      "name": "રેસ્ટોરન્ટ રોમની (Restaurant Romany)",
+      "activity": "રાત્રિભોજન માટે આ પ્રખ્યાત રેસ્ટોરન્ટમાં જાઓ. અહીંનું ભોજન ખૂબ જ સ્વાદિષ્ટ છે અને સેવા પણ ઉત્તમ છે. દિવસભર ફર્યા પછી આરામથી રાત્રિભોજન માણવા માટે આ શ્રેષ્ઠ વિકલ્પ છે.",
+      "travel": "અગાઉના સ્ટોપથી 4.0 કિમી, લગભગ 15 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹400 છે.",
+      "dish": "શાકાહારી પાસ્તા અને ગ્રીલ ચિકન",
+      "price": "₹900",
+      "fee": "",
+      "tip": "અહીં રિઝર્વેશન કરાવવું જરૂરી છે કારણ કે સાંજે ખૂબ ભીડ હોય છે.",
+      "rating": 4.8,
+      "ratingCount": 460,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "મનલીથી વિદાય અને સુરત તરફ પ્રસ્થાન",
+    "note": "આ દિવસે તમે મનલીથી વિદાય લઈને સુરત તરફ પ્રસ્થાન કરશો. રસ્તામાં ઠંડા હવામાનને કારણે ગરમ કપડાં પહેરવા અને મુસાફરી દરમિયાન આરામ કરવો જરૂરી છે.",
+    "cost": "₹2500 થી ₹3500",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "BABUMOSHAI MULTI CUISINE FOOD JOINT",
+      "name": "નાસ્તો બાબુમૌસા મલ્ટી ક્યુઝીન ફૂડ જોઈન્ટ (BABUMOSHAI MULTI CUISINE FOOD JOINT)",
+      "activity": "આ દિવસે તમે સુરત પાછા ફરતા પહેલા બાબુમૌસા મલ્ટી ક્યુઝીન ફૂડ જોઈન્ટ ખાતે નાસ્તો કરશો. આ સ્થળ તેના સ્વાદિષ્ટ ભોજન અને શાંત વાતાવરણ માટે જાણીતું છે. અહીં બેસીને સ્થાનિક વાનગીઓનો આનંદ માણવો એ દિવસની એક સરસ શરૂઆત રહેશે અને તમને ઊર્જા આપશે.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "અહીં નાસ્તામાં તાજા ફળો અને ગરમ ચાનો ઓર્ડર આપજો જેથી દિવસની શરૂઆત સારી થાય.",
+      "rating": 4.9,
+      "ratingCount": 172,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:20 AM",
+      "start": 560,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Buddhist Monastery, Manali",
+      "name": "બૌદ્ધ મઠ, મનલી (Buddhist Monastery, Manali)",
+      "activity": "નાસ્તા પછી તમે બૌદ્ધ મઠ, મનલી ની મુલાકાત લેશો. આ બૌદ્ધ મંદિર ઐતિહાસિક અને સાંસ્કૃતિક પ્રદર્શનો તેમજ ધ્યાન કેન્દ્ર અને સંભારણાની દુકાન ધરાવે છે. અહીંની શાંતિ અને આધ્યાત્મિક વાતાવરણ મનને પ્રફુલ્લિત કરે છે અને સ્થાનિક સંસ્કૃતિને નજીકથી જાણવાની તક આપે છે.",
+      "travel": "અગાઉના સ્ટોપથી 0.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "મફત (ચેક એટ ગેટ)",
+      "tip": "મઠની મુલાકાત વખતે શાંતિ જાળવવી અને યોગ્ય વસ્ત્રો પહેરવા જેથી સ્થાનિક સંસ્કૃતિનું સન્માન થાય.",
+      "rating": 4.4,
+      "ratingCount": 4116,
+      "hr": "6 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:30 AM",
+      "start": 630,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Manali Bazaar",
+      "name": "મનલી બજાર (Manali Bazaar)",
+      "activity": "ત્યારબાદ તમે મનલી બજાર ની મુલાકાત લેશો. આ પ્રવાસી આકર્ષણ સ્થાનિક ખરીદી અને ફરવા માટે ખૂબ જ લોકપ્રિય છે. અહીં તમે હાથથી બનાવેલી વસ્તુઓ, ગરમ કપડાં અને સ્થાનિક સ્વાદિષ્ટ નાસ્તો ખરીદી શકો છો. બજારની ભીડ અને જીવંતતા મનલીની સાચી ઝલક આપે છે.",
+      "travel": "અગાઉના સ્ટોપથી 0.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹100 થી ₹150.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "બજારમાં ખરીદી કરતી વખતે ભાવતાલ ચોક્કસ કરજો અને સ્થાનિક કારીગરીની વસ્તુઓ ખરીદજો.",
+      "rating": 4.3,
+      "ratingCount": 3991,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:25 PM",
+      "start": 745,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Sunshine Cafe",
+      "name": "સનશાઇન કાફે (Sunshine Cafe)",
+      "activity": "બપોરે તમે સનશાઇન કાફે ખાતે ભોજન લેશો. આ કાફે તેના ઉત્તમ વાતાવરણ અને સ્વાદિષ્ટ ભોજન માટે જાણીતું છે. અહીં બેસીને ગરમ ભોજનનો આનંદ માણવો એ પ્રવાસના અંતિમ દિવસ માટે યોગ્ય રહેશે. કાફેની સુંદર સજાવટ અને શાંતિપૂર્ણ વાતાવરણ ભોજનના અનુભવને વધુ સારો બનાવે છે.",
+      "travel": "અગાઉના સ્ટોપથી 2.5 કિમી, લગભગ 10 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹300 થી ₹400.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "અહીં ગરમ સૂપ અને સેન્ડવીચનો ઓર્ડર આપવો સારો રહેશે કારણ કે હવામાન ઠંડુ છે.",
+      "rating": 4.5,
+      "ratingCount": 1791,
+      "hr": "8 AM–12 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Sun Park Boutique & Spa, Prini, Manali",
+      "name": "સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિની, મનલી (Sun Park Boutique & Spa, Prini, Manali) થી વિદાય",
+      "activity": "બપોરે 3:00 વાગ્યે તમે સન પાર્ક બુટિક એન્ડ સ્પા, પ્રિની, મનલી થી વિદાય લેશો. આ રિસોર્ટ હોટલ તેના શાનદાર આવાસ અને સુવિધાઓ માટે જાણીતી છે. ચેક આઉટ કર્યા પછી તમે સુરત પાછા ફરવા માટે તમારી મુસાફરી શરૂ કરશો. આ સ્થળની સુંદર યાદો સાથે તમે તમારી ઘરે પરત ફરવાની સફર ખેડશો.",
+      "travel": "અગાઉના સ્ટોપથી 6.0 કિમી, લગભગ 20 મિનિટ ટેક્સી અથવા ઓટો દ્વારા. ભાડું આશરે ₹800 થી ₹1,200.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "વિદાય લેતા પહેલા હોટલના સ્ટાફનો આભાર માનજો અને સામાન બરાબર પેક કરી લેજો.",
+      "rating": 4.9,
+      "ratingCount": 2630,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 8,
+     "lo": 0,
+     "mm": 28.0
+    },
+    {
+     "hi": 13,
+     "lo": -4,
+     "mm": 0.7
+    },
+    {
+     "hi": 13,
+     "lo": 4,
+     "mm": 16.5
+    },
+    {
+     "hi": 12,
+     "lo": 6,
+     "mm": 42.5
+    },
+    {
+     "hi": 8,
+     "lo": 5,
+     "mm": 53.9
+    },
+    {
+     "hi": 15,
+     "lo": 3,
+     "mm": 3.5
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Sun Park Boutique & Spa, Prini, Manali",
+    "rating": 4.9,
+    "ratingCount": 2630,
+    "address": "Left Bank, Naggar Rd, Prini, Manali, Himachal Pradesh 175143, India",
+    "phone": "+91 98882 47154",
+    "website": "https://www.sunparkresorts.com/boutique-spa-manali/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjQiIUtbYSLTa59KCcOF3sQLFE8UJ1NorLk7cgkAs0wxrXcSUoOyfgiZGvkfWAoh7eXPTNnBB0zx23NfUPCRmi0cYpXOYi_mcasSVkYL5G3C6FjAfizZl5VABY9eZeOT5AzPbJM",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Ashapuri Residency Hotel & Spa - Centrally Heated and Air Conditioned",
+    "rating": 4.9,
+    "ratingCount": 1308,
+    "address": "National Highway 3, Kullu - Naggar - Manali Rd, Prini, Manali, Himachal Pradesh 175143, India",
+    "phone": "+91 86289 00012",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhtOEXj8zweg_svLpEIKaQO7zJ2RDIuUanOVAPSri3NXtYktWhubORPbmlQWX7rARy_BoTczPsBDzjcZLOZLx_ajSDOMh_MxHloFi3FVS3tGNanyYqAOvGffeE7liy5QJWpGugMbQ",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hill River Resort by West Western",
+    "rating": 4.8,
+    "ratingCount": 2233,
+    "address": "Left Bank, near Mall Road, Aleo, Manali, Himachal Pradesh 175131, India",
+    "phone": "+91 78077 78072",
+    "website": "http://www.westwesternhotels.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjUOT4iS-fsIHPDJHm8qw_gsKU_YyYdZluSrKzB53RqK1Upv5aRBCu1QUthS-PmUF2n9KWQQm2Ba9Rj-IqNyi_qpLmZXaZbdbdtvMWx7EU_CWOkPaxVDyMp45lqn5sYceCICr_2JEidPhcM",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "The Hosteller Old Manali, Manu Temple",
+    "rating": 4.8,
+    "ratingCount": 1993,
+    "address": "Khasra number 336, near Manu temple, Old Manali, Manali, Himachal Pradesh 175131, India",
+    "phone": "",
+    "website": "https://www.thehosteller.com/hostels/the-hosteller-old-manali-manu-temple/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiYiPpaq5YvLhr3SClpOiAYzcnMt3G-o3XJ5ViPnv3-Le6NUh1PFNkEqdzl_uo7Wdzl3ZwKu_OadOpaObXMBVyBK-Xo5zG2kLiK5ZdQOCcEdKYxcFiKOQvRPWSce2_iFPxMIpxo",
+    "type": "Hostel"
+   },
+   {
+    "title": "Evoque Hotels",
+    "rating": 4.8,
+    "ratingCount": 1359,
+    "address": "Sajaanu Ville, Rangri, Manali, Himachal Pradesh 175131, India",
+    "phone": "+91 98056 28964",
+    "website": "https://evoquehotel.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgV27AS7DjRK_Fz4Fo3s3K4M7f7sE8deB1EfA_maaad32R6TbOoLtiHlKFy24nVB7y5Nt91mvQPcWSjVJ56FozTcUf3mwSPEkYIvq4Oy23fDA2tzQt9qWoQg8iqAw7cjVoMxdbw",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Surat to Manali - Multiple Options To Reach By Flight, Bus, ...",
+    "https://www.makemytrip.com/routeplanner/surat-manali.html"
+   ],
+   [
+    "Surat to Shimla Trains - Book from 4 Trains | Ticket Prices & ...",
+    "https://www.goibibo.com/trains/surat-to-shimla-trains/"
+   ],
+   [
+    "Surat to Manali Flights",
+    "https://www.makemytrip.com/flights/surat-manali-cheap-airtickets.html"
+   ],
+   [
+    "Cheap Flights from Surat to Kullu–Manali - Skyscanner",
+    "https://www.skyscanner.co.in/routes/stv/kuu/surat-to-kullu%E2%80%93manali.html"
+   ],
+   [
+    "Surat to Manali - Multiple Options To Reach By Flight, Bus, ...",
+    "https://www.makemytrip.com/routeplanner/surat-manali.html"
+   ],
+   [
+    "Surat to Manāli - 7 ways to travel via train, plane, night bus ...",
+    "https://www.rome2rio.com/s/Surat/Man%C4%81li"
+   ],
+   [
+    "Manali Taxi & Cab Service 2026 | Fare List & 4x4 Rates",
+    "https://www.travelhimalayas.in/transportation/taxi-rental/285-manali-local-taxi-rates-season.html"
+   ],
+   [
+    "Manali Local Transport: Taxi, Bike Rental & Bus Guide",
+    "https://therouteatlas.com/manali-local-transport-taxi-bike-rental-bus-guide/"
+   ],
+   [
+    "Manali in March 2027: Snow, Weather and What's Open",
+    "https://suzutravels.com/manali-in-march/?srsltid=AY6E961iGUKMv26zZH1Nw5rHqDcfM0CJHm4DdArZ84gZnKPAhZXcwJ-6"
+   ],
+   [
+    "Best Time to Visit Manali (2026–2027): Snowfall Months ...",
+    "https://awarabanjara.in/postcards/best-time-to-visit-manali"
+   ],
+   [
+    "Manali, Kullu Manali | Timings, Entry Fee, Travel Guide ...",
+    "https://www.travelladda.com/place/manali-2494"
+   ],
+   [
+    "Untitled",
+    "https://tourism.gov.in/node/5213"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 1690
+ }
+}

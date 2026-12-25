@@ -1,0 +1,695 @@
+{
+ "case": "Jaipur to Jaisalmer 3d English",
+ "version": "v3.0",
+ "at": "2026-12-25T22:05:06",
+ "ok": true,
+ "seconds": 4.3,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 100.0,
+  "repeated_sights": 0,
+  "cost_problems": 1,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Jaisalmer Marriott Resort & Spa\", \"Jaisalmer - Sam - Dhanana Rd, Police Line, Jaisalmer, Rajasthan 345001, India\", \"Sophisticated hotel offering a rooftop restaurant, plus a pool & a spa with Ayurvedic treatments.\"], [\"Fort Rajwada, Jaisalmer\", \"No.1, Hotel Complex, Jodhpur, Link Rd, Indira Colony, Barmer, Rajasthan 345001, India\", \"Palatial hotel with free breakfast, Wi-Fi & parking, plus elegant dining, a bar & an outdoor pool.\"], [\"Rang Mahal Jaisalmer\", \"Hotel Complex, 5, Jaisalmer - Sam - Dhanana Rd, Ram Kund, Jaisalmer, Rajasthan 345001, India\", \"Elegant hotel in a palatial-style building, plus a restaurant, an outdoor pool, a gym & a spa.\"], [\"Chokhi Dhani The Palace Hotel Jaisalmer\", \"National Highway, 15, Barmer Rd, opposite Maheshwari Hospital, Suthar Para, Jaisalmer, Rajasthan 345001, India\", \"Laid-back hotel featuring an outdoor pool & a spa area, plus 2 restaurants & a bar.\"], [\"Storii by ITC Hotels, Jaisalmer\", \"Hotel complex, Storii By ITC Hotels, Plot no 7, Jodhpur - Jaisalmer Rd, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"SKK The Fern Jaisalmer\", \"WW6X+F8, SD Vyas Hotel Complex, Jodhpur-Barmer, Link Rd, Jaisalmer, Rajasthan 345001, India\", \"Simply decorated rooms in a formal hotel offering a restaurant, an outdoor pool & a courtyard.\"], [\"Hotel Rupal Residency - A Luxury Boutique Hotel\", \"4977, CVC Township, Jaisalmer - Sam - Dhanana Rd, CVS Colony, Jaisalmer, Rajasthan 345001, India\", \"Posh heritage hotel offering a cafe, a bar & rooftop dining, plus a gym, a hot tub & a steam room.\"], [\"Hotel Killa View Jaisalmer - Best Hotels in Jaisalmer\", \"Jaisalmer fort, Near, opp. Lic office, Dhibba Para, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Club Mahindra Resort - Jaisalmer, Rajasthan\", \"New Civil Airport Road, Thawha, Jaisalmer, Rajasthan 345001, India\", \"Simple rooms with sitting areas in a casual, Haveli-style resort offering dining & a courtyard pool.\"], [\"Hotel Grand Khalifa\", \"Fateh Marg, near Airforce Circle, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Sonaar Haveli Jaisalmer\", \"124 -125, Ramgarh Rd, CV Singh Colony, Jaisalmer, Kishan Ghat, Rajasthan 345001, India\", \"Stylish boutique hotel featuring 8 warmly decorated rooms, a rooftop restaurant & a spa.\"], [\"Taj Gorbandh Palace, Jaisalmer\", \"Tourist Complex, Jaisalmer - Sam - Dhanana Rd, near Kishan Ghat, Ram Kund, Jaisalmer, Rajasthan 345001, India\", \"Refined hotel offering warm rooms & suites, plus an outdoor pool, a restaurant & a spa.\"], [\"THE VELVET DUNES LUXURY DESERT CAMP IN JAISALMER\", \"opposite LIC Building, Dhibba Para, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Secret House, A Luxury Boutique Hotel\", \"Geeta Ashram Circle, Metre straight, 100, Dedansar Rd, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Hotel Golden Haveli\", \"Bera Rd, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"Upmarket hotel set in an ornate building offering airy rooms, plus a restaurant & an outdoor pool.\"], [\"Himmatgarh Palace, Jaisalmer\", \"1 Ramgarh Road, Ramgarh Rd, Ram Kund, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Hotel Heritage Inn\", \"WV8P+RVX Hotel Complex, 4, Jaisalmer - Sam - Dhanana Rd, CVS Colony, Jaisalmer, Rajasthan 345001, India\", \"Warm, relaxed lodging, as well as an airy restaurant, an outdoor pool & garden areas.\"], [\"Hotel Rajwada Heritage\", \"fort parking, near Little Jaisal Haveli Hotel, Dhibba Para, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"BEST DESERT CAMP IN JAISALMER RED VELVET\", \"Jodhpur - Jaisalmer Rd, near railway station, Indira Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Hotel Vasudha Heritage\", \"A-154, District court Road, Lakshmi Chand Sanwal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Marriott Resort & Spa\", \"Jaisalmer - Sam - Dhanana Rd, Police Line, Jaisalmer, Rajasthan 345001, India\", \"Sophisticated hotel offering a rooftop restaurant, plus a pool & a spa with Ayurvedic treatments.\"], [\"Fort Rajwada, Jaisalmer\", \"No.1, Hotel Complex, Jodhpur, Link Rd, Indira Colony, Barmer, Rajasthan 345001, India\", \"Palatial hotel with free breakfast, Wi-Fi & parking, plus elegant dining, a bar & an outdoor pool.\"], [\"Rang Mahal Jaisalmer\", \"Hotel Complex, 5, Jaisalmer - Sam - Dhanana Rd, Ram Kund, Jaisalmer, Rajasthan 345001, India\", \"Elegant hotel in a palatial-style building, plus a restaurant, an outdoor pool, a gym & a spa.\"], [\"Chokhi Dhani The Palace Hotel Jaisalmer\", \"National Highway, 15, Barmer Rd, opposite Maheshwari Hospital, Suthar Para, Jaisalmer, Rajasthan 345001, India\", \"Laid-back hotel featuring an outdoor pool & a spa area, plus 2 restaurants & a bar.\"], [\"Storii by ITC Hotels, Jaisalmer\", \"Hotel complex, Storii By ITC Hotels, Plot no 7, Jodhpur - Jaisalmer Rd, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Club Mahindra Resort - Jaisalmer, Rajasthan\", \"New Civil Airport Road, Thawha, Jaisalmer, Rajasthan 345001, India\", \"Simple rooms with sitting areas in a casual, Haveli-style resort offering dining & a courtyard pool.\"], [\"Hotel Killa View Jaisalmer - Best Hotels in Jaisalmer\", \"Jaisalmer fort, Near, opp. Lic office, Dhibba Para, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"SKK The Fern Jaisalmer\", \"WW6X+F8, SD Vyas Hotel Complex, Jodhpur-Barmer, Link Rd, Jaisalmer, Rajasthan 345001, India\", \"Simply decorated rooms in a formal hotel offering a restaurant, an outdoor pool & a courtyard.\"], [\"Hotel Rupal Residency - A Luxury Boutique Hotel\", \"4977, CVC Township, Jaisalmer - Sam - Dhanana Rd, CVS Colony, Jaisalmer, Rajasthan 345001, India\", \"Posh heritage hotel offering a cafe, a bar & rooftop dining, plus a gym, a hot tub & a steam room.\"], [\"Taj Gorbandh Palace, Jaisalmer\", \"Tourist Complex, Jaisalmer - Sam - Dhanana Rd, near Kishan Ghat, Ram Kund, Jaisalmer, Rajasthan 345001, India\", \"Refined hotel offering warm rooms & suites, plus an outdoor pool, a restaurant & a spa.\"], [\"Sonaar Haveli Jaisalmer\", \"124 -125, Ramgarh Rd, CV Singh Colony, Jaisalmer, Kishan Ghat, Rajasthan 345001, India\", \"Stylish boutique hotel featuring 8 warmly decorated rooms, a rooftop restaurant & a spa.\"], [\"Hotel Grand Khalifa\", \"Fateh Marg, near Airforce Circle, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Secret House, A Luxury Boutique Hotel\", \"Geeta Ashram Circle, Metre straight, 100, Dedansar Rd, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Best Desert Camps Jaisalmer\", \"Desert boy Dhani, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Hotel Golden Haveli\", \"Bera Rd, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"Upmarket hotel set in an ornate building offering airy rooms, plus a restaurant & an outdoor pool.\"], [\"Himmatgarh Palace, Jaisalmer\", \"1 Ramgarh Road, Ramgarh Rd, Ram Kund, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"SandCastle Resort\", \"Golden era public school, Barmer road, street Barmer Road, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Hotel Rajwada Heritage\", \"fort parking, near Little Jaisal Haveli Hotel, Dhibba Para, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Hotel Heritage Inn\", \"WV8P+RVX Hotel Complex, 4, Jaisalmer - Sam - Dhanana Rd, CVS Colony, Jaisalmer, Rajasthan 345001, India\", \"Warm, relaxed lodging, as well as an airy restaurant, an outdoor pool & garden areas.\"], [\"Moonlight Nature Resort Jaisalmer\", \"Centre Dabla, 10 Minutes Drive from, Barmer Road, Jaisalmer, Rajasthan 345001, India\", \"Colourful permanent tents & rooms in a laid-back resort offering a vegetarian restaurant & a bar.\"], [\"Jaisal Panorama | Rooftop Restaurant Jaisalmer\", \"Near, Malka Pol, Durjay Garh, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Local Food Restaurant - Best Restaurant in Jaisalmer\", \"near Amar Sagar Jain Temple, Lodurva, Jaisalmer, Amar Sagar, Rajasthan 345001, India\", \"\"], [\"Pol Haveli Rooftop Restaurant & cafe\", \"Dedansar Rd, near Hanuman Chauraha, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Fotiya's Restaurant Cafe Jaisalmer\", \"K.l, Dedansar Rd, Anchalvansi Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Zayit India Fine Dine - Best Restaurant In Jaisalmer\", \"Parking, Art Museum, First Floor, Fort, Road, Dibhapara, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Oasis Restaurant\", \"Bera Rd, opp. Nagar parishad Rooftop Hotel, Jaisan Haveli, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Turban Restaurant and Cafe (AC & Rooftop )\", \"Rooftop of Hotel, swan haveli, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Fort & Flames Café and Restaurant\", \"Air Force Road, near St.Paul School, Shastri Nagar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Spice Garden Restaurant\", \"inside The Jaisalmer resort, Gandhi Colony, Industrial Area, Gandhi Nagar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Shahi Palace Rooftop Restaurant\", \"Shahi Palace Hotel, Dhibba Para, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Lake View Restaurant\", \"maharani palace On fort, Near, kotri pada, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Namaste Rooftop Restaurant And Cafe\", \"Kalakar Colony, near Sunset Point, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Rajasthani Restaurant\", \"bus stand, opposite Neeraj hotel Neeraj, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Angaara Restaurant & café (Rooftop)\", \"Kotari pada, near, near Rani ka Mahal on fort, inside Fort Road, Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Tathastu Jaisalmer - A Café By Lake\", \"Gadisar Circle, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"CHANAKYA RESTAURANT\", \"WW65+2PX HOTEL NEERAJ COMPLEX, Shiv Rd, behind Govt Bus Stand, Jai Narayan Vyas Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Big Tree Cafe and Restaurant\", \"WW66+GFX the fort, near Jain Temples, Khejer Para, Manak Chowk, Dhoondha Para, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Prithvi Restaurant\", \"Kalakar Colony, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Meraki Cafe & Restro\", \"main road, Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jor Bagh Restaurant Cafe Jaisalmer\", \"Bera Rd, opp. Nagarpalika Puskarna, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Cafe+ Best Restaurant & Cafeteria in Jaisalmer\", \"Parking, Fort, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Tathastu Jaisalmer - A Café By Lake\", \"Gadisar Circle, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Fotiya's Restaurant Cafe Jaisalmer\", \"K.l, Dedansar Rd, Anchalvansi Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Local Food Restaurant - Best Restaurant in Jaisalmer\", \"near Amar Sagar Jain Temple, Lodurva, Jaisalmer, Amar Sagar, Rajasthan 345001, India\", \"\"], [\"The Meraki Cafe & Restro\", \"main road, Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Barn Café jaisalmer\", \"Ward number -1, near for parking, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Café The Kaku Jaisalmer\", \"WWC7+HFG, near suli dungar, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"Diners choose from a varied international menu to enjoy with views over Jaisalmer Fort and palace.\"], [\"The Namaste Rooftop Restaurant And Cafe\", \"Kalakar Colony, near Sunset Point, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Big Tree Cafe and Restaurant\", \"WW66+GFX the fort, near Jain Temples, Khejer Para, Manak Chowk, Dhoondha Para, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Kim cafe & restaurant\", \"345001, Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jor Bagh Restaurant Cafe Jaisalmer\", \"Bera Rd, opp. Nagarpalika Puskarna, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Zayit India Fine Dine - Best Restaurant In Jaisalmer\", \"Parking, Art Museum, First Floor, Fort, Road, Dibhapara, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Angaara Restaurant & café (Rooftop)\", \"Kotari pada, near, near Rani ka Mahal on fort, inside Fort Road, Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Turban Restaurant and Cafe (AC & Rooftop )\", \"Rooftop of Hotel, swan haveli, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Art Bliss Cafe\", \"Shiv Rd, near Fort, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The desert tree cafe & Restaurant\", \"Hanuman Chauraha, near Hanuman Mandir, CVS Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Mugs4Buds – By The lake\", \"Gadisar lake, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Round2Meal cafe and restaurant / Gadisar lake cafe\", \"Right side of boating ticket counter, Gadisar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"LK Cafe & Restaurant\", \"Shiv Rd, near Fort Parking, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"3D CAFE LOUNGE Restaurant\", \"Gandhi Chowk Rd, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Fort\", \"Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Massive, 12th-century fortified city featuring ornate Jain temples with idols & stone carvings.\"], [\"BADA BAGH\", \"Jaisalmer, Bada Bag, Rajasthan 345001, India\", \"Series of ornate stone cenotaphs dedicated to the royal family, dating to the 16th century.\"], [\"Nathmal Ki Haveli\", \"WW87+938, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"Privately owned 19th-century haveli known for ornate exterior carvings & unique architecture.\"], [\"Gadiser Lake Jaisalmer\", \"Gadisar Lake Rd, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Kothari's Patwon Ki Haveli / Patwa Haveli\", \"No. 3129, Opposite Choora Paada, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Series of early-1800s palaces, now a museum featuring intricate carvings, furniture & artwork.\"], [\"Badal mahal\", \"WW85+9XP, Gandhi Chowk Rd, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Vyas Chhatri - Jaisalmer District, Rajasthan, India\", \"Vyas Chhatri, Dr. K. L. Achalvanshi Colony, Jaisalmer, Kishan Ghat, Rajasthan 345001, India\", \"\"], [\"Jaisalmer War Museum\", \"W2RG+8J7, Jaisalmer, Rajasthan 345001, India\", \"Patriotic museum showcasing information & history about the Indian Army & the wars it has fought.\"], [\"Jaisalmer Sunset Point\", \"Dr. K. L. Achalvanshi Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Visit Jaisalmer with Rahul\", \"On fort, Dhibba Para, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Thar Heritage Museum\", \"Fort Rd, near Hotel Gorakh Haveli, Dhibba Para, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Compact museum offering guided tours of the historical collection featuring folk art & artifacts.\"], [\"Visit Jaisalmer with kamal\", \"near Jaislamer, Kamaljaisalmerlocaltourguide, CVS Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Government Museum Jaisalmer\", \"WW73+J55, Police Line, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Baa Ri Haveli\", \"On Fort, near Jain Temple, Khejer Para, Tewata Pada, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Matar's Deep Desert Safaris\", \"WW76+4MF, inside DEEP MAHAL HOTEL, Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Tour guide Jaisalmer\", \"Shiv marg, near hotel Titanic, Talriya para, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Sam Desert Safari\", \"Gadisar Rd, near Honda showroom, Dhibba Para, Madarsa Road, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"M k tuk tuk tour's jaisalmer\", \"Fort parking, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Oasis Haveli Camel Safari and DESERT ,CAMP Jaisalmer\", \"Silauta para, Shiv Rd, Dhibba Para, Muncipal Area, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Desert Safari Camping Jaisalmer\", \"Fort Rd, near Fort Parking, Dhibba Para, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Fort\", \"Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Massive, 12th-century fortified city featuring ornate Jain temples with idols & stone carvings.\"], [\"Jaisalmer War Museum\", \"W2RG+8J7, Jaisalmer, Rajasthan 345001, India\", \"Patriotic museum showcasing information & history about the Indian Army & the wars it has fought.\"], [\"Kothari's Patwon Ki Haveli / Patwa Haveli\", \"No. 3129, Opposite Choora Paada, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Series of early-1800s palaces, now a museum featuring intricate carvings, furniture & artwork.\"], [\"Light and Sound Show, Jaisalmer War Muesum\", \"W2RG+433, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Salam Singh Ki Haweli (Moti Mahal)\", \"Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Architecturally notable residence built in 1815 with a peacock-shaped roof & numerous balconies.\"], [\"BADA BAGH\", \"Jaisalmer, Bada Bag, Rajasthan 345001, India\", \"Series of ornate stone cenotaphs dedicated to the royal family, dating to the 16th century.\"], [\"Nathmal Ki Haveli\", \"WW87+938, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"Privately owned 19th-century haveli known for ornate exterior carvings & unique architecture.\"], [\"Government Museum Jaisalmer\", \"WW73+J55, Police Line, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"The Thar Heritage Museum\", \"Fort Rd, near Hotel Gorakh Haveli, Dhibba Para, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Compact museum offering guided tours of the historical collection featuring folk art & artifacts.\"], [\"Visit Jaisalmer with Rahul\", \"On fort, Dhibba Para, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Desert Cultural Centre (puppet show)\", \"Gadisar Rd, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"Museum dedicated to Rajasthani heritage, art & customs, with a nightly puppet show.\"], [\"City View Point, Jaisalmer Fort\", \"Khejer Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Baa Ri Haveli\", \"On Fort, near Jain Temple, Khejer Para, Tewata Pada, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Fort View Point\", \"275, Dedansar Rd, Anchalvansi Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer Sunset Point\", \"Dr. K. L. Achalvanshi Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Jaisalmer City View Point\", \"WWHF+R7H, Malka Pol, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Oasis Haveli Camel Safari and DESERT ,CAMP Jaisalmer\", \"Silauta para, Shiv Rd, Dhibba Para, Muncipal Area, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Mandir Palace /Badal Vilas\", \"WW85+6WC, Sadar Bazar, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Gadiser Lake Jaisalmer\", \"Gadisar Lake Rd, Postal Colony, Jaisalmer, Rajasthan 345001, India\", \"\"], [\"Govt museum jaisalmer\", \"Road, near hotal Moomal, Police Line, Jaisalmer, Rajasthan 345001, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Jaipur to Jaisalmer train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Jaipur To Jaisalmer Trains | Book From 3 Trains, Timetable ...\", \"link\": \"https://www.makemytrip.com/railways/jaipur-jaisalmer-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like RUNICHA EXPRESS, which departs from Jaipur at 23:45 and reaches Jaisalmer by 11:55 in approximately 12:10hrs. Having this daily train ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Jaipur to Jaisalmer Trains - 4 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/jaipur-to-jaisalmer-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › jaipur-to-jaisal...\", \"snippet\": \"It takes around 10:20 hours to reach Jaisalmer. The last train leaves Jaipur JP at 22:40 and reaches Jaisalmer JSM at 09:00 and operates on Mon, Tue, Wed, Thu, ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 2}, {\"title\": \"JAIPUR (JP) to JAISALMER (JSM) Trains\", \"link\": \"https://www.railyatri.in/jaipur-to-jaisalmer-trains\", \"displayedLink\": \"https://www.railyatri.in › jaipur-to-jaisalmer-trains\", \"snippet\": \"Jaipur to Jaisalmer Train Time Table ; 15014 Ranikhet Express, 10:10, 10:10, Mostly Delayed, 13H 20M ; 12468 Leelan SF Express, 16:25, 16:25, Mostly Ontime, 12H ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 3}, {\"title\": \"Jaipur to Jaisalmer Train — Timings, Ticket Price, Today's ...\", \"link\": \"https://www.redbus.in/train-tickets/jaipur-to-jaisalmer-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"The fastest is LEELAN SF EXP (12468) and the cheapest is 14087 (RUNICHA EXP). Fares run from 375.0 to 1440.0. Jaipur to Jaisalmer Train Route Overview. The ...\", \"position\": 4}, {\"title\": \"Jaipur to Jaisalmer Trains - Book from 5 Trains\", \"link\": \"https://www.goibibo.com/trains/jaipur-to-jaisalmer-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The fastest train from Jaipur to Jaisalmer is Swarn Nagari Ex (12249). It departs from Jaipur at 22:40 and arrives at Jaisalmer at 09:00. It takes only 10h 20m ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Jaipur to Jaisalmer Trains\", \"link\": \"https://erail.in/trains-between-stations/jaipur-JP/jaisalmer-JSM\", \"displayedLink\": \"https://erail.in › jaipur-JP › jaisalmer-JSM\", \"snippet\": \"The fastest train from Jaipur to Jaisalmer is SWARN NAGARI EX (12249) departs at 22.40 and train runs daily. It covers the distance of 606km in 10.20 hrs. Home ...\", \"position\": 6}, {\"title\": \"Jaipur to Jaisalmer Trains: Book from 4 ...\", \"link\": \"https://www.confirmtkt.com/trains/jaipur-to-jaisalmer-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › jaipur-to-jaisalmer...\", \"snippet\": \"12249 SWARN NAGARI EX departs Jaipur at 22:40 and reaches Jaisalmer at 09:00 Running days: Sun Mon Tue Wed Thu Fri Sat. How do I book Jaipur to Jaisalmer train ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 7}, {\"title\": \"Jaipur to Jaisalmer Trains | Book From 4 Trains\", \"link\": \"https://www.easemytrip.com/railways/jaipur-to-jaisalmer-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › railways › jaipur-to-jaisal...\", \"snippet\": \"Jaipur To Jaisalmer Trains ; Train Name (No.) · Time of Departure · Time of Arrival ; Ranikhet Exp (15014) · 10:10 · 23:30 ; Corbet Prk Link (25014) · 10:10 · 23:30.\", \"position\": 8}, {\"title\": \"Overnight by train from Jaipur to Jaisalmer: What is it (really ...\", \"link\": \"https://awaywiththesteiners.com/overnight-train-jaipur-to-jaisalmer/\", \"displayedLink\": \"https://awaywiththesteiners.com › Blog\", \"snippet\": \"The Ranikhet EXP and Shalimar EXP trains above stops in Jodhpur. The journey from Jaisalmer to Jodhpur by train is around six hours. However the ...\", \"date\": \"15 Jan 2025\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Jaipur to Jaisalmer flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Cheap Flight Fares from Jaipur (JAI) to Jaisalmer (JSA)\", \"link\": \"https://www.skyscanner.co.in/routes/jai/jsa/jaipur-to-jaisalmer.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Rajasthan › Jaipur\", \"snippet\": \"The average length of a direct flight from Jaipur to Jaisalmer is 1 hour 45 minutes. Choose from three weekly Jaipur to Jaisalmer flights. The 09:35 departure ...\", \"position\": 1}, {\"title\": \"Jaipur to Jaisalmer Flight Time, Flight Schedule\", \"link\": \"https://www.goibibo.com/flights/jaipur-to-jaisalmer-flight-schedule/\", \"displayedLink\": \"https://www.goibibo.com › ... › Flight Schedule\", \"snippet\": \"The average flight duration typically ranges between one to three hours for most domestic routes, depending on the distance and weather conditions. Morning ...\", \"position\": 2}, {\"title\": \"Jaipur to Jaisalmer Flights, Ticket Price + Cashback\", \"link\": \"https://www.goindigo.in/domestic-flights/jaipur-to-jaisalmer-flights.html\", \"displayedLink\": \"https://www.goindigo.in › Flights › Domestic Flights\", \"snippet\": \"Flight Duration: Flights to Jaisalmer range from 7 hours to 8 hours. Flight ticket price: Your Jaipur to Jaisalmer flight tickets can be priced between INR ...\", \"position\": 3}, {\"title\": \"Jaipur to Jaisalmer Flights, Fares @ ...\", \"link\": \"https://www.makemytrip.com/flights/jaipur-jaisalmer-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Flights from Jaipur to Jaisalmer take approximately 12h on non-stop services. IndiGo, Air India, Alliance Air operate flights from Sanganeer Airport (JAI) ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 4}, {\"title\": \"Jaipur to Jaisalmer Air Distance: Km & Miles - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-jaipur-jai-to-jaisalmer-jsa/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Jaipur to Jaisalmer flights typically take around 10:07 hours to complete the journey. However, travel time may vary depending on factors like air traffic. What ...\", \"position\": 5}, {\"title\": \"Distance Between Jaipur to Jaisalmer\", \"link\": \"https://www.yatra.com/distance-between/distance-from-jaipur-to-jaisalmer.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Jaipur to Jaisalmer by Flight is, 484 Kms ; Travel Time from Jaipur to Jaisalmer by Road is, 10:41 hrs ; Nearest Airport in Jaipur, Jaipur ...\", \"position\": 6}, {\"title\": \"Cheap Flights from Jaipur to Jaisalmer (JAI-JSA)\", \"link\": \"https://www.expedia.co.in/lp/flights/jai/jsa/jaipur-to-jaisalmer\", \"displayedLink\": \"https://www.expedia.co.in › ... › Flights to Jaisalmer\", \"snippet\": \"₹18,328 Cheap Flights from Jaipur (JAI) to Jaisalmer (JSA). View ₹18,328 flight on Fri, 1 Jan 2027.\", \"position\": 7}, {\"title\": \"Jaipur Airport (JAI) to Jaisalmer - 6 ways to travel via train, ...\", \"link\": \"https://www.rome2rio.com/s/Jaipur-Airport-JAI/Jaisalmer\", \"displayedLink\": \"https://www.rome2rio.com › Jaipur-Airport-JAI › Jaisal...\", \"snippet\": \"The best way to get from Jaipur Airport (JAI) to Jaisalmer is to fly which takes 4h 6m and costs ₹7,500 - ₹16,000. Alternatively, you can bus, which costs and ...\", \"position\": 8}, {\"title\": \"Jaipur to Jaisalmer Flight Schedule, Time & Duration\", \"link\": \"https://www.cleartrip.com/flight-schedule/jaipur-jaisalmer-flight-time-duration.html\", \"displayedLink\": \"https://www.cleartrip.com › ... › Flights from Jaipur\", \"snippet\": \"Aerial Distance, 480 KM ; Flight Duration, 6h 25m - 18h ; Airport codes flights from Jaipur to Jaisalmer, Jaipur- JAI, Jaisalmer- JSA ; Number of Daily Flights, 5 ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Jaipur to Jaisalmer bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Jaipur to Jaisalmer Bus Tickets\", \"link\": \"https://www.redbus.in/bus-tickets/jaipur-to-jaisalmer\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Ticket prices start at INR 700 and go up to INR 2500.00, depending on the bus type and the booking date. Jaipur to Jaisalmer Bus Details at a ...\", \"date\": \"26 Dec 2025\", \"position\": 1}, {\"title\": \"Jaipur to Jaisalmer Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/jaipur-jaisalmer-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 483 Km. The journey typically takes around 10h 34m. This popular route offers over 4 daily options. The first bus departs ...\", \"rating\": 3.3, \"ratingCount\": 572, \"position\": 2}, {\"title\": \"Jaipur to Jaisalmer Bus from ₹800 - Save up to ₹500\", \"link\": \"https://www.abhibus.com/buses/8436/Jaipur-Jaisalmer\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The bus journey from Jaipur to Jaisalmer takes approx 11 hours 26 minutes, covering a total distance of 486 km, depending on traffic condition.\", \"position\": 3}, {\"title\": \"Jaipur to Jaisalmer AC Bus Ticket Booking Online\", \"link\": \"https://www.goibibo.com/bus/jaipur-to-jaisalmer-ac-bus-ticket-booking/\", \"displayedLink\": \"https://www.goibibo.com › bus › jaipur-to-jaisalmer-ac-...\", \"snippet\": \"Book AC buses from Jaipur to Jaisalmer on Goibibo with fares starting from 799. This route covers about 484 km and usually takes 9h 3m. With 12+ daily services, ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Distance Between Jaipur to Jaisalmer\", \"link\": \"https://www.yatra.com/distance-between/distance-from-jaipur-to-jaisalmer.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Jaipur to Jaisalmer by Flight is, 484 Kms ; Travel Time from Jaipur to Jaisalmer by Road is, 10:41 hrs ; Nearest Airport in Jaipur, Jaipur ...\", \"position\": 5}, {\"title\": \"Jaipur to Jaisalmer Bus Tickets - upto Rs. 200 Cashback\", \"link\": \"https://tickets.paytm.com/bus/jaipur-to-jaisalmer-booking\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"It take about 13:15 hours to reach Jaisalmer from Jaipur. First bus from Jaipur to Jaisalmer is EXPRESS bus, run by RSRTC, that departs at 04:50 hours from ...\", \"position\": 6}, {\"title\": \"Jaipur to Jaisalmer Bus: 15 + Buses from ₹700\", \"link\": \"https://www.easemytrip.com/bus/jaipur-to-jaisalmer-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"Jaipur to Jaisalmer Bus Fare and Schedule ; Hanuman Travels, 2X1(36)A/C 8 SEAT 28 SLEEPER COACH, ₹800, 11h 59m – 12h 30m, 18:30 ; Shiv Shankar Travels, 2 X 1 (34) ...\", \"position\": 7}, {\"title\": \"Jaipur to Jaisalmer - Multiple Options To Reach By Flight, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/jaipur-jaisalmer.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › jaipur-jais...\", \"snippet\": \"JaipurtoJaisalmer ; Flight · 1hr 55min · Direct Flight. Book at₹10,256 ; Train. SL · 10hr 20min · Direct Train. Book for₹375 ; Bus. AC, Seater, Sleeper · 11hr 24min.\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Jaisalmer local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Jaisalmer Taxi Fare Guide | Airport, Local, Outstation & Bike ...\", \"link\": \"https://jaisalmertaxiandtour.com/taxi-services/quick-fare-guide/\", \"displayedLink\": \"https://jaisalmertaxiandtour.com › Taxi Services\", \"snippet\": \"Bike & Scooter Rental Fare Chart · Honda Activa / Scooty. Per Hour: ₹200–250. Half Day (4 hrs): ₹800–900. Full Day (8–10 hrs): ₹700–900 · Royal Enfield Classic.\", \"position\": 1}, {\"title\": \"Jaisalmer Bike Rental: Daily Rates, Security Deposits ...\", \"link\": \"https://jaisalmerinsider.com/blogs/jaisalmer-bike-rent-cost-and-rules\", \"displayedLink\": \"https://jaisalmerinsider.com › Blog\", \"snippet\": \"Bike rental in Jaisalmer usually costs ₹350 to ₹1,100 per day for gearless scooters (Honda Activa), ₹500 to ₹700 for standard ...\", \"date\": \"10 Oct 2026\", \"position\": 2}, {\"title\": \"Bike Rental Rates - Jaisalmer Bike Rent Wala top Bike rental ...\", \"link\": \"https://jaisalmerbikerentwala.com/bike-rental-rates/\", \"displayedLink\": \"https://jaisalmerbikerentwala.com › bike-rental-rates\", \"snippet\": \"Classic 500 500 CC Rs. 2100 Rs. 1200 RE – Standard 500 500 CC Rs. 2000 Rs. 1100 RE – Classic 350 350 CC Rs. 1800 Rs. 700 Automatic Bike/Scooty 150 CC Rs. 1000 ...\", \"position\": 3}, {\"title\": \"Bike taxi in Jaisalmer: fares from ₹16 - RideShare\", \"link\": \"https://rideshareapp.in/cities/jaisalmer/bike\", \"displayedLink\": \"https://rideshareapp.in › Cities › Jaisalmer\", \"snippet\": \"Book a bike taxi in Jaisalmer from ₹16; a 5 km trip is about ₹51. ₹0.5 per minute and a ₹5 platform fee. and 6 AM cost 10% more in Jaisalmer.\", \"position\": 4}, {\"title\": \"Cab in Jaisalmer – Auto, Bike & Taxi Fare per km\", \"link\": \"https://rasutrip.com/cabs/jaisalmer\", \"displayedLink\": \"https://rasutrip.com › Cabs\", \"snippet\": \"Cab, auto and bike taxi fare in Jaisalmer, Rajasthan: auto from ₹28, Mini from ₹40, sedan ₹12 per km. A 5 km auto ride is about ₹54 and a 10 km ...\", \"date\": \"17 Dec 2026\", \"position\": 5}, {\"title\": \"Jugnoo Jaisalmer | Auto Rickshaws Ride starting at Rs 6/km\", \"link\": \"https://get.jugnoo.in/rides/jaisalmer\", \"displayedLink\": \"https://get.jugnoo.in › rides › jaisalmer\", \"snippet\": \"40% more affordable than cabs and ETA as low as 5 minutes. starting at Rs 6/km Brand SOLUTIONS TAXI BIKE RENTAL. Jugnoo fares are 40% cheaper than cabs. With ...\", \"position\": 6}, {\"title\": \"Bike rental tariffs in Jaisalmer\", \"link\": \"https://www.royalbrothers.com/jaisalmer/bike-rentals/tariff\", \"displayedLink\": \"https://www.royalbrothers.com › bike-rentals › tariff\", \"snippet\": \"Daily Mon-Thu Full day ₹ 1800 /day Fri-Sun Full day ₹ 1800 /day Excess charges Excess Km ₹ 7.0/km Km … ₹ 1600 /day Fri-Sun Full day\", \"position\": 7}, {\"title\": \"Bike Rentals in Jaisalmer, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/jaisalmer\", \"displayedLink\": \"https://www.sulekha.com › Jaisalmer › Vehicle Rentals\", \"snippet\": \"Jaisalmer Bike rent for local or outstation trips, tariffs on monthly/daily basis 4.3 rating · 50 Lakh+ services · 20+ yrs. With flexible working hours and ...\", \"rating\": 4.9, \"ratingCount\": 14, \"position\": 8}, {\"title\": \"Bike Rental in Jaisalmer Guide\", \"link\": \"https://jaisalmerinsider.com/blogs/bike-rental-in-jaisalmer\", \"displayedLink\": \"https://jaisalmerinsider.com › Blog\", \"snippet\": \"Jaisalmer scooties rent at ₹500 to ₹850/day, Royal Enfields at ₹950 to ₹2200/day, plus ID and deposit | Written and verified by locals.\", \"date\": \"18 Aug 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Jaisalmer festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Jaisalmer Desert Festival 2027: Dates, Events & Travel ...\", \"link\": \"https://jaisalmersamdesertsafari.com/jaisalmer-desert-festival-2027/\", \"displayedLink\": \"https://jaisalmersamdesertsafari.com › jaisalmer-desert-f...\", \"snippet\": \"maximum temperature in February at Jaisalmer, is about 27.3°C. The average daily minimum in February at the same place is approximately 12.5°C.\", \"date\": \"20 Nov 2026\", \"position\": 1}, {\"title\": \"Jaisalmer Desert Festival 2027: Dates, Events & Guide\", \"link\": \"https://travelltech.com/blog/jaisalmer-desert-festival-2027\", \"displayedLink\": \"https://travelltech.com › blog › jaisalmer-desert-festival-...\", \"snippet\": \"What is the weather like in Jaisalmer in February? Days are pleasant and nights are cold, especially on the dunes, so carry a warm jacket. the ...\", \"date\": \"29 Nov 2026\", \"position\": 2}, {\"title\": \"Jaisalmer Desert Festival 2027: Dates, Events & Travel ...\", \"link\": \"https://rajasthantourtravels.com/jaisalmer-desert-festival/\", \"displayedLink\": \"https://rajasthantourtravels.com › Blog\", \"snippet\": \"The weather is pleasant, The Jaisalmer Desert Festival 2027 is scheduled from 18 to 20 February 2027, The weather is pleasant, the sand dunes ...\", \"date\": \"16 Dec 2026\", \"position\": 3}, {\"title\": \"Jaisalmer Desert Festival 2027 | Maru Mahotsav 2027\", \"link\": \"https://www.desertfestivaljaisalmer.com/\", \"displayedLink\": \"https://www.desertfestivaljaisalmer.com\", \"snippet\": \"The Desert Festival (Maru Mahotsav) in Jaisalmer for 2027 is scheduled to take place from February 18th to February 20th, 2027. The festival is a three-day ...\", \"position\": 4}, {\"title\": \"Jaisalmer Desert Festival 2027 | Dates and Trip Plan\", \"link\": \"https://www.ramholidaysjaisalmer.com/jaisalmer-desert-festival-2027.php\", \"displayedLink\": \"https://www.ramholidaysjaisalmer.com › Blog\", \"snippet\": \"February is one of the most comfortable months. On IMD averages, daytime highs are about 27 °C and nights drop to about 12 °C. Rain is rare. ...\", \"date\": \"6 Dec 2026\", \"position\": 5}, {\"title\": \"Jaisalmer Desert Festival 2027: Your Guide To Fun And ...\", \"link\": \"https://www.akbartravels.com/in/blogs/jaisalmer-desert-festival-your-guide-to-fun-and-festivities/\", \"displayedLink\": \"https://www.akbartravels.com › blogs › jaisalmer-desert...\", \"snippet\": \"The best time to visit is between November and February, when the daytime weather is cool and pleasant. Avoid April, May and June as it is very ...\", \"date\": \"19 Nov 2026\", \"position\": 6}, {\"title\": \"Jaisalmer Desert Festival 2027 | Dates, Events & Tips\", \"link\": \"https://www.rajasthantourservices.com/jaisalmer-desert-festival\", \"displayedLink\": \"https://www.rajasthantourservices.com › Blogs\", \"snippet\": \"Weather conditions Approximate February range Daytime temperature 24°C–28°C Night-time temperature 9°C–14°C Rainfall Generally low Weather ...\", \"date\": \"12 Dec 2026\", \"position\": 7}, {\"title\": \"Jaisalmer Desert Festival 2027: Dates, Events & 4-Day Plan\", \"link\": \"https://suzutravels.com/jaisalmer-desert-festival/?srsltid=AY6E963saFp4zTGiEwGw5O9XtQ_A4yKlqlG62L3HnOWLM5LSPsC7TRgt\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"February averages about 27°C by day and 12–13°C at night in Jaisalmer, with very little rain. Open dunes feel colder than the city after dark, ...\", \"date\": \"5 days ago\", \"position\": 8}, {\"title\": \"Jaisalmer Desert Festival 2027: Dates and Flights\", \"link\": \"https://www.happyfares.in/blog/jaisalmer-desert-festival-2027-flights/\", \"displayedLink\": \"https://www.happyfares.in › blog › jaisalmer-desert-festi...\", \"snippet\": \"Yes, desert nights in February can get genuinely cold even though the days are usually pleasant and sunny, so pack warm layers for the evening programme at the ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Jaisalmer attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Top Tourist Places to Visit, Entry Tickets & Timings\", \"link\": \"https://www.gojaisalmer.com/attractions-activities-Jaisalmer.html\", \"displayedLink\": \"https://www.gojaisalmer.com › attractions-activities-Jaisal...\", \"snippet\": \"Price: INR 250 for foreigners plus camera/Video fees | Timings: open for its visitors from 9:00 AM to 5:00 PM on all days and the recommended tour duration is 2 ...\", \"position\": 1}, {\"title\": \"Jaisalmer Tourist Places to Visit, Entry Tickets & Timings\", \"link\": \"https://maruvistadesertcamp.com/blog/uncategorized/jaisalmer-tourist-places-to-visit-entry-tickets-timings/\", \"displayedLink\": \"https://maruvistadesertcamp.com › blog › uncategorized\", \"snippet\": \"Timings: Accessible during daylight hours; approximately 8:00 AM to 6:00 PM is a convenient sightseeing window. Best time to visit: Sunrise or ...\", \"date\": \"17 Oct 2026\", \"position\": 2}, {\"title\": \"Jaisalmer Fort Complete Guide 2026 - Living Golden Fort\", \"link\": \"https://www.trivenicabs.in/blog/jaisalmer-fort-complete-guide-2026\", \"displayedLink\": \"https://www.trivenicabs.in › Blog\", \"snippet\": \"Jaisalmer Fort: free entry, open 24 hours daily. The fort complex is FREE to enter and explore. Closed: Open all days … is open daily 8 AM–5:30 ...\", \"date\": \"26 Nov 2026\", \"position\": 3}, {\"title\": \"THE 30 BEST Places to Visit in Jaisalmer (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297667-Activities-Jaisalmer_Jaisalmer_District_Rajasthan.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Jaisalmer\", \"snippet\": \"Top Attractions in Jaisalmer Map 12. Maharaja's Palace 4.0 … from ₹11,034 per adult (price varies by group size) Private Full Day Jaisalmer Sightseeing Tour ...\", \"position\": 4}, {\"title\": \"Jaisalmer\", \"link\": \"https://obms-tourist.rajasthan.gov.in/citydetail/Jaisalmer\", \"displayedLink\": \"https://obms-tourist.rajasthan.gov.in › citydetail › Jaisal...\", \"snippet\": \"Book & explore Rajasthan's top tourist attractions, including monuments, museums, and wildlife safaris, through the official OBMS portal.\", \"position\": 5}, {\"title\": \"Bada Bagh Entry Fee & Timings - Jaisalmer Tourism\", \"link\": \"https://jaisalmertourism.co.in/bada-bagh-jaisalmer\", \"displayedLink\": \"https://jaisalmertourism.co.in › bada-bagh-jaisalmer\", \"snippet\": \"Timing Monday 8:00 am – 6:00 pm Tuesday 8:00 am – 6:00 pm Wednesday 8:00 am – 6:00 pm Thursday 8:00 am – 6:00 pm Friday 8:00 am – 6:00 pm Saturday 8:00 am – 6: ...\", \"position\": 6}, {\"title\": \"Jaisalmer Fort | Jaisalmer - What to Expect | Timings | Tips\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/jaisalmer-fort\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › attractions › j...\", \"snippet\": \"The timings of the fort are from 9 a.m. to 5 p.m., Timings 9:00 AM to 5:00 PM Best Time to Visit Between October and March Entry Fee INR 50 for Indians and INR ...\", \"position\": 7}, {\"title\": \"Jaisalmer Monuments: Timings, Entry Fees, Tickets and ...\", \"link\": \"https://www.rajasthanindiatourdriver.com/blog/jaisalmer-monuments-timings-and-fees/\", \"displayedLink\": \"https://www.rajasthanindiatourdriver.com › blog › jaisal...\", \"snippet\": \"Plan Jaisalmer monument visits with ticket guidance, opening hours ... Current entry fee, camera rules, closing time and whether the gate is open ...\", \"date\": \"6 Nov 2026\", \"position\": 8}, {\"title\": \"Jaisalmer Tourism details like places to visit, outdoor ...\", \"link\": \"https://chetramvoyages.in/jaisalmer-tourism/\", \"displayedLink\": \"https://chetramvoyages.in › jaisalmer-tourism\", \"snippet\": \"The museum timing is from 10 am to 8 pm, but the best time to visit is 6:30 pm or 7:30 pm & the entry fee of Rs 50 per person. And all these 8 ...\", \"date\": \"3 Jun 2026\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Rajasthan",
+   "city": "Jaipur",
+   "dest": "Jaisalmer",
+   "lang": "English",
+   "d1": "2027-02-18",
+   "d2": "2027-02-20",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "Jaipur to Jaisalmer Desert Escape",
+   "summary": "Embark on a 3-day journey from Jaipur to Jaisalmer in February 2027 to experience the vibrant Jaisalmer Desert Festival. Explore historic landmarks like Patwa Haveli and Jaisalmer Fort, enjoy a Desert Cultural Centre puppet show, and witness the golden sands at Gadiser Lake and Sunset Point. This itinerary blends royal heritage with desert culture for an unforgettable trip.",
+   "why_visit": "Visit Jaisalmer during the Jaisalmer Desert Festival from 18 to 20 February 2027. Discover the golden city's living fort, intricate havelis, and vast dunes. Enjoy cultural performances, sunset views, and desert adventures in pleasant February weather.",
+   "weather": "Daytime highs reach 27 °C to 30 °C and nights drop to 12 °C to 16 °C. Rain is rare with 0mm. Wear light cottons for the day and a warm jacket for chilly desert evenings. These figures are from last year's actual data.",
+   "packing": [
+    "Warm jacket for cold desert nights",
+    "Light cotton clothes for warm days",
+    "Comfortable walking shoes for fort exploration",
+    "Sunscreen and sunglasses for strong sun",
+    "Scarf or shawl for dust and modesty",
+    "Reusable water bottle for dry climate",
+    "Camera for festival and sunset views"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "SWARN NAGARI EX (12249)",
+     "from": "Jaipur",
+     "to": "Jaisalmer",
+     "duration": "10h 20m",
+     "fare": 375,
+     "how": "Board SWARN NAGARI EX (12249) at Jaipur JP station. The train departs at 22:40 and arrives at Jaisalmer JSM at 09:00 the next morning. After reaching Jaisalmer station, hire a local taxi or auto to your hotel."
+    },
+    {
+     "mode": "flight",
+     "option": "flight to Jaisalmer Airport",
+     "from": "Jaipur",
+     "to": "Jaisalmer",
+     "duration": "1h 45m",
+     "fare": 3500,
+     "how": "Take a flight from Sanganeer Airport (JAI) to Jaisalmer Airport (JSA). After landing, collect your baggage and take a pre-booked taxi or local cab to your accommodation in the city."
+    },
+    {
+     "mode": "bus",
+     "option": "RSRTC Express bus",
+     "from": "Jaipur",
+     "to": "Jaisalmer",
+     "duration": "10h 34m",
+     "fare": 800,
+     "how": "Go to the Jaipur bus stand and board an RSRTC or private AC bus heading to Jaisalmer. The first bus departs at 04:50. After reaching the Jaisalmer bus stand, take an auto-rickshaw to your hotel."
+    }
+   ],
+   "recommended_mode": "Choose the SWARN NAGARI EX (12249) train because it is reliable, runs daily, and offers scenic desert views overnight, saving a day of travel.",
+   "return_trip": "On 20 February 2027, take an early morning train or bus from Jaisalmer back to Jaipur to reach Rajasthan's capital by evening, completing your desert loop.",
+   "hotel_reason": "SandCastle Resort (Resort hotel) offers a 4.9 rating from 287 reviews, providing a comfortable base near the desert with excellent amenities for festival-goers.",
+   "local_transport": [
+    {
+     "mode": "auto-rickshaw",
+     "best_for": "Short city hops",
+     "cost": 540
+    },
+    {
+     "mode": "taxi",
+     "best_for": "Outstation trips",
+     "cost": 2000
+    },
+    {
+     "mode": "bike rental",
+     "best_for": "Independent dune exploration",
+     "cost": 1800
+    }
+   ],
+   "costs": [
+    {
+     "item": "train fare",
+     "amount": 375
+    },
+    {
+     "item": "flight fare",
+     "amount": 3500
+    },
+    {
+     "item": "bus fare",
+     "amount": 800
+    },
+    {
+     "item": "hotel stay",
+     "amount": 6000
+    },
+    {
+     "item": "food",
+     "amount": 3000
+    }
+   ],
+   "festivals": "The Jaisalmer Desert Festival, also known as Maru Mahotsav, runs from 18 to 20 February 2027. Expect camel races, folk music, puppet shows, and vibrant cultural displays across the golden dunes.",
+   "tips": [
+    "Carry a warm jacket for cold desert nights at around 12 °C.",
+    "Book SandCastle Resort early as it is popular during the Desert Festival.",
+    "Patwa Haveli requires modest clothing for entry.",
+    "Hydrate often because the dry air causes quick dehydration.",
+    "Start Jaisalmer Fort visits early to avoid afternoon heat.",
+    "Check exact entry fees for the War Museum before visiting."
+   ]
+  },
+  "days": [
+   {
+    "title": "Arrival and Golden Exploration",
+    "note": "After dinner, take a short stroll around the illuminated Jaisalmer Fort area. The weather is pleasant, making it a lovely way to end your first day.",
+    "cost": "Approx INR 1300 per person",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "SandCastle Resort",
+      "name": "SandCastle Resort (SandCastle Resort)",
+      "activity": "Arrive at this resort hotel after your journey from Jaipur to Jaisalmer. Check in and spend 45 minutes relaxing. It is a great place to freshen up before you start exploring the golden city.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Ask the front desk for local tips on evening sightseeing routes around the fort area.",
+      "rating": 4.9,
+      "ratingCount": 287,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:45 PM",
+      "start": 825,
+      "dur": 60,
+      "leg": {
+       "km": 11.0,
+       "min": 30
+      },
+      "en": "Fotiya's Restaurant Cafe Jaisalmer",
+      "name": "Fotiya's Restaurant Cafe Jaisalmer (Fotiya's Restaurant Cafe Jaisalmer)",
+      "activity": "Enjoy a relaxed lunch at this highly rated restaurant. Take 60 minutes to savor the local flavors and prepare for an afternoon of sightseeing in the desert city.",
+      "travel": "Cover 11.0 km from the resort to the restaurant, which takes about 30 minutes by taxi or auto.",
+      "dish": "Dal baati churma (veg), Laal maas (non-veg)",
+      "price": "INR 400",
+      "fee": "",
+      "tip": "Try to get a table with a view of the street to watch the local hustle and bustle.",
+      "rating": 4.9,
+      "ratingCount": 1193,
+      "hr": "7 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:55 PM",
+      "start": 895,
+      "dur": 105,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Gadiser Lake Jaisalmer",
+      "name": "Gadiser Lake Jaisalmer (Gadiser Lake Jaisalmer)",
+      "activity": "Visit this beautiful lake and take in the peaceful surroundings. It is worth seeing because it offers a calm break from the busy city and beautiful sunset views over the water.",
+      "travel": "Travel 2.5 km from the restaurant to the lake, which takes about 10 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "INR 250 for foreigners plus camera/Video fees; check local rules for Indian visitors.",
+      "tip": "Carry a camera to capture the scenic views, but be ready to pay extra for video recording.",
+      "rating": 4.2,
+      "ratingCount": 6309,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:50 PM",
+      "start": 1010,
+      "dur": 80,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Desert Cultural Centre (puppet show)",
+      "name": "Desert Cultural Centre (puppet show) (Desert Cultural Centre (puppet show))",
+      "activity": "Explore this museum dedicated to Rajasthani heritage, art and customs. Watch the nightly puppet show to learn about local traditions and storytelling, which makes for a memorable cultural experience.",
+      "travel": "Travel 0.5 km from the lake to the museum, which takes about 10 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "INR 50 per person.",
+      "tip": "Arrive a little early to secure good seats for the evening puppet show performance.",
+      "rating": 4.6,
+      "ratingCount": 1112,
+      "hr": "10:30 AM–8:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Angaara Restaurant & café (Rooftop)",
+      "name": "Angaara Restaurant & café (Rooftop) (Angaara Restaurant & café (Rooftop))",
+      "activity": "Have dinner at this rooftop Rajasthani restaurant with a great rating. Enjoy 60 minutes of delicious food and a relaxing atmosphere under the desert sky after a full day of exploring.",
+      "travel": "Travel 0.5 km from the museum to the restaurant, which takes about 10 minutes by taxi or auto.",
+      "dish": "Rajasthani thali (veg), Chicken rogan josh (non-veg)",
+      "price": "INR 600",
+      "fee": "",
+      "tip": "Order their special thali to get a true taste of authentic local Rajasthani cuisine.",
+      "rating": 4.8,
+      "ratingCount": 1277,
+      "hr": "7 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Golden Forts and Local Flavours",
+    "note": "After dinner, take a short stroll around the illuminated Jaisalmer Fort area to soak in the magical golden glow of the evening.",
+    "cost": "Approximately INR 3500 per person for the day including meals, local transport, and entry fees.",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:30 AM",
+      "start": 510,
+      "dur": 60,
+      "leg": {
+       "km": 9.5,
+       "min": 30
+      },
+      "en": "Lake View Restaurant",
+      "name": "Lake View Restaurant (Lake View Restaurant)",
+      "activity": "Enjoy a relaxed morning meal with a view at this eclectic spot. It is a good way to start the day with local warmth before heading out to explore the historic havelis and sunset points of Jaisalmer.",
+      "travel": "From your hotel, cover the 9.5 km in about 30 minutes by taxi or auto. The approximate fare is between INR 300 and INR 500.",
+      "dish": "Poha and Masala Chai",
+      "price": "INR 300",
+      "fee": "",
+      "tip": "Ask the staff for the best window seat to enjoy the morning light and the view.",
+      "rating": 4.8,
+      "ratingCount": 942,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:40 AM",
+      "start": 580,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Kothari's Patwon Ki Haveli / Patwa Haveli",
+      "name": "Kothari's Patwon Ki Haveli (Patwa Haveli)",
+      "activity": "Explore this series of early-1800s palaces that now serve as a museum. Look closely at the intricate carvings, traditional furniture, and artwork. It offers a fascinating glimpse into the wealthy trading history of the region.",
+      "travel": "Travel 0.5 km in about 10 minutes by taxi or auto. The approximate fare is between INR 50 and INR 100.",
+      "dish": "",
+      "price": "",
+      "fee": "INR 50 for Indians and INR 250 for foreigners plus camera/Video fees",
+      "tip": "Wear comfortable shoes as you will be walking through narrow corridors and detailed courtyards.",
+      "rating": 4.4,
+      "ratingCount": 17666,
+      "hr": "9 AM–6:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:50 AM",
+      "start": 650,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Jaisalmer Sunset Point",
+      "name": "Jaisalmer Sunset Point (Jaisalmer Sunset Point)",
+      "activity": "Visit this popular viewpoint to see the golden city glow during the evening hours. It is worth it for the panoramic desert views and the chance to capture the iconic yellow sandstone architecture against the setting sun.",
+      "travel": "Cover 1.5 km in about 10 minutes by taxi or auto. The approximate fare is between INR 50 and INR 100.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Carry a water bottle and arrive a little early to secure a good spot for photos.",
+      "rating": 4.2,
+      "ratingCount": 910,
+      "hr": "6:30 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "BADA BAGH",
+      "name": "BADA BAGH (Bada Bagh)",
+      "activity": "See the series of ornate stone cenotaphs dedicated to the royal family, dating to the 16th century. The site is peaceful and offers great historical insight into the rulers of Jaisalmer with beautiful desert backdrops.",
+      "travel": "Travel 6.0 km in about 20 minutes by taxi or auto. The approximate fare is between INR 200 and INR 300.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "The site is best visited in the late afternoon when the light is soft on the stone carvings.",
+      "rating": 4.3,
+      "ratingCount": 6602,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:25 PM",
+      "start": 805,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "The Local Food Restaurant - Best Restaurant in Jaisalmer",
+      "name": "The Local Food Restaurant (The Local Food Restaurant)",
+      "activity": "Take a break for a hearty meal at this highly rated Rajasthani restaurant. It is worth it to enjoy authentic local flavours and rest your legs after a morning of sightseeing around the old city and nearby monuments.",
+      "travel": "Travel 5.0 km in about 15 minutes by taxi or auto. The approximate fare is between INR 150 and INR 250.",
+      "dish": "Dal Baati Churma (veg) and Laal Maas (non-veg)",
+      "price": "INR 500",
+      "fee": "",
+      "tip": "Try the local thali to sample a variety of dishes in one sitting.",
+      "rating": 4.9,
+      "ratingCount": 447,
+      "hr": "9 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:30 PM",
+      "start": 930,
+      "dur": 80,
+      "leg": {
+       "km": 23.5,
+       "min": 65
+      },
+      "en": "Jaisalmer War Museum",
+      "name": "Jaisalmer War Museum (Jaisalmer War Museum)",
+      "activity": "Spend time at this patriotic museum showcasing information and history about the Indian Army and the wars it has fought. It is worth it to gain a deeper understanding of the region's military heritage and honour the soldiers.",
+      "travel": "Travel 23.5 km in about 65 minutes by taxi or auto. The approximate fare is between INR 800 and INR 1200.",
+      "dish": "",
+      "price": "",
+      "fee": "INR 50 per person",
+      "tip": "Plan to spend extra time here as the exhibits are detailed and informative.",
+      "rating": 4.7,
+      "ratingCount": 15504,
+      "hr": "9 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:40 PM",
+      "start": 1060,
+      "dur": 60,
+      "leg": {
+       "km": 18.0,
+       "min": 50
+      },
+      "en": "Visit Jaisalmer with Rahul",
+      "name": "Visit Jaisalmer with Rahul (Visit Jaisalmer with Rahul)",
+      "activity": "Join this guided tour to explore hidden gems and local stories with a knowledgeable guide. It is worth it to learn insider history and see spots you might otherwise miss while travelling through the desert outskirts.",
+      "travel": "Travel 18.0 km in about 50 minutes by taxi or auto. The approximate fare is between INR 600 and INR 900.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Keep some cash handy for any small purchases or tips for your guide.",
+      "rating": 4.9,
+      "ratingCount": 95,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "The Big Tree Cafe and Restaurant",
+      "name": "The Big Tree Cafe and Restaurant (The Big Tree Cafe and Restaurant)",
+      "activity": "End your evening with a relaxed dinner at this highly rated cafe. It is worth it to enjoy a calm atmosphere, good food, and a nice way to conclude a busy day of exploring forts and museums in the golden city.",
+      "travel": "Travel 0.5 km in about 10 minutes by taxi or auto. The approximate fare is between INR 50 and INR 100.",
+      "dish": "Grilled Paneer Tikka (veg) and Chicken Tikka (non-veg)",
+      "price": "INR 600",
+      "fee": "",
+      "tip": "Reserve a table in advance if you are travelling during peak dinner hours.",
+      "rating": 4.8,
+      "ratingCount": 839,
+      "hr": "7 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Final Morning in Jaisalmer",
+    "note": "After checking out, begin your long road trip back to Jaipur. Carry water and snacks for the journey, and plan for an early night upon reaching home.",
+    "cost": "INR 1500 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:25 AM",
+      "start": 505,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "Cafe+ Best Restaurant & Cafeteria in Jaisalmer",
+      "name": "Cafe+ Best Restaurant & Cafeteria (Cafe+ Best Restaurant & Cafeteria)",
+      "activity": "Enjoy a warm morning meal at this highly rated spot to fuel up for the final day of exploring. The relaxed atmosphere and local flavors make it a perfect way to start your Saturday before heading out to see the city's heritage sites.",
+      "travel": "From your hotel, cover the 9.0 km distance in about 25 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Order a fresh local chai and try their breakfast platter to start the day right.",
+      "rating": 4.7,
+      "ratingCount": 1815,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:35 AM",
+      "start": 575,
+      "dur": 80,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "The Thar Heritage Museum",
+      "name": "The Thar Heritage Museum (The Thar Heritage Museum)",
+      "activity": "Explore this compact museum offering guided tours of its historical collection featuring folk art and artifacts. It is worth visiting because it provides deep insights into the rich cultural heritage and traditional lifestyle of the Thar desert region.",
+      "travel": "From the cafe, travel 0.5 km in about 10 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate, approximately INR 50 per person.",
+      "tip": "Join the guided tour to learn the true stories behind the displayed folk art pieces.",
+      "rating": 4.6,
+      "ratingCount": 632,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:05 AM",
+      "start": 665,
+      "dur": 105,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Jaisalmer Fort",
+      "name": "Jaisalmer Fort (Jaisalmer Fort)",
+      "activity": "Visit this massive 12th-century fortified city featuring ornate Jain temples with idols and stone carvings. It is worth exploring because walking through its golden sandstone walls offers breathtaking panoramic views of the desert and a glimpse into medieval royal life.",
+      "travel": "From the museum, travel 0.5 km in about 10 minutes by taxi or auto.",
+      "dish": "",
+      "price": "",
+      "fee": "Free entry to explore the fort complex.",
+      "tip": "Wear comfortable walking shoes as the narrow lanes inside require a lot of walking.",
+      "rating": 4.5,
+      "ratingCount": 69160,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:00 PM",
+      "start": 780,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "CHANAKYA RESTAURANT",
+      "name": "CHANAKYA RESTAURANT (CHANAKYA RESTAURANT)",
+      "activity": "Savor a delicious midday meal at this highly rated Rajasthani restaurant known for its authentic local cuisine. It is worth dining here to experience traditional flavors in a welcoming setting before you begin your journey back home.",
+      "travel": "From the fort, travel 0.5 km in about 10 minutes by taxi or auto.",
+      "dish": "Dal baati churma (Veg), Laal maas (Non-Veg)",
+      "price": "INR 400 per person",
+      "fee": "",
+      "tip": "Try their special Rajasthani thali to get a true taste of the local culinary heritage.",
+      "rating": 4.8,
+      "ratingCount": 806,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 9.5,
+       "min": 30
+      },
+      "en": "SandCastle Resort",
+      "name": "SandCastle Resort (SandCastle Resort)",
+      "activity": "Check out from your resort and prepare for the journey home after a memorable trip. Explain the check-out process and the travel back to Jaipur, covering the roughly 623 km distance, which usually takes around 10 to 11 hours by road depending on traffic and rest stops.",
+      "travel": "From the restaurant, travel 9.5 km in about 30 minutes by taxi or auto to reach the resort for check-out.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Keep your luggage ready and confirm your return transport details well in advance.",
+      "rating": 4.9,
+      "ratingCount": 287,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 27,
+     "lo": 15,
+     "mm": 0
+    },
+    {
+     "hi": 28,
+     "lo": 16,
+     "mm": 0
+    },
+    {
+     "hi": 30,
+     "lo": 16,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "SandCastle Resort",
+    "rating": 4.9,
+    "ratingCount": 287,
+    "address": "Golden era public school, Barmer road, street Barmer Road, Jaisalmer, Rajasthan 345001, India",
+    "phone": "+91 97843 03238",
+    "website": "",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgQFn-TgbJ9Qi-v5e-guSjLEQiUxUnX-da6FU_rNvYbncFIZdKGAGSPnp12jEcRFF1hXcHMZH0J1jPxB-0V3UkWlH4ke5sAHm23tKVe52MVoSHsmce3WVM8inny25u3u37sBek5NbK2ZiE",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Hotel Rupal Residency - A Luxury Boutique Hotel",
+    "rating": 4.6,
+    "ratingCount": 1623,
+    "address": "4977, CVC Township, Jaisalmer - Sam - Dhanana Rd, CVS Colony, Jaisalmer, Rajasthan 345001, India",
+    "phone": "+91 94608 07000",
+    "website": "http://www.rupalresidency.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhIyOBh_yaO6pNWDAJGmNX4GBIstJ5p9AgwHTRBk_zdGHJPcJDWWvwIyBke4J_S6qnRRgVySbW8Y_5scr0uFzMJf7tScsTtj9gE7Vz5zVUDdraYx9IsFctiulMpR03y4CTFI8us7A",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Golden Haveli",
+    "rating": 4.5,
+    "ratingCount": 3529,
+    "address": "Bera Rd, Postal Colony, Jaisalmer, Rajasthan 345001, India",
+    "phone": "+91 94140 84936",
+    "website": "http://www.goldenhaveli.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj-1oYiqP4bKhaxxB_Wk0nOwJfzq5_nZYLxG0PC709z-N5ma79cukan1wieZ_tnOaI5vOrVSXPB9bqlOnnMwS7TotQSjxU3hV4x514_3InVgP3mEE5RmLSmGC_BZLyi2Az0plBiVHkP7Q6Y",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Secret House, A Luxury Boutique Hotel",
+    "rating": 4.7,
+    "ratingCount": 252,
+    "address": "Geeta Ashram Circle, Metre straight, 100, Dedansar Rd, Malka Pol, Jaisalmer, Rajasthan 345001, India",
+    "phone": "+91 94141 50308",
+    "website": "http://www.thesecrethouses.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiLo4REhKwHuNewDQEbwjH50gfNASZb32N2t6oUc6bCu-z9Np9k6svpZBCIEtJxu3x4KsDkBcrg6bjVLlrEg4QqrZSXhEeZ1UTWKsIKWNDymjWuWsg3crBHh-tFq3mKMHJqCrU",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Grand Khalifa",
+    "rating": 4.6,
+    "ratingCount": 354,
+    "address": "Fateh Marg, near Airforce Circle, Dhibba Para, Manak Chowk, Amar Sagar Pol, Jaisalmer, Rajasthan 345001, India",
+    "phone": "+91 95716 31352",
+    "website": "http://www.hotelgrandkhalifa.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgUjw8ZceCpgboAt-qiBkKqKPUXwT9lFwUdASWGmSWiCk_WvymyfoCWxxSCbVrCmd9AdTCbQZRC-QV3JRRe0t6TXfC5wcoMOQMK0F5ugTxxVMH3O1JszHp3po0c6Ljve2y2Q4X58IuWXJdp",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Jaipur To Jaisalmer Trains | Book From 3 Trains, Timetable ...",
+    "https://www.makemytrip.com/railways/jaipur-jaisalmer-train-tickets.html"
+   ],
+   [
+    "Jaipur to Jaisalmer Trains - 4 Trains Ticket Price, Time ...",
+    "https://www.ixigo.com/by-train-rail/jaipur-to-jaisalmer-by-train"
+   ],
+   [
+    "Cheap Flight Fares from Jaipur (JAI) to Jaisalmer (JSA)",
+    "https://www.skyscanner.co.in/routes/jai/jsa/jaipur-to-jaisalmer.html"
+   ],
+   [
+    "Jaipur to Jaisalmer Flight Time, Flight Schedule",
+    "https://www.goibibo.com/flights/jaipur-to-jaisalmer-flight-schedule/"
+   ],
+   [
+    "Jaipur to Jaisalmer Bus Tickets",
+    "https://www.redbus.in/bus-tickets/jaipur-to-jaisalmer"
+   ],
+   [
+    "Jaipur to Jaisalmer Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/jaipur-jaisalmer-bus-ticket-booking.html"
+   ],
+   [
+    "Jaisalmer Taxi Fare Guide | Airport, Local, Outstation & Bike ...",
+    "https://jaisalmertaxiandtour.com/taxi-services/quick-fare-guide/"
+   ],
+   [
+    "Jaisalmer Bike Rental: Daily Rates, Security Deposits ...",
+    "https://jaisalmerinsider.com/blogs/jaisalmer-bike-rent-cost-and-rules"
+   ],
+   [
+    "Jaisalmer Desert Festival 2027: Dates, Events & Travel ...",
+    "https://jaisalmersamdesertsafari.com/jaisalmer-desert-festival-2027/"
+   ],
+   [
+    "Jaisalmer Desert Festival 2027: Dates, Events & Guide",
+    "https://travelltech.com/blog/jaisalmer-desert-festival-2027"
+   ],
+   [
+    "Top Tourist Places to Visit, Entry Tickets & Timings",
+    "https://www.gojaisalmer.com/attractions-activities-Jaisalmer.html"
+   ],
+   [
+    "Jaisalmer Tourist Places to Visit, Entry Tickets & Timings",
+    "https://maruvistadesertcamp.com/blog/uncategorized/jaisalmer-tourist-places-to-visit-entry-tickets-timings/"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 623
+ }
+}

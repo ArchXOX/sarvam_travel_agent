@@ -1,0 +1,663 @@
+{
+ "case": "Guwahati to Kaziranga 3d Assamese",
+ "version": "v3.0",
+ "at": "2026-12-25T22:03:59",
+ "ok": true,
+ "seconds": 5.5,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 95.7,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Resort Dee Nilakantha Fine Dine\", \"Near sugarmill, Majarati, Assam 782426, India\", \"\"], [\"HOTEL NATEE AND KOKA\", \"Assam 782426, India\", \"\"], [\"Sonaiporiya The Village Resort\", \"Sonaiporiya The Village Resort, Tangunmara, Dighaldari, Assam 782103, India\", \"\"], [\"Hotel Nishita\", \"6GMF+33X, Raha Rev. Town, Assam 782103, India\", \"\"], [\"Finn's Weaver Resort, Kaziranga\", \"Kaziranga, Bosa Gaon IB, Gokhani Than, Road, near Kako, Mohpara, Assam 785609, India\", \"\"], [\"ROYALE de CASA RESORT KAZIRANGA\", \"Kaziranga, Kaziranga National Park, near Durgapur Bus Stop, opposite to the road to Orchid Park, Kohora, Kaziranga, Assam 785609, India\", \"\"], [\"Jungleciti House, Kaziranga\", \"Kaziranga National Park, AT Road, P.O.- Kuthari, NH-715, Old NH-37, Kuthari, Assam 782136, India\", \"\"], [\"The Kaziranga Heritage\", \"near to office of the Range Forest Officer Central Range, Kohora, Hatikhuli T.E., Assam 785609, India\", \"\"], [\"Kohua Bon - Kaziranga\", \"National Highway 37, Kohora, Assam 785609, India\", \"\"], [\"Irroi Kaziranga\", \"GELEKI CHARIALI, Assam 785609, India\", \"\"], [\"Changghar Kaziranga\", \"No 2, Geleki Mikir Gaon, Near Indane Gas Agency. Kaziranga National Park Dist Golaghat, Assam Kāziranga, Assam 785609, India\", \"\"], [\"Gorh Retreat\", \"HCRQ+4P6, Kaziranga, Kohora, No.1 Kohora, Assam 785609, India\", \"\"], [\"Moupiya Resort\", \"Moupiya Resort, Post Office, near Kaziranga National Park, opposite Jeep & Elephant Safari Counter, Kaziranga, Kohora, Hatikhuli T.E., Assam 785609, India\", \"\"], [\"Borgos The Wild Haven, Kaziranga\", \"Kaziranga National Park, No.2 Sildubi, Kohora, Assam 785609, India\", \"Simple rooms with balconies in a laid-back rural resort offering a restaurant & an outdoor pool.\"], [\"Firefly\", \"Kaziranga National park, near Diring Chariali, No.1 Kohora, Assam 785609, India\", \"\"], [\"Airavat Hotel\", \"1no, Kaziranga National Park, Kohora, Assam 785609, India\", \"\"], [\"Tejomaya\", \"2 No, near Borgos resort, Kohora, Kaziranga, Assam 785609, India\", \"\"], [\"Tranquil Bambusic Blis: Cogon and bamboo huts\", \"Cepena kubuwa, haluwa N, C. gaon, Mohpara, Hatikhuli T.E., Assam 785609, India\", \"\"], [\"Areca Crown Hariyali\", \"NH 715, Kaziranga, Assam 785609, India\", \"\"], [\"Krazy Rooms\", \"Kaziranga National Park, opposite SBI, Kohora, Assam 785609, India\", \"\"], [\"Wildscape Cottages\", \"HCVR+948, No.1 Kohora, Assam 785609, India\", \"\"], [\"IORA The Retreat, Kaziranga\", \"Kaziranga National Park, Bogorijuri, Kohora, Assam 785609, India\", \"Warm rooms & suites in a casual resort with 2 restaurants & 2 bars, plus an outdoor pool & a spa.\"], [\"Diphlu River Lodge\", \"Kaziranga National Park, Police Outpost, near Bagori, Kuthari, Assam 782136, India\", \"Riverside property with straightforward cottages, plus breakfast & an elegant eatery.\"], [\"Aashray Homestay\", \"Kohara, Kaziranga, Kaziranga National Park, Kohora, No.2 Sildubi, Assam 785609, India\", \"\"], [\"Borgos The Wild Haven, Kaziranga\", \"Kaziranga National Park, No.2 Sildubi, Kohora, Assam 785609, India\", \"Simple rooms with balconies in a laid-back rural resort offering a restaurant & an outdoor pool.\"], [\"Jungleciti Travellers Lounge\", \"Kaziranga National Park, NH-715 Harmoti Kaziranga National Park Near Bagori Police Petrol Outpost, PO, Kuthari, Assam 782136, India\", \"\"], [\"Kaziranga National Park & Tiger Reserve\", \"Assam, India\", \"Protected habitat of elephants & two thirds of the world's remaining Great One-Horned Rhinoceros.\"], [\"IORA The Retreat, Kaziranga\", \"Kaziranga National Park, Bogorijuri, Kohora, Assam 785609, India\", \"Warm rooms & suites in a casual resort with 2 restaurants & 2 bars, plus an outdoor pool & a spa.\"], [\"The Kaziranga Address\", \"opposite Kakogukhani Than, Mohpara, Assam 785609, India\", \"\"], [\"CHORAN AHEM Karbi Ethnic Food Center\", \"NH715, Kaliabor, Natun Danga, Assam 782136, India\", \"\"], [\"Ethnic Chowka\", \"Kaziranga National Park & Tiger Reserve, 22, Main Road, near Baleshwar Bhaba, Bagari N.C., Assam 785609, India\", \"\"], [\"Baankahi\", \"HCQ4+W54, National Highway 37, Kohora, No.2 Sildubi, Assam 785609, India\", \"\"], [\"Kaziranga Dhaba\", \"8M4X+Q2H, Bar Pathari Sutar Gaon, Assam 782101, India\", \"\"], [\"Fagun - Wildly Delicious\", \"Kaziranga National Park, Bagori, Assam 782136, India\", \"\"], [\"Kaziranga National Orchid and Biodiversity Park\", \"NH NO 37, Hatikhuli T.E., Durgapur, Assam 785609, India\", \"\"], [\"Nature Hunt Eco Camp Kaziranga\", \"Golaghat, No.1 Kohora, Assam 785609, India\", \"\"], [\"Infinity Resorts, Kaziranga\", \"P.O.Kaziranga, Golaghat District, Bochagaon, Assam 785609, India\", \"\"], [\"Finn's Weaver Resort, Kaziranga\", \"Kaziranga, Bosa Gaon IB, Gokhani Than, Road, near Kako, Mohpara, Assam 785609, India\", \"\"], [\"Vaani Greens Kaziranga Wildlife Resort\", \"Tea Estate, Kaziranga National Park, Kanchanjuri, Assam 782136, India\", \"\"], [\"ROYALE de CASA RESORT KAZIRANGA\", \"Kaziranga, Kaziranga National Park, near Durgapur Bus Stop, opposite to the road to Orchid Park, Kohora, Kaziranga, Assam 785609, India\", \"\"], [\"Red River Retreat\", \"Red River Retreat, No.2 Kohora, Hatikhuli T.E., Assam 785609, India\", \"\"], [\"Anuraag Dhaba\", \"NH - 37, Nagaon, Bypass, Borghat, Assam 782101, India\", \"\"], [\"Basil Inn\", \"Hatigaon, P.O Kuwaritol, Opposite Sankat Mochan Hanuman Mandir, Kaliabor, Nagaon, Assam 782137 Kaliabor, Assam 782137, India\", \"\"], [\"Motimahal Restaurant Nagaon\", \"Borghat Chowk, near flyover bylane, Nagaon, Bar Pathari Sutar Gaon, Assam 782101, India\", \"\"], [\"Jungleciti Travellers Lounge\", \"Kaziranga National Park, NH-715 Harmoti Kaziranga National Park Near Bagori Police Petrol Outpost, PO, Kuthari, Assam 782136, India\", \"\"], [\"Borgos The Wild Haven, Kaziranga\", \"Kaziranga National Park, No.2 Sildubi, Kohora, Assam 785609, India\", \"Simple rooms with balconies in a laid-back rural resort offering a restaurant & an outdoor pool.\"], [\"Maihang Restaurant Kaziranga\", \"KAZIRANGA NATIONAL PARK, Golaghat, NH 37, near Lokosha Resort, Kohora, Hatikhuli T.E., Assam 785609, India\", \"\"], [\"Baankahi\", \"HCQ4+W54, National Highway 37, Kohora, No.2 Sildubi, Assam 785609, India\", \"\"], [\"IORA The Retreat, Kaziranga\", \"Kaziranga National Park, Bogorijuri, Kohora, Assam 785609, India\", \"Warm rooms & suites in a casual resort with 2 restaurants & 2 bars, plus an outdoor pool & a spa.\"], [\"Chai garam cafe\", \"Assam Trunk Rd, Borjuri T.E., Assam 785612, India\", \"\"], [\"Kaziranga National Orchid and Biodiversity Park\", \"NH NO 37, Hatikhuli T.E., Durgapur, Assam 785609, India\", \"\"], [\"Rhino Cafe\", \"Kaziranga National Park High School, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga Cafe\", \"H92C+2VW, NH 27, Garubhasa Pt II, Pub Borsongaon, Assam 783373, India\", \"\"], [\"Infinity Resorts, Kaziranga\", \"P.O.Kaziranga, Golaghat District, Bochagaon, Assam 785609, India\", \"\"], [\"Hotel Larmika\", \"Kaziranga National Park, NH715, Kohora, Assam 785609, India\", \"\"], [\"Grab N Go Kaziranga\", \"HCQ3+XM9, Kohora Kaziranaga National Park, Kohora, Assam 785609, India\", \"\"], [\"Nature Hunt Eco Camp Kaziranga\", \"Golaghat, No.1 Kohora, Assam 785609, India\", \"\"], [\"Landmark Woods\", \"NH 37, Kanchanjurie, Kaziranga, Kaziranga, Assam 782136, India\", \"Pared-down rooms in a low-key mountain hotel offering an outdoor pool & breakfast.\"], [\"Kaziranga National Park & Tiger Reserve\", \"Assam, India\", \"Protected habitat of elephants & two thirds of the world's remaining Great One-Horned Rhinoceros.\"], [\"Cafe Kaziranga\", \"8J4XM5F9+4R, Chisumle, Ladakh 194202\", \"\"], [\"Pelican Dhaba Cum Restaurant\", \"NH37, Kohora, Assam 785609, India\", \"\"], [\"ROYALE de CASA RESORT KAZIRANGA\", \"Kaziranga, Kaziranga National Park, near Durgapur Bus Stop, opposite to the road to Orchid Park, Kohora, Kaziranga, Assam 785609, India\", \"\"], [\"Kaziranga Resort\", \"Kaziranga, Kaziranga National Park, Kohora, Kaziranga, Assam 785609, India\", \"\"], [\"MAIHANG RESTAURANT\", \"Kaziranga National Park, Assam 785609, India\", \"\"], [\"Kaziranga National Park & Tiger Reserve\", \"Assam, India\", \"Protected habitat of elephants & two thirds of the world's remaining Great One-Horned Rhinoceros.\"], [\"Kaziranga National Park Daflang Watch Tower\", \"J9M5+Q3G, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga Elephant Safari Point 1\", \"Assam 785609, India\", \"\"], [\"Ethnic Village Resort\", \"Bogorijuri, Kohora, Assam 785609, India\", \"\"], [\"Wild Tour Kaziranga\", \"Kaziranga National Park, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga National Orchid and Biodiversity Park\", \"NH NO 37, Hatikhuli T.E., Durgapur, Assam 785609, India\", \"\"], [\"Bhalukjuri Waterfall\", \"Harmoti, Nagaon, Bagori, Assam 782136, India\", \"\"], [\"Kaziranga Jeep Safari\", \"D-25 P/0 - Kaziranga National park, p/s - Bogorijuri. Village - 1 no Kohora, Bogorijuri, Assam 785609, India\", \"\"], [\"Kaipholangso Waterfall\", \"Diffloo Grant, Assam 785612, India\", \"\"], [\"Kaziranga National Park Main Gate\", \"HCQ2+R96, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga Jeep Safari Booking\", \"Kaziranga National Park, Division Office, Bokakhat, Latabari, Assam 785612, India\", \"\"], [\"Kaziranga Guide and Jeep Safari\", \"Kaziranga National Park, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga National Park & Tiger Reserve\", \"Assam, India\", \"Protected habitat of elephants & two thirds of the world's remaining Great One-Horned Rhinoceros.\"], [\"Kaziranga National Orchid and Biodiversity Park\", \"NH NO 37, Hatikhuli T.E., Durgapur, Assam 785609, India\", \"\"], [\"Kaziranga Elephant Safari Point 1\", \"Assam 785609, India\", \"\"], [\"Kaziranga National Park Daflang Watch Tower\", \"J9M5+Q3G, Kohora, Assam 785609, India\", \"\"], [\"Kaipholangso Waterfall\", \"Diffloo Grant, Assam 785612, India\", \"\"], [\"Kaziranga National Park Main Gate\", \"HCQ2+R96, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga National Park, Bagori Inspection Bungalow\", \"Kaziranga, Elephant Safari Point, Assam Trunk Rd, near Range Office, Bagori, Assam 782136, India\", \"\"], [\"Kaziranga Western Range (Elephant Safari Point)\", \"Assam Trunk Rd, Bagori, Assam 782136, India\", \"\"], [\"Nature Hunt Eco Camp Kaziranga\", \"Golaghat, No.1 Kohora, Assam 785609, India\", \"\"], [\"Deopahar Archaeological Site\", \"JP2J+QC8, National Highway 39, Numaligarh, Numoligarh N.C., Assam 785615, India\", \"\"], [\"Kaziranga View Point\", \"H4F7+Q9M, Assam Trunk Rd, Assam 782136, India\", \"\"], [\"Wild Tour Kaziranga\", \"Kaziranga National Park, Kohora, Assam 785609, India\", \"\"], [\"Kaziranga Jeep Safari\", \"D-25 P/0 - Kaziranga National park, p/s - Bogorijuri. Village - 1 no Kohora, Bogorijuri, Assam 785609, India\", \"\"], [\"Ethnic Museum\", \"HCPH+J55, Hatikhuli T.E., Assam 785609, India\", \"\"], [\"Agnigarh\", \"Mahabhairab, Tezpur, Assam 784001, India\", \"Steeped in Hindu mythology, this popular hillside area offers historic sculptures & viewpoints.\"], [\"Borgos The Wild Haven, Kaziranga\", \"Kaziranga National Park, No.2 Sildubi, Kohora, Assam 785609, India\", \"Simple rooms with balconies in a laid-back rural resort offering a restaurant & an outdoor pool.\"], [\"Kaziranga Tourist Instruction board\", \"H7JR+J68, Bagori, Assam 782136, India\", \"\"], [\"Shree Shree Kakhagokhani Ma Temple\", \"HFW3+RJQ, Halowa N.C., Assam 785609, India\", \"\"], [\"IORA The Retreat, Kaziranga\", \"Kaziranga National Park, Bogorijuri, Kohora, Assam 785609, India\", \"Warm rooms & suites in a casual resort with 2 restaurants & 2 bars, plus an outdoor pool & a spa.\"], [\"Nameri National Park And Tiger Reserve\", \"Assam 784001\", \"Sprawling preserve featuring lush forests, grasslands & wild animals such as tigers & elephants.\"]], [{\"searchParameters\": {\"q\": \"Guwahati to Kaziranga train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"13181 Kaziranga Exp Train Route, Schedule, Time Table\", \"link\": \"https://www.ixigo.com/trains/13181\", \"displayedLink\": \"https://www.ixigo.com › Trains\", \"snippet\": \"Kaziranga Exp 13181 Train Information ; Duration, 23hr 5min ; Departure Time (from source), 09:05 from Kolkata Chitpur ; Arrival Time (at destination), 08:10 at ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 1}, {\"title\": \"Guwahati to Kaziranga National Park - 4 ways to travel via ...\", \"link\": \"https://www.rome2rio.com/s/Guwahati/Kaziranga-National-Park\", \"displayedLink\": \"https://www.rome2rio.com › Guwahati › Kaziranga-Nat...\", \"snippet\": \"Train from Guwahati to Jakhalabandha ; Ave. Duration: 3h 30m ; Frequency: 5 times a week ; Estimated price: ₹170–1,300 ; Website: irctc.co.in.\", \"position\": 2}, {\"title\": \"13181/Kaziranga Express (PT) - Guwahati to ...\", \"link\": \"https://indiarailinfo.com/train/-train-kaziranga-express-13181/93049/546/9477\", \"displayedLink\": \"https://indiarailinfo.com › train › \", \"snippet\": \"13181/Kaziranga Express (PT) This is the Shortest Route between GHY and JKB. Travel Time: 2h 56m 4 halts Distance: 164 km Avg Speed: 56 km/hr. Departs @ 04:00 ...\", \"position\": 3}, {\"title\": \"Guwahati to Jkb Trains - Time Table, Fares & Seat Availability\", \"link\": \"https://tickets.paytm.com/trains/guwahati-to-jkb-trains\", \"displayedLink\": \"https://tickets.paytm.com › Train Tickets\", \"snippet\": \"The first train on this route is KAZIRANGA EXP and leaves Kamakhya at 04:00, and the last train from Guwahati to Jkb is NAGAON EXPRESS and leaves Kamakhya at ...\", \"rating\": 4.7, \"ratingCount\": 20024234, \"position\": 4}, {\"title\": \"KAZIRANGA EXPRESS 13182, SILGHAT TOWN (SHTT) ...\", \"link\": \"https://www.makemytrip.com/railways/silghat-town-kolkata-kaziranga-exp-13182-train.html\", \"displayedLink\": \"https://www.makemytrip.com › Train Tickets\", \"snippet\": \"KAZIRANGA EXPRESS 13182 departs from SILGHAT TOWN (SHTT) at 13:00. Maximum halt time of 13182 KAZIRANGA EXPRESS is 5 mins at KAMAKHYA (KYQ) .\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 5}, {\"title\": \"13181 Train Route and Schedule - Kaziranga Exp\", \"link\": \"https://www.confirmtkt.com/train-schedule/13181-Kaziranga-Exp\", \"displayedLink\": \"https://www.confirmtkt.com › train-schedule › 13181-Ka...\", \"snippet\": \"In 13181 train route maximum halt time for this train is 15 minutes at Guwahati(GHY). Train 13181 arrives at Guwahati at 03:45 and departs at 04:00.\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 6}, {\"title\": \"13181 KAZIRANGA EXP Train Route\", \"link\": \"https://erail.in/train-enquiry/13181\", \"displayedLink\": \"https://erail.in › train-enquiry\", \"snippet\": \"Fare does not include food cost. Total travel time of the train is 23 hr, 5 min. Average speed is 52 km/hr. Advance reservation period (ARP) is 60 days ...\", \"position\": 7}, {\"title\": \"How to reach Kaziranga\", \"link\": \"https://kazirangasafari.in/howtoreach\", \"displayedLink\": \"https://kazirangasafari.in › howtoreach\", \"snippet\": \"From Guwahati, it can directly be reached by road (NH 37). It takes anything from 4-5 hours depending upon time of travel and traffic congestion.\", \"position\": 8}, {\"title\": \"How can one go to Kaziranga National Park from Guwahati ...\", \"link\": \"https://www.quora.com/How-can-one-go-to-Kaziranga-National-Park-from-Guwahati-by-train\", \"displayedLink\": \"30+ answers  ·  4 years ago\", \"snippet\": \"Take a bus to Tezpur (fare Rs. 200), then take another bus to Kaziranga (fare Rs. 150 approx), or take a bus to Kaziranga from Guwahati directly ...\", \"date\": \"4 years ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Guwahati to Kaziranga flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Distance Between Guwahati to Kaziranga\", \"link\": \"https://www.yatra.com/distance-between/distance-from-guwahati-to-kaziranga.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Guwahati to Kaziranga by Flight is 151 Kms Travel Time from Guwahati to Kaziranga by Road is 3:39 hrs Nearest Airport in Guwahati. Rs.8,487 Rs.\", \"position\": 1}, {\"title\": \"How to reach Kaziranga\", \"link\": \"https://kazirangasafari.in/howtoreach\", \"displayedLink\": \"https://kazirangasafari.in › howtoreach\", \"snippet\": \"It takes anything from 4-5 hours depending upon time of travel and traffic congestion. 250 Kms 5 hrs\", \"position\": 2}, {\"title\": \"Nearest Airport to Kaziranga National Park: Flight Guide\", \"link\": \"https://www.happyfares.in/flights/flights-to-kaziranga\", \"displayedLink\": \"https://www.happyfares.in › flights › flights-to-kaziranga\", \"snippet\": \"The nearest airport to Kaziranga is Jorhat (JRH), by our own calculation, with flights from Kolkata and Delhi on some days. Guwahati (GAU) is ...\", \"date\": \"17 Dec 2026\", \"position\": 3}, {\"title\": \"Cheap flights from Guwahati Airport - Skyscanner\", \"link\": \"https://www.skyscanner.co.in/flights-from/gau/cheap-flights-from-guwahati-airport.html\", \"displayedLink\": \"https://www.skyscanner.co.in › Flights › India › Assam\", \"snippet\": \"The lowest price right now for a one-way flight from Guwahati Airport is ₹ 1,733. You'll arrive at Bagdogra. You can find the cheapest round-trip ticket to ...\", \"position\": 4}, {\"title\": \"Guwahati to Kaziranga Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/guwahati-kaziranga-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 154 Km. The journey typically takes around 5h 13m. This popular route offers over 67 daily options. The first bus departs ...\", \"rating\": 4.7, \"ratingCount\": 300, \"position\": 5}, {\"title\": \"Gauhati Airport (GAU) to Kaziranga National Park\", \"link\": \"https://www.rome2rio.com/s/Gauhati-Airport-GAU/Kaziranga-National-Park\", \"displayedLink\": \"https://www.rome2rio.com › Gauhati-Airport-GAU › K...\", \"snippet\": \"The cheapest way to get from Gauhati Airport (GAU) to Kaziranga National Park costs only $22, and the quickest way takes just 3¼ hours.\", \"position\": 6}, {\"title\": \"How to Reach Kaziranga National Park\", \"link\": \"https://www.kaziranganationalparkonline.in/how-to-reach-kaziranga.php\", \"displayedLink\": \"https://www.kaziranganationalparkonline.in › how-to-rea...\", \"snippet\": \"Rowriah Airport in Jorhat is the nearest airport to Kaziranga located at a distance of 96 kilometers. It is well connected to Kolkata, Guwahati and Bengaluru.\", \"position\": 7}, {\"title\": \"Distance Between Kaziranga to Guwahati\", \"link\": \"https://www.yatra.com/distance-between/distance-from-kaziranga-to-guwahati.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Kaziranga to Guwahati by Flight is 151 Kms Travel Time from Kaziranga to Guwahati by Road is 3:39 hrs Nearest Airport in Kaziranga Rowriah ...\", \"position\": 8}, {\"title\": \"Guwahati to Kaziranga taxi\", \"link\": \"https://ne.cab/guwahati-to-kaziranga-taxi/\", \"displayedLink\": \"https://ne.cab › guwahati-to-kaziranga-taxi\", \"snippet\": \"Guwahati Airport or city to Kaziranga National Park by taxi, from ₹6500 per car this season. About 4 to 5 hours via Nagaon.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Guwahati to Kaziranga bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Guwahati to Kaziranga Bus Tickets - upto Rs. 200 Cashback\", \"link\": \"https://tickets.paytm.com/bus/guwahati-to-kaziranga-booking\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"It take about 05:15 hours to reach Kaziranga from Guwahati. First bus from Guwahati to Kaziranga is 1+2, AIR SUSPENSION, AC bus, run by Trinayan Transport Under ...\", \"position\": 1}, {\"title\": \"Ugraay Defendline Bus Booking Guwahati to Kaziranga\", \"link\": \"https://tickets.paytm.com/bus/ugraay-defendline/guwahati-kaziranga\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"It takes around 04:45 hours to cover the Guwahati-Kaziranga route by bus. There are 1 Ugraay Defendline buses that operate from Guwahati to Kaziranga , making ...\", \"position\": 2}, {\"title\": \"Guwahati to Kaziranga Distance, Route and Travel Time\", \"link\": \"https://hotelshinygrand.online/blog/guwahati-to-kaziranga-distance\", \"displayedLink\": \"https://hotelshinygrand.online › blog › guwahati-to-kaz...\", \"snippet\": \"Kaziranga distance from Guwahati: about 240 km to Bokakhat, the park headquarters, and roughly 220 km to Kohora, the main tourist hub, which ...\", \"date\": \"15 Oct 2026\", \"position\": 3}, {\"title\": \"Anuraag Travels(Under Royal) Guwahati to Kaziranga Bus\", \"link\": \"https://www.redbus.in/online-bus/guwahati-to-kaziranga-operator-anuraag-travelsunder-royal\", \"displayedLink\": \"https://www.redbus.in › online-bus › guwahati-to-kazira...\", \"snippet\": \"The starting bus ticket price for Anuraag Travels(Under Royal) Guwahati to Kaziranga is INR 600. Whether you're planning a solo trip or travelling with family ...\", \"rating\": 4.5, \"ratingCount\": 3229807, \"position\": 4}, {\"title\": \"Guwahati to Kaziranga National Park by Volvo Bus\", \"link\": \"https://www.facebook.com/200Journeys/videos/guwahati-to-kaziranga-national-park-distance-by-bus-how-to-go-kaziranga-from-guw/137798642675402/\", \"displayedLink\": \"90+ reactions  ·  3 years ago\", \"snippet\": \"I did road trip from Guwahati to Kaziranga national park by Bus. Get to know about route, cost, timings and many more things. Book Best Hotels ...\", \"date\": \"3 years ago\", \"position\": 5}, {\"title\": \"How to Reach Kaziranga from Guwahati and Jorhat: Bus, Taxi ...\", \"link\": \"https://www.bookthisholiday.com/blog/how-to-reach-kaziranga-from-guwahati-and-jorhat-bus-taxi-train-fare\", \"displayedLink\": \"https://www.bookthisholiday.com › blog › how-to-reac...\", \"snippet\": \"Fare: about Rs. 350 - 700 depending on the bus. Time: 5 - 6 hours. By Taxi. Route, One way (Rs ...\", \"date\": \"17 Dec 2026\", \"position\": 6}, {\"title\": \"John Volvo - Astc Guwahati to Kaziranga Bus Tickets ...\", \"link\": \"https://www.goibibo.com/bus/john-travels-buses-from-guwahati-to-kaziranga-online-booking-19647/\", \"displayedLink\": \"https://www.goibibo.com › bus › john-travels-buses-fro...\", \"snippet\": \"BIKASH DAS. A/C Seater / Sleeper (2+1). 4.5/5 45 Reviews. primoLogo. 10:00. ISBT Guwahati. 5h 30m. 15:30 9th Dec. Kaziranga. ₹551. ₹580 ; feature Live Tracking ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 7}, {\"title\": \"DreamExpress 2 Bus Booking Guwahati to Kaziranga\", \"link\": \"https://tickets.paytm.com/bus/dreamexpress-2/guwahati-kaziranga\", \"displayedLink\": \"https://tickets.paytm.com › Bus\", \"snippet\": \"DreamExpress 2 Bus Service From Guwahati to Kaziranga. It takes around 04:45 hours to cover the Guwahati-Kaziranga route by bus. There are 2 DreamExpress 2 ...\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Kaziranga local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Book SUV (Premium) in Kaziranga - Local Taxi\", \"link\": \"https://localtaxi.in/book-suv-premium-in-kaziranga/\", \"displayedLink\": \"https://localtaxi.in › India › Assam › Kaziranga\", \"snippet\": \"Book SUV (Premium) in Kaziranga. Compare verified Local Taxi rates for popular routes, then book online or request an exact quote. Book SUV (Premium) ↓.\", \"position\": 1}, {\"title\": \"Book Hatchback in Kaziranga - Local Taxi\", \"link\": \"https://localtaxi.in/book-hatchback-in-kaziranga/\", \"displayedLink\": \"https://localtaxi.in › India › Assam › Kaziranga\", \"snippet\": \"Book Hatchback in Kaziranga. Compare verified Local Taxi rates for popular routes, then book online or request an exact quote. Book Hatchback ↓.\", \"position\": 2}, {\"title\": \"Taxi Services & Cabs in Kaziranga National Park, ...\", \"link\": \"https://www.justdial.com/Kaziranga/Taxi-Services-in-Kaziranga-National-Park/nct-10472932\", \"displayedLink\": \"https://www.justdial.com › ... › 13+ Listings\", \"snippet\": \"Book taxi services in Kaziranga National Park, Kaziranga for city rides, daily commutes and taxi hire. Compare cab operators, maxi cabs and bike taxis\", \"position\": 3}, {\"title\": \"Book MUV (Premium) in Kaziranga - Local Taxi\", \"link\": \"https://localtaxi.in/book-muv-premium-in-kaziranga/\", \"displayedLink\": \"https://localtaxi.in › India › Assam › Kaziranga\", \"snippet\": \"Book MUV (Premium) in Kaziranga. Compare verified Local Taxi one-way and round-trip route fares, or request a quote when a published fare is unavailable.\", \"position\": 4}, {\"title\": \"Popular Tempo Travellers On Rent in Kaziranga National ...\", \"link\": \"https://www.justdial.com/Kaziranga/Tempo-Travellers-On-Rent-in-Kaziranga-National-Park/nct-11013302\", \"displayedLink\": \"https://www.justdial.com › Kaziranga › nct-11013302\", \"snippet\": \"in Kaziranga National Park. A Car on Rent - Airport Transfer ₹15 / kilometer Packages For Kaziranga National Park ₹3,500 / prs. Their prices are reasonable … ...\", \"position\": 5}, {\"title\": \"One way drop taxi Kaziranga| ₹9/km\", \"link\": \"https://cabbazar.com/one-way-cab-in-kaziranga\", \"displayedLink\": \"https://cabbazar.com › One Way Cab\", \"snippet\": \"Book one way cab in Kaziranga at best price and ride comfortably. Price starts Rs. 9/Km. +91-8796809009. Price starts from ₹9/km … 4 seats ₹8.9 ₹12.5 Tempo ...\", \"rating\": 4.6, \"ratingCount\": 16197, \"position\": 6}, {\"title\": \"Guwahati to Kaziranga Cabs @5400\", \"link\": \"https://saiyyaraa.com/cabs/guwahati-to-kaziranga-cabs/\", \"displayedLink\": \"https://saiyyaraa.com › cabs › guwahati-to-kaziranga-cabs\", \"snippet\": \"Get the best deal on Guwahati to Kaziranga Cabs with Saiyyaraa Travels for just Rs. 5400. We are a reliable taxi services provider for Kaziranga Cabs from ...\", \"position\": 7}, {\"title\": \"Best Taxi Services For Intracity Taxi Kaziranga near me\", \"link\": \"https://www.justdial.com/Kaziranga/Taxi-Services-for-Intracity-Taxi-in-Kaziranga-National-Park/nct-10472932-att-taxiintra\", \"displayedLink\": \"https://www.justdial.com › ... › 28+ Listings\", \"snippet\": \"Taxi in Kaziranga National Park, Kaziranga. Compare ratings, reviews, availability, and pricing. Bicycle On Rent Building and Construction\", \"position\": 8}, {\"title\": \"Taxi in Kaziranga National Park, Assam. Taxi rates start ...\", \"link\": \"https://taxi-kaziranga-national-park-assam-in.taxigator.net/\", \"displayedLink\": \"https://taxi-kaziranga-national-park-assam-in.taxigator.net\", \"snippet\": \"The price for a taxi in Kaziranga National Park will be calculated as follows: for example, riding on cheap ECONOMY Class - 5 km trip would cost 112 INR, 10 km ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Kaziranga festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Kaziranga National Park, Assam, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/kaziranga-national-park/3158814/march-weather/3158814\", \"displayedLink\": \"https://www.accuweather.com › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 80°. 65°. 2. 83°. 63°. 3. 87° ... March Weather in Kaziranga National Park. Kaziranga National Park's March ...\", \"position\": 1}, {\"title\": \"Best Time to Visit in Kaziranga | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/kaziranga/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Kaziranga\", \"snippet\": \"The weather during these months is cool and pleasant, with temperatures ranging from 5 to 25 degrees Celsius. This makes it the perfect time for wildlife ...\", \"position\": 2}, {\"title\": \"Best Time to Visit Kaziranga National Park\", \"link\": \"https://kazirangaborgos.com/best-time-to-visit-kaziranga-national-park/\", \"displayedLink\": \"https://kazirangaborgos.com › best-time-to-visit-kaziran...\", \"snippet\": \"March to April The weather becomes warmer, but wildlife experiences continue during the park's operating season. Kaziranga's landscape is ...\", \"date\": \"22 Sept 2026\", \"position\": 3}, {\"title\": \"Best Time to Visit Kaziranga National Park | Assam Wildlife Tour\", \"link\": \"https://www.kaziranganationalparkonline.in/best-time-to-visit.php\", \"displayedLink\": \"https://www.kaziranganationalparkonline.in › best-time-t...\", \"snippet\": \"the months of March and April. During the day time the climate remains humid and hot but the temperature decreases as the sun is close to setting. mild and dry.\", \"position\": 4}, {\"title\": \"Best Time to Visit Kaziranga (2027): Month-by- ...\", \"link\": \"https://breeziah.com/best-time-to-visit-kaziranga\", \"displayedLink\": \"https://breeziah.com › best-time-to-visit-kaziranga\", \"snippet\": \"March. Short grass; rhinos easy to see. 16–30 °C · Some rain ; April. Warm; last weeks open. 20–31 °C · Some rain ; May. Usually closing for the ...\", \"date\": \"10 Nov 2026\", \"position\": 5}, {\"title\": \"Meghalaya in March: Weather, Best Places & Itinerary (2027)\", \"link\": \"https://www.justwravel.com/blog/meghalaya-in-march/\", \"displayedLink\": \"https://www.justwravel.com › Home › India › Meghalaya\", \"snippet\": \"Festivals and dates to know for March 2027. Holi: around 22–23 March 2027 (calendars differ by a day). Meghalaya is far less Holi-centred ...\", \"date\": \"1 Dec 2026\", \"position\": 6}, {\"title\": \"Kaziranga Elephant Festival 2027 - Samal Consultancy\", \"link\": \"https://www.samalconsultancy.com/event?slug=kaziranga-elephant-festival-2027\", \"displayedLink\": \"https://www.samalconsultancy.com › event › slug=kazira...\", \"snippet\": \"Kaziranga Elephant Festival is organised by the Assam Forest and Tourism departments each February. Annual event. The 2027 dates have not been announced ...\", \"position\": 7}, {\"title\": \"Weather Kaziranga in March 2027: Temperature & Climate\", \"link\": \"https://en.climate-data.org/asia/india/assam/kaziranga-175108/t/march-3/\", \"displayedLink\": \"https://en.climate-data.org › ... › Kaziranga › March\", \"snippet\": \"In Kaziranga, the warmest day during March is 17.03 with 28.5°C | 83.4°F, while the coldest is 01.03, averaging 17°C | 62.6°F.\", \"position\": 8}, {\"title\": \"Best Places to Visit in India in March 2027 | Weather & ...\", \"link\": \"https://www.kiomoi.com/travel-articles/best-places-to-visit-in-india-in-march-(perfect-weather-&-experiences)-%E2%80%93-2027-209\", \"displayedLink\": \"https://www.kiomoi.com › Travel Stories\", \"snippet\": \"Weather conditions are suitable for lagoon activities, diving, and ... March is a favorable month for wildlife safaris in Kaziranga. Dry conditions ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Kaziranga attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Rates & timing\", \"link\": \"https://kazirangasafari.in/rateandtiming\", \"displayedLink\": \"https://kazirangasafari.in › rateandtiming\", \"snippet\": \"Park entry fee per person per trip/day, PERSON, 650, 100. 2, Fee for elephant ... Opening Time. 07:00 AM. Opens. 05:00 PM / Sunset. Close. ©2025 Powered by ...\", \"position\": 1}, {\"title\": \"Kaziranga National Park, Guwahati - MakeMyTrip\", \"link\": \"https://www.makemytrip.com/tripideas/attractions/kaziranga-national-park\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › attractions › k...\", \"snippet\": \"The park remains closed from May to October. from 2 p.m. to 4 p.m. and 6:30 a.m. to 7:30 p.m. it's INR 650. Require Time Approximately 2-3 hours.\", \"position\": 2}, {\"title\": \"Kaziranga National Park & Tiger Reserve | Official Website ...\", \"link\": \"https://kazirangasafari.in/\", \"displayedLink\": \"https://kazirangasafari.in\", \"snippet\": \"Kaziranga National Park & Tiger Reserve is now open daily from 7 am. Advance timed reservations are required for all guests. Opening Time 07:00 AM Opens 05:00 ...\", \"position\": 3}, {\"title\": \"Kaziranga National Park | Government Of Assam, India\", \"link\": \"https://nagaon.assam.gov.in/tourist-place-detail/220\", \"displayedLink\": \"https://nagaon.assam.gov.in › tourist-place-detail\", \"snippet\": \"The park is open from November to April. For visiting in Kaziranga, you can choose the time to 15th November to early on April months. Ph: ( ...\", \"date\": \"3 days ago\", \"position\": 4}, {\"title\": \"Kaziranga National Park Guwahati\", \"link\": \"https://www.guwahatitourism.in/kaziranga-national-park\", \"displayedLink\": \"https://www.guwahatitourism.in › kaziranga-national-park\", \"snippet\": \"Entry Fee 100/- per person +91 60033 46250. Monday 9:00 am – 5:00 pm Tuesday 9:00 am – 5:00 pm Wednesday 9:00 am – 5:00 pm Thursday 9:00 am – 5 ...\", \"date\": \"4 Dec 2025\", \"position\": 5}, {\"title\": \"Kaziranga Tourist Information\", \"link\": \"https://www.kazirangatourism.com/info.html\", \"displayedLink\": \"https://www.kazirangatourism.com › info\", \"snippet\": \"From June to September, the park remains completely closed for the visitors. is from February to April. starts from 5.15 am to 6.15 am … 3.00 pm to 4.00 pm has ...\", \"position\": 6}, {\"title\": \"Kaziranga Weekend Tour Packages- 1 & 2 Nights ...\", \"link\": \"https://www.kaziranga-national-park.com/kaziranga_weekend_package.shtml\", \"displayedLink\": \"https://www.kaziranga-national-park.com › kaziranga_...\", \"snippet\": \"Day 02: Kaziranga – Guwahati. Early morning elephant safari 05:30 am to 06:30 am. Wake up call half an hour before the ride. Return back to resort for ...\", \"position\": 7}, {\"title\": \"Kaziranga National Park, Kaziranga Booking Online\", \"link\": \"https://www.kaziranganationalparkonline.in/\", \"displayedLink\": \"https://www.kaziranganationalparkonline.in\", \"snippet\": \"7:30 AM to 9:30 AM, 9:30 AM to 11:30 AM |. Elephant Safari Timing: 5:00 AM to 6:00 AM, 6:00 AM to 7:00 AM The Price Includes. Entry Charges, From June to ...\", \"position\": 8}, {\"title\": \"Kaziranga National Park Opening Time and Safari Hours\", \"link\": \"https://hotelshinygrand.online/blog/kaziranga-national-park-opening-time\", \"displayedLink\": \"https://hotelshinygrand.online › blog › kaziranga-natio...\", \"snippet\": \"The park is generally open from November to April, while daily listings show park hours of 7:00 am to 5:45 pm and separate safari slots. Plan ...\", \"date\": \"15 Oct 2026\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Assam",
+   "city": "Guwahati",
+   "dest": "Kaziranga",
+   "lang": "Assamese",
+   "d1": "2027-03-12",
+   "d2": "2027-03-14",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "গুৱাহাটীৰ পৰা কাজিৰঙালৈ ৩ দিনৰ ভ্ৰমণ",
+   "summary": "এই ৩ দিনৰ ভ্ৰমণত আপুনি গুৱাহাটীৰ পৰা কাজিৰঙালৈ যাব। ইয়াত কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যানৰ মূল গেট, এথনিক ভিলেজ ৰিজৰ্ট, পশ্চিম ৰেঞ্জ, হাতী চাফাৰি, বাগোৰি ইন্সপেকচন বঙলা আৰু ভলুকজুরি জলপ্ৰপাত চাব। লগতে অৰ্কিড পাৰ্কো ভ্ৰমণ কৰিব। এই যাত্ৰা ২০২৭ চনৰ ১২ মাৰ্চৰ পৰা ১৪ মাৰ্চলৈ ২ জন যাত্ৰীৰ বাবে পৰিকল্পনা কৰা হৈছে।",
+   "why_visit": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান বিশ্বৰ একশৃঙ্গ গঁড়ৰ বাবে বিখ্যাত। ইয়াত হাতী চাফাৰি, জীপ চাফাৰি আৰু প্ৰকৃতিৰ সৌন্দৰ্য উপভোগ কৰিব পাৰি। মাৰ্চ মাহত চুটি ঘাঁহ থকাৰ বাবে গঁড় সহজে দেখা পোৱা যায়।",
+   "weather": "মাৰ্চ মাহত কাজিৰঙাৰ উষ্ণতা ১৮ ৰ পৰা ২৮ ডিগ্ৰী চেলচিয়াছৰ ভিতৰত থাকে। যোৱা বছৰৰ তথ্য অনুসৰি দিনত প্ৰায় ১৮-২৩ ডিগ্ৰী আৰু ৰাতি ১৫-২০ ডিগ্ৰী আছিল। বৰষুণৰ পৰিমাণ প্ৰায় ২৮ ৰ পৰা ৫৪ মিলিমিটাৰ আছিল। পাতল কপাহী কাপোৰ পিন্ধিব আৰু বৰষুণৰ পৰা বাচিবলৈ ছাতি লগত ৰাখিব। এই তথ্য যোৱা বছৰৰ।",
+   "packing": [
+    "পাতল কপাহী কাপোৰ পিন্ধিবলৈ কিয়নো দিনৰ ভাগত গৰম থাকে।",
+    "বৰষুণৰ পৰা বাচিবলৈ ছাতি বা ৰেইনকোট লগত ৰাখিব।",
+    "ৰাতিৰ বাবে পাতল জেকেট বা শ্বাৰ্ট ল'ব।",
+    "বন্যপ্ৰাণী চাফাৰিৰ বাবে বাইনোকুলাৰ আৰু কেমেৰা লগত ৰাখিব।",
+    "খোজ কাঢ়িবলৈ আৰামদায়ক জোতা পিন্ধিব।",
+    "মছকিট' ৰিপেলেন্ট লগাই ল'ব।",
+    "প্ৰয়োজনীয় ঔষধ আৰু পানীৰ বটল লগত ৰাখিব।"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "গুৱাহাটীৰ পৰা জাকলাবন্ধা লৈ ৰেল",
+     "from": "গুৱাহাটী",
+     "to": "কাজিৰঙা",
+     "duration": "৩ ঘণ্টা ৩০ মিনিট",
+     "fare": "১৭০ ৰ পৰা ১৩০০ টকা",
+     "how": "প্ৰথমে গুৱাহাটীৰ পৰা কামাখ্যা ষ্টেচনলৈ যাব। তাৰ পৰা কাজিৰঙা এক্সপ্ৰেছ ধৰি জাকলাবন্ধা ষ্টেচনত নামিব। এই ৰেলখনৰ ভাড়া প্ৰতিজন ব্যক্তিৰ বাবে। জাকলাবন্ধাৰ পৰা কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যানলৈ ৰাস্তাৰে প্ৰায় ১ ঘণ্টাৰ গাড়ী যাত্ৰা কৰিব।"
+    },
+    {
+     "mode": "bus",
+     "option": "গুৱাহাটীৰ পৰা কাজিৰঙালৈ বাছ",
+     "from": "গুৱাহাটী",
+     "to": "কাজিৰঙা",
+     "duration": "৫ ঘণ্টা ১৫ মিনিট",
+     "fare": "৩৫০ ৰ পৰা ৭০০ টকা",
+     "how": "গুৱাহাটীৰ আই এছ বি টিৰ পৰা কাজিৰঙালৈ যোৱা এ চি বাছত উঠিব। বাছৰ ভাড়া প্ৰতিজন ব্যক্তিৰ বাবে। যাত্ৰা প্ৰায় ২৫০ কিলোমিটাৰ হ'ব আৰু ৫ ঘণ্টা সময় লাগিব। বাছৰ পৰা নামি কাজিৰঙাৰ হোটেললৈ যাব।"
+    }
+   ],
+   "recommended_mode": "বাছত যোৱাটো আটাইতকৈ ভাল বিকল্প কিয়নো ই পোনপটীয়া, আৰামদায়ক আৰু মূল্যও কম। ৰেলতকৈ বাছত যাত্ৰাৰ সময় কম লাগে আৰু গুৱাহাটীৰ পৰা পোনে পোনে কাজিৰঙালৈ যাব পাৰি।",
+   "return_trip": "১৪ মাৰ্চত কাজিৰঙাৰ পৰা উভতি আহি গুৱাহাটীলৈ বাছ বা ৰেলত যাব। যাত্ৰাৰ সময় প্ৰায় ৫ ঘণ্টা হ'ব। উভতি অহাৰ সময়ত জাকলাবন্ধা বা গুৱাহাটী ষ্টেচনত নামি নিজৰ ঠাইলৈ যাব।",
+   "hotel_reason": "কোহুৱা বন - কাজিৰঙা (Kohua Bon - Kaziranga) ৰিজৰ্টখন ৰেটিং ৪.৯ আৰু ই প্ৰকৃতিৰ মাজত অৱস্থিত। ইয়াৰ পৰা ৰাষ্ট্ৰীয় উদ্যানলৈ যোৱা সহজ আৰু সুবিধা ভাল।",
+   "local_transport": [
+    {
+     "mode": "টেক্সি",
+     "best_for": "উদ্যানৰ ভিতৰত ঘূৰিবলৈ",
+     "cost": "৯ টকা প্ৰতি কিলোমিটাৰ"
+    },
+    {
+     "mode": "এছ ইউ ভি",
+     "best_for": "পৰিয়ালৰ সৈতে দীঘলীয়া যাত্ৰা",
+     "cost": "প্ৰতিদিনে ৩ ৫০০ টকা"
+    },
+    {
+     "mode": "টেম্পো ট্ৰেভেলার",
+     "best_for": "দলবদ্ধ যাত্ৰা",
+     "cost": "প্ৰতিদিনে ৮.৯ ৰ পৰা ১২.৫ টকা প্ৰতি আসন"
+    }
+   ],
+   "costs": [
+    {
+     "item": "যাতায়ত",
+     "amount": 700
+    },
+    {
+     "item": "থকাৰ ঠাই",
+     "amount": 5000
+    },
+    {
+     "item": "খাদ্য",
+     "amount": 2000
+    },
+    {
+     "item": "স্থানীয় যাতায়ত",
+     "amount": 2000
+    },
+    {
+     "item": "প্ৰৱেশ মাচুল",
+     "amount": 3000
+    }
+   ],
+   "festivals": "২০২৭ চনৰ ২২-২৩ মাৰ্চৰ আশে পাশে হোলি উৎসৱ পালন কৰা হ'ব। এই সময়ত কাজিৰঙাত বন্যপ্ৰাণী চাফাৰিৰ লগতে স্থানীয় সংস্কৃতি উপভোগ কৰিব পাৰি। উৎসৱৰ সময়ত ভিৰ বেছি হ'ব পাৰে।",
+   "tips": [
+    "ৰাষ্ট্ৰীয় উদ্যানত প্ৰৱেশ কৰাৰ আগতে অনলাইন পাৰ্মিট বুক কৰি ল'ব।",
+    "হাতী চাফাৰিৰ বাবে আগতীয়াকৈ বুকিং কৰিব কিয়নো স্লট সোনকালে ভৰি যায়।",
+    "বন্যপ্ৰাণী চাফাৰিৰ সময়ত শব্দ নকৰিব আৰু প্লাষ্টিক ব্যৱহাৰ নকৰিব।",
+    "ৰাতিপুৱা সোনকালে উঠি চাফাৰি কৰিবলৈ চেষ্টা কৰিব।",
+    "কাজিৰঙাৰ স্থানীয় বজাৰত হস্তশিল্প কিনিব পাৰে।",
+    "বৰষুণৰ বাবে সদায় ছাতি আৰু ৱাটাৰপ্ৰুফ বেগ লগত ৰাখিব।"
+   ]
+  },
+  "days": [
+   {
+    "title": "কাজিৰঙালৈ আগমন আৰু বন্যপ্ৰাণী দৰ্শন",
+    "note": "আজিৰ দিনটো কাজিৰঙাৰ বন্যপ্ৰাণী আৰু স্থানীয় সংস্কৃতি উপভোগ কৰি কটাব। সন্ধিয়া ৰিজৰ্টত জিৰণি লৈ পৰৱৰ্তী দিনৰ বাবে সাজু হওক। বতৰ ঠাণ্ডা হ'ব পাৰে।",
+    "cost": "প্ৰায় ২০০০ টকা",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 45,
+      "leg": null,
+      "en": "Kohua Bon - Kaziranga",
+      "name": "কহুৱা বন - কাজিৰঙা (Kohua Bon - Kaziranga)",
+      "activity": "গুৱাহাটীৰ পৰা প্ৰায় ২২২ কিলোমিটাৰৰ যাত্ৰা কৰি কাজিৰঙাৰ কহুৱা বন ৰিজৰ্টত উপস্থিত হওক। ৰিজৰ্টখনৰ ৪.৯ ৰেটিং আছে। চেক-ইন কৰাৰ পিছত জিৰণি লওক আৰু প্ৰাকৃতিক পৰিৱেশ উপভোগ কৰক, যিটো এই যাত্ৰাৰ বাবে অতি প্ৰয়োজনীয়।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ৰিজৰ্টত চেক-ইন কৰাৰ সময়ত নিজৰ পৰিচয় পত্ৰ লগত ৰাখিব।",
+      "rating": 4.9,
+      "ratingCount": 496,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:55 PM",
+      "start": 775,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Borgos The Wild Haven, Kaziranga",
+      "name": "বৰ্গোছ দ্য ৱাইল্ড হেভেন, কাজিৰঙা (Borgos The Wild Haven, Kaziranga)",
+      "activity": "ৰিজৰ্টৰ পৰা ২ কিলোমিটাৰ দূৰত থকা এই ৰেষ্টুৰেণ্টখনলৈ যাওক। ইয়াৰ ৪.৫ ৰেটিং আৰু গ্ৰাম্য পৰিৱেশ অতি আকৰ্ষণীয়। বাহিৰৰ পুল আৰু বেলকনিৰ সৈতে ইয়াৰ সাধাৰণ কোঠাবোৰ জিৰণিৰ বাবে উত্তম। দুপৰীয়াৰ আহাৰ গ্ৰহণ কৰক।",
+      "travel": "আগৰ ঠাইৰ পৰা ২.০ কিলোমিটাৰ, প্ৰায় ১০ মিনিট টেক্সি বা অট'ৰে। ভাড়া প্ৰায় ১০০ টকাৰ পৰা ১৫০ টকা।",
+      "dish": "নিৰামিষ থালি (Veg), চিকেন তৰকাৰী (Non-Veg)",
+      "price": "৩০০ টকা",
+      "fee": "",
+      "tip": "ৰেষ্টুৰেণ্টত ভিৰ থাকিলে অলপ আগতে গৈ বহিবলৈ চেষ্টা কৰিব।",
+      "rating": 4.5,
+      "ratingCount": 6570,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:05 PM",
+      "start": 845,
+      "dur": 150,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Kaziranga National Park Main Gate",
+      "name": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান মেইন গেট (Kaziranga National Park Main Gate)",
+      "activity": "উদ্যানৰ মূল প্ৰৱেশদ্বাৰলৈ গৈ কাজিৰঙাৰ বিখ্যাত একশৃংগ গঁড় আৰু বন্যপ্ৰাণী চাওক। ইয়াৰ ৪.৬ ৰেটিং আছে। উদ্যানখন খোলাৰ সময় ০৭:০০ বজাৰ পৰা ১৫:০০ বজালৈ। প্ৰাকৃতিক সৌন্দৰ্য আৰু জীৱবৈচিত্ৰ্য উপভোগ কৰিবলৈ এই ভ্ৰমণ অতি মূল্যৱান।",
+      "travel": "আগৰ ঠাইৰ পৰা ১.০ কিলোমিটাৰ, প্ৰায় ১০ মিনিট টেক্সি বা অট'ৰে। ভাড়া প্ৰায় ৫০ টকাৰ পৰা ১০০ টকা।",
+      "dish": "",
+      "price": "",
+      "fee": "৬৫০ টকা",
+      "tip": "উদ্যানত প্ৰৱেশ কৰাৰ আগতে গেটত টিকট কিনিব আৰু নিয়ম মানি চলিব।",
+      "rating": 4.6,
+      "ratingCount": 193,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:50 PM",
+      "start": 1010,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "Ethnic Village Resort",
+      "name": "এথনিক ভিলেজ ৰিজৰ্ট (Ethnic Village Resort)",
+      "activity": "স্থানীয় সংস্কৃতি আৰু পৰম্পৰাগত জীৱনশৈলী চাবলৈ এই পৰ্যটনস্থলীখনলৈ যাওক। ইয়াৰ ৪.১ ৰেটিং আছে। স্থানীয় লোকৰ সৈতে মত বিনিময় কৰি কাজিৰঙাৰ আশে-পাশে থকা জনজাতীয় সংস্কৃতিৰ বিষয়ে জানিব পাৰিব। ৬০ মিনিট সময় কটাব।",
+      "travel": "আগৰ ঠাইৰ পৰা ৫.৫ কিলোমিটাৰ, প্ৰায় ১৫ মিনিট টেক্সি বা অট'ৰে। ভাড়া প্ৰায় ২০০ টকাৰ পৰা ৩০০ টকা।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰৱেশ মাচুল গেটত পৰীক্ষা কৰক",
+      "tip": "স্থানীয় লোকৰ সৈতে নম্ৰতাৰে কথা পাতিব আৰু তেওঁলোকৰ সংস্কৃতি সন্মান কৰিব।",
+      "rating": 4.1,
+      "ratingCount": 119,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:00 PM",
+      "start": 1080,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Kohua Bon - Kaziranga",
+      "name": "কহুৱা বন - কাজিৰঙা (Kohua Bon - Kaziranga)",
+      "activity": "আকৌ ৰিজৰ্টলৈ উভতি আহি জিৰণি লওক। ৰিজৰ্টখনৰ ৪.৯ ৰেটিং আছে। সন্ধিয়াৰ ভাগত ৰিজৰ্টৰ শান্ত পৰিৱেশত সময় কটোৱাটো যাত্ৰাৰ ভাগৰ আঁতৰাবলৈ অতি প্ৰয়োজনীয়।",
+      "travel": "আগৰ ঠাইৰ পৰা ২.৫ কিলোমিটাৰ, প্ৰায় ১০ মিনিট টেক্সি বা অট'ৰে। ভাড়া প্ৰায় ১০০ টকাৰ পৰা ১৫০ টকা।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ৰিজৰ্টৰ সুবিধাসমূহ যেনে পুল ব্যৱহাৰ কৰিবলৈ চেষ্টা কৰিব।",
+      "rating": 4.9,
+      "ratingCount": 496,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Grab N Go Kaziranga",
+      "name": "গ্ৰেব এন গো কাজিৰঙা (Grab N Go Kaziranga)",
+      "activity": "ৰাতিৰ আহাৰ গ্ৰহণ কৰিবলৈ এই কেফেখনলৈ যাওক। ইয়াৰ ৪.৯ ৰেটিং আছে। ৰিজৰ্টৰ পৰা মাত্ৰ ০.৫ কিলোমিটাৰ দূৰত থকা এই ঠাইত ৬০ মিনিট সময় কটাওক আৰু ৰাতিৰ আহাৰ উপভোগ কৰক।",
+      "travel": "আগৰ ঠাইৰ পৰা ০.৫ কিলোমিটাৰ, প্ৰায় ১০ মিনিট টেক্সি বা অট'ৰে। ভাড়া প্ৰায় ৫০ টকাৰ পৰা ১০০ টকা।",
+      "dish": "পিৎজা (Veg), ফিছ ফ্ৰাই (Non-Veg)",
+      "price": "৪০০ টকা",
+      "fee": "",
+      "tip": "ৰাতিৰ আহাৰৰ বাবে বেছি ভিৰ নথকা সময়ত যাব।",
+      "rating": 4.9,
+      "ratingCount": 34,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "কাজিৰঙাত বন্যপ্ৰাণী আৰু প্ৰকৃতিৰ অভিজ্ঞতা",
+    "note": "আজি বৰষুণৰ সম্ভাৱনা আছে, সেয়েহে ছাতি লগত ৰাখিব। ৰাতিৰ আহাৰৰ পিছত জিৰণি লওক আৰু কাইলৈৰ যাত্ৰাৰ বাবে প্ৰস্তুতি চলাওক।",
+    "cost": "প্ৰায় 1550 টকা",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Hotel Larmika",
+      "name": "হোটেল লাৰ্মিকা (Hotel Larmika)",
+      "activity": "ৰাতিপুৱাৰ আহাৰ গ্ৰহণ কৰক আৰু জিৰণি লওক। এই ঠাইখন দিনটোৰ আৰম্ভণিৰ বাবে অতি উত্তম কাৰণ ই শান্ত পৰিৱেশত অৱস্থিত আৰু ইয়াৰ পৰা পিছৰ স্থানলৈ সহজে যাব পাৰি।",
+      "travel": "",
+      "dish": "পাউৰুটী আৰু ডিম",
+      "price": "প্ৰায় 150 টকা",
+      "fee": "",
+      "tip": "ৰাতিপুৱাৰ আহাৰ সোনকালে গ্ৰহণ কৰিব।",
+      "rating": 3.9,
+      "ratingCount": 233,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:00 AM",
+      "start": 600,
+      "dur": 150,
+      "leg": {
+       "km": 17.0,
+       "min": 50
+      },
+      "en": "Kaziranga Western Range (Elephant Safari Point)",
+      "name": "কাজিৰঙা পশ্চিম পৰিসৰ (Elephant Safari Point)",
+      "activity": "হাতীৰ পিঠিত উঠি কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যানৰ পশ্চিম অংশ পৰিদৰ্শন কৰক। এই স্থানটো এক শৃংগযুক্ত গঁড় আৰু অন্যান্য বন্যপ্ৰাণী চোৱাৰ বাবে অতি বিখ্যাত। ইয়াৰ প্ৰাকৃতিক সৌন্দৰ্য আৰু বন্যপ্ৰাণীৰ সান্নিধ্যই ইয়াক এক অনন্য অভিজ্ঞতা প্ৰদান কৰে।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা 17.0 km, প্ৰায় 50 মিনিট টেক্সি বা অটোৰে। ভাড়া প্ৰায় 800 টকা।",
+      "dish": "",
+      "price": "",
+      "fee": "100 টকা",
+      "tip": "হাতী চাফাৰীৰ বাবে আগতীয়া বুকিং কৰিব।",
+      "rating": 4.6,
+      "ratingCount": 1222,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:40 PM",
+      "start": 760,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Fagun - Wildly Delicious",
+      "name": "ফাগুন - ৱাইল্ডলি ডিচেলাছ (Fagun - Wildly Delicious)",
+      "activity": "দুুপৰীয়াৰ আহাৰ গ্ৰহণ কৰক। এই ৰেষ্টুৰেণ্টখন স্থানীয় আৰু আন্তঃৰাষ্ট্ৰীয় সোৱাদৰ বাবে জনাজাত। প্ৰাকৃতিক পৰিৱেশত বহি আহাৰ গ্ৰহণ কৰিলে দিনটোৰ ভাগৰ দূৰ হয়।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা 0.5 km, প্ৰায় 10 মিনিট টেক্সি বা অটোৰে। ভাড়া প্ৰায় 100 টকা।",
+      "dish": "ভেজিটেৰিয়ান থালী",
+      "price": "প্ৰায় 300 টকা",
+      "fee": "",
+      "tip": "মেনুৰ পৰা স্থানীয় ব্যঞ্জন বাছি লব।",
+      "rating": 4.4,
+      "ratingCount": 312,
+      "hr": "8 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:50 PM",
+      "start": 830,
+      "dur": 150,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Kaziranga National Park, Bagori Inspection Bungalow",
+      "name": "কাজিৰঙা ৰাষ্ট্ৰীয় উদ্যান, বাগোৰি পৰিদৰ্শন ভৱন (Bagori Inspection Bungalow)",
+      "activity": "বগোৰি পৰিদৰ্শন ভৱনলৈ গৈ উদ্যানখনৰ অভ্যন্তৰীণ প্ৰকৃতি আৰু বন্যপ্ৰাণীৰ বৈচিত্ৰ্য উপভোগ কৰক। এই স্থানটোৱে পৰ্যটকসকলক গঁড় আৰু অন্যান্য জীৱ-জন্তুৰ ওচৰৰ পৰা নিৰীক্ষণ কৰাৰ সুযোগ দিয়ে।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা 0.5 km, প্ৰায় 10 মিনিট টেক্সি বা অটোৰে। ভাড়া প্ৰায় 100 টকা।",
+      "dish": "",
+      "price": "",
+      "fee": "650 টকা",
+      "tip": "উদ্যানৰ নিয়ম মানি চলিব।",
+      "rating": 4.5,
+      "ratingCount": 295,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 80,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Bhalukjuri Waterfall",
+      "name": "ভালুকজুৰী জলপ্ৰপাত (Bhalukjuri Waterfall)",
+      "activity": "বিকেলবেলা ভালুকজুৰী জলপ্ৰপাতলৈ গৈ প্ৰাকৃতিক সৌন্দৰ্য উপভোগ কৰক। এই জলপ্ৰপাতটো সেউজীয়া পৰিৱেশৰ মাজত অৱস্থিত আৰু ই বিশ্ৰাম লোৱাৰ বাবে এক সুন্দৰ স্থান।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা 2.5 km, প্ৰায় 10 মিনিট টেক্সি বা অটোৰে। ভাড়া প্ৰায় 200 টকা।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "জলপ্ৰপাতৰ ওচৰত সাৱধান হ'ব।",
+      "rating": 4.2,
+      "ratingCount": 214,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:15 PM",
+      "start": 1155,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Jungleciti Travellers Lounge",
+      "name": "জাংগলচিটি ট্ৰেভেলাৰ্ছ লাউঞ্জ (Jungleciti Travellers Lounge)",
+      "activity": "ৰাতিৰ আহাৰ গ্ৰহণ কৰক আৰু দিনটোৰ অভিজ্ঞতা আলোচনা কৰক। এই ৰেষ্টুৰেণ্টখনৰ পৰিৱেশ অতি শান্ত আৰু ই ৰাতিৰ আহাৰৰ বাবে এক উত্তম বিকল্প।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা 4.0 km, প্ৰায় 15 মিনিট টেক্সি বা অটোৰে। ভাড়া প্ৰায় 300 টকা।",
+      "dish": "চিকেন কাৰী",
+      "price": "প্ৰায় 400 টকা",
+      "fee": "",
+      "tip": "আহাৰৰ পিছত বিল পৰীক্ষা কৰিব।",
+      "rating": 4.7,
+      "ratingCount": 132,
+      "hr": "7:30 AM–9 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "কাজিৰঙাৰ বন্যপ্ৰাণী আৰু প্ৰস্থান",
+    "note": "আজিৰ দিনটো কাজিৰঙাৰ বন্যপ্ৰাণী আৰু স্থানীয় খাদ্যৰে ভৰপূৰ আছিল। ঘৰলৈ উভতি যোৱাৰ আগতে স্মৃতিবোৰ সযতনে ৰাখক। সুৰক্ষিত যাত্ৰা কামনা কৰিলোঁ।",
+    "cost": "প্ৰতিজনৰ বাবে প্ৰায় ₹১৫০০",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:20 AM",
+      "start": 500,
+      "dur": 60,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Infinity Resorts, Kaziranga",
+      "name": "ব্ৰেকফাষ্ট, ইনফিনিটি ৰিজৰ্টছ, কাজিৰঙা (Infinity Resorts, Kaziranga)",
+      "activity": "ৰাতিপুৱাৰ আহাৰ গ্ৰহণ কৰক। এই ৰিজৰ্টটোৱে এক সুন্দৰ আৰম্ভণি প্ৰদান কৰে। ইয়াৰ পৰিৱেশ অতি শান্ত আৰু পৰ্যটকৰ বাবে সুবিধাজনক।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ৭.০ কিঃমিঃ, প্ৰায় ২০ মিনিট টেক্সি বা অটোৰে।",
+      "dish": "পকোৰা, দাইল, ভাত।",
+      "price": "প্ৰতিজনৰ বাবে ₹৩০০",
+      "fee": "",
+      "tip": "ৰিজৰ্টৰ কৰ্মচাৰীসকলক ধন্যবাদ জনাব।",
+      "rating": 4.3,
+      "ratingCount": 695,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Kaziranga National Orchid and Biodiversity Park",
+      "name": "ভ্ৰমণ, কাজিৰঙা নেচনেল অৰ্কিড এণ্ড বায়'ডাইভাৰচিটি পাৰ্ক (Kaziranga National Orchid and Biodiversity Park)",
+      "activity": "এই পাৰ্কখনত বিভিন্ন প্ৰজাতিৰ অৰ্কিড আৰু জৈৱ বৈচিত্ৰ্য চাবলৈ যাওক। ইয়াৰ প্ৰাকৃতিক সৌন্দৰ্য অতি আকৰ্ষণীয়। পৰ্যটকৰ বাবে ই এক উত্তম স্থান।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ৩.৫ কিঃমিঃ, প্ৰায় ১০ মিনিট টেক্সি বা অটোৰে।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰৱেশ মাচুলৰ বিষয়ে গেটত পৰীক্ষা কৰক।",
+      "tip": "ফটোগ্ৰাফীৰ বাবে ভাল পোহৰৰ সময় বাছি লওক।",
+      "rating": 4.6,
+      "ratingCount": 9363,
+      "hr": "8 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:15 AM",
+      "start": 675,
+      "dur": 150,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "Kaziranga National Park & Tiger Reserve",
+      "name": "ভ্ৰমণ, কাজিৰঙা নেচনেল পাৰ্ক এণ্ড টাইগাৰ ৰিজাৰ্ভ (Kaziranga National Park & Tiger Reserve)",
+      "activity": "এই ৰাষ্ট্ৰীয় উদ্যানখন হাতী আৰু বিশ্বৰ দুই তৃতীয়াংশ একশৃংগ গঁড়ৰ বাসস্থান। ইয়াত প্ৰাকৃতিক পৰিৱেশত বন্যপ্ৰাণী চোৱাৰ সুযোগ পোৱা যায়। ই অতি গুৰুত্বপূৰ্ণ আৰু দৰ্শনীয়।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ১৫.০ কিঃমিঃ, প্ৰায় ৪৫ মিনিট টেক্সি বা অটোৰে।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰতিজনৰ বাবে ৬৫০ টকা + ১০০ টকা।",
+      "tip": "ৰাতিপুৱাই জিৰণি লওক আৰু পানী লগত ৰাখক।",
+      "rating": 4.5,
+      "ratingCount": 9668,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:20 PM",
+      "start": 860,
+      "dur": 60,
+      "leg": {
+       "km": 12.0,
+       "min": 35
+      },
+      "en": "Ethnic Chowka",
+      "name": "দুপৰীয়াৰ আহাৰ, এথনিক চৌকা (Ethnic Chowka)",
+      "activity": "এই আছামিজ ৰেষ্টুৰেণ্টখনত স্থানীয় সোৱাদ উপভোগ কৰক। ইয়াৰ পৰিৱেশ অতি সুন্দৰ। দুপৰীয়াৰ আহাৰ গ্ৰহণ কৰিবলৈ ই এক উত্তম ঠাই।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ১২.০ কিঃমিঃ, প্ৰায় ৩৫ মিনিট টেক্সি বা অটোৰে।",
+      "dish": "মাছ তৰকাৰী, ভাত।",
+      "price": "প্ৰতিজনৰ বাবে ₹৪০০",
+      "fee": "",
+      "tip": "স্থানীয় আছামিজ খাদ্যৰ সোৱাদ লওক।",
+      "rating": 4,
+      "ratingCount": 116,
+      "hr": "11 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "Kohua Bon - Kaziranga",
+      "name": "প্ৰস্থান, কোহুৱা বন - কাজিৰঙা (Kohua Bon - Kaziranga)",
+      "activity": "ৰিজৰ্টত চেক আউট কৰক আৰু ঘৰলৈ যাত্ৰা আৰম্ভ কৰক। এই যাত্ৰাই আপোনাৰ ভ্ৰমণৰ সুন্দৰ সমাপ্তি ঘটাব।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ১৪.০ কিঃমিঃ, প্ৰায় ৪০ মিনিট টেক্সি বা অটোৰে।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "যাত্ৰাৰ বাবে সকলো সামগ্ৰী পৰীক্ষা কৰক।",
+      "rating": 4.9,
+      "ratingCount": 496,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 24,
+     "lo": 19,
+     "mm": 28.6
+    },
+    {
+     "hi": 23,
+     "lo": 18,
+     "mm": 54.4
+    },
+    {
+     "hi": 22,
+     "lo": 17,
+     "mm": 47.3
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Kohua Bon - Kaziranga",
+    "rating": 4.9,
+    "ratingCount": 496,
+    "address": "National Highway 37, Kohora, Assam 785609, India",
+    "phone": "+91 94351 00056",
+    "website": "https://www.kohuabon.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgM72w2YTHhEQfEzKDnpdOZSUwUVyfyg7zTJKA7ckNk89gmARrbee9X8hHSaJhnmR91Cbj0KtN5fKfcLUMBYbYcmFi_JO_iWGhnEdtw-OfglkQjmGrbjM1m28FiYZ5ybK8YrN0y",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Airavat Hotel",
+    "rating": 4.6,
+    "ratingCount": 784,
+    "address": "1no, Kaziranga National Park, Kohora, Assam 785609, India",
+    "phone": "+91 88220 89454",
+    "website": "https://www.airavatkaziranga.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhEWhvVYtQB7k1_gkN1FpLV4AI6fHfkFHArURjo_mSN-B25eBV4QLK_CmfVfsO4LGSSHG8pzt7Wy_54BksKHT2xgGy3EuJEjUmoBLhKZfDlNmTLhpmkXP_61SFdrXehNFflzVWrPrEdsvhM",
+    "type": "Hotel"
+   },
+   {
+    "title": "Borgos The Wild Haven, Kaziranga",
+    "rating": 4.5,
+    "ratingCount": 6570,
+    "address": "Kaziranga National Park, No.2 Sildubi, Kohora, Assam 785609, India",
+    "phone": "+91 73990 41192",
+    "website": "http://www.kazirangaborgos.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhC97WwUnwkgvdFYCSwG8277Fcw_UHJXu1Kv8ImVkl78jEqfMf2RNFmpsIRVBf_cP4cClzq458El6kZqkE13QC8sN66YsTGktB1mymdaXoNfeRvx2U1hcWG-qEyPYFRynoqkuc9",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Jungleciti House, Kaziranga",
+    "rating": 4.6,
+    "ratingCount": 562,
+    "address": "Kaziranga National Park, AT Road, P.O.- Kuthari, NH-715, Old NH-37, Kuthari, Assam 782136, India",
+    "phone": "+91 80 4568 7007",
+    "website": "https://jungleciti.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whok-Px5EScUJJRe0KzEygb28jSxG6jsif0h8xbtkSjUfjTSTFGSrx-l_-gdKvTEtWK5pNG3FoIQ5UmzBj-P2qaDB_euL7k3za5LzIAHlWqjvpoB1mLDJJw1Okk5FKk3AvoGvaJ",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Diphlu River Lodge",
+    "rating": 4.6,
+    "ratingCount": 417,
+    "address": "Kaziranga National Park, Police Outpost, near Bagori, Kuthari, Assam 782136, India",
+    "phone": "+91 92092 00013",
+    "website": "http://www.diphluriverlodge.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiaOgTx5k7MMbWVieA9mynIs7kb_koUsnKIuFffVTIajp93PN3zhUdBiunjxBbeJbjjnAXRZIruWmNmzmEJEXrcFcCQFqI94VTquACFqJR0jyx1wG1bU39-b_0g3GX_gEqOEg80",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "13181 Kaziranga Exp Train Route, Schedule, Time Table",
+    "https://www.ixigo.com/trains/13181"
+   ],
+   [
+    "Guwahati to Kaziranga National Park - 4 ways to travel via ...",
+    "https://www.rome2rio.com/s/Guwahati/Kaziranga-National-Park"
+   ],
+   [
+    "Distance Between Guwahati to Kaziranga",
+    "https://www.yatra.com/distance-between/distance-from-guwahati-to-kaziranga.html"
+   ],
+   [
+    "How to reach Kaziranga",
+    "https://kazirangasafari.in/howtoreach"
+   ],
+   [
+    "Guwahati to Kaziranga Bus Tickets - upto Rs. 200 Cashback",
+    "https://tickets.paytm.com/bus/guwahati-to-kaziranga-booking"
+   ],
+   [
+    "Ugraay Defendline Bus Booking Guwahati to Kaziranga",
+    "https://tickets.paytm.com/bus/ugraay-defendline/guwahati-kaziranga"
+   ],
+   [
+    "Book SUV (Premium) in Kaziranga - Local Taxi",
+    "https://localtaxi.in/book-suv-premium-in-kaziranga/"
+   ],
+   [
+    "Book Hatchback in Kaziranga - Local Taxi",
+    "https://localtaxi.in/book-hatchback-in-kaziranga/"
+   ],
+   [
+    "Kaziranga National Park, Assam, India Monthly Weather",
+    "https://www.accuweather.com/en/in/kaziranga-national-park/3158814/march-weather/3158814"
+   ],
+   [
+    "Best Time to Visit in Kaziranga | Temperature, Weather & ...",
+    "https://www.makemytrip.com/tripideas/kaziranga/best-time-to-visit"
+   ],
+   [
+    "Rates & timing",
+    "https://kazirangasafari.in/rateandtiming"
+   ],
+   [
+    "Kaziranga National Park, Guwahati - MakeMyTrip",
+    "https://www.makemytrip.com/tripideas/attractions/kaziranga-national-park"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 222
+ }
+}

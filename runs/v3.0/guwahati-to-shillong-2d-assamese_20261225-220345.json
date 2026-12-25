@@ -1,0 +1,515 @@
+{
+ "case": "Guwahati to Shillong 2d Assamese",
+ "version": "v3.0",
+ "at": "2026-12-25T22:03:45",
+ "ok": true,
+ "seconds": 4.5,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 96.6,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 1,
+  "unsupported_names": 0,
+  "unsupported_trains": 1,
+  "far_meals": 2,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Vivanta Meghalaya, Shillong\", \"Police Bazar, Shillong, Meghalaya 793001, India\", \"Sleek rooms with Wi-Fi in a refined hotel offering a stylish restaurant & a cocktail bar.\"], [\"Courtyard by Marriott Shillong\", \"Jail Road, Police Bazar, Shillong, Meghalaya 793001, India\", \"Relaxed hotel offering a restaurant, a cafe & a bar, plus a spa & an outdoor pool.\"], [\"Iora Shillong\", \"Block 4, Pynthorbah, Shillong, Meghalaya 793001, India\", \"\"], [\"Windermere Resort, Shillong\", \"04, Neigrihms Cir Rd, near B.S.F Gate, Umpling, Lumheh, Shillong, Meghalaya 793006, India\", \"\"], [\"Windermere Hotel & Spa\", \"near BSF, opposite to Windermere Inn Resort, Lumheh, Umpling, Shillong, Meghalaya 793006, India\", \"\"], [\"Hotel Heiga VNS, Shillong\", \"Upper Lachumiere Dhankheti Shillong, Jowai Roads, National Highway 6, Shillong, Meghalaya 793003, India\", \"Warm rooms & suites in a laid-back hotel featuring a restaurant, a TV lounge & a trendy bar.\"], [\"Hotel Nirvana Orchid Shillong\", \"Polo Rd, near Matri Mandir, Police Bazar, Shillong, Meghalaya 793001, India\", \"Relaxed hotel offering understated rooms & warm suites, plus an international restaurant.\"], [\"Zostel Shillong\", \"Pine Villa, Golf Club, Lumshyiap, Shillong, Meghalaya 793019, India\", \"Plain or elegant quarters in a charming hostel with a casual cafe & a glass-enclosed rooftop lounge.\"], [\"DELSOR\", \"Kamber Building, Keating Rd, opp. Custom House, Secretariat Hills, Shillong, Meghalaya 793001, India\", \"\"], [\"Hotel Pegasus Crown\", \"Police Bazar, Shillong, Meghalaya 793001, India\", \"Understated rooms in a straightforward hotel offering free Wi-Fi, a restaurant & a bar.\"], [\"The Notting Hills Inn Shillong\", \"near National Law University, Jingkieng, Lawjynriew, Nongthymmai, Shillong, Meghalaya 793014, India\", \"\"], [\"The Majestic Hotel\", \"Me-ba-ai Plaza, Polo Market, Police Bazar, Shillong, Meghalaya 793001, India\", \"Individually decorated rooms & suites in a relaxed hotel featuring an exercise room.\"], [\"xcelsior hotel\", \"Zara's Arcade, Keating Rd, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Dew Drop In\", \"Dew Drop In, Lumsohphoh (Road to Buddhist Monastery), Lumparing, Shillong, Meghalaya 793004, India\", \"\"], [\"Hoopoe Inn\", \"Lad mawkneng, Mawpat, Shillong, Meghalaya 793006, India\", \"\"], [\"ME-WA-E\", \"taxi stand, near Pynthor Block-I, Pynthorbah, Shillong, Meghalaya 793019, India\", \"\"], [\"Hotel Poinisuk\", \"Laitumkhrah Main Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"CJC Nest By Shillong Stay\", \"VIP Road, Umshing-Mawkynroh, Shillong, Meghalaya 793103, India\", \"\"], [\"The ReLyn Suite\", \"House Number L, Lower, Centre Nongrim Hills, A-028A, Nongrimbah, Shillong, Meghalaya 793003, India\", \"Casual hotel offering a restaurant & a bar, plus a rooftop plunge pool & mountain views.\"], [\"Serenity View Hotel\", \"Lumdewsaw , Upper, 8th Mile, Sorah road, Shillong, Meghalaya 793009, India\", \"\"], [\"Vivanta Meghalaya, Shillong\", \"Police Bazar, Shillong, Meghalaya 793001, India\", \"Sleek rooms with Wi-Fi in a refined hotel offering a stylish restaurant & a cocktail bar.\"], [\"Courtyard by Marriott Shillong\", \"Jail Road, Police Bazar, Shillong, Meghalaya 793001, India\", \"Relaxed hotel offering a restaurant, a cafe & a bar, plus a spa & an outdoor pool.\"], [\"Iora Shillong\", \"Block 4, Pynthorbah, Shillong, Meghalaya 793001, India\", \"\"], [\"Windermere Hotel & Spa\", \"near BSF, opposite to Windermere Inn Resort, Lumheh, Umpling, Shillong, Meghalaya 793006, India\", \"\"], [\"DELSOR\", \"Kamber Building, Keating Rd, opp. Custom House, Secretariat Hills, Shillong, Meghalaya 793001, India\", \"\"], [\"Hotel Nirvana Orchid Shillong\", \"Polo Rd, near Matri Mandir, Police Bazar, Shillong, Meghalaya 793001, India\", \"Relaxed hotel offering understated rooms & warm suites, plus an international restaurant.\"], [\"The ReLyn Suite\", \"House Number L, Lower, Centre Nongrim Hills, A-028A, Nongrimbah, Shillong, Meghalaya 793003, India\", \"Casual hotel offering a restaurant & a bar, plus a rooftop plunge pool & mountain views.\"], [\"Hotel Heiga VNS, Shillong\", \"Upper Lachumiere Dhankheti Shillong, Jowai Roads, National Highway 6, Shillong, Meghalaya 793003, India\", \"Warm rooms & suites in a laid-back hotel featuring a restaurant, a TV lounge & a trendy bar.\"], [\"Hoopoe Inn\", \"Lad mawkneng, Mawpat, Shillong, Meghalaya 793006, India\", \"\"], [\"xcelsior hotel\", \"Zara's Arcade, Keating Rd, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Hotel Pegasus Crown\", \"Police Bazar, Shillong, Meghalaya 793001, India\", \"Understated rooms in a straightforward hotel offering free Wi-Fi, a restaurant & a bar.\"], [\"The Majestic Hotel\", \"Me-ba-ai Plaza, Polo Market, Police Bazar, Shillong, Meghalaya 793001, India\", \"Individually decorated rooms & suites in a relaxed hotel featuring an exercise room.\"], [\"Divina Amore guest house\", \"24/1, Sebastian Bia Road, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"Hotel Poinisuk\", \"Laitumkhrah Main Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"Capital O Aurora Guest House\", \"8th Mile road, Upper, Shillong, Meghalaya 793009, India\", \"\"], [\"The Eee Cee Hotel\", \"Jail Road, Khyndailad, Police Bazar, Shillong, Meghalaya 793001, India\", \"Down-to-earth rooms in a relaxed property featuring an international eatery & a bakery.\"], [\"Hotel Makarios\", \"Mawdiangdiang, Shillong, Mawkasiang, Meghalaya 793018, India\", \"\"], [\"Super Hotel O by OYO Rynjah\", \"near Patanjali Store, R. R. Colony, Rynjah, Shillong, Meghalaya 793006, India\", \"\"], [\"Tanicia’s\", \"Umsawli, oppsite, New IIM, Mawlong, Shillong, Meghalaya 793018, India\", \"\"], [\"Meghalaya Roots\", \"Pdengshnong Korbom, Taxi Stand, Lower Mawprem, Garikhana, Shillong, Meghalaya 793002, India\", \"\"], [\"Flare Restaurant\", \"Hotel Pegasus Crown, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"City Hut Family Dhaba\", \"Earle Holiday Home, Oakland Rd, Police Bazar, Shillong, Meghalaya 793001, India\", \"Casual dhaba with palm frond covered roofs & a traditional northern Indian menu.\"], [\"Tring Tring - Shillong\", \"Polo Grounds, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Flames and Flavours\", \"Upper, 8th Mile Road, Shillong, Meghalaya 793009, India\", \"\"], [\"Rynsan, Shillong\", \"Boyce Road, 36, College, near Shillong, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"The Ambience Fine Dinning\", \"House No. 11, Bowell Building, Nongkhyriam, Nongthymmai, Shillong, Meghalaya 793014, India\", \"\"], [\"Dejavu Restaurant\", \"Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"BLACKSTONE GRILL\", \"Golf Links, Shillong, Meghalaya 793001, India\", \"\"], [\"Nonna Mei\", \"1st Floor, The Shillong Address, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"The Meghalayan Experience\", \"Umsohsun, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"The Spice Sensation\", \"Barik Point, Lachumiere, Shillong, Meghalaya 793001, India\", \"\"], [\"Olivia’s Kitchen\", \"Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"Zodiac Restaurant\", \"Zara's Arcade, Hindi School, Keating Rd, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"The Hut Restaurant - Shillong\", \"point, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"THE WHITE ROCK RESTAURANT\", \"NONGKYRIEM, Nongthymmai, Shillong, Meghalaya 793014, India\", \"\"], [\"Ahavah Shillong\", \"Upland Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793011, India\", \"\"], [\"Eden Restaurant\", \"GS Rd, opposite Hotel Centre Point, Secretariat Hills, Shillong, Meghalaya 793001, India\", \"\"], [\"The Subz-Pure veg restaurant\", \"2nd floor, Anderson mansion, above HDFC bank, nr. Bank of Baroda, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Shillong Cafes and Restaurants\", \"LP Building, Laitumkhrah Main Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"Unpretentious cafe with wooden floors & tables, plus leather sofas & a laid-back vibe.\"], [\"Roma Eatery\", \"HV9X+JC8 Roma Eatery, Shopper's Cove, Lummawrie, Laitumkhrah Main Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"Pizza, tacos & other global snacks turned out in a fashionable setting with indoor plants.\"], [\"Dylan's Café\", \"Tripura Castle Rd, Dhankheti, Malki, Shillong, Meghalaya 793003, India\", \"Iconic bakery & fast food joint themed after Bob Dylan, with memorabilia on the walls.\"], [\"Shillong Cafes and Restaurants\", \"LP Building, Laitumkhrah Main Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"Unpretentious cafe with wooden floors & tables, plus leather sofas & a laid-back vibe.\"], [\"Tring Tring - Shillong\", \"Polo Grounds, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"City Hut Family Dhaba\", \"Earle Holiday Home, Oakland Rd, Police Bazar, Shillong, Meghalaya 793001, India\", \"Casual dhaba with palm frond covered roofs & a traditional northern Indian menu.\"], [\"Madras Cafe\", \"HVGJ+MH4, Jail Road, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"ML 05 Cafe\", \"5th Mile, Upper Shillong, Sohra Road Inside Horti Hub Compound On the way to Elephant falls & Cherrapunjee, Shillong, Meghalaya 793009, India\", \"\"], [\"Flare Restaurant\", \"Hotel Pegasus Crown, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Roma Eatery\", \"HV9X+JC8 Roma Eatery, Shopper's Cove, Lummawrie, Laitumkhrah Main Rd, Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"Pizza, tacos & other global snacks turned out in a fashionable setting with indoor plants.\"], [\"Olivia’s Kitchen\", \"Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"THE HILLS CAFE\", \"VIEW POINT, NIKTON COMPLEX MAWIONG RIM NEAR, Umiam, Shillong, Meghalaya 793122, India\", \"\"], [\"Rynsan, Shillong\", \"Boyce Road, 36, College, near Shillong, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"CLICK CAFE SHILLONG\", \"Dhankheti st Peter's building 1st floor, Shillong, Meghalaya 793003, India\", \"\"], [\"Trattoria\", \"Shop Number 16, MUDA, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Open Up Cafe\", \"Mawlai, Mawroh, Pdengshnong, Meghalaya 793001, India\", \"\"], [\"The Feast House - Cafe and Restaurant\", \"Upper, 4th Mile, Shillong, Sawmer, Meghalaya 793005, India\", \"\"], [\"The Loft - Cafe & Restaurant\", \"Lower, Belma Mansion, Lachumiere, Shillong, Meghalaya 793001, India\", \"\"], [\"Dejavu Restaurant\", \"Nongkynrih, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"\"], [\"Cherrry bean Café, Shillong\", \"GS Rd, opposite Broadway Hotel, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"The mango tree lounge cafe\", \"43/5, opp. Urban Health Centre, Demseiñ-Ïong, Shillong, Meghalaya 793001, India\", \"\"], [\"Living Roof Shillong- Hotel & Cafe\", \"Landmark, 153 Anders,Bomfyle Road, College, near Shillong, Shillong, Meghalaya 793003, India\", \"\"], [\"Elephant Falls Shillong Meghalaya\", \"Upper, Shillong, Meghalaya 793009, India\", \"Dramatic, multi-tiered waterfalls in picturesque surrounds, with an easy walking trail and stairs.\"], [\"Shillong View Point, Laitkor Peak\", \"Peak Viewing Point, Shillong, Meghalaya 793010, India\", \"Mountaintop overlook with esplanades & observation towers offering sweeping vistas of Shillong City.\"], [\"Umiam Lake Viewpoint\", \"MV2V+FJF, National Highway 40, Shillong, Umiam, Meghalaya 793122, India\", \"\"], [\"Lady Hydari Park\", \"Lower, Lachumiere, Shillong, Meghalaya 793001, India\", \"Scenic, manicured green space with flowering gardens, a water feature & a modest zoo.\"], [\"Ward’s lake\", \"HVGP+3RF, Police Bazar, Shillong, Meghalaya 793001, India\", \"\"], [\"Don Bosco Museum\", \"Mawlai Phudmuri, Mawlai Mawdatbaki, Shillong, Meghalaya 793008, India\", \"Museum focusing on local indigenous people & culture, with tools, clothing & artifacts on display.\"], [\"Upper Shillong Forest\", \"GVW9+W9V, Law Sohtun, Shillong, Meghalaya 793004, India\", \"\"], [\"Mawlynrei Falls\", \"HX92+24M, Mawshbuit-Sweet Falls Rd, Shillong, Meghalaya 793021, India\", \"\"], [\"Blue Heaven Falls\", \"HV5M+QG, Shillong, Meghalaya 793003, India\", \"\"], [\"Ever Living Museum\", \"HW6M+4RV, Mawshbuit-Sweet Falls Rd, Mawshbuit, Meghalaya 793021, India\", \"Sprawling museum devoted to the region's natural & cultural heritage, including crafts & fossils.\"], [\"Botanical Garden\", \"HVGP+JP9, Khyndailad, Police Bazar, Shillong, Meghalaya 793001, India\", \"Small botanical garden along Ward's Lake showcasing native trees & plants & rare orchids.\"], [\"Matilang Park\", \"Laitmynsaw, Shillong, Meghalaya 793009, India\", \"\"], [\"Shillong Gaden Choeling Buddhist Monastery\", \"HV5M+38C, Lumparing, Mynsain, Shillong, Meghalaya 793004, India\", \"\"], [\"Umiam lake shillong\", \"MVGW+HHJ, Umiam, Shillong, Meghalaya 793104, India\", \"\"], [\"Sweet Fall View Point\", \"HX74+WJ6, Lynti SweetFalls, Shillong, Meghalaya 793021, India\", \"\"], [\"Rhino Heritage Museum\", \"HVCC+GHF, Zigzag Rd, Ïewduh, Bara Bazar, Shillong, Meghalaya 793002, India\", \"Humble museum with military & cultural relics & information, plus a rhino sculpture out front.\"], [\"Lumpdeng View Point\", \"Laimer, Shillong, Meghalaya 793005, India\", \"\"], [\"Cathedral of Mary Help of Christians\", \"HV9R+CFP, Laitumkhrah, Shillong, Meghalaya 793003, India\", \"20th-century Catholic church with numerous works of art, stained-glass windows & sculptures.\"], [\"Divine View - Lum Pyllon\", \"Riat, Laban, Shillong, Meghalaya 793004, India\", \"\"], [\"Kshaid Tymmen Falls\", \"GVW2+JMV, Shillong, Meghalaya 793005, India\", \"\"], [\"Shillong View Point, Laitkor Peak\", \"Peak Viewing Point, Shillong, Meghalaya 793010, India\", \"Mountaintop overlook with esplanades & observation towers offering sweeping vistas of Shillong City.\"], [\"Umiam Lake Viewpoint\", \"MV2V+FJF, National Highway 40, Shillong, Umiam, Meghalaya 793122, India\", \"\"], [\"Elephant Falls Shillong Meghalaya\", \"Upper, Shillong, Meghalaya 793009, India\", \"Dramatic, multi-tiered waterfalls in picturesque surrounds, with an easy walking trail and stairs.\"], [\"Laitlum Canyon\", \"Smit, Meghalaya 793015, India\", \"Hiking retreat offering trails through green meadows to cloud-covered summits with canyon views.\"], [\"Don Bosco Museum\", \"Mawlai Phudmuri, Mawlai Mawdatbaki, Shillong, Meghalaya 793008, India\", \"Museum focusing on local indigenous people & culture, with tools, clothing & artifacts on display.\"], [\"Nongjrong viewpoint\", \"Nongjrong, Shillong, Meghalaya 793015, India\", \"\"], [\"Tourist viewpoint\", \"MWC3+MPC, GS Rd, Mawlyngkhung, Shillong, Meghalaya 793103, India\", \"\"], [\"Ever Living Museum\", \"HW6M+4RV, Mawshbuit-Sweet Falls Rd, Mawshbuit, Meghalaya 793021, India\", \"Sprawling museum devoted to the region's natural & cultural heritage, including crafts & fossils.\"], [\"Capt. Williamson Sangma State Museum\", \"HV9M+VJ6, Secretariat Hills, Shillong, Meghalaya 793001, India\", \"Modest cultural museum showcasing historical exhibitions on the local Meghalaya tribes.\"], [\"Laitlum View Point\", \"CWX6+P34, Village, Laitlum, Shillong, Meghalaya 793015, India\", \"\"], [\"Upper Shillong Forest\", \"GVW9+W9V, Law Sohtun, Shillong, Meghalaya 793004, India\", \"\"], [\"Shillong Gaden Choeling Buddhist Monastery\", \"HV5M+38C, Lumparing, Mynsain, Shillong, Meghalaya 793004, India\", \"\"], [\"Spread Eagle Falls\", \"HWG6+Q3F, Laitumkhrah, Shillong, Meghalaya 793006, India\", \"Small, secluded waterfall in a calm setting named for its resemblance to an eagle in flight.\"], [\"Rhino Heritage Museum\", \"HVCC+GHF, Zigzag Rd, Ïewduh, Bara Bazar, Shillong, Meghalaya 793002, India\", \"Humble museum with military & cultural relics & information, plus a rhino sculpture out front.\"], [\"Lumpdeng View Point\", \"Laimer, Shillong, Meghalaya 793005, India\", \"\"], [\"Umiam lake shillong\", \"MVGW+HHJ, Umiam, Shillong, Meghalaya 793104, India\", \"\"], [\"Lady Hydari Park\", \"Lower, Lachumiere, Shillong, Meghalaya 793001, India\", \"Scenic, manicured green space with flowering gardens, a water feature & a modest zoo.\"], [\"Beadon Bishop View Point\", \"HVR8+GX4, Mawlai Nongkwar, Shillong, Meghalaya 793017, India\", \"\"], [\"Wankhar Entomology Museum\", \"near Christian Academy School, Riatsamthiah, Shillong, Meghalaya 793002, India\", \"1-room museum in a private home offering vibrant collections of mounted butterflies & other insects.\"], [\"Mahadev Khola Dham\", \"HV76+9RQ, 101, Lawsohtun, Area, Laban, Shillong, Meghalaya 793004, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Guwahati to Shillong train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Guwahati to Shillong - Multiple Options To Reach By Cab, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/guwahati-shillong.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › guwahati-...\", \"snippet\": \"The recommended way to reach Shillong from Guwahati is by Cab which would take approximately 3 hours. The journey takes approximately 1 hour, Starting at ₹2, ...\", \"position\": 1}, {\"title\": \"How do people travel by train from Guwahati to Shillong ...\", \"link\": \"https://www.quora.com/How-do-people-travel-by-train-from-Guwahati-to-Shillong-with-their-luggage-baggage\", \"displayedLink\": \"30+ answers  ·  3 years ago\", \"snippet\": \"Train No. 12423 Rajdhani Express departure from Guwahati at 6:68 AM and reached New Jalpaiguri Junction at 2:00 PM. · Train No. 15960 Express ...\", \"date\": \"3 years ago\", \"position\": 2}, {\"title\": \"How to reach Shillong from Guwahati by train, flight, bus or ...\", \"link\": \"https://www.cleartrip.com/tourism/routes/dd/guwahati-to-shillong-route.html\", \"displayedLink\": \"https://www.cleartrip.com › tourism › routes › guwahati-...\", \"snippet\": \"By car, it takes roughly 1h 27m to reach Shillong from Guwahati . Reach Guwahati to Shillong by bus 4h 20m Rs. 0h 50m Rs. Reach Guwahati to Shillong by Drive 1 ...\", \"position\": 3}, {\"title\": \"Guwahati to Shillong Bus – Book from 15 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/guwahati-to-shillong\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"You can book affordable bus tickets from Guwahati to Shillong starting from INR 210 - INR 4500.00. The first bus departs at 04:30 while, the last bus at 17:00.\", \"position\": 4}, {\"title\": \"Guwahati To Silchar Trains\", \"link\": \"https://www.makemytrip.com/railways/guwahati-silchar-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Weekly Train Time Table from Guwahati to Silchar ; DGHR AGTL EXP. (15625). Tuesday, Guwahati ; AGTL HUMSAFAR. (12503). Thursday, Guwahati ; CHZ AGTL SPL. (07030).\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 5}, {\"title\": \"15609 Guwahati Sairang Express Train Schedule & Route ...\", \"link\": \"https://www.railyatri.in/trains/route-15609-guwahati-sairang-expres\", \"displayedLink\": \"https://www.railyatri.in › trains › route-15609-guwahati...\", \"snippet\": \"The 15609 Guwahati Sairang Express train leaves Guwahati at 19:00 hours and reaches SANG station at 08:45 hours on the 2nd day of departure. The Guwahati ...\", \"position\": 6}, {\"title\": \"Guwahati to Shillong - 3 ways to travel via bus, car, and taxi\", \"link\": \"https://www.rome2rio.com/s/Guwahati/Shillong\", \"displayedLink\": \"https://www.rome2rio.com › Guwahati › Shillong\", \"snippet\": \"the quickest way takes just 1½ hours. Services depart twice daily, and operate every day. The journey takes approximately 3h. Tickets cost ₹200–340 and the ...\", \"position\": 7}, {\"title\": \"Mizoram train service rates and timings\", \"link\": \"https://transport.mizoram.gov.in/post/mizoram-train-service-rates-and-timings\", \"displayedLink\": \"https://transport.mizoram.gov.in › post › mizoram-train...\", \"snippet\": \"Mizoram train service rates and timings. Guwahati 15610 Everyday 07:00 PM Next day 08:30 AM 493 Km 13 hrs. 30 mins. 1130 Guwahati Sairang. ...\", \"date\": \"17 Sept 2025\", \"position\": 8}, {\"title\": \"How To Reach Shillong from Guwahati in Assam\", \"link\": \"https://www.youtube.com/watch?v=Fs8Gx69UivA\", \"displayedLink\": \"15.9K+ views  ·  2 years ago\", \"snippet\": \"Guwahati to Shillong by Bus, Shared Cab & Private Taxi | Complete Travel Guide with Fare & Timings ... Guwahati to Shillong in ASSAM Govt. AC ...\", \"date\": \"2 years ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Guwahati to Shillong flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Guwahati to Shillong Flights, Fares ...\", \"link\": \"https://www.makemytrip.com/flights/guwahati-shillong-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Flights from Guwahati to Shillong take approximately 4h 5m on non-stop services. One-way fares on MakeMyTrip start at ₹10079. The average flight duration ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Cheap Flight Fares from Guwahati (GAU) to Shillong (SHL)\", \"link\": \"https://www.skyscanner.co.in/routes/gau/shl/guwahati-to-shillong.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Assam › Guwahati\", \"snippet\": \"Guwahati (GAU) to Shillong (SHL) from ₹ 9,937. No airlines currently offer direct flights between Guwahati Airport and Shillong Airport. Most routes have one ...\", \"position\": 2}, {\"title\": \"Guwahati To Shillong Flights\", \"link\": \"https://www.goibibo.com/flights/guwahati-to-shillong-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The shortest duration between Guwahati and Shillong is 4h 5m. The first flight is by IndiGo and departs from Guwahati Airport at 08:55. The last flight from ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 3}, {\"title\": \"Flights from Guwahati (GAU) to Shillong (SHL)\", \"link\": \"https://www.easemytrip.ae/flights/guwahati-gau-to-shillong-shl/\", \"displayedLink\": \"https://www.easemytrip.ae › Flights\", \"snippet\": \"Average Flight Time 06h 35m. It takes around 05:57 hrs to reach Guwahati to Shillong. The actual flight distance between this route is around 59 Km.\", \"position\": 4}, {\"title\": \"Guwahati to Shillong Flights, Fares @₹10009 + Upto ...\", \"link\": \"https://www.ixigo.com/cheap-flights/guwahati-shillong-gau-shl\", \"displayedLink\": \"https://www.ixigo.com › Flights\", \"snippet\": \"2 connecting flights operate from Guwahati to Shillong. The shortest connecting flight takes 4h 5m, and the cheapest connecting fare starts at ₹21,256. Last ...\", \"rating\": 4.8, \"ratingCount\": 168413, \"position\": 5}, {\"title\": \"Guwahati to Shillong Flights, Airfares @3946 -Via.com\", \"link\": \"https://in.via.com/flight-tickets/from-guwahati-to-shillong\", \"displayedLink\": \"https://in.via.com › flight-tickets › from-guwahati-to-sh...\", \"snippet\": \"It takes 1150 hours to fly from Guwahati to Shillong . The average airfare for the flights from Guwahati to Shillong is Rs. 3946 .\", \"position\": 6}, {\"title\": \"How to reach Shillong from Guwahati by train, flight, bus or ...\", \"link\": \"https://www.cleartrip.com/tourism/routes/dd/guwahati-to-shillong-route.html\", \"displayedLink\": \"https://www.cleartrip.com › tourism › routes › guwahati-...\", \"snippet\": \"The total journey between Gauhati Airport & Shillong takes around 2h 30m in a bus. The bus ticket price for the journey is approximately Rs.380. Shillong. 2.\", \"position\": 7}, {\"title\": \"Guwahati to Shillong Air Distance: Km & Miles - Flights\", \"link\": \"https://www.easemytrip.com/flights/distance-guwahati-gau-to-shillong-shl/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"Guwahati to Shillong flights typically take around 06:20 hours to complete the journey. The starting fare for Guwahati to Shillong flights is as low as INR ...\", \"position\": 8}, {\"title\": \"Guwahati to Shillong Distance, Taxi Fare & Travel Guide\", \"link\": \"https://www.happyouting.in/blog/meghalaya-10/guwahati-to-shillong-distance-79\", \"displayedLink\": \"https://www.happyouting.in › blog › meghalaya-10 › gu...\", \"snippet\": \"From Guwahati city, Shillong is usually around 100 to 106 km by road. From Guwahati Airport, the route is longer and usually comes close to 115 ...\", \"date\": \"2 Jul 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Guwahati to Shillong bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Guwahati to Shillong Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/guwahati-shillong-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Guwahati to Shillong Bus Timings And Fare ; Meghalaya Transport Corporation(MTC) · ₹200 Onwards. First bus: 11:30 AM. Last bus: 05:00 PM. Duration: 2Hrs 30Mins.\", \"rating\": 3.8, \"ratingCount\": 375, \"position\": 1}, {\"title\": \"Guwahati to Shillong Bus – Book from 15 Buses ...\", \"link\": \"https://www.redbus.in/bus-tickets/guwahati-to-shillong\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"This journey covers a distance of 102 kms, in around 2 hrs 50 mins. starting from INR 210 - INR 4500.00. INR 210 - INR 4500.00. The distance between Guwahati ...\", \"position\": 2}, {\"title\": \"Guwahati to Shillong Bus – 8+ Buses, Fare Starts @ ₹200\", \"link\": \"https://www.abhibus.com/buses/311730/Guwahati-Shillong\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"The bus journey from Guwahati to Shillong takes approx 2 hours 41 minutes, covering a total distance of 63 km, Ticket prices are about INR 200. Ticket prices ...\", \"position\": 3}, {\"title\": \"Guwahati to Shillong Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/guwahati-to-shillong-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Guwahati to Shillong Bus Timings And Fare ; Meghalaya Transport Corporation(MTC) · ₹200 Onwards · 11:30 AM · 05:00 PM · 2Hrs 30Mins ; LUXELINER · ₹390 Onwards · 05:00 ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Guwahati to Shillong - 3 ways to travel via bus, car, and taxi\", \"link\": \"https://www.rome2rio.com/s/Guwahati/Shillong\", \"displayedLink\": \"https://www.rome2rio.com › Guwahati › Shillong\", \"snippet\": \"approximately 3h. The road distance is 97.2 km. costs ₹200 - ₹340. 96 km Duration: 3h\", \"position\": 5}, {\"title\": \"How to reach Shillong from Guwahati by train, flight, bus or ...\", \"link\": \"https://www.cleartrip.com/tourism/routes/dd/guwahati-to-shillong-route.html\", \"displayedLink\": \"https://www.cleartrip.com › tourism › routes › guwahati-...\", \"snippet\": \"The distance from Guwahati to Shillong is approximately 100.43kms. Reach Guwahati to Shillong by bus 4h 20m Rs. The bus ticket price for the journey is ...\", \"position\": 6}, {\"title\": \"How to get from Guwahati to Shillong and Cherrapunjee\", \"link\": \"https://www.lostwithpurpose.com/guwahati-shillong-cherrapunjee/\", \"displayedLink\": \"https://www.lostwithpurpose.com › guwahati-shillong-c...\", \"snippet\": \"170 Rs. is the standard price. It takes 2-3 hours to get from Guwahati to Shillong. a bus to Shillong from Guwahati should cost 100 – 130 Rs. per person. The ...\", \"position\": 7}, {\"title\": \"Distance Between Guwahati to Shillong Is 99 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-guwahati-to-shillong.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Guwahati to Shillong by Flight is, 65 Kms ; Travel Time from Guwahati to Shillong by Road is, 1:57 hrs ; Nearest Airport in Guwahati, Lokpriya ...\", \"position\": 8}, {\"title\": \"Meghalaya Transport Corporation(MTC) Guwahati to ...\", \"link\": \"https://www.redbus.in/online-bus/guwahati-to-shillong-operator-meghalaya-transport-corporation-mtc\", \"displayedLink\": \"https://www.redbus.in › online-bus › guwahati-to-shillon...\", \"snippet\": \"The starting bus ticket price for Meghalaya Transport Corporation(MTC) Guwahati to Shillong is INR 210. Whether you're planning a solo trip or travelling with ...\", \"rating\": 4.5, \"ratingCount\": 3229807, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Shillong local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Price List of Vehicle on Rent Shillong Scooty& Bike Rental ...\", \"link\": \"https://www.justdial.com/Shillong/Shillong-Scooty-Bike-Rental-Rear-Vishal-Mega-Mart-Meghalaya-Sectt/9999PX364-X364-230419093528-T4D9_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › Shillong › service-catalog-ve...\", \"snippet\": \"The prices are indicative, and actual charges may vary. includes options for private cars, shuttles, or taxis, ₹1800 - ₹5000 / Day. Rent - Local ₹11 - ₹25 / Km ...\", \"rating\": 4.9, \"ratingCount\": 503, \"position\": 1}, {\"title\": \"Shillong Bike Rental Price Per Day\", \"link\": \"https://www.facebook.com/fb-answers/shillong-bike-rental-price-per-day/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › shillong-bike...\", \"snippet\": \"Local transportation (taxis, shared cabs) within Shillong might cost around ₹500 to ₹1,000 per day. Day: ₹1,500 to ₹3,500 Mid-Range Travel:\", \"position\": 2}, {\"title\": \"Bike Rental vs Taxi - for Shillong & Meghalaya - RideHard\", \"link\": \"https://ridehard.in/bike-rental-vs-taxi-shillong-meghalaya/\", \"displayedLink\": \"https://ridehard.in › bike-rental-vs-taxi-shillong-meghal...\", \"snippet\": \"For as low as ₹600/day for an Activa or ₹999/day for a Royal Enfield Hunter 350, you save up to 75% on transportation costs while enjoying unrestricted ...\", \"position\": 3}, {\"title\": \"meghalaya, shillong.\", \"link\": \"https://meghalaya.gov.in/sites/default/files/gos/Transport_Authority.pdf\", \"displayedLink\": \"https://meghalaya.gov.in › Transport_Authority\", \"snippet\": \"fares for journey by. Local Taxis and Auto … vehicles costing upto Rs.6 (six) Lakhs. Diesel Rs. 2.05 Per head per Km. LOCAL TAXI (Regional) 7/- every 5 minutes ...\", \"position\": 4}, {\"title\": \"Cab Booking in Shillong, Meghalaya — Auto, Bike & Car ...\", \"link\": \"https://19cabs.com/blog/shillong-cab-booking-guide/\", \"displayedLink\": \"https://19cabs.com › Blog\", \"snippet\": \"Book cab, auto and bike taxi in Shillong, Meghalaya. Upfront fares, live GPS tracking, and local drivers on 19Cabs — download free.\", \"date\": \"12 Jul 2026\", \"position\": 5}, {\"title\": \"Vehicle Rental in Shillong | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/shillong\", \"displayedLink\": \"https://transrentals.in › shillong\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Shillong. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 6}, {\"title\": \"Cheapest Bike & Scooty Rental In Shillong\", \"link\": \"https://www.youtube.com/watch?v=CyNiu-NyKrU\", \"displayedLink\": \"4.3K+ views  ·  4 months ago\", \"snippet\": \"Cheapest Bike & Scooty Rental In Shillong | Full Details How To Rent ? | Document | Price. @psfullife 30 likes 4.2K views 4mo ago. Auto-dubbed.\", \"date\": \"4 months ago\", \"position\": 7}, {\"title\": \"Bike Rentals in Shillong, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/shillong\", \"displayedLink\": \"https://www.sulekha.com › Shillong › Vehicle Rentals\", \"snippet\": \"Hire two wheeler rent in Shillong with Zero Deposit. Bike rent for local or outstation trips, tariffs on monthly/daily basis 4.3 rating · 50 Lakh+ services · ...\", \"rating\": 5, \"ratingCount\": 21, \"position\": 8}, {\"title\": \"Is bike rentals available in Shillong? If so, what is the rent ...\", \"link\": \"https://www.quora.com/Is-bike-rentals-available-in-Shillong-If-so-what-is-the-rent-of-bullet-350-for-a-day\", \"displayedLink\": \"30+ answers  ·  8 years ago\", \"snippet\": \"Is bike rentals available in Shillong? If so, what is the rent of bullet 350 for a day?\", \"date\": \"8 years ago\", \"sitelinks\": [{\"title\": \"32 answers\", \"link\": \"https://www.quora.com/Is-bike-rentals-available-in-Shillong-If-so-what-is-the-rent-of-bullet-350-for-a-day?top_ans=90222618\"}], \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Shillong festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Meghalaya in February 2027: Weather, Places to Visit & Tips\", \"link\": \"https://www.tourmeghalaya.com/guide/meghalaya-in-february\", \"displayedLink\": \"https://www.tourmeghalaya.com › Travel Guides\", \"snippet\": \"Meghalaya in February is dry, sunny and mild: about 8–18°C in Shillong (17–18°C in the day, 7–8°C at night), with almost no rain (about 15 mm ...\", \"date\": \"18 Oct 2026\", \"position\": 1}, {\"title\": \"Meghalaya in February 2027: Weather, Places to Visit & ...\", \"link\": \"https://breeziah.com/meghalaya-in-february\", \"displayedLink\": \"https://breeziah.com › Best time to visit Meghalaya\", \"snippet\": \"February is Meghalaya's quiet season. Shillong averages about 6–17 °C, the weather is dry and settled, and the crowds of the winter holidays ...\", \"date\": \"7 days ago\", \"position\": 2}, {\"title\": \"Shillong, Meghalaya, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/shillong/189555/february-weather/189555\", \"displayedLink\": \"https://www.accuweather.com › february-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 78°. 58°. 2. 80°. 57°. 3. 83° ... Temperatures giving a complete picture of how February weather will actually feel in ...\", \"position\": 3}, {\"title\": \"Best Time to Visit in Shillong | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/shillong/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Shillong\", \"snippet\": \"The best time to visit Shillong is from March to June when the weather remains pleasant and cool. The surroundings are lush green, the air is fresh, and the sky ...\", \"position\": 4}, {\"title\": \"Festivals & Cultural Events\", \"link\": \"https://www.meghalayatourism.in/experiences/festivals-&-events/\", \"displayedLink\": \"https://www.meghalayatourism.in › experiences › festiv...\", \"snippet\": \"Experience world-famous music festivals, Meghalaya including Shillong Cherry Blossom Festival, Meghalaya Spice Festival held in Mumbai from 27th February to 1 ...\", \"position\": 5}, {\"title\": \"Shillong Crowd Calendar 2026-27\", \"link\": \"https://www.travelmetry.com/destinations/shillong/crowd-calendar\", \"displayedLink\": \"https://www.travelmetry.com › Destinations › Shillong\", \"snippet\": \"February 2027: peak rush (80/100), cool, about 11°C. Shillong is quietest in good weather in February 2027 (crowd score 80/100). any mela or festival nearby, ...\", \"position\": 6}, {\"title\": \"Best Time to Visit Meghalaya: Month-by-Month Weather, ...\", \"link\": \"https://suzutravels.com/best-time-to-visit-meghalaya/?srsltid=AY6E961_PkfJ2SbgAFPkg98p3ML66-eXddwWU8XRIA98lPy31PJBaTdt\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"The best time to visit Meghalaya is November to February, when Shillong and Sohra (Cherrapunji) are dry, sunny and cool, and treks, ...\", \"date\": \"3 days ago\", \"position\": 7}, {\"title\": \"Cherry Blossom Festival | Official Website\", \"link\": \"https://www.shillongcherryblossom.com/\", \"displayedLink\": \"https://www.shillongcherryblossom.com\", \"snippet\": \"Experience the Shillong Cherry Blossom Festival 2026 — a celebration of live music, culture, food and the beauty of Meghalaya. Discover the lineup, festival\", \"position\": 8}, {\"title\": \"Weather in Shillong in June 2027\", \"link\": \"https://www.meteospace.in/en/ind/meghalaya/shillong/june-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Shillong\", \"snippet\": \"What is the average temperature in Shillong in June 2027? The average temperature in Shillong in June 2027 is +22°C during the day and +17°C at night.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Shillong attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Shillong (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g503702-Activities-Shillong_East_Khasi_Hills_District_Meghalaya.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Shillong\", \"snippet\": \"2. Museum is open from 09:00 am to 05:00 pm and its closed on Mondays and national holidays. please note the same before you plan your ...\", \"position\": 1}, {\"title\": \"Shillong Peak visiting hours and Sunday closure update\", \"link\": \"https://www.facebook.com/dhruba.talukdar.35/posts/shillong-peak-update-planning-a-visit-to-shillong-peak-take-note-of-the-updated/28680673391530387/\", \"displayedLink\": \"1 reaction  ·  4 months ago\", \"snippet\": \"⛰️ Timing: 8:50 AM – 3:50 PM Closed every Sunday Plan your Shillong trip accordingly and enjoy the breathtaking views! # ...\", \"date\": \"4 months ago\", \"position\": 2}, {\"title\": \"Shillong Peak Entry Fee And Timings\", \"link\": \"https://www.instagram.com/popular/shillong-peak-entry-fee-and-timings/\", \"displayedLink\": \"https://www.instagram.com › popular › shillong-peak-e...\", \"snippet\": \"Shillong Peak Entry Fee And Timings. Shillong Peak is the highest point in Shillong at 6,449 feet, offering 360- ...\", \"position\": 3}, {\"title\": \"Elephant Falls Shillong: Timings, Entry Fee & Guide\", \"link\": \"https://www.thomascook.in/blog/india-holidays/elephant-falls-shillong/\", \"displayedLink\": \"https://www.thomascook.in › Blog › India Holidays\", \"snippet\": \"The waterfall is locally known as Ka Kshaid Lai Pateng Khohsiew. · Elephant Falls is open from 6 AM to 5-6 PM. · This fall is most dramatic during ...\", \"date\": \"19 Nov 2026\", \"position\": 4}, {\"title\": \"Upper Shillong Forest - Attraction tickets\", \"link\": \"https://uk.trip.com/travel-guide/attraction/east-khasi-hills/upper-shillong-forest-136865452?poiType=3&scene=ticket\", \"displayedLink\": \"https://uk.trip.com › ... › Upper Shillong Forest\", \"snippet\": \"Opening hours. Please contact the attraction to confirm specific opening hours.. GVW9+W9V, Law Sohtun, Shillong, Meghalaya 793004, India.. Map. Book ...\", \"position\": 5}, {\"title\": \"Lady Hydari Park Shillong: Timings, Monday Closure, Entry ...\", \"link\": \"https://breeziah.com/attractions/lady-hydari-park\", \"displayedLink\": \"https://breeziah.com › Attractions\", \"snippet\": \"The park is open roughly 8 am to 5 pm, closing a little earlier in winter, and is closed on Mondays. Entry is roughly ₹10–20 for adults, with extra charges for ...\", \"position\": 6}, {\"title\": \"Things to Do in Shillong: A Local Guide to Meghalaya's Hills\", \"link\": \"https://thenivaas.com/blogs/things-to-do-in-shillong/\", \"displayedLink\": \"https://thenivaas.com › Things to Do\", \"snippet\": \"Things to do in Shillong sorted by distance, with 2026 entry fees, a 3-day plan and tips on Dawki, Cherrapunji and root bridges. Plan your trip today.\", \"position\": 7}, {\"title\": \"Shillong Travel Guide - Meghalaya - fursat.fun\", \"link\": \"https://www.fursat.fun/destinations/meghalaya/shillong\", \"displayedLink\": \"https://www.fursat.fun › Destinations › Meghalaya\", \"snippet\": \"Most kitchens close by 8:30 PM. · Many shops and some museums close on Sundays. · Carry cash for markets and rural attractions.\", \"date\": \"12 Nov 2026\", \"position\": 8}, {\"title\": \"36 Best Places to Visit in Shillong, 2026\", \"link\": \"https://travenjo.com/places-to-visit-in-shillong/\", \"displayedLink\": \"https://travenjo.com › places-to-visit-in-shillong\", \"snippet\": \"Learn about the best places to visit in Shillong with photos, timings, entry fees etc. Visit the best Shillong Tourist Places.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Assam",
+   "city": "Guwahati",
+   "dest": "Shillong",
+   "lang": "Assamese",
+   "d1": "2027-02-27",
+   "d2": "2027-02-28",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "গুৱাহাটীৰ পৰা শ্বিলঙলৈ ২ দিনৰ ভ্ৰমণ",
+   "summary": "এই পৰিকল্পনাত আপুনি গুৱাহাটীৰ পৰা শ্বিলঙলৈ ২ দিনৰ ভ্ৰমণ কৰিব। আমি আইঅ'ৰা শ্বিলং (Iora Shillong) হোটেলত থাকিম। ইয়াত কেথেড্ৰেল অফ মেৰী হেল্প অফ খ্ৰীষ্টানছ, উমিয়াম লেক ভিউপইণ্ট, এলিফেণ্ট ফলছ আৰু লাইটলুম কেনিয়ন চাব। এইটো এটা চুটি আৰু ধুনীয়া ভ্ৰমণ।",
+   "why_visit": "শ্বিলং মেঘালয়ৰ ৰাজধানী আৰু ইয়াৰ প্ৰাকৃতিক সৌন্দৰ্য অসাধাৰণ। ফেব্ৰুৱাৰী মাহত বতৰ শুকান আৰু ৰৌদ্ৰোজ্জ্বল হয়। ইয়াত উমিয়াম হ্ৰদ আৰু জলপ্ৰপাতবোৰ চাবলৈ পোৱা যায়।",
+   "weather": "ফেব্ৰুৱাৰী মাহত শ্বিলঙৰ তাপমাত্ৰা ৮–১৮°C থাকে। যোৱা বছৰৰ তথ্য অনুসৰি দিনত ৯-২০°C আৰু ৰাতি ৭-৮°C আছিল। বৰষুণ প্ৰায় নাই। পাতল ঊণৰ কাপোৰ পিন্ধিব। এই তাপমাত্ৰাৰ তথ্য যোৱা বছৰৰ।",
+   "packing": [
+    "পাতল ঊণৰ কাপোৰ পিন্ধিব কাৰণ ৰাতি ঠাণ্ডা হয়।",
+    "বৰষুণৰ পৰা বাচিবলৈ ছাতি লগত ৰাখিব।",
+    "ভ্ৰমণৰ বাবে আৰামদায়ক জোতা প্ৰয়োজন।",
+    "ৰৌদ্ৰোজ্জ্বল দিনৰ বাবে চশমা আৰু টুপী লাগিব।",
+    "কেমেৰা লৈ পাহাৰীয়া দৃশ্য উপভোগ কৰিব।",
+    "ৰাতিৰ ঠাণ্ডাৰ বাবে জেকেট এটা লগত ৰাখিব।",
+    "প্ৰয়োজনীয় ঔষধ আৰু পানীৰ বটল লগত ৰাখিব।"
+   ],
+   "getting_there": [
+    {
+     "mode": "bus",
+     "option": "মেঘালায় পৰিবহণ নিগমৰ বাছ",
+     "from": "গুৱাহাটী",
+     "to": "শ্বিলং",
+     "duration": "২ ঘণ্টা ৩০ মিনিট",
+     "fare": "২০০ টকা",
+     "how": "গুৱাহাটীৰ পল্টন বজাৰ বা আই এছ বি টিৰ পৰা মেঘালায় পৰিবহণ নিগমৰ বাছত উঠিব। বাছখনে শ্বিলঙৰ বাছ ষ্টেণ্ডত নমাই দিব। এইটো আটাইতকৈ সহজ উপায়।"
+    },
+    {
+     "mode": "flight",
+     "option": "ফ্লাইট",
+     "from": "গুৱাহাটী বিমানবন্দৰ",
+     "to": "শ্বিলং বিমানবন্দৰ",
+     "duration": "৪ ঘণ্টা ৫ মিনিট",
+     "fare": "১০,০০০ টকা",
+     "how": "গুৱাহাটী বিমানবন্দৰৰ পৰা শ্বিলং বিমানবন্দৰলৈ ফ্লাইট লব। শ্বিলং বিমানবন্দৰত নামি তাৰ পৰা টেক্সি বা কেবত উঠি হোটেললৈ যাব। এইটো আটাইতকৈ দ্ৰুত উপায়।"
+    }
+   ],
+   "recommended_mode": "বাছত যোৱাটো আটাইতকৈ ভাল কাৰণ ইয়াৰ ভাড়া কম আৰু যাত্ৰা সময়ো কম। গুৱাহাটীৰ পৰা শ্বিলঙৰ দূৰত্ব প্ৰায় ৮৯ কিমি।",
+   "return_trip": "শ্বিলঙৰ পৰা গুৱাহাটীলৈ উভতি আহিবলৈ বাছ বা টেক্সি ব্যৱহাৰ কৰিব। যাত্ৰা সময় প্ৰায় ২-৩ ঘণ্টা। ভাড়া প্ৰতিজনৰ বাবে ২০০ ৰ পৰা ৩৪০ টকাৰ ভিতৰত হ'ব।",
+   "hotel_reason": "আইঅ'ৰা শ্বিলং (Iora Shillong) এখন উচ্চ ৰেটিং থকা হোটেল। ইয়াৰ ৰেটিং ৪.৯। ইয়াত থকাটো আপোনাৰ ভ্ৰমণৰ বাবে আৰামদায়ক হ'ব।",
+   "local_transport": [
+    {
+     "mode": "টেক্সি",
+     "best_for": "স্থানীয় স্থান ভ্ৰমণ",
+     "cost": "৫০০ টকা"
+    },
+    {
+     "mode": "বাইক",
+     "best_for": "স্বতন্ত্ৰ ভ্ৰমণ",
+     "cost": "৬০০ টকা"
+    },
+    {
+     "mode": "অটো",
+     "best_for": "চুটি দূৰত্ব",
+     "cost": "২০০ টকা"
+    }
+   ],
+   "costs": [
+    {
+     "item": "যাতায়ত",
+     "amount": 200
+    },
+    {
+     "item": "থকাৰ ব্যৱস্থা",
+     "amount": 5000
+    },
+    {
+     "item": "খোৱা-বোৱা",
+     "amount": 1500
+    },
+    {
+     "item": "স্থানীয় পৰিবহণ",
+     "amount": 600
+    },
+    {
+     "item": "প্ৰৱেশ মাচুল",
+     "amount": 0
+    }
+   ],
+   "festivals": "ফেব্ৰুৱাৰী মাহত শ্বিলঙত কোনো ডাঙৰ উৎসৱ নাই। কিন্তু ওচৰতে মেলা বা সাংস্কৃতিক অনুষ্ঠান হ'ব পাৰে। বতৰ শান্ত আৰু ৰৌদ্ৰোজ্জ্বল।",
+   "tips": [
+    "উমিয়াম হ্ৰদৰ ওচৰলৈ যাওঁতে ৰৌদ্ৰোজ্জ্বল দিনত ছানগ্লাছ লগত ৰাখিব।",
+    "কেথেড্ৰেল অফ মেৰী হেল্প অফ খ্ৰীষ্টানছ (Cathedral of Mary Help of Christians) দৰ্শন কৰাৰ আগতে সময় পৰীক্ষা কৰিব।",
+    "এলিফেণ্ট ফলছ (Elephant Falls Shillong Meghalaya) চাবলৈ ৰাতিপুৱা সোনকালে যোৱাটো ভাল।",
+    "লাইটলুম কেনিয়ন (Laitlum Canyon) লৈ যাওঁতে লগত পানী আৰু জলপান ৰাখিব।",
+    "ইউমিয়াম লেক ভিউপইণ্ট (Umiam Lake Viewpoint) আৰু ইউমিয়াম লেক (Umiam lake shillong) চাবলৈ কেমেৰা নিবলৈ নাপাহৰিব।",
+    "স্থানীয় টেক্সি বা অটোৰ ভাড়া আগতেই মিলাই লব।"
+   ]
+  },
+  "days": [
+   {
+    "title": "শিলং চহৰৰ আৱিষ্কাৰ",
+    "note": "আজিৰ দিনটো শিলঙৰ সুন্দৰ প্ৰাকৃতিক দৃশ্য আৰু সুস্বাদু আহাৰেৰে ভৰি পৰিল। ৰাতিৰ আহাৰ গ্ৰহণৰ পিছত হোটেললৈ উভতি জিৰণি লওক। কাইলৈৰ বাবে সাজু হওক।",
+    "cost": "প্ৰায় ₹৩০০০ ৰ পৰা ₹৪০০০",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "9:00 AM",
+      "start": 540,
+      "dur": 45,
+      "leg": null,
+      "en": "Iora Shillong",
+      "name": "আইওৰা শিলং (Iora Shillong)",
+      "activity": "গুৱাহাটীৰ পৰা প্ৰায় ৮৯ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি শিলঙত উপস্থিত হওক। এই সুন্দৰ হোটেলখনত চেক ইন কৰক আৰু জিৰণি লওক। ইয়াৰ ৪.৯ ৰেটিং আৰু ৪৮০ টা ৰিভিউৱে ইয়াৰ আতিথ্যৰ মানদণ্ড প্ৰমাণ কৰে।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "হোটেলত চেক ইন কৰাৰ আগতে ৰিভিউবোৰ এবাৰ চাব পাৰে।",
+      "rating": 4.9,
+      "ratingCount": 480,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Dejavu Restaurant",
+      "name": "ডেজাভু ৰেষ্টুৰেণ্ট (Dejavu Restaurant)",
+      "activity": "দুপৰীয়াৰ আহাৰ গ্ৰহণৰ বাবে এই চীনা ৰেষ্টুৰেণ্টখনলৈ যাওক। ইয়াৰ ৪.৫ ৰেটিং আৰু ২৬৭৩ টা ৰিভিউ আছে। ইয়াত ৬০ মিনিট সময় অতিবাহিত কৰি সুস্বাদু আহাৰ উপভোগ কৰক।",
+      "travel": "হোটেলৰ পৰা ২.৫ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ১০ মিনিটৰ ভিতৰত টেক্সি বা অটোৰে ইয়াত উপনীত হ'ব পাৰি। ভাড়া প্ৰায় ₹১০০ ৰ পৰা ₹১৫০ হ'ব পাৰে।",
+      "dish": "ভেজ্জি মেনু আৰু চিকেন থাৰ্মিডৰ (নন-ভেজ)",
+      "price": "প্ৰায় ₹৪০০",
+      "fee": "",
+      "tip": "আগতীয়াকৈ টেবুল বুক কৰিলে ভাল হয়।",
+      "rating": 4.5,
+      "ratingCount": 2673,
+      "hr": "11 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Cathedral of Mary Help of Christians",
+      "name": "কেথেড্ৰেল অৱ মেৰী হেল্প অৱ খ্ৰীষ্টচ (Cathedral of Mary Help of Christians)",
+      "activity": "ৰেষ্টুৰেণ্টৰ পৰা ১ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি এই ২০ শতিকাৰ কেথলিক গীৰ্জা দৰ্শন কৰক। ইয়াৰ ৪.৬ ৰেটিং আৰু ৭৭৬৭ টা ৰিভিউ আছে। ইয়াৰ সুন্দৰ শিল্পকৰ্ম, ৰঙীন কাঁচৰ খিৰিকী আৰু ভাস্কৰ্যসমূহ চাবলৈ ই অতি আকৰ্ষণীয়।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ১ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ১০ মিনিটৰ ভিতৰত টেক্সি বা অটোৰে ইয়াত যাব পাৰি। ভাড়া প্ৰায় ₹৫০ ৰ পৰা ₹১০০ হ'ব পাৰে।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰৱেশ মাচুল প্ৰায় ₹৫০ ৰ পৰা ₹১০০ ৰ ভিতৰত হ'ব পাৰে, গেটত পৰীক্ষা কৰিব।",
+      "tip": "গীৰ্জাৰ ভিতৰত শান্ত পৰিৱেশ উপভোগ কৰিবলৈ চেষ্টা কৰিব।",
+      "rating": 4.6,
+      "ratingCount": 7767,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 105,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "Umiam Lake Viewpoint",
+      "name": "উমিয়াম লেক ভিউপইণ্ট (Umiam Lake Viewpoint)",
+      "activity": "গীৰ্জাৰ পৰা ১৪ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি এই সুন্দৰ ভিউপইণ্টলৈ যাওক। ইয়াৰ ৪.৫ ৰেটিং আৰু ১৩০৫৮ টা ৰিভিউ আছে। প্ৰাকৃতিক সৌন্দৰ্য উপভোগ কৰিবলৈ আৰু ফটো তুলিবলৈ ১০০ মিনিট সময় অতিবাহিত কৰক।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ১৪ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ৪০ মিনিটৰ ভিতৰত টেক্সি বা অটোৰে ইয়াত যাব পাৰি। ভাড়া প্ৰায় ₹৪০০ ৰ পৰা ₹৬০০ হ'ব পাৰে।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰৱেশ মাচুল প্ৰায় ₹২০ ৰ পৰা ₹৫০ ৰ ভিতৰত হ'ব পাৰে, গেটত পৰীক্ষা কৰিব।",
+      "tip": "ভিউপইণ্টৰ পৰা সূৰ্যাস্তৰ দৃশ্য অতি মনোমোহা হয়।",
+      "rating": 4.5,
+      "ratingCount": 13058,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:00 PM",
+      "start": 1020,
+      "dur": 105,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Umiam lake shillong",
+      "name": "উমিয়াম লেক শিলং (Umiam lake shillong)",
+      "activity": "ভিউপইণ্টৰ পৰা ৪ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি এই হ্ৰদটো দৰ্শন কৰক। ইয়াৰ ৪.৫ ৰেটিং আৰু ৩৭৪ টা ৰিভিউ আছে। হ্ৰদৰ পাৰত জিৰণি ল'বলৈ আৰু প্ৰাকৃতিক পৰিৱেশ উপভোগ কৰিবলৈ ১০০ মিনিট সময় অতিবাহিত কৰক।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ৪ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ১৫ মিনিটৰ ভিতৰত টেক্সি বা অটোৰে ইয়াত যাব পাৰি। ভাড়া প্ৰায় ₹২০০ ৰ পৰা ₹৩০০ হ'ব পাৰে।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰৱেশ মাচুল প্ৰায় ₹৩০ ৰ পৰা ₹৫০ ৰ ভিতৰত হ'ব পাৰে, গেটত পৰীক্ষা কৰিব।",
+      "tip": "হ্ৰদৰ পাৰত খোজ কাঢ়িবলৈ নাপাহৰিব।",
+      "rating": 4.5,
+      "ratingCount": 374,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:50 PM",
+      "start": 1190,
+      "dur": 60,
+      "leg": {
+       "km": 17.0,
+       "min": 50
+      },
+      "en": "Flare Restaurant",
+      "name": "ফ্লেয়াৰ ৰেষ্টুৰেণ্ট (Flare Restaurant)",
+      "activity": "হ্ৰদৰ পৰা ১৭ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি এই এক্লেকটিক ৰেষ্টুৰেণ্টখনলৈ গৈ নৈশ আহাৰ গ্ৰহণ কৰক। ইয়াৰ ৪.৭ ৰেটিং আৰু ১৭৭০ টা ৰিভিউ আছে। ৬০ মিনিট সময় অতিবাহিত কৰি সুস্বাদু আহাৰ উপভোগ কৰক।",
+      "travel": "পূৰ্বৱৰ্তী স্থানৰ পৰা ১৭ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ৫০ মিনিটৰ ভিতৰত টেক্সি বা অটোৰে ইয়াত যাব পাৰি। ভাড়া প্ৰায় ₹৬০০ ৰ পৰা ₹৮০০ হ'ব পাৰে।",
+      "dish": "পাস্তা আৰু গ্ৰিলড চিকেন (নন-ভেজ)",
+      "price": "প্ৰায় ₹৮০০",
+      "fee": "",
+      "tip": "ৰেষ্টুৰেণ্টৰ বিশেষ ব্যঞ্জনবোৰ অৰ্ডাৰ কৰিবলৈ চেষ্টা কৰিব।",
+      "rating": 4.7,
+      "ratingCount": 1770,
+      "hr": "12:30–9:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "শিলঙৰ প্ৰাকৃতিক সৌন্দৰ্য আৰু প্ৰস্থান",
+    "note": "আজিৰ দিনটোত প্ৰাকৃতিক সৌন্দৰ্য উপভোগ কৰাৰ পিছত হোটেলৰ পৰা চেক আউট কৰি গুৱাহাটীলৈ উভতি যাত্ৰা কৰিব। যাত্ৰাৰ সময়ত পথৰ দৃশ্য উপভোগ কৰিব।",
+    "cost": "প্ৰতিজনৰ বাবে প্ৰায় ₹১০০০ - ₹১৫০০",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "The Subz-Pure veg restaurant",
+      "name": "দ্য চাব্জ-পিওৰ ভেজ ৰেষ্টুৰেণ্ট (The Subz-Pure veg restaurant)",
+      "activity": "এই নিৰামিষ ৰেষ্টুৰেণ্টখনত পুৱাৰ আহাৰ গ্ৰহণ কৰক। ইয়াৰ পৰিৱেশ অতি শান্ত আৰু স্বাস্থ্যকৰ খাদ্যৰ বাবে ই জনপ্ৰিয়। স্থানীয় সোৱাদ উপভোগ কৰি দিনটোৰ আৰম্ভণি কৰাটো সঁচাকৈয়ে আনন্দদায়ক।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা ৩.০ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ১০ মিনিটৰ টেক্সি বা অটো যাত্ৰা।",
+      "dish": "পোহা চাউল, দাইল",
+      "price": "প্ৰতিজনৰ বাবে প্ৰায় ₹১৫০",
+      "fee": "",
+      "tip": "পুৱাৰ আহাৰ সোনকালে গ্ৰহণ কৰিবলৈ চেষ্টা কৰিব।",
+      "rating": 4.4,
+      "ratingCount": 575,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:45 AM",
+      "start": 585,
+      "dur": 80,
+      "leg": {
+       "km": 11.0,
+       "min": 35
+      },
+      "en": "Elephant Falls Shillong Meghalaya",
+      "name": "এলিফেন্ট ফলছ শিলং মেঘালয় (Elephant Falls Shillong Meghalaya)",
+      "activity": "এই আকৰ্ষণীয় স্থানত বহু স্তৰৰ জলপ্ৰপাত আৰু ধুনীয়া প্ৰাকৃতিক পৰিৱেশ উপভোগ কৰক। সহজ খোজকঢ়া ৰাস্তা আৰু চিৰি থকাৰ বাবে ই পৰ্যটকৰ বাবে অতি উপযোগী। প্ৰকৃতিৰ সৌন্দৰ্য চাবলৈ ই এক উৎকৃষ্ট ঠাই।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা ১১.০ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ৩৫ মিনিটৰ টেক্সি বা অটো যাত্ৰা।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰায় ₹২০ - ₹৫০, গেটত পৰীক্ষা কৰক।",
+      "tip": "জলপ্ৰপাতৰ ওচৰত পিছলিব পৰা বাবে সাৱধানে খোজ দিব।",
+      "rating": 4.4,
+      "ratingCount": 23943,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "12:00 PM",
+      "start": 720,
+      "dur": 60,
+      "leg": {
+       "km": 20.0,
+       "min": 55
+      },
+      "en": "Laitlum Canyon",
+      "name": "লাইটলুম কেনিয়ন (Laitlum Canyon)",
+      "activity": "এই হাইকিং ৰিট্ৰিটত সেউজীয়া ঘাঁহনিৰ মাজেৰে খোজকাঢ়ি ডাৱৰে ঢকা পাহাৰৰ চূড়া আৰু কেনিয়নৰ দৃশ্য উপভোগ কৰক। প্ৰকৃতিপ্ৰেমীসকলৰ বাবে ই এক শান্তিপূৰ্ণ স্থান। সেউজীয়া পৰিৱেশে মনটো সতেজ কৰি তোলে।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা ২০.০ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ৫৫ মিনিটৰ টেক্সি বা অটো যাত্ৰা।",
+      "dish": "",
+      "price": "",
+      "fee": "প্ৰায় ₹৫০ - ₹১০০, গেটত পৰীক্ষা কৰক।",
+      "tip": "ট্ৰেকিং জোতা পিন্ধি যোৱাটো ভাল।",
+      "rating": 4.7,
+      "ratingCount": 12872,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:55 PM",
+      "start": 835,
+      "dur": 60,
+      "leg": {
+       "km": 18.5,
+       "min": 55
+      },
+      "en": "Flames and Flavours",
+      "name": "ফ্লেমছ এণ্ড ফ্লেভাৰ্ছ (Flames and Flavours)",
+      "activity": "এই ৰেষ্টুৰেণ্টখনত দুপৰীয়াৰ আহাৰ গ্ৰহণ কৰক। ইয়াৰ পৰিৱেশ অতি সুন্দৰ আৰু খাদ্যৰ সোৱাদ অতি উত্তম। স্থানীয় আৰু আন্তঃৰাষ্ট্ৰীয় খাদ্যৰ সংমিশ্ৰণ ইয়াত পোৱা যায় যিয়ে ভোজনৰ অভিজ্ঞতা সমৃদ্ধ কৰে।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা ১৮.৫ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ৫৫ মিনিটৰ টেক্সি বা অটো যাত্ৰা।",
+      "dish": "থালি, গ্ৰিলড চিকেন",
+      "price": "প্ৰতিজনৰ বাবে প্ৰায় ₹৪০০",
+      "fee": "",
+      "tip": "আগতীয়াকৈ টেবুল বুকিং কৰিলে ভাল।",
+      "rating": 4.8,
+      "ratingCount": 674,
+      "hr": "11 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 17.5,
+       "min": 50
+      },
+      "en": "Iora Shillong",
+      "name": "ইওৰা শিলং (Iora Shillong)",
+      "activity": "হোটেলৰ পৰা চেক আউট কৰি ঘৰলৈ যাত্ৰা আৰম্ভ কৰক। এই হোটেলখনৰ ৰেটিং অতি উচ্চ আৰু ইয়াৰ সেৱা উৎকৃষ্ট। চেক আউট কৰাৰ পিছত বেগসমূহ লৈ গুৱাহাটীলৈ উভতি যোৱাৰ যাত্ৰা আৰম্ভ কৰিব।",
+      "travel": "পূৰ্বৰ স্থানৰ পৰা ১৭.৫ কিলোমিটাৰ দূৰত্ব অতিক্ৰম কৰি প্ৰায় ৫০ মিনিটৰ টেক্সি বা অটো যাত্ৰা।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "হোটেলৰ বিল পৰীক্ষা কৰি ল'ব।",
+      "rating": 4.9,
+      "ratingCount": 480,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 19,
+     "lo": 9,
+     "mm": 0
+    },
+    {
+     "hi": 20,
+     "lo": 11,
+     "mm": 0.1
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Iora Shillong",
+    "rating": 4.9,
+    "ratingCount": 480,
+    "address": "Block 4, Pynthorbah, Shillong, Meghalaya 793001, India",
+    "phone": "+91 69093 01333",
+    "website": "https://iorahotels.com/iora-shillong/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJ3oSeYJBoD5abU6_y2T4qjx18ose6M_tW868O0CJQjO-t4iwii8YUPedF89brRpKHRBFVoztD3KUeISaP7wRlC8T12NSSrXWh7oK7iKJFsbield3yjVBx0eGPTOTTqCRF0yRiR6Fd_HFi",
+    "type": "Hotel"
+   },
+   {
+    "title": "Courtyard by Marriott Shillong",
+    "rating": 4.6,
+    "ratingCount": 2624,
+    "address": "Jail Road, Police Bazar, Shillong, Meghalaya 793001, India",
+    "phone": "+91 364 230 0600",
+    "website": "https://www.marriott.com/en-us/hotels/shlcy-courtyard-shillong/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhjFFrpjklYfOKQqdHdzVpviQNmOYtzP0AyasO4Pkiyx1kYBKdUQ2yF4AexQva91iX_h0bnuLpuTljgtbXwFkuojuiSddW4CJVEeOCsvTbPEjCiD8qEd2AhO5NG2es8Ok3kZyLfjnqdWIJh",
+    "type": "Hotel"
+   },
+   {
+    "title": "Zostel Shillong",
+    "rating": 4.6,
+    "ratingCount": 1757,
+    "address": "Pine Villa, Golf Club, Lumshyiap, Shillong, Meghalaya 793019, India",
+    "phone": "+91 11 4116 8422",
+    "website": "https://www.zostel.com/zostel/shillong/zostel-shillong-shlh305/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhO0y124zPcay-R80hZhkgUP8DKaismeWjoDx8Lm204aJ4x4vV1i8flvUZAO7BpxO33dPPz_9txsgC8SQcY_Ax59m0aUXG-80Iq8x4EMHBaClAhJmgw13SwI5N4Nq_iq192cnijKp5Re30w",
+    "type": "Hostel"
+   },
+   {
+    "title": "Vivanta Meghalaya, Shillong",
+    "rating": 4.5,
+    "ratingCount": 2047,
+    "address": "Police Bazar, Shillong, Meghalaya 793001, India",
+    "phone": "+91 364 223 4000",
+    "website": "https://www.vivantahotels.com/en-in/hotels/vivanta-shillong?utm_source=google&utm_medium=local&utm_campaign=vivanta-shillong&utm_content=vivanta-shillong-gmb",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj79wOMnkT854WU0mZX_uwHKU2hAcNZNo8SfmNHWFq7tesjvuaiVJtt7Pq0L8BIce9SBXTFYiz9SJe0t1yUyonta0dtdgb_DIsoNqemuiMdqZ0DXvkCNWiczXBMGde6AtEV-XtsGw",
+    "type": "Hotel"
+   },
+   {
+    "title": "Windermere Resort, Shillong",
+    "rating": 4.5,
+    "ratingCount": 1274,
+    "address": "04, Neigrihms Cir Rd, near B.S.F Gate, Umpling, Lumheh, Shillong, Meghalaya 793006, India",
+    "phone": "+91 93620 41220",
+    "website": "http://windermereresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj4QdgmleIidLYnX44pfUaqVxPrtpKpHjqzw-nZ8txrUCLsnuFpyKUbhu06OwFWC0URQxAhjh_9-hyqng-6d4Zw9Dk72p1QdBV3pmuv6Kxl3Qii-nqr4HEurK9aeAE4d7d3yJI",
+    "type": "Inn"
+   }
+  ],
+  "src": [
+   [
+    "Guwahati to Shillong - Multiple Options To Reach By Cab, ...",
+    "https://www.makemytrip.com/routeplanner/guwahati-shillong.html"
+   ],
+   [
+    "How do people travel by train from Guwahati to Shillong ...",
+    "https://www.quora.com/How-do-people-travel-by-train-from-Guwahati-to-Shillong-with-their-luggage-baggage"
+   ],
+   [
+    "Guwahati to Shillong Flights, Fares ...",
+    "https://www.makemytrip.com/flights/guwahati-shillong-cheap-airtickets.html"
+   ],
+   [
+    "Cheap Flight Fares from Guwahati (GAU) to Shillong (SHL)",
+    "https://www.skyscanner.co.in/routes/gau/shl/guwahati-to-shillong.html"
+   ],
+   [
+    "Guwahati to Shillong Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/guwahati-shillong-bus-ticket-booking.html"
+   ],
+   [
+    "Guwahati to Shillong Bus – Book from 15 Buses ...",
+    "https://www.redbus.in/bus-tickets/guwahati-to-shillong"
+   ],
+   [
+    "Price List of Vehicle on Rent Shillong Scooty& Bike Rental ...",
+    "https://www.justdial.com/Shillong/Shillong-Scooty-Bike-Rental-Rear-Vishal-Mega-Mart-Meghalaya-Sectt/9999PX364-X364-230419093528-T4D9_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Shillong Bike Rental Price Per Day",
+    "https://www.facebook.com/fb-answers/shillong-bike-rental-price-per-day/"
+   ],
+   [
+    "Meghalaya in February 2027: Weather, Places to Visit & Tips",
+    "https://www.tourmeghalaya.com/guide/meghalaya-in-february"
+   ],
+   [
+    "Meghalaya in February 2027: Weather, Places to Visit & ...",
+    "https://breeziah.com/meghalaya-in-february"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Shillong (2026)",
+    "https://www.tripadvisor.in/Attractions-g503702-Activities-Shillong_East_Khasi_Hills_District_Meghalaya.html"
+   ],
+   [
+    "Shillong Peak visiting hours and Sunday closure update",
+    "https://www.facebook.com/dhruba.talukdar.35/posts/shillong-peak-update-planning-a-visit-to-shillong-peak-take-note-of-the-updated/28680673391530387/"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "১৩০৫৮"
+   ]
+  },
+  "road_km": 89
+ }
+}

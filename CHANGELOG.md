@@ -1,5 +1,11 @@
 # What changed and why
 
+## Evaluation, second round
+- The first scores were all perfect, so they could not show improvement.
+- Added 30 test trips and scores for near-identical sights, cost mistakes, far meals, empty gaps, flights on short
+  trips and names missing from the search results.
+- The planner did not change, so v3.0 is still the baseline.
+
 ## v3.0: Python
 - Moved search, ranking, scheduling and checks from Make.com and browser JavaScript to FastAPI.
 - Handles midday closing (for example, temples open 6 AM-12 PM and 4-8 PM). Before, these counted as open all day.

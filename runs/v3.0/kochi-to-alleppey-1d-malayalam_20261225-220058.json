@@ -1,0 +1,363 @@
+{
+ "case": "Kochi to Alleppey 1d Malayalam",
+ "version": "v3.0",
+ "at": "2026-12-25T22:00:58",
+ "ok": true,
+ "seconds": 6.2,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 69.7,
+  "repeated_sights": 0,
+  "cost_problems": 2,
+  "odd_flights": 1,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 1,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Sterling Lake Palace Alleppey\", \"Thirumala, Ward, Chungam, Alappuzha, Keralam 688011, India\", \"Stylish cottages, most with lake views, in a breezy resort with dining & an outdoor pool.\"], [\"Ramada by Wyndham Alleppey\", \"Nehru Trophy Boat Race Finishing Point Stadium, Punnamada, Finishing Point, Alappuzha, Keralam 688013, India\", \"Contemporary rooms and suites featuring a free breakfast buffet, plus a pool & a gym.\"], [\"Uday Backwater Resort\", \"Punnamada, Kottankulangara, Alappuzha, Keralam 688006, India\", \"\"], [\"Hotel Olivia International Alleppey\", \"Nehru trophy boat race view, Punnamada Finishing Point Road, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"White Rose House Boat\", \"Pulimoottil trade centre, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Vinayak Houseboats Alleppey\", \"Pallathuruthy outpost ,thirumala, ward ,east, chungam, Alappuzha, Keralam 688011, India\", \"\"], [\"The Outhouse\", \"Pathirappally, PO, Alappuzha, Keralam 688521, India\", \"\"], [\"Monkey Tribe Alleppey\", \"Chandakadavu North of Vijay Park, Beach Rd, Sea View Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Coco Floatel\", \"Kaniyamparambu Bridge, Post, near Achayan Parking, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Azure Tides Marari\", \"Omanapuzha Beach, PO, Pathirappally, South Marari, Mararikulam, Keralam 688521, India\", \"Elegant villas, some with sea views, in a stylish hotel featuring a lush garden & an Ayurvedic spa.\"], [\"Alleppey Beach Garden\", \"34/1001A, PO, ESI WARD, Vattayal, THIRUVAMPADY, Alappuzha, Keralam 688002, India\", \"\"], [\"Time Square Boutique Hotel\", \"PitchuIyer Jn, Cullen Rd, Alappuzha, Keralam 688011, India\", \"Laid-back hotel offering parking & Wi-Fi, as well as a restaurant & meeting space.\"], [\"Treebo Premium Palmyra Milford, 2 Km From Alleppey Beach\", \"opp. Tirumala Devaswom Higher Secondary School Old Medical College, Municipal Stadium Ward, Vellakkinar, Alappuzha, Keralam 688001, India\", \"Straightforward hotel with a restaurant & meeting facilities, plus free breakfast, Wi-Fi & parking.\"], [\"Kerala Nature Houseboat by Coco floatel\", \"G933+M66, Road, Punnamada, Finishing Point, Alappuzha, Keralam 688006, India\", \"\"], [\"Cosy Houseboat\", \"Finishing Point, Alappuzha, Keralam 688013, India\", \"\"], [\"Oceana Hills Residency\", \"Rama, Temple Rd, Kunnumpuram, Alappuzha, Keralam 688012, India\", \"\"], [\"Bella Boutique Homestay\", \"Finishing Point Rd, near Nehru Trophy, P.O, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"K’shiki Resort\", \"7, 571, near KSDP, Pathirappally, Kalavoor, Alappuzha, Keralam 688521, India\", \"\"], [\"Waves Beach homestay Alleppey\", \"Beach Rd, Kunnumpuram, Alappuzha, Keralam 688012, India\", \"\"], [\"Manthra Lakeview Homestay\", \"N.T ward, Avalukunnu, Paddy home jetty, p.o 5, Punnamada, Alappuzha, Mullakkal, Keralam 688006, India\", \"\"], [\"Sterling Lake Palace Alleppey\", \"Thirumala, Ward, Chungam, Alappuzha, Keralam 688011, India\", \"Stylish cottages, most with lake views, in a breezy resort with dining & an outdoor pool.\"], [\"Uday Backwater Resort\", \"Punnamada, Kottankulangara, Alappuzha, Keralam 688006, India\", \"\"], [\"Ramada by Wyndham Alleppey\", \"Nehru Trophy Boat Race Finishing Point Stadium, Punnamada, Finishing Point, Alappuzha, Keralam 688013, India\", \"Contemporary rooms and suites featuring a free breakfast buffet, plus a pool & a gym.\"], [\"The Outhouse\", \"Pathirappally, PO, Alappuzha, Keralam 688521, India\", \"\"], [\"Azure Tides Marari\", \"Omanapuzha Beach, PO, Pathirappally, South Marari, Mararikulam, Keralam 688521, India\", \"Elegant villas, some with sea views, in a stylish hotel featuring a lush garden & an Ayurvedic spa.\"], [\"White Rose House Boat\", \"Pulimoottil trade centre, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Coco Floatel\", \"Kaniyamparambu Bridge, Post, near Achayan Parking, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Hotel Olivia International Alleppey\", \"Nehru trophy boat race view, Punnamada Finishing Point Road, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Kerala Nature Houseboat by Coco floatel\", \"G933+M66, Road, Punnamada, Finishing Point, Alappuzha, Keralam 688006, India\", \"\"], [\"Cosy Houseboat\", \"Finishing Point, Alappuzha, Keralam 688013, India\", \"\"], [\"Treebo Premium Palmyra Milford, 2 Km From Alleppey Beach\", \"opp. Tirumala Devaswom Higher Secondary School Old Medical College, Municipal Stadium Ward, Vellakkinar, Alappuzha, Keralam 688001, India\", \"Straightforward hotel with a restaurant & meeting facilities, plus free breakfast, Wi-Fi & parking.\"], [\"Royal palm beach resort\", \"Nila water road, beach junction, Sea View Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Weganze beach house\", \"weganze beach house, kurishadi road, Kanjiramchira, Alappuzha, Keralam 688007, India\", \"\"], [\"Lakeway Resorts\", \"Ward Rd, Chungam, Alappuzha, Keralam 688009, India\", \"\"], [\"Time Square Boutique Hotel\", \"PitchuIyer Jn, Cullen Rd, Alappuzha, Keralam 688011, India\", \"Laid-back hotel offering parking & Wi-Fi, as well as a restaurant & meeting space.\"], [\"Venice Iva Residency\", \"Thottumkal Junction East of District Court, Kidangamparamp, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Treebo Vsaffron Regency\", \"Punnamada Finishing Point Road, opp. Ramada Hotel, Punnamada, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Elliz HOME\", \"Gandhi Junction, Gandhi Centenary Road, Kalarcode, Thookkukulam, Alappuzha, Paravur, Keralam 688003, India\", \"\"], [\"Nayami Lakeview hostel\", \"Punnamada, Finishing Point, Alappuzha, Keralam 688013, India\", \"\"], [\"Punnamada Resort\", \"Punnamada, Kottankulangara, Alappuzha, Keralam 688006, India\", \"Airy cottages in an upmarket, lake-view getaway featuring a pool, a restaurant & an Ayurvedic spa.\"], [\"Lake Side Pavilion\", \"Ground Floor, Thirumala Ward, near Lake Palace House, Pallathuruthy, Boat, Chungam, Alappuzha, Keralam 688011, India\", \"\"], [\"BayRoute Bistro\", \"Pitchu Iyer Jn, Cullen Rd, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"Extensive menu of pan-Indian & international specialties served in unpretentious surroundings.\"], [\"The Ocean Kitchen\", \"Ground Floor, Thirumala Ward, near Sterling Lake Palace, Pallathuruthy, Thirumala, Kainakary, Alappuzha, Keralam 688011, India\", \"\"], [\"South Theory\", \"Temple, Rugmini Complex, opposite to Mullakal, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Bianco Restaurant\", \"127/A, Kalarcode, Punnapra, Paravur, Alappuzha, Keralam 688014, India\", \"\"], [\"ATITHI MULTICUISINE RESTAURANT\", \"F8XR+742, Cullen Rd, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Halais Restaurant\", \"CCSB Road Near South Police Station, Kodiveedu, Alappuzha, Keralam 688001, India\", \"Spacious, bustling option serving a variety of biryani dishes alongside snacks & Arabian fare.\"], [\"Meen Stories sea food restaurant\", \"Place, Ward Rd, Chungam, Alappuzha, Keralam 688011, India\", \"\"], [\"Cassia Restaurant, Alappuzha\", \"NH -47, Kommady, Alappuzha, Keralam 688008, India\", \"Spacious restaurant with a timeless feel and a varied menu of Indian, Chinese and Continental food.\"], [\"Sea Shore Restaurant\", \"Padinjare Kurisadi, Seashore, Kanjiramchira, Alappuzha, Keralam 688007, India\", \"\"], [\"OCEAN SHACK RESTAURANT\", \"OCEAN SHACK RESTAURANT BEACH, Mandala Rd, Sea View Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Namaste Tiffins\", \"South of PAN Cinemas, SH-40, Jn, Kaichoondi, Alappuzha, Keralam 688013, India\", \"\"], [\"Old Dilli Restaurant by Himalaya\", \"G82R+JR2, Kidangamparamp, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Sea Bites Homely Food\", \"THAIPARAMBIL, CANAL WARD, near Munnodi Temple Road, Padinjare Kurisadi, Kanjiramchira, Alappuzha, Keralam 688007, India\", \"\"], [\"Avees Puttu House Punnapra\", \"Kalarcode, Punnapra, Paravur, Alappuzha, Keralam 688004, India\", \"\"], [\"AL RAZI RESTAURANT ALAPPUZHA\", \"Valiya chudukad junction, beside ISHA AVANUE, Pazhaveedu, Alappuzha, Keralam 688009, India\", \"\"], [\"HOTEL BROTHERS\", \"General Hospital Rd, junction, Alappuzha, Keralam 688001, India\", \"Unpretentious hotel featuring straightforward rooms, some with sitting areas, plus a restaurant.\"], [\"Puttum Kattanum\", \"General Hospital Junction, near Seethas Theatre, Chungam, Alappuzha, Keralam 688011, India\", \"Unpretentious stand-&-dine street-side restaurant serving familiar Kerala meals.\"], [\"Indian Kitchen\", \"G956+CR2, Moonnatiinmugham, Mullakkal, Alappuzha, Keralam 688006, India\", \"\"], [\"Namaste Tiffins\", \"Cullen Rd, opposite Sri Ram Mandir, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"BUNA KAAPI- Women Led Coffee Shop. Proud owners Priya Poornima Veena Bhanu Shalini.\", \"14/2298, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"BayRoute Bistro\", \"Pitchu Iyer Jn, Cullen Rd, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"Extensive menu of pan-Indian & international specialties served in unpretentious surroundings.\"], [\"Cafe Catamaran\", \"Padinjare Kurisadi, Kanjiramchira, Alappuzha, Keralam 688007, India\", \"Mellow all-day kitchen serving global comfort eats, sandwiches & breakfast dishes in open-air digs.\"], [\"Asado cafe\", \"Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Borma Cafe\", \"Zilla court ward, Keralam 688013, India\", \"\"], [\"Achayan’s Cafe\", \"South of Pichu Iyer Junction, opposite HP Petrol Pump, Erezha, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Namma Illam Heritage Cafe\", \"Alpite Sports Centre, near Alappuzha Light House, Civil Station Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Lake Side Pavilion\", \"Ground Floor, Thirumala Ward, near Lake Palace House, Pallathuruthy, Boat, Chungam, Alappuzha, Keralam 688011, India\", \"\"], [\"Cafe Paradiso Espresso Coffee Shop\", \"Finishing Point, Alappuzha, Keralam 688013, India\", \"Simple but atmospheric outdoor cafe with local & global food, facing the backwaters canal.\"], [\"The Ocean Kitchen\", \"Ground Floor, Thirumala Ward, near Sterling Lake Palace, Pallathuruthy, Thirumala, Kainakary, Alappuzha, Keralam 688011, India\", \"\"], [\"Cafe Leventy8\", \"near St. Joseph's School, Sea View Ward, Alappuzha, Keralam 688001, India\", \"\"], [\"Breakfast Village\", \"Lemondew, Munnodi Temple Rd, Keralam 688007, India\", \"\"], [\"Arabian Shake Multicuisine Restaurant\", \"Municipal Stadium Ward, Vellakkinar, Alappuzha, Keralam 688001, India\", \"\"], [\"Chilla Art Cafe,Old Picnic Spot\", \"Old, Beach Rd, Civil Station Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Food Bay\", \"1, Kaichoondi, Alappuzha, Keralam 688006, India\", \"\"], [\"Halais Restaurant\", \"CCSB Road Near South Police Station, Kodiveedu, Alappuzha, Keralam 688001, India\", \"Spacious, bustling option serving a variety of biryani dishes alongside snacks & Arabian fare.\"], [\"Bianco Restaurant\", \"127/A, Kalarcode, Punnapra, Paravur, Alappuzha, Keralam 688014, India\", \"\"], [\"Cassia Restaurant, Alappuzha\", \"NH -47, Kommady, Alappuzha, Keralam 688008, India\", \"Spacious restaurant with a timeless feel and a varied menu of Indian, Chinese and Continental food.\"], [\"Meen Stories sea food restaurant\", \"Place, Ward Rd, Chungam, Alappuzha, Keralam 688011, India\", \"\"], [\"Qainaat The Rooftop Cafe\", \"3rd Floor, 80s Clothing, Qainaat The Rooftop Cafe, Thiruvambady, Alappuzha, Keralam 688001, India\", \"\"], [\"Alleppey Beach\", \"Civil Station Ward, Alappuzha, Keralam 688012, India\", \"Large, sandy beach with an old pier, adjacent park & occasional events & festivals.\"], [\"Alleppey Pine Forest (Mini)\", \"F8Q9+4MR, Kunnumpuram, Alappuzha, Keralam 688012, India\", \"\"], [\"The Great Backwaters\", \"G9G5+95J, Lake, Punnamada, Vembanad, Aryad South, Keralam 688006, India\", \"This sprawling network of scenic lakes, rivers & canals attracts nature lovers on houseboats.\"], [\"Alappuzha Light House\", \"CCSB Rd, Civil Station Ward, Alappuzha, Keralam 688012, India\", \"Red-&-white striped lighthouse, founded in 1862, with panoramic views & a small history museum.\"], [\"Alappuzha Beach - Naval Ship Point - INFAC T81\", \"F8R9+9MH, Civil Station Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Brackish Lagoons Alleppey\", \"G9G4+3QP, Punnamada, Kottankulangara, Alappuzha, Keralam 688006, India\", \"\"], [\"Canoe Boating Aleppey\", \"Boat Jetty Rd, Mullakkal, Alappuzha, Keralam 688001, India\", \"\"], [\"Pallathuruthy Back Waters\", \"F9G7+W6P, Pallathuruthy, Pazhaveedu, Kainakary, Alappuzha, Keralam 688009, India\", \"\"], [\"Alleppy backwaters\", \"G953+PF3, Punnamada, Starting Point, Alappuzha, Keralam 688006, India\", \"\"], [\"Alleppey Backwaters\", \"F8XQ+6GH, Erezha, Mullakkal, Alappuzha, Keralam 688001, India\", \"\"], [\"Alappuzha Backwaters\", \"G99J+2PF, Meenappally, Kuttamangalam, Kuppapuram, Kainakary North, Keralam 688011, India\", \"\"], [\"Tourism Alappy\", \"Kuttanad, Mullakkal, Alappuzha, Keralam 688006, India\", \"\"], [\"Paddy N' Canal Boating\", \"opposite of firestation, near KSRTC bus stand, Thirumala, Alappuzha, Keralam 688011, India\", \"\"], [\"ALAPPUZHA SHIKARA, SMALL SNAKE BOAT, HOUSEBOAT BOOKING SPOT, alappey\", \"G82V+8P9, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Vijay Park\", \"Alappuzha Bypass Rd, Vellappally, Sea View Ward, Alappuzha, Keralam 688012, India\", \"\"], [\"Alappuzha Light House\", \"CCSB Rd, Civil Station Ward, Alappuzha, Keralam 688012, India\", \"Red-&-white striped lighthouse, founded in 1862, with panoramic views & a small history museum.\"], [\"Revi Karunakaran Memorial Museum\", \"XVIII/990-A, VCSB Road, near Power House Bridge, Convent Square, Sea View Ward, Alappuzha, Keralam 688001, India\", \"Elegant museum showcasing a private family collection, with a diverse array of religious artwork.\"], [\"Alleppey Beach\", \"Civil Station Ward, Alappuzha, Keralam 688012, India\", \"Large, sandy beach with an old pier, adjacent park & occasional events & festivals.\"], [\"INTERNATIONAL COIR MUSEUM\", \"COIRBOARD COMPLEX GOVT.OF.INDIA KALAVOOR.PO, Panvel - Kochi - Kanyakumari Hwy, Kalavoor, Alappuzha, Kochi, Keralam 688522, India\", \"Small museum featuring exhibits on the history of the coir industry, plus unique coir-made objects.\"], [\"Alleppey Pine Forest (Mini)\", \"F8Q9+4MR, Kunnumpuram, Alappuzha, Keralam 688012, India\", \"\"], [\"Pallathuruthy Back Waters\", \"F9G7+W6P, Pallathuruthy, Pazhaveedu, Kainakary, Alappuzha, Keralam 688009, India\", \"\"], [\"Alappuzha Backwaters\", \"G99J+2PF, Meenappally, Kuttamangalam, Kuppapuram, Kainakary North, Keralam 688011, India\", \"\"], [\"Alleppey Backwaters\", \"Punnamada, Kottankulangara, Alappuzha, Keralam 688006, India\", \"\"], [\"Pallathuruthi view point\", \"F976+CF9, Pallathuruthy, Pazhaveedu, Kainakary, Alappuzha, Keralam 688003, India\", \"\"], [\"Alleppy backwaters\", \"G953+PF3, Punnamada, Starting Point, Alappuzha, Keralam 688006, India\", \"\"], [\"Thakazhi Smrithy Mandapam\", \"9CF4+PR8, Ambalapuzha, SH 12, Thakazhi, Keralam 688562, India\", \"\"], [\"Alleppey Shikara Boats\", \"Finishing Point Rd, near Haveli Backwater Resort, Thathampally, Alappuzha, Keralam 688013, India\", \"\"], [\"Krishnapuram Palace\", \"5G25+3GM, Oachira Rd, near Krishnapuram, Kayamkulam, Keralam 690533, India\", \"18th-century king's palace with Kerala-style architecture & a museum with historical artifacts.\"], [\"Oscar Cruise & Houseboats\", \"East of ksrtc, Busstand, opposite Swtd dock, Mullakkal, Alappuzha, Keralam 688011, India\", \"\"], [\"Chungom view Point\", \"F9V6+2F9, Valiyakulam Rd, Pallathuruthy, Thirumala, Alappuzha, Keralam 688011, India\", \"\"], [\"Global Peace Palace\", \"G8CG+QW5, Kanyakumari-Panvel Highway, Thumpoly Junction, Thumpoly, Alappuzha, Keralam 688008, India\", \"\"], [\"Seaview Park\", \"Beach Rd, Sea View Ward, Alappuzha, Keralam 688012, India\", \"Amusement park with over 50 rides, a virtual reality cinema, magic shows & pedal boating.\"], [\"Alleppey Hub\", \"F8P9+WJ6, Kunnumpuram, Alappuzha, Keralam 688012, India\", \"\"], [\"New TD Temple Aana Vathil\", \"688011, Anantha Narayanapuram, Alappuzha, Keralam 688011, India\", \"\"], [\"HOUSEBOAT ALAPPUZHA\", \"Pathirappally, Poomkavu, Alappuzha, Keralam 688521, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Kochi to Alleppey train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Cochin To Alleppey Trains | Book From 23 ...\", \"link\": \"https://www.makemytrip.com/railways/cochin-alleppey-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"Weekly Train Time Table from Cochin to Alleppey ; ASR TVCN SF EXP. (12484). Tuesday, Ernakulam, 13:10, Alleppey ; NZM TVC SF EXP. (22634). Monday, Ernakulam, 00: ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"Kochi to Alleppey Trains | 67 Trains with Timings, Price and ...\", \"link\": \"https://www.redbus.in/train-tickets/kochi-to-alleppey-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"Train Name Departure Time Arrival Time Duration Starting Ticket Price MAS TVC SF EXP (12697) 02:10 03:17 01 hrs 07 mins ₹175 ASR KCVL SF EXP (12484) 09:35 10: ...\", \"position\": 2}, {\"title\": \"Cochin to Alappuzha Trains - 12 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/cochin-to-alappuzha-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › cochin-to-alapp...\", \"snippet\": \"Daily Trains from Cochin to Alappuzha ; GUV TVC EXP (16341). Daily. 05:20 ; ALLEPPEY SF EXP (22639). Daily. 08:45 ; CAN ALLP EXPRESS (16308). Daily. 11:20.\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 3}, {\"title\": \"ERNAKULAM JN (ERS) to ALLEPPEY (ALLP) Trains\", \"link\": \"https://www.railyatri.in/ernakulam-jn-to-alleppey-trains\", \"displayedLink\": \"https://www.railyatri.in › ernakulam-jn-to-alleppey-trains\", \"snippet\": \"Ernakulam Jn to Alleppey Train Time Table ; 16308 Executive Express, 11:20, 11:20, Mostly Ontime, 2H 10M ; 20631 Vande Bharat Express, 11:43, 11:43, Mostly Ontime ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 4}, {\"title\": \"Kochi to Alleppey Trains - Book from 155 Trains\", \"link\": \"https://www.goibibo.com/trains/kochi-to-alleppey-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 12082 - CAN JANSHATABDI is the quickest option, taking just 22 hrs ; it departs from Ernakulam Town (North) Railway Station(ERN) at 07:03 PM. The first ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Alleppey To Cochin Trains | Book From 25 ...\", \"link\": \"https://www.makemytrip.com/railways/alleppey-cochin-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like ALLP CAN EXPRESS, which departs from Alleppey at 14:35 and reaches Ernakulam by 16:18 in approximately 01:43hrs. Having this daily ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 6}, {\"title\": \"Alleppey to Fort Cochin train with general class ticket ...\", \"link\": \"https://www.flashpackingkerala.com/kerala-travel/alleppey-to-cochin-train/\", \"displayedLink\": \"https://www.flashpackingkerala.com › kerala-travel › al...\", \"snippet\": \"They don't require you to book tickets ahead of time, and you can just show up to the train station shortly before the scheduled departure time to buy your ...\", \"position\": 7}, {\"title\": \"Kozhikkode to Alleppey Trains | Book From 7 Trains\", \"link\": \"https://www.easemytrip.com/railways/kozhikkode-to-alleppey-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Railways\", \"snippet\": \"It approximately takes 06:12 hours to reach the destination during the journey. Kozhikkode (22660) at 04:35 from Kozhikkode (CLT). trains every week to travel ...\", \"position\": 8}, {\"title\": \"Kochi to Alleppey: Train, Car or Bus, and the Houseboat\", \"link\": \"https://suzutravels.com/kochi-to-alleppey/?srsltid=AY6E963YASnk_sgx76SRwJtw1wIDFhVViH3-60s9dP17elId62anr2vS\", \"displayedLink\": \"https://suzutravels.com › India Travel Guide\", \"snippet\": \"Trains from Kochi (Ernakulam) to Alleppey ; 20631 Vande Bharat, 11:43, 12:33, Daily except Wednesday ; 12075 Jan Shatabdi, 17:25, 18:33, Every day.\", \"date\": \"2 days ago\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Kochi to Alleppey flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Distance Between Alleppey to Kochi Is 53 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-alleppey-to-kochi.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Alleppey to Kochi by Flight is, 49 Kms ; Travel Time from Alleppey to Kochi by Road is, 1:18 hrs ; Nearest Airport in Alleppey, Cochin ...\", \"position\": 1}, {\"title\": \"Find Cheap Flights to Alappuzha\", \"link\": \"https://www.google.com/travel/flights/flights-to-alappuzha.html?gl=IN&hl=en\", \"displayedLink\": \"https://www.google.com › Flights › To India\", \"snippet\": \"starting at ₹8252, Direct flights every day 3 hr 40 min + Phuket Direct flights every Wed, Fri, Sun 3 hr 35 min. IndiGo flies to Cochin International Airport ( ...\", \"position\": 2}, {\"title\": \"Kochi Airport India (COK) to Alleppey\", \"link\": \"https://12go.asia/en/travel/kochi-airport-india/alleppey\", \"displayedLink\": \"https://12go.asia › travel › kochi-airport-india › alleppey\", \"snippet\": \"The travel time from Kochi Airport India to Alleppey takes approximately 2 hours. $4 for your ticket. there are 4 departures a day. 12:28 AM Latest Departure ...\", \"position\": 3}, {\"title\": \"Alleppey to Cochin Airport Taxi\", \"link\": \"https://keraladayz.com/alleppey-to-cochin-airport-taxi/\", \"displayedLink\": \"https://keraladayz.com › Airport Taxi\", \"snippet\": \"takes 2 to 2.5 hours, start from ₹2,600. Fares start at ₹2,600 for a sedan, ₹2,600 for an Innova Crysta and ₹2,600 for a Tempo Traveller. Tolls and airport ...\", \"position\": 4}, {\"title\": \"What's the best way to reach Alappuzha (Alleppey) from ...\", \"link\": \"https://www.quora.com/Whats-the-best-way-to-reach-Alappuzha-Alleppey-from-Cochin-Airport\", \"displayedLink\": \"40+ answers  ·  9 years ago\", \"snippet\": \"What's the best way to reach Alappuzha (Alleppey) from Cochin Airport?\", \"date\": \"9 years ago\", \"sitelinks\": [{\"title\": \"46 answers\", \"link\": \"https://www.quora.com/Whats-the-best-way-to-reach-Alappuzha-Alleppey-from-Cochin-Airport?top_ans=61377733\"}], \"position\": 5}, {\"title\": \"Cochin airport to Alappuzha Cab\", \"link\": \"https://www.makemytrip.com/car-rental/airport-cabs-from-cochin_international_airport-to-alappuzha.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"starting at ₹ 1660 ・ |1 hr 56 mins (appx.) fares starting from ₹ 1660. The distance covered by the airport cab is 82 kms. The fare depends on a lot of factors ...\", \"rating\": 4.5, \"ratingCount\": 135742, \"position\": 6}, {\"title\": \"How to Reach Alleppey by Train\", \"link\": \"https://www.sotc.in/tourism/alleppey-tourism/how-to-reach-alleppey\", \"displayedLink\": \"https://www.sotc.in › India Tourism › alleppey tourism\", \"snippet\": \"The nearest airport to Alleppey is the Cochin International Airport. The distance between Alleppey and the airport is approximately 75 km.\", \"position\": 7}, {\"title\": \"Alleppey houseboat trip: flights via Kochi\", \"link\": \"https://www.happyfares.in/blog/alleppey-houseboat-trip-flights-kochi-airport-guide-2026/\", \"displayedLink\": \"https://www.happyfares.in › blog › alleppey-houseboat-t...\", \"snippet\": \"Typically around two hours, and sometimes closer to two and a half,\", \"position\": 8}, {\"title\": \"Cheap Flight Fares from Kochi (COK) to Aleppo (ALP)\", \"link\": \"https://www.skyscanner.co.in/routes/cok/alp/kochi-to-aleppo.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Kerala › Kochi\", \"snippet\": \"Widen your search for Kochi to Aleppo flight deals by selecting the \\\"add nearby airports\\\" option. This will allow you to see flight prices for all the nearest ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Kochi to Alleppey bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Kochi to Alapuzha Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/ernakulam-alappuzha-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 53 Km. The journey typically takes around 1h 27m. Duration: 2Hrs … fare may start from 125-150 INR\", \"rating\": 4.2, \"ratingCount\": 6, \"position\": 1}, {\"title\": \"Kochi to Alappuzha bus ticket booking\", \"link\": \"https://www.flixbus.in/bus-routes/in-in/kochi-alappuzha\", \"displayedLink\": \"https://www.flixbus.in › Bus Routes › India › Kochi\", \"snippet\": \"Bus tickets from Kochi to Alappuzha start from ₹3,500. Fares vary by date and demand so booking early or travelling midweek usually gets you the best price.\", \"position\": 2}, {\"title\": \"Bus Kochi to Alleppey: Compare prices and save money\", \"link\": \"https://www.checkmybus.com/kochi-kl/alleppey-kl\", \"displayedLink\": \"https://www.checkmybus.com › ... › Bus to Alleppey\", \"snippet\": \"Book your bus ticket from Kochi to Alleppey starting from $4! Distance 31.4 miles Bus … $4 and takes 1h 28m to reach Alleppey. ticket prices between $4 and $15.\", \"position\": 3}, {\"title\": \"Kochi to Alappuzha - 4 ways to travel via train, bus, car ...\", \"link\": \"https://www.rome2rio.com/s/Kochi/Alappuzha\", \"displayedLink\": \"https://www.rome2rio.com › Kochi › Alappuzha\", \"snippet\": \"The distance between Kochi and Alappuzha is 65 km. The road distance is 53.8 km. costs ₹440 - ₹1,400. driving distance between Kochi to Alappuzha is 54 km.\", \"position\": 4}, {\"title\": \"Distance Between Kochi to Alleppey Is 53 Kms , Flight ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-kochi-to-alleppey.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Duration by Road, Flight, Trains and Bus at Yatra.com. Lowest Fare Rs. 4621 , 02 Mar 2027 Kochi To Mumbai Flights Lowest Fare Rs. 5190 , 24 Mar 2027\", \"position\": 5}, {\"title\": \"Ernakulam to Alapuzha Bus - Book from 160 Buses, Get Up ...\", \"link\": \"https://www.redbus.in/bus-tickets/ernakulam-to-alapuzha\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"The Ernakulam to Alapuzha bus covers about 59 kms and takes around 1 hrs 36 mins. Ticket prices start at INR 87 and go up to INR 3000.00, The road distance is ...\", \"position\": 6}, {\"title\": \"Fort Kochi to Alleppey: Taxi (2 hrs), Train, Bus or Day Trip\", \"link\": \"https://santhiyogaindia.com/blog/fort-kochi-to-alleppey/\", \"displayedLink\": \"https://santhiyogaindia.com › Journal\", \"snippet\": \"Fort Kochi to Alleppey is about 55 km: Alleppey is about 55 km south of Fort Kochi, roughly two hours by road. costs roughly ₹2,000 to ₹3,000 ...\", \"date\": \"3 Dec 2026\", \"position\": 7}, {\"title\": \"Kochi to Alleppey Bus Timetable, Kerala KSRTC & Volvo ...\", \"link\": \"https://rajgurutouristbus.com/bus-routes/kochi-to-alleppey-bus/\", \"displayedLink\": \"https://rajgurutouristbus.com › Bus Routes\", \"snippet\": \"Kochi to Alleppey buses (55 km, 1h 30m) via Aroor. Road Distance 55 km Travel Time 1h 30m Ticket Fare INR 85 - INR 180\", \"date\": \"10 Dec 2026\", \"position\": 8}, {\"title\": \"Kochi to Alappuzha: Distance, Travel Time & Best Route\", \"link\": \"https://www.makemytrip.com/routeplanner/kochi-alappuzha-distance.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › kochi-ala...\", \"snippet\": \"Kochi to Alappuzha Distance: The road distance between Kochi and Alappuzha is approximately 50+ km, and the drive usually takes around 6 hours by car or ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Alleppey local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Keralatrails Scooter Bike Houseboat Taxi Rent\", \"link\": \"https://www.justdial.com/Alappuzha/Keralatrails-Scooter-Bike-Houseboat-Taxi-Rent-Opposite-Of-Kadavil-Hanuman-Temple-Thathampally/0477PX477-X477-170922111249-L8G1_BZDET\", \"displayedLink\": \"https://www.justdial.com › Alappuzha › Keralatrails-Sco...\", \"snippet\": \"Keralatrails Scooter Bike Houseboat Taxi Rent in Alappuzha is one of the leading businesses in the House Boats On Hire. Find Address, Contact Number, Reviews & ...\", \"rating\": 4.4, \"ratingCount\": 246, \"position\": 1}, {\"title\": \"Bike Rentals in Alleppey, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/alleppey\", \"displayedLink\": \"https://www.sulekha.com › Alleppey › Vehicle Rentals\", \"snippet\": \"3 Bike Rentals in Alleppey - Hire two wheeler rent in Alleppey with Zero Deposit for long drive, mountain ride, solo travel. Book Luxury Imported superbikes ...\", \"rating\": 4.7, \"ratingCount\": 3, \"position\": 2}, {\"title\": \"Vehicle Rental in Alappuzha | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/alappuzha\", \"displayedLink\": \"https://transrentals.in › alappuzha\", \"snippet\": \"Rent cars, bikes, buses, trucks, luxury vehicles & more in Alappuzha. Self-drive & chauffeur options. Compare prices from verified vendors.\", \"position\": 3}, {\"title\": \"Self-Drive Car Rentals Kerala | EVM ...\", \"link\": \"https://evmwheels.com/bike?srsltid=AY6E962l0K0AQ_3ALF8V0Uq11JDAOxa2Y94HNM5mpD9_078M9vQ1vVfS\", \"displayedLink\": \"https://evmwheels.com › bike\", \"snippet\": \"No more relying on public transportation schedules or expensive taxi fares. Our self-drive cars and bikes give you the flexibility to go wherever you want ...\", \"position\": 4}, {\"title\": \"Taxi Services In Alappuzha Near You - Cabs\", \"link\": \"https://www.makemytrip.com/car-rental/alappuzha-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"Alappuzha Rental Cabs Prices. Vehicle Type, Model, Per Km Rate, Fare, Included. HATCHBACK, Indica, Swift or similar, ₹17.5, ₹700, 50 KMs, View Details. SEDAN ...\", \"rating\": 4.5, \"ratingCount\": 41680, \"position\": 5}, {\"title\": \"government authorised rental bikes/scooters available in ...\", \"link\": \"https://www.nannibikerentals.com/\", \"displayedLink\": \"https://www.nannibikerentals.com\", \"snippet\": \"Government authorised rental bikes/scooters available to rent at affordable rates in alleppey, kerala, rent a bike or scooter rate starting from 20/hr, ...\", \"position\": 6}, {\"title\": \"Casabella Rental Scooter | Bike Rent In Alleppey\", \"link\": \"https://www.google.co.in/travel/hotels/entity/ChoIuJKkgsioo93qARoNL2cvMTFmanRwcjVqZBAB\", \"displayedLink\": \"https://www.google.co.in › travel › hotels › entity\", \"snippet\": \"Casabella Rental Scooter is rated the best bike and scooter rental service in Alleppey ・ 688012, India +918590708090 +919037777881. Open Daily: 24 Hours ・ ...\", \"position\": 7}, {\"title\": \"Local Car Rental in Alleppey with Driver\", \"link\": \"https://www.getmecab.com/alleppey/local-rentals\", \"displayedLink\": \"https://www.getmecab.com › alleppey › local-rentals\", \"snippet\": \"Alleppey local cab package fares ; 4 hours, 40 km, Sedan, ₹2,730, ₹16/km ; 4 hours, 40 km, Suv 7 Str, ₹3,780, ₹19/km ...\", \"position\": 8}, {\"title\": \"Rent bikes in Alleppey | Bicycle & Car Rentals near me ...\", \"link\": \"https://www.newseikotours.com/\", \"displayedLink\": \"https://www.newseikotours.com\", \"snippet\": \"New Seiko Tours is one of the leading prominent service provider of Kerala tour taxi packages, car and bike rental, house boat, hotel booking in Alleppey(Kerala) ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Alleppey festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Weather in Alleppey in February 2027\", \"link\": \"https://www.meteospace.in/en/ind/kerala/alleppey/february-climate/\", \"displayedLink\": \"https://www.meteospace.in › ... › Weather in Alleppey\", \"snippet\": \"The average temperature in Alleppey in February 2027 is +29°C during the day and +25°C at night. 5 days with precipitation out of 28.\", \"position\": 1}, {\"title\": \"Best Time to Visit Alleppey - Key Highlights & Travel Tips\", \"link\": \"https://www.thrillophilia.com/best-time-to-visit-alleppey\", \"displayedLink\": \"https://www.thrillophilia.com › India › Kerala › Alleppey\", \"snippet\": \"The clear skies and pleasant temperatures from 18°C to 33°C make this the ideal season for houseboat stays and attending festivals like Chakkulathukavu Pongala ...\", \"position\": 2}, {\"title\": \"Kerala in February 2027: Weather, Best Places & 5-Day Plan\", \"link\": \"https://suzutravels.com/kerala-in-february/?srsltid=AY6E961EUKuM47E3Os9xSi_alFtMXTtBz2XnAnFOW_DPWJYE_V_bzv1k\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Kerala in February is dry and sunny: Kochi averages 24–32°C with about one rainy day, the sea is warm and calm, Munnar has mild days and ...\", \"date\": \"4 Dec 2026\", \"position\": 3}, {\"title\": \"Best Time to Visit Kerala in 2027: Month by Month Guide\", \"link\": \"https://theunboredclub.com/feeds/blog/best-time-to-visit-kerala\", \"displayedLink\": \"https://theunboredclub.com › Resources\", \"snippet\": \"The best time to visit Kerala is December to February, the usually pleasant, cool months between the two monsoons. See what each season ...\", \"date\": \"4 Nov 2026\", \"position\": 4}, {\"title\": \"Alappuzha, Kerala, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/alappuzha/193823/february-weather/193823\", \"displayedLink\": \"https://www.accuweather.com › february-weather\", \"snippet\": \"February Weather in Alappuzha. Alappuzha's February 2026 forecast shows daily high temperatures ranging from ° to °, with overnight lows between ° and °. The ...\", \"position\": 5}, {\"title\": \"Kerala Festivals in February 2027\", \"link\": \"https://ponnyathankam.com/kerala-festivals-february-2027\", \"displayedLink\": \"https://ponnyathankam.com › Articles\", \"snippet\": \"February is one of the best months to visit Kerala: the weather is dry and the festival season is at its peak. Weather Dry and warm; hot ...\", \"date\": \"14 Dec 2026\", \"position\": 6}, {\"title\": \"Alleppey Weather in February 2026 - Temperature & Climate\", \"link\": \"https://www.makemytrip.com/tripideas/alleppey/alleppey-weather-in-february\", \"displayedLink\": \"https://www.makemytrip.com › tripideas › alleppey-weat...\", \"snippet\": \"February continues the mild weather, with temperatures between 23°C and 33°C. The dry season ensures minimal rainfall and comfortable humidity levels.\", \"position\": 7}, {\"title\": \"The Valiyakulangara Aswathy Festival 2027 will take place on ...\", \"link\": \"https://www.facebook.com/abhimaneu.prasad1/posts/the-valiyakulangara-aswathy-festival-2027-will-take-place-on-march-12-2027-at-th/3510433005805440/\", \"displayedLink\": \"220+ reactions  ·  1 month ago\", \"snippet\": \"The Valiyakulangara Aswathy Festival 2027 will take place on March 12, 2027, February and March are the best months to visit this temple as the ...\", \"date\": \"1 month ago\", \"position\": 8}, {\"title\": \"February Weather in Alleppey Kerala, India\", \"link\": \"https://weatherspark.com/m/108491/2/Average-Weather-in-February-in-Alleppey-Kerala-India\", \"displayedLink\": \"https://weatherspark.com › India › Kerala › Alleppey\", \"snippet\": \"Daily high temperatures are around 86°F, rarely falling below 84°F or exceeding 88°F. Daily low temperatures are around 78°F, rarely falling below 75°F or ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Alleppey attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Alleppey Beach Tickets [2026] - Promos, Prices, Reviews & ...\", \"link\": \"https://www.trip.com/travel-guide/attraction/alleppey/alleppey-beach-142732998/\", \"displayedLink\": \"https://www.trip.com › ... › Alappuzha › Alleppey\", \"snippet\": \"Book Alleppey Beach tickets with limited-time offers, skip-the-line access, and instant confirmation ... Opening hours. Open year-round, 24/7.. Civil Station ...\", \"position\": 1}, {\"title\": \"Alleppey Beach, Alappuzha - Book Tickets & Tours\", \"link\": \"https://www.getyourguide.com/alleppey-beach-l227792/\", \"displayedLink\": \"https://www.getyourguide.com › ... › Tours in Alappuzha\", \"snippet\": \"Book your Alleppey Beach tickets online. Save time and money with our best price guarantee. Make the most of your visit to Alappuzha.\", \"rating\": 4.5, \"ratingCount\": 260, \"position\": 2}, {\"title\": \"Alappuzha Lighthouse Timings & Entry Fee - Kerala Tourism\", \"link\": \"https://keralatourism.travel/alappuzha-lighthouse\", \"displayedLink\": \"https://keralatourism.travel › alappuzha-lighthouse\", \"snippet\": \"Monday, Closed/Holiday ; Tuesday, 9:00 am – 11:45 am 2:00 pm – 5:30 pm ; Wednesday, 9:00 am – 11:45 am 2:00 pm – 5:30 pm ; Thursday, 9:00 am – 11:45 am 2:00 pm – 5 ...\", \"position\": 3}, {\"title\": \"THE 30 BEST Places to Visit in Alappuzha (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g608471-Activities-Alappuzha_Alappuzha_District_Kerala.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Alappuzha\", \"snippet\": \"Shikara Boat Tour Alleppey Backwater Fantastic Boat Cruise · (82). Sightseeing Cruises · ₹875 ; Private Kerala Backwaters Houseboat Cruise with Lunch from Kochi.\", \"position\": 4}, {\"title\": \"Complete Alleppey Travel Guide | Xplore Like A Local\", \"link\": \"https://www.youtube.com/watch?v=oRuwmo5X_lw\", \"displayedLink\": \"3.3L+ views  ·  1 year ago\", \"snippet\": \"When booking a houseboat or shikara in Alleppey, try contacting at least two three agencies and compare both the price and the inclusions.\", \"date\": \"1 year ago\", \"position\": 5}, {\"title\": \"31 Best things to do in Alleppey - Sanchari Travels and Actvities\", \"link\": \"https://www.thesanchari.com/alleppey-things-to-do/\", \"displayedLink\": \"https://www.thesanchari.com › alleppey-things-to-do\", \"snippet\": \"Timings: 9:00 AM – 5:00 PM (Tuesday to Sunday); Closed on Mondays. Entry fee: INR 108 per person.\", \"position\": 6}, {\"title\": \"Tourist Places | District Alappuzha, Government of Keralam\", \"link\": \"https://alappuzha.nic.in/en/tourist-places/\", \"displayedLink\": \"https://alappuzha.nic.in › tourist-places\", \"snippet\": \"Alappuzha Sea View park · Sea View Park. The park offers boating facilities and a swimming pool. Entry Fee : 3 years to 10 years – Rs.5 10… Share on Facebook ...\", \"position\": 7}, {\"title\": \"35 Places to Visit in Alleppey\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-alleppey\", \"displayedLink\": \"https://www.thrillophilia.com › India › Kerala › Alleppey\", \"snippet\": \"Location: Mullackal Rd, Mullakkal, Alappuzha, Kerala – 688011. Entry Fee: None. Timings: Morning Hours- 4.30 AM to 10 AM Evening Hours- 5 PM to 8 PM. Read ...\", \"position\": 8}, {\"title\": \"Alleppey beach, Alleppey - Timings, Fees & Nearby Spots\", \"link\": \"https://myholidayhappiness.com/place/kerala/places-to-visit-in-alleppey/alleppey-beach\", \"displayedLink\": \"https://myholidayhappiness.com › place › kerala › allep...\", \"snippet\": \"Alleppey beach is one of the prime places to visit in Alleppey. Discover the details of Alleppey beach timings, nearby places, entry fees & things to do ...\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Kerala",
+   "city": "Kochi",
+   "dest": "Alleppey",
+   "lang": "Malayalam",
+   "d1": "2027-02-21",
+   "d2": "2027-02-21",
+   "n": 1,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "കൊച്ചിയിൽ നിന്ന് ആലപ്പുഴയിലേക്കുള്ള ഒരു ദിവസത്തെ യാത്ര",
+   "summary": "ഫെബ്രുവരി 21, 2027-ൽ കൊച്ചിയിൽ നിന്ന് ആലപ്പുഴയിലേക്ക് ഒരു ദിവസത്തെ മനോഹരമായ യാത്ര ആസൂത്രണം ചെയ്യുന്നു. യുഡേ ബാക്ക്വാട്ടർ റിസോർട്ട് (Uday Backwater Resort) എന്ന ഹോട്ടലിൽ താമസിച്ച് ആലപ്പുഴ ബീച്ച്, ആലപ്പുഴ ലൈറ്റ് ഹൗസ് എന്നിവ സന്ദർശിക്കാം. റോഡ് മാർഗം 61 കിലോമീറ്റർ ദൂരമുണ്ട്. ഈ യാത്ര പ്രകൃതിഭംഗി ആസ്വദിക്കാൻ മികച്ചതാണ്.",
+   "why_visit": "ആലപ്പുഴയിലെ കായൽ സൗന്ദര്യവും ബീച്ചും ലൈറ്റ് ഹൗസും കാണാൻ ഈ യാത്ര വളരെ നല്ലതാണ്. ഫെബ്രുവരി മാസത്തിലെ കാലാവസ്ഥ യാത്രയ്ക്ക് ഏറ്റവും അനുയോജ്യമാണ്. പ്രാദേശിക സംസ്കാരം അടുത്തറിയാൻ ഇത് സഹായിക്കും.",
+   "weather": "ഫെബ്രുവരി 21-ന് ആലപ്പുഴയിൽ പകൽ 29°C ഉം രാത്രി 25°C ഉം ആയിരിക്കും. കഴിഞ്ഞ വർഷത്തെ കണക്കനുസരിച്ച് 5.0mm മഴ പ്രതീക്ഷിക്കാം. നേരിയ ചൂടുള്ള കാലാവസ്ഥയാണ്. ഇളം വസ്ത്രങ്ങൾ ധരിക്കുന്നതാണ് നല്ലത്. ഈ താപനില കഴിഞ്ഞ വർഷത്തെ യഥാർത്ഥ കണക്കുകളാണ്.",
+   "packing": [
+    "ഇളം നിറത്തിലുള്ള കോട്ടൺ വസ്ത്രങ്ങൾ, കാരണം പകൽ ചൂട് കൂടുതലാണ്.",
+    "രാത്രി തണുപ്പിനായി ഒരു ചെറിയ ജാക്കറ്റ്.",
+    "കനത്ത മഴ പ്രതീക്ഷിക്കാത്തതിനാൽ കുട നിർബന്ധമില്ല.",
+    "ബീച്ചിലും ലൈറ്റ് ഹൗസിലും നടക്കാൻ സൗകര്യപ്രദമായ ചെരുപ്പുകൾ.",
+    "സൂര്യപ്രകാശത്തിൽ നിന്ന് രക്ഷനേടാൻ സൺഗ്ലാസും തൊപ്പിയും.",
+    "ക്യാമറ, കായൽ കാഴ്ചകൾ പകർത്താൻ.",
+    "യാത്രയ്ക്കുള്ള ആവശ്യമായ മരുന്നുകളും വ്യക്തിഗത സാധനങ്ങളും."
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "train to Ernakulam Jn and road",
+     "from": "Kochi",
+     "to": "Alleppey",
+     "duration": "1h 07m to 2h 10m",
+     "fare": 175,
+     "how": "കൊച്ചിയിൽ നിന്ന് എറണാകുളം ജംഗ്ഷനിലേക്ക് പോകുക. അവിടെ നിന്ന് ട്രെയിൻ പിടിച്ച് ആലപ്പുഴ സ്റ്റേഷനിൽ ഇറങ്ങുക. സ്റ്റേഷനിൽ നിന്ന് പുറപ്പെട്ട് റോഡ് മാർഗം ഹോട്ടലിലേക്ക് എത്തുക."
+    },
+    {
+     "mode": "flight",
+     "option": "flight to Cochin International Airport and road",
+     "from": "Kochi",
+     "to": "Alleppey",
+     "duration": "3h 35m to 3h 40m",
+     "fare": 8252,
+     "how": "കൊച്ചി വിമാനത്താവളത്തിലേക്ക് വിമാനം കയറുക. അവിടെ നിന്ന് ടാക്സിയിൽ ആലപ്പുഴയിലേക്ക് പോകാം. ടാക്സി യാത്രയ്ക്ക് ഏകദേശം 2 മണിക്കൂർ സമയമെടുക്കും. അവസാന ഭാഗം റോഡ് മാർഗം ഹോട്ടലിലേക്ക് തുടരുക."
+    }
+   ],
+   "recommended_mode": "ട്രെയിൻ മാർഗം തിരഞ്ഞെടുക്കുന്നതാണ് ഏറ്റവും നല്ലത്. കുറഞ്ഞ ചിലവിൽ വേഗത്തിൽ എത്തിച്ചേരാം. റോഡ് ദൂരം 61 കിലോമീറ്ററായതിനാൽ ട്രെയിൻ യാത്ര സുഖകരവും ലാഭകരവുമാണ്.",
+   "return_trip": "യാത്രയുടെ മടങ്ങിവരവ് അതേ രീതിയിൽ തന്നെ ആകാം. ട്രെയിനിലോ ടാക്സിയിലോ കൊച്ചിയിലേക്ക് മടങ്ങാം. ഒരു ദിവസത്തെ യാത്രയായതിനാൽ തിരികെ പോകാൻ വൈകുന്നേരമോ രാത്രിയോ മതിയാകും.",
+   "hotel_reason": "യുഡേ ബാക്ക്വാട്ടർ റിസോർട്ട് (Uday Backwater Resort) കായലിന് സമീപമുള്ള മികച്ച റിസോർട്ടാണ്. 4.7 റേറ്റിംഗ് ഉള്ള ഇവിടെ താമസിക്കുന്നത് യാത്രയ്ക്ക് കൂടുതൽ സുഖം നൽകും. ബീച്ചിനും ലൈറ്റ് ഹൗസിനും അടുത്താണ്.",
+   "local_transport": [
+    {
+     "mode": "taxi",
+     "best_for": "ബീച്ചിലേക്കും ലൈറ്റ് ഹൗസിലേക്കും പോകാൻ",
+     "cost": 700
+    },
+    {
+     "mode": "scooter",
+     "best_for": "സ്വതന്ത്രമായി നഗരം ചുറ്റാൻ",
+     "cost": 20
+    },
+    {
+     "mode": "bus",
+     "best_for": "ചെറിയ ദൂര യാത്രകൾക്ക്",
+     "cost": 87
+    }
+   ],
+   "costs": [
+    {
+     "item": "train fare",
+     "amount": 88
+    },
+    {
+     "item": "flight fare",
+     "amount": 4126
+    },
+    {
+     "item": "stay",
+     "amount": 5000
+    },
+    {
+     "item": "food",
+     "amount": 1500
+    },
+    {
+     "item": "local transport",
+     "amount": 200
+    }
+   ],
+   "festivals": "ഫെബ്രുവരി മാസം കേരളത്തിലെ ഉത്സവ സീസൺ ആണ്. ചക്കുലത്തുകാവ് പൊങ്കാല പോലുള്ള ഉത്സവങ്ങൾ നടക്കാൻ സാധ്യതയുണ്ട്. വരണ്ട കാലാവസ്ഥ ഉത്സവങ്ങൾ ആസ്വദിക്കാൻ മികച്ചതാണ്.",
+   "tips": [
+    "ആലപ്പുഴ ബീച്ചിൽ പ്രവേശിക്കാൻ ഫീസ് ഉണ്ടോ എന്ന് മുൻകൂട്ടി പരിശോധിക്കുക.",
+    "ലൈറ്റ് ഹൗസിലേക്ക് പോകുമ്പോൾ സമയം കൃത്യമായി പാലിക്കുക.",
+    "ഹോട്ടലിൽ നിന്ന് കായൽ യാത്രയ്ക്ക് മുൻകൂട്ടി ബുക്ക് ചെയ്യുക.",
+    "ട്രെയിൻ ടിക്കറ്റുകൾ ഓൺലൈനായി മുൻകൂട്ടി എടുക്കുന്നത് നല്ലതാണ്.",
+    "ടാക്സി നിരക്കുകൾ മുൻകൂട്ടി സംസാരിച്ച് ഉറപ്പിക്കുക.",
+    "കാലാവസ്ഥ പെട്ടെന്ന് മാറാൻ സാധ്യതയുള്ളതിനാൽ ഒരു കുട കയ്യിൽ കരുതുക."
+   ]
+  },
+  "days": [
+   {
+    "title": "ആലപ്പുഴയിലെ ശാന്തമായ ഒരു ദിവസം",
+    "note": "ഈ ദിവസം മുഴുവൻ പ്രകൃതിയുടെ ശാന്തത ആസ്വദിച്ച് ആലപ്പുഴയിലെ കാഴ്ചകൾ കണ്ട് കൊച്ചിയിലേക്ക് മടങ്ങുക. യാത്ര സുരക്ഷിതമായിരിക്കട്ടെ.",
+    "cost": "ആകെ ഏകദേശം 1500 രൂപ മുതൽ 2000 രൂപ വരെ ഒരു വ്യക്തിക്ക് ചിലവാകും.",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "8:30 AM",
+      "start": 510,
+      "dur": 45,
+      "leg": null,
+      "en": "Uday Backwater Resort",
+      "name": "ഉദയ ബാക്ക് വാട്ടർ റിസോർട്ട് (Uday Backwater Resort)",
+      "activity": "കൊച്ചിയിൽ നിന്നുള്ള യാത്രയ്ക്ക് ശേഷം ഈ മനോഹരമായ റിസോർട്ടിൽ ചെക്ക് ഇൻ ചെയ്യുക. ശാന്തമായ അന്തരീക്ഷവും മികച്ച സൗകര്യങ്ങളും വിശ്രമിക്കാൻ വളരെ അനുയോജ്യമാണ്. 4.7 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം നിങ്ങളുടെ യാത്രയുടെ തുടക്കം ഗംഭീരമാക്കും.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ചെക്ക് ഇൻ ചെയ്ത ശേഷം റിസോർട്ടിലെ പൂൾ സൈഡ് ഏരിയയിൽ കുറച്ച് സമയം ചിലവഴിക്കുക.",
+      "rating": 4.7,
+      "ratingCount": 8524,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:20 PM",
+      "start": 740,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Lake Side Pavilion",
+      "name": "ലേക്ക് സൈഡ് പവിലിയൻ (Lake Side Pavilion)",
+      "activity": "ഉച്ചഭക്ഷണത്തിനായി ഇവിടുത്തെ പ്രശസ്തമായ റെസ്റ്റോറന്റിൽ എത്തുക. 4.8 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം പ്രാദേശിക രുചികൾക്ക് പേരുകേട്ടതാണ്. തടാകത്തിന്റെ ഭംഗി ആസ്വദിച്ച് ഭക്ഷണം കഴിക്കുന്നത് വളരെ മനോഹരമായ അനുഭവമാണ്.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 5.5 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 20 മിനിറ്റ് യാത്ര.",
+      "dish": "വെജിറ്റേറിയൻ: പുട്ട്, കടലക്കറി. നോൺ-വെജിറ്റേറിയൻ: മീൻ കറി, ഫ്രൈഡ് റൈസ്",
+      "price": "250 രൂപ",
+      "fee": "",
+      "tip": "ഉച്ചയ്ക്ക് തിരക്ക് കുറവായതിനാൽ മുൻകൂട്ടി ബുക്ക് ചെയ്യുന്നത് നല്ലതാണ്.",
+      "rating": 4.8,
+      "ratingCount": 1026,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:40 PM",
+      "start": 820,
+      "dur": 105,
+      "leg": {
+       "km": 7.0,
+       "min": 20
+      },
+      "en": "Alleppey Beach",
+      "name": "ആലപ്പുഴ ബീച്ച് (Alleppey Beach)",
+      "activity": "പഴയ പിയറിനും അടുത്തുള്ള പാർക്കിനുമുള്ള ഈ വലിയ മണൽത്തീരത്ത് സമയം ചിലവഴിക്കുക. 4.4 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം പ്രാദേശിക ഉത്സവങ്ങൾക്കും പരിപാടികൾക്കും സാക്ഷ്യം വഹിക്കുന്നു. പ്രകൃതിയുടെ ശാന്തത ആസ്വദിക്കാൻ ഏറ്റവും മികച്ച സ്ഥലമാണിത്.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 7.0 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 20 മിനിറ്റ് യാത്ര.",
+      "dish": "",
+      "price": "",
+      "fee": "20 രൂപ",
+      "tip": "സൂര്യാസ്തമയം കാണാൻ ബീച്ചിന്റെ അവസാന ഭാഗത്തേക്ക് നടക്കുക.",
+      "rating": 4.4,
+      "ratingCount": 41657,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:35 PM",
+      "start": 935,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Alappuzha Light House",
+      "name": "അലപ്പുഴ ലൈറ്റ് ഹൗസ് (Alappuzha Light House)",
+      "activity": "1862-ൽ സ്ഥാപിതമായ ചുവപ്പും വെള്ളയും വരകളുള്ള ഈ ലൈറ്റ് ഹൗസ് സന്ദർശിക്കുക. ഇവിടുത്തെ പനോരമിക് കാഴ്ചകളും ചെറിയ മ്യൂസിയവും ചരിത്രാന്വേഷികൾക്ക് വളരെ ഇഷ്ടപ്പെടും. 4.4 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം ഫോട്ടോ എടുക്കാൻ മികച്ചതാണ്.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 0.5 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 10 മിനിറ്റ് യാത്ര.",
+      "dish": "",
+      "price": "",
+      "fee": "108 രൂപ",
+      "tip": "മ്യൂസിയം കാണാൻ കുറഞ്ഞത് ഒരു മണിക്കൂർ സമയം കണ്ടെത്തുക.",
+      "rating": 4.4,
+      "ratingCount": 7474,
+      "hr": "9 AM–12 PM, 2–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 30,
+      "leg": {
+       "km": 8.0,
+       "min": 25
+      },
+      "en": "Uday Backwater Resort",
+      "name": "ഉദയ ബാക്ക് വാട്ടർ റിസോർട്ട് (Uday Backwater Resort)",
+      "activity": "ചെക്ക് ഔട്ട് ചെയ്ത് കൊച്ചിയിലേക്കുള്ള മടക്കയാത്രയ്ക്കായി റിസോർട്ടിലേക്ക് മടങ്ങുക. 4.7 റേറ്റിംഗ് ഉള്ള ഈ സ്ഥലം നിങ്ങളുടെ ഏകദിന യാത്രയുടെ ഓർമ്മകൾ പങ്കുവെക്കാൻ നല്ലൊരു ഇടമാണ്. യാത്രയ്ക്ക് മുമ്പ് റിസോർട്ടിലെ കാഴ്ചകൾ ആസ്വദിക്കുക.",
+      "travel": "മുമ്പത്തെ സ്റ്റോപ്പിൽ നിന്ന് 8.0 കിലോമീറ്റർ, ടാക്സിയിലോ ഓട്ടോയിലോ ഏകദേശം 25 മിനിറ്റ് യാത്ര.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "മടക്കയാത്രയ്ക്ക് മുമ്പ് ബാഗുകൾ സുരക്ഷിതമാണെന്ന് ഉറപ്പുവരുത്തുക.",
+      "rating": 4.7,
+      "ratingCount": 8524,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 29,
+     "lo": 24,
+     "mm": 5.0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Uday Backwater Resort",
+    "rating": 4.7,
+    "ratingCount": 8524,
+    "address": "Punnamada, Kottankulangara, Alappuzha, Keralam 688006, India",
+    "phone": "+91 93872 17501",
+    "website": "https://www.udshotels.com/uday-backwater-resort/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhRpZi0oTQWOxMoUpUtmOp4KAS5LO7e0CUbcLnqkZ2aT1WGgvXNiNAQGvSwdCclbKtwbCN_moCJ5WFUUhX68AVQ7_ZnsJISCRn7ax_xw54grfzk42DmjbHJaJZbBykzayX-UX9m",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Venice Iva Residency",
+    "rating": 4.7,
+    "ratingCount": 2785,
+    "address": "Thottumkal Junction East of District Court, Kidangamparamp, Thathampally, Alappuzha, Keralam 688013, India",
+    "phone": "+91 70024 00200",
+    "website": "https://www.veniceivaresidency.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIYSKeVagvIGK97BzXUosRjV4JdEpsp_u12Xqhu1-qWUT22Sqv4rpbUqG1uexNKrVqSblYdst2K8pI0SLyuZKVz93aH7oyWDscgmUq0t0UMKuzFTgZ1Sm8yS56xQvhCiOPoY2_",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Olivia International Alleppey",
+    "rating": 4.8,
+    "ratingCount": 620,
+    "address": "Nehru trophy boat race view, Punnamada Finishing Point Road, Thathampally, Alappuzha, Keralam 688013, India",
+    "phone": "+91 80754 16514",
+    "website": "http://oliviaalleppey.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg4iMT7rQUYO4Jq7vyqn3rwmrkEBYb3uQPDyZASFtjVh0LxaXhreEF4TCIpjD7B9XMbSVybO7GiZG3kj-jKbFOAcPcwL-s16iGFadnc30g9bOJpjHIc-3pLwCWmghy7X8e5s_ARLSmfF2Sd",
+    "type": "Hotel"
+   },
+   {
+    "title": "Monkey Tribe Alleppey",
+    "rating": 4.6,
+    "ratingCount": 834,
+    "address": "Chandakadavu North of Vijay Park, Beach Rd, Sea View Ward, Alappuzha, Keralam 688012, India",
+    "phone": "+91 495 426 6104",
+    "website": "https://www.monkeytribe.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhikFeFSVwbiiNOiUyWL2yyzPVNBNnD9Ue6J4-_HH9m8aqNo7GXDZblH4RaWmTcSB2h0TLBIZ3Ow0mnWtWL00GughWcZS3CFFeStJSnW7Pq4smI7oGFQ2HHTNB0D3_6WXEz7xmC3sC3UCI",
+    "type": "Hostel"
+   },
+   {
+    "title": "Oceana Hills Residency",
+    "rating": 4.6,
+    "ratingCount": 283,
+    "address": "Rama, Temple Rd, Kunnumpuram, Alappuzha, Keralam 688012, India",
+    "phone": "+91 80753 20232",
+    "website": "https://www.facebook.com/oceanahillsresidency/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhxS4dVEFn2iPWNcaJACpEZdYszHEEdgnUx4j0dH42yFCwFmVlJ9c6oDiIS8QbGjRXA4mCwHt7p778qRiBfTLibNCXWdIDoY46qvsMmkCOP2pwBXeeW_MAANnN4ZFG8gX1Bl5ofEA",
+    "type": "Homestay"
+   }
+  ],
+  "src": [
+   [
+    "Cochin To Alleppey Trains | Book From 23 ...",
+    "https://www.makemytrip.com/railways/cochin-alleppey-train-tickets.html"
+   ],
+   [
+    "Kochi to Alleppey Trains | 67 Trains with Timings, Price and ...",
+    "https://www.redbus.in/train-tickets/kochi-to-alleppey-trains"
+   ],
+   [
+    "Distance Between Alleppey to Kochi Is 53 Kms , Flight ...",
+    "https://www.yatra.com/distance-between/distance-from-alleppey-to-kochi.html"
+   ],
+   [
+    "Find Cheap Flights to Alappuzha",
+    "https://www.google.com/travel/flights/flights-to-alappuzha.html?gl=IN&hl=en"
+   ],
+   [
+    "Kochi to Alapuzha Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/ernakulam-alappuzha-bus-ticket-booking.html"
+   ],
+   [
+    "Kochi to Alappuzha bus ticket booking",
+    "https://www.flixbus.in/bus-routes/in-in/kochi-alappuzha"
+   ],
+   [
+    "Keralatrails Scooter Bike Houseboat Taxi Rent",
+    "https://www.justdial.com/Alappuzha/Keralatrails-Scooter-Bike-Houseboat-Taxi-Rent-Opposite-Of-Kadavil-Hanuman-Temple-Thathampally/0477PX477-X477-170922111249-L8G1_BZDET"
+   ],
+   [
+    "Bike Rentals in Alleppey, Hire Two Wheeler",
+    "https://www.sulekha.com/bike-rentals/alleppey"
+   ],
+   [
+    "Weather in Alleppey in February 2027",
+    "https://www.meteospace.in/en/ind/kerala/alleppey/february-climate/"
+   ],
+   [
+    "Best Time to Visit Alleppey - Key Highlights & Travel Tips",
+    "https://www.thrillophilia.com/best-time-to-visit-alleppey"
+   ],
+   [
+    "Alleppey Beach Tickets [2026] - Promos, Prices, Reviews & ...",
+    "https://www.trip.com/travel-guide/attraction/alleppey/alleppey-beach-142732998/"
+   ],
+   [
+    "Alleppey Beach, Alappuzha - Book Tickets & Tours",
+    "https://www.getyourguide.com/alleppey-beach-l227792/"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 61
+ }
+}

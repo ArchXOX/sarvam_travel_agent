@@ -1,0 +1,584 @@
+{
+ "case": "Amritsar to Dharamshala 2d Punjabi",
+ "version": "v3.0",
+ "at": "2026-12-25T22:02:58",
+ "ok": true,
+ "seconds": 8.1,
+ "retries": 1,
+ "errors": [
+  "day:7_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 83.3,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 0,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"INFINITEA CENTRIC DHARAMSHALA\", \"Plot No. 13, Civil Lines Rd, opposite War Memorial, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"Refined hotel offering a rooftop pool & mountain views, plus a restaurant with a terrace.\"], [\"Brij Anayra, Dharamshala | A Himalayan Luxury Retreat\", \"White Heaven Estate, Chilgari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Best Western Plus Revanta MacLeod Dharamshala\", \"Satobari Hills, near Dal Lake, Upper, McLeod Ganj, Dharamshala, Dhial, Himachal Pradesh 176216, India\", \"Upscale hotel offering mountain views, plus a rooftop restaurant, a cocktail bar & an indoor pool.\"], [\"Mandara Tree Villa (Hotel In Dharamshala)\", \"Mandara Tree Villa, Village Akhankhola, Village, Sudher, Dharamshala, Dhar, Himachal Pradesh 176217, India\", \"\"], [\"Dhauladhar Hills Resort&spa\", \"Shyam Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Amritara Surya A Luxury Spa Retreat, McLeodganj\", \"68PF+4RX, Hotel surya road, McLeod Ganj, Himachal Pradesh 176215, India\", \"Laid-back rooms in a casual mountain hotel offering dining & nature views, plus a spa & a gym.\"], [\"Prakriti Aalay\", \"Prakriti Aalay Sukkar Khas Dharamshala, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Katson Castle Hotel Dharamshala\", \"Naddi, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Atman, Dharamshala\", \"Atman Boutique Resort, Vill. Kandi, Khanyara Rd, Dharamshala, Himachal Pradesh 176218, India\", \"\"], [\"D'Polo Club & Spa Resort, Dharamshala\", \"Near, Dharamsala Rd, Dharamshala, Bhatehr, Himachal Pradesh 176215, India\", \"Airy quarters in a relaxed hotel offering an outdoor pool, dining & a spa, plus mountain views.\"], [\"Spring Valley Spa Resort by DLS Hotels\", \"Bhagsu Nag, Dharamshala, Himachal Pradesh 176216, India\", \"Warm quarters, some with mountain views, in a casual hotel offering a restaurant & a low-key bar.\"], [\"The Divine Hima Hotel | Restaurant & Bar\", \"opp. Norbulingka Institute, Sidhpur, Mohli Lahrandi, Himachal Pradesh 176215, India\", \"Warm hotel offering 12 individually decorated rooms, plus a restaurant, free breakfast & a library.\"], [\"D's Casa - A Unique Spanish Boutique House\", \"ClubHouse, Road, near Liason Office, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Informal hotel featuring an international restaurant, plus a rooftop eatery with mountain views.\"], [\"Dev Bhoomi Retreat\", \"Paasu Panther, P.O, Dari, Village Patani, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Hotel Norbu House\", \"68MG+PHR, Club House Road, Thardhol Ling Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Informal hotel set on a hillside, offering a terrace with mountain & valley views.\"], [\"Panchvati Cottages - Hotels In Dharamshala\", \"Khanyara, Rakkar Rd, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Divine Peaks- A boutique hotel In Dharmshala\", \"Naddi Rd, near Dal Lake, Naddi, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"THE ROYAL CASTLE\", \"Plot No 1230/109, Sanjay Marg, near Maximus Mall, Chilgari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"ASIA SPA RESORT\", \"Strawberry Hills, near Dal Lake-Mcleod Ganj, Village Stovari, Dharamshala, Dhial, Himachal Pradesh 176216, India\", \"Warm quarters in a serene hotel with mountain views & dining, plus a spa & an outdoor pool.\"], [\"Hotel Dhauladhar Dharamshala\", \"Sudher, Dharamshala, Himachal Pradesh 176215, India\", \"Unpretentious quarters in a low-key hotel offering dining, Wi-Fi & parking, plus mountain views.\"], [\"Radisson Blu Resort Dharamshala\", \"Village, Kandi PO, Khanyara, Kand, Himachal Pradesh 176215, India\", \"Polished rooms & suites, some with balconies, in an upmarket hotel offering mountain views & a spa.\"], [\"Brij Anayra, Dharamshala | A Himalayan Luxury Retreat\", \"White Heaven Estate, Chilgari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"INFINITEA CENTRIC DHARAMSHALA\", \"Plot No. 13, Civil Lines Rd, opposite War Memorial, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"Refined hotel offering a rooftop pool & mountain views, plus a restaurant with a terrace.\"], [\"Mandara Tree Villa (Hotel In Dharamshala)\", \"Mandara Tree Villa, Village Akhankhola, Village, Sudher, Dharamshala, Dhar, Himachal Pradesh 176217, India\", \"\"], [\"Hyatt Regency Dharamshala Resort\", \"Village, Dharamkot Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176219, India\", \"Premium hillside hotel offering an elegant restaurant & a bar, plus a spa, a gym & yoga classes.\"], [\"jüSTa Birding Resort & Spa, Dharamshala\", \"Khanyara Road, Chohla, Tahu, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Regenta Resort Exotica Dharamshala 9805002980\", \"Village Tohu, Indru Nag Road, Khanyara Rd, Distt, Dharamshala, Himachal Pradesh 176215, India\", \"Relaxed rooms in a low-rise, mountain-view hotel with a restaurant and an outdoor pool.\"], [\"The Belvedere Himalayan Retreat, Mcleodganj\", \"1, McLeodganj Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Dhauladhar Hills Resort&spa\", \"Shyam Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"The Whispering Winds Resort Dharamshala\", \"Khanyara Rd, Kand, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Atman, Dharamshala\", \"Atman Boutique Resort, Vill. Kandi, Khanyara Rd, Dharamshala, Himachal Pradesh 176218, India\", \"\"], [\"D'Polo Club & Spa Resort, Dharamshala\", \"Near, Dharamsala Rd, Dharamshala, Bhatehr, Himachal Pradesh 176215, India\", \"Airy quarters in a relaxed hotel offering an outdoor pool, dining & a spa, plus mountain views.\"], [\"Nestonature Glamping\", \"Ghera Road, Meti, Dharamshala, Himachal Pradesh 176217, India\", \"\"], [\"ALPINE HOTEL & VILLAS\", \"Rakkar Road, Road, Khanyara Rd, near Aghanjar Mahadev Temple, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Amritara Surya A Luxury Spa Retreat, McLeodganj\", \"68PF+4RX, Hotel surya road, McLeod Ganj, Himachal Pradesh 176215, India\", \"Laid-back rooms in a casual mountain hotel offering dining & nature views, plus a spa & a gym.\"], [\"Indulge Mcleodganj PACK\", \"Jogiwara Rd, near The Chocolate Log, opposite Tibetan Nunnery, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Katson Castle Hotel Dharamshala\", \"Naddi, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Alt Life Luxe\", \"Upper bhagsu, Bhagsu Nag, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Hotel Norbu House\", \"68MG+PHR, Club House Road, Thardhol Ling Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Informal hotel set on a hillside, offering a terrace with mountain & valley views.\"], [\"The Divine Hima Hotel | Restaurant & Bar\", \"opp. Norbulingka Institute, Sidhpur, Mohli Lahrandi, Himachal Pradesh 176215, India\", \"Warm hotel offering 12 individually decorated rooms, plus a restaurant, free breakfast & a library.\"], [\"Madras Café McLeod Ganj\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Kapoor's\", \"Civil Lines, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Govind’s Dhaba Mcleodganj\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Monu Punjabi Dhaba Mcleodganj\", \"Jogiwara Rd, near mount view, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Kyizom Himalayan Eatery\", \"Jogiwara Rd, near Illiterati Cafe, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Bangalore Idly Dosa (BIDo)\", \"53, Civil Lines, opp. Centrepoint Hotel, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"The Hollywood Cafe (THC)\", \"The Hollywood Cafe, Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Meraki – The Culinary Art Space\", \"Kotwali Bazar Rd, near fountain chock, Sudher, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Jimmy’s Himalayan Kitchen\", \"Main Square, Tipa Road, above Jimmy’s Bakery Cafe, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Maazi Cafe & Restaurant Dharamshala\", \"Maazi Restaurant, Sukkar Masred road, opp. Fatehpur chowk, H.P, Dharamshala, Fatehpur, Himachal Pradesh 176215, India\", \"\"], [\"Gobblers Dharamshala\", \"VILLAGE HODAL, MANJHI BRIDGE, P.O.SIDHBARI, SHEILA CHOWK, Dari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Taste of nepal\", \"kotwali bazar, main chowk, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Dakini House (Italian Cafe)\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"The Roadside Dinner cloud kitchen\", \"Khanyara Rd, Upmuhal, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Ramailo Restaurant & Cafe - Dharamshala\", \"4th Floor, Deepak Super Store Badol, P.O, Dari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Love at First Bite Cafe\", \"Jogiwara Rd, opp. Signature Hotel, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Himachali Dham\", \"Bhagsunag Rd, opp. Green hotel, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Falak\", \"Satobari Hills, Near Dal Lake, Upper, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"NAMAK\", \"Namak Village Barol, Dari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"PAHARI CAFE\", \"1st Floor, Mila Enterprises, opp. Mount view Bar, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Madras Café McLeod Ganj\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"PAHARI CAFE\", \"1st Floor, Mila Enterprises, opp. Mount view Bar, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Yellow Llama Cafe and Lounge\", \"Above Adidas, Kotwali Bazar, opposite Community Hall, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Shiva Cafe\", \"Water Fall, near Bhagsunag, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"The Hollywood Cafe (THC)\", \"The Hollywood Cafe, Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Jimmys Italian Kitchen in McLeodGanj\", \"McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Intimate, rustic kitchen featuring traditional pastas & pizzas, plus mountain views.\"], [\"Moonpeak Deli\", \"Temple Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Jimmy’s Himalayan Kitchen\", \"Main Square, Tipa Road, above Jimmy’s Bakery Cafe, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Four Season Cafe\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"TREK & DINE\", \"Dharamkot, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Gobblers Dharamshala\", \"VILLAGE HODAL, MANJHI BRIDGE, P.O.SIDHBARI, SHEILA CHOWK, Dari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Common Ground Cafe\", \"Sewarg Ashram Rd, Tushita Road, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"German Bakery Restaurant and Bar\", \"Main square, Bhagsunag Rd, near taxi stand, Bhagsu Nag, McLeod Ganj, Dharamshala, Himachal Pradesh 176219, India\", \"\"], [\"Tibetan Tea House\", \"Khara Danda Road, Jogiwara Rd, opposite of Hotel Akash, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Kapoor's\", \"Civil Lines, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"D.town Cafe & Bakery\", \"Main Square, Jogiwara Rd, next to Tibet kitchen, distt, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Dakini House (Italian Cafe)\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Mysore Cafe'\", \"Upper Dharamkot, opp. Heena Cafe, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Moonlight Cafe\", \"Old, main street, Dharamkot, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Skol Culture Cafe\", \"Jogiwara Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Namgyal Monastery\", \"68MF+2X2, Temple Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Buddhist monastery in a mountain setting, offering tranquil surrounds & picturesque views.\"], [\"Kalachakra temple\", \"McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Naddi View Point\", \"Naddi, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Dalai Lama Temple, Tsuglagkhang Complex\", \"Tsuglakhang Complex, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Pilgrimage site featuring the Dalai Lama's temple, a monastery, stupas, a museum, library & cafe.\"], [\"Dhauladhar view\", \"683F+VQH, Dharamshala - Palampur Rd, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Selfie Point\", \"683G+798, SH 17, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Sunset Point\", \"68G9+456, NH 503, Loharkadi Upper Sudher, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Tea Gardens Dharamshala Narghota\", \"Narghota Road, Chilgari, Dharamshala, Himachal Pradesh 176217, India\", \"\"], [\"Sunset View Point\", \"Trail to Shri Gunna Devi Mandir, Naddi, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Dharamshala Skyway - McLeod Ganj Station\", \"68JG+FR8, Temple Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"State War Memorial\", \"Kachehri Road, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"War memorial displaying names of soldiers in a natural setting surrounded by tall trees & gardens.\"], [\"Shiva Temple\", \"685F+984, Dharamsala Rd, Shyam Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"National Flag of India\", \"684C+RX8, College Rd, Chilgari, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Mclodgunj Dharamsala\", \"689F+J96, Upmuhal, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Tibetan National Martyrs Memorial\", \"68MF+2X2, Temple Rd, Dharamshala, Himachal Pradesh 176215, India\", \"Memorial sculpture depicting the faces & fists of men & women who died fighting for Tibet.\"], [\"View Point\", \"68C9+R74, Kotwali Bazar Bypass Rd, Loharkadi Upper Sudher, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"The Sky Himalaya\", \"Vpo darnu, Sudher, Dharamshala, Himachal Pradesh 176057, India\", \"\"], [\"The Trip Monk Triund Trek Kareri Lake Trek Dharamshala\", \"Diara, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Ghera Village\", \"Ghera, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Lahesh Cave\", \"79QC+2VW, Trail to Lahesh Caves, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Naddi View Point\", \"Naddi, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Dharamshala Skyway - McLeod Ganj Station\", \"68JG+FR8, Temple Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Dalai Lama Temple, Tsuglagkhang Complex\", \"Tsuglakhang Complex, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"Pilgrimage site featuring the Dalai Lama's temple, a monastery, stupas, a museum, library & cafe.\"], [\"State War Memorial\", \"Kachehri Road, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"War memorial displaying names of soldiers in a natural setting surrounded by tall trees & gardens.\"], [\"Kalachakra temple\", \"McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"War Museum\", \"58XC+J5J, Chandigarh-Chintapurni-Dharamshala Rd, Jawahar Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"The Tibet Museum\", \"2nd floor, T – Building, Central Tibetan Administration, Gangchen Kyishong, Upmuhal, Dharamshala, Himachal Pradesh 176215, India\", \"Cozy museum featuring photography & video exhibits devoted to the history & culture of Tibet.\"], [\"Bhagsu Nag Temple\", \"68VM+PQQ, Manisha Rd, Bhagsu Nag, Dharamshala, Himachal Pradesh 176216, India\", \"Ancient Hindu temple in a secluded compound with a pool & trails leading to a waterfall.\"], [\"Norbulingka Institute\", \"Temple Rd, Sidhpur, Mohli Lahrandi, Himachal Pradesh 176215, India\", \"Tibetan cultural centre featuring restaurants & workshops, plus a shop offering traditional crafts.\"], [\"Tushita Meditation Centre\", \"68WG+48Q, Dharamkot, McLeod Ganj, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Tibetan National Martyrs Memorial\", \"68MF+2X2, Temple Rd, Dharamshala, Himachal Pradesh 176215, India\", \"Memorial sculpture depicting the faces & fists of men & women who died fighting for Tibet.\"], [\"Tea Gardens Dharamshala Narghota\", \"Narghota Road, Chilgari, Dharamshala, Himachal Pradesh 176217, India\", \"\"], [\"Kangra Art Museum\", \"6889+X79, Kotwali Bazar Rd, Sudher, Dharamshala, Himachal Pradesh 176215, India\", \"Modest museum offering local archeological collections of statues, jewelry, art & other artifacts.\"], [\"Triund Trek\", \"Trail to Triund Hill, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Dharamshala\", \"Himachal Pradesh, India\", \"\"], [\"Shiva Temple\", \"685F+984, Dharamsala Rd, Shyam Nagar, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"C.N.I Church of St. John in the Wilderness\", \"Road, to, Naddi Village from, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India\", \"18th-century church featuring a Neo-Gothic brick facade, stained-glass windows & a viceroy's tomb.\"], [\"Buddhist Stupa\", \"68HF+9J4, Dharamshala, Himachal Pradesh 176215, India\", \"\"], [\"Manu Adventures India\", \"Bhagsu Nag, Dharamshala, Himachal Pradesh 176216, India\", \"\"], [\"Himalayan Art Museum (Visit By Appointment through Website)\", \"Kandi, Khaniyara, Dharamshala, Kand, Himachal Pradesh 176218, India\", \"\"]], [{\"searchParameters\": {\"q\": \"Amritsar to Dharamshala train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Amritsar to Dharamsala - Multiple Options To Reach By ...\", \"link\": \"https://www.makemytrip.com/routeplanner/amritsar-dharamsala.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › amritsar-...\", \"snippet\": \"Availability and journey duration may vary depending on the route, schedule and season. ... It takes approximately 3 hours to reach Dharamsala from Amritsar by ...\", \"position\": 1}, {\"title\": \"Amritsar to Dharamsala -> Distance, Car, Road, Train, ...\", \"link\": \"https://www.holidify.com/places/dharamsala/how-to-reach/amritsar-to-dharamsala-1828.html\", \"displayedLink\": \"https://www.holidify.com › dharamsala › how-to-reach\", \"snippet\": \"Amritsar to Dharamsala Road Distance, 202 km ; Amritsar to Dharamsala Aerial Distance, 151 km ; Amritsar to Dharamsala Travel Time, 4 hours 0 mins ...\", \"position\": 2}, {\"title\": \"Amritsar to Dharamsala - 4 ways to travel via train, bus, taxi ...\", \"link\": \"https://www.rome2rio.com/s/Amritsar/Dharamsala\", \"displayedLink\": \"https://www.rome2rio.com › Amritsar › Dharamsala\", \"snippet\": \"The cheapest way to get from Amritsar to Dharamsala costs only $24, and the quickest way takes just 3¼ hours. Find the travel option that best suits you.\", \"position\": 3}, {\"title\": \"Amritsar to Dalhousie Trains - Book from 8 Trains\", \"link\": \"https://www.goibibo.com/trains/amritsar-to-dalhousie-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The 26405 - VANDE BHARAT EXP is the quickest option, taking just 1 hr 52 mins ; it departs from Amritsar Junction(ASR) at 04:40 PM. For early travelers, the ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"What is the duration and cost of a train journey from ...\", \"link\": \"https://www.quora.com/What-is-the-duration-and-cost-of-a-train-journey-from-Amritsar-to-Dharamsala\", \"displayedLink\": \"30+ answers  ·  2 years ago\", \"snippet\": \"The best way to get from Amritsar to Dharamshala (Station) without a car is to train and taxi which takes 3h 55m and costs ₹3,500 - ₹4,800.\", \"date\": \"2 years ago\", \"position\": 5}, {\"title\": \"Amritsar to Dharamshala (Himachal Pradesh) Bus\", \"link\": \"https://www.redbus.in/bus-tickets/amritsar-to-dharamshala\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Amritsar to Dharamshala (Himachal Pradesh) Bus Timings & Fare ; MAHADEV TRAVELS, First Bus - 18:15, Last Bus - 19:15, Duration - 4 hrs 42 mins. VIEW PRICE ; HRTC ...\", \"position\": 6}, {\"title\": \"drive or train from Amritsar to Dharamsala - Rajasthan Forum\", \"link\": \"https://www.tripadvisor.in/ShowTopic-g297665-i4566-k10580271-Drive_or_train_from_Amritsar_to_Dharamsala-Rajasthan.html\", \"displayedLink\": \"https://www.tripadvisor.in › Forum › Asia › India\", \"snippet\": \"We need to get from Amritsar to Dharamsala. What is the best way to do this...by car/taxi or train? What is the approximate cost and how long ...\", \"date\": \"17 Jun 2017\", \"position\": 7}, {\"title\": \"Amritsar to New Delhi Trains - 14 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/amritsar-to-new-delhi-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › amritsar-to-new...\", \"snippet\": \"The name of the slowest train that runs on Amritsar to New Delhi route is 18238 CHHATISGARH EXP. It departs from Amritsar at 15:55 and reaches New Delhi at 04: ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 8}, {\"title\": \"Amritsar to Dharamshala: Car, Train or Bus? (2026 Guide)\", \"link\": \"https://suzutravels.com/amritsar-to-dharamshala-for-foreigners/?srsltid=AY6E962bRwJ7F64Q5TOe94Lmaqf2wQb-TvXNBZx7gePTNtvuHEKrUkRF\", \"displayedLink\": \"https://suzutravels.com › India Travel Guide\", \"snippet\": \"The fastest is the 26405 Vande Bharat Express: it leaves Amritsar at 16:40 and reaches Pathankot at 18:32, running every day except Saturday, ...\", \"date\": \"27 Oct 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Amritsar to Dharamshala flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"searchInformation\": {\"showingResultsFor\": \"Amritsar to Dharamsala flight nearest airport duration fare\"}, \"organic\": [{\"title\": \"Amritsar to Dharamshala Flights, Fares ...\", \"link\": \"https://www.makemytrip.com/flights/amritsar-dharamsala-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"starting from ₹ 10656, take approximately 17h 40m on non-stop services. start at ₹10656 … departs at 22:20. approximately 17h 40m.\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Flight tickets from Amritsar (ATQ) to Dharamsala (DHM) ...\", \"link\": \"https://www.skyscanner.co.in/routes/atq/dhm/amritsar-to-dharamsala.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Punjab › Amritsar\", \"snippet\": \"No airlines currently offer direct flights between Amritsar Airport and Dharamsala Airport. ₹ 10,296 is the lowest price we've. The best price for a return ...\", \"position\": 2}, {\"title\": \"Amritsar to Dharamshala Air Distance: Km & Miles\", \"link\": \"https://www.easemytrip.com/flights/distance-amritsar-atq-to-dharamshala-dhm/\", \"displayedLink\": \"https://www.easemytrip.com › Flights\", \"snippet\": \"The starting fare for Amritsar to Dharamshala flights is as low as INR 14284, making it an affordable and convenient travel option.\", \"position\": 3}, {\"title\": \"Amritsar to Dharamshala - Flight Schedule\", \"link\": \"https://www.makemytrip.com/flights/amritsar-dharamsala-flight-schedule.html\", \"displayedLink\": \"https://www.makemytrip.com › ... › Flight Schedule\", \"snippet\": \"The fastest flight from Amritsar to Dharamshala takes about 13 hrs 25 mins. Connecting flights take longer, depending on the layover. Q. What time is the first ...\", \"position\": 4}, {\"title\": \"Amritsar to Dharamshala Flight\", \"link\": \"https://www.goibibo.com/flights/amritsar-to-dharamshala-flights/\", \"displayedLink\": \"https://www.goibibo.com › Flights\", \"snippet\": \"The shortest duration between Amritsar and Dharamshala is 13h 25m. The first flight is by Air India, IndiGo and departs from Raja Sansi International Airport at ...\", \"rating\": 4.8, \"ratingCount\": 191089, \"position\": 5}, {\"title\": \"Distance Between Amritsar to Dharamshala Is 201 Kms , ...\", \"link\": \"https://www.yatra.com/distance-between/distance-from-amritsar-to-dharamshala.html\", \"displayedLink\": \"https://www.yatra.com › Distance between\", \"snippet\": \"Distance between Amritsar to Dharamshala by Flight is 152 Kms Travel Time from Amritsar to Dharamshala by Road is 3:52 hrs Nearest Airport in Amritsar\", \"position\": 6}, {\"title\": \"Amritsar to Dharamsala -> Distance, Car, Road, Train, ...\", \"link\": \"https://www.holidify.com/places/dharamsala/how-to-reach/amritsar-to-dharamsala-1828.html\", \"displayedLink\": \"https://www.holidify.com › dharamsala › how-to-reach\", \"snippet\": \"The flight time lasts anything between 5 to 25 hours, depending on the stopovers or layovers. While Amritsar has its airport, Dharamsala does not. The one ...\", \"position\": 7}, {\"title\": \"Dharamshala Airport (DHM) - IATA, Pin Code, Terminal ...\", \"link\": \"https://www.goindigo.in/airport-directory/india/dharamshala-dhm.html\", \"displayedLink\": \"https://www.goindigo.in › ... › India\", \"snippet\": \"Kangra Airport, also known as Gaggal Airport, is the closest civil airport to Dharamshala, at a distance of 15 km. There are flights operating from Kangra ...\", \"position\": 8}, {\"title\": \"Amritsar to Dharamshala Flights - MakeMyTrip\", \"link\": \"https://www.makemytrip.com/international-flights/kuwait/amritsar-dharamshala-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › kuwait › amritsar-dhara...\", \"snippet\": \"The nearest airport to Dharamshala is Dharamshala Airport and the IATA code for the same is DHM. Currently, there are airlines operating flights between the two ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Amritsar to Dharamshala bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Amritsar to Dharamshala (Himachal Pradesh) Bus\", \"link\": \"https://www.redbus.in/bus-tickets/amritsar-to-dharamshala\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Ticket Price : INR 385.00 Bus. Duration - 4 hrs 42 mins. Ticket prices on redBus range from INR 385 - INR 2100.00 … is approximately 229 kms. departs at 19:15.\", \"position\": 1}, {\"title\": \"Amritsar to Dharamshala Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/amritsar-dharamshala_himachal_pradesh-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Covering a distance of approximately 151 Km. The journey typically takes around 5h 41m. The lowest fares for this bus route start at Rs. 385. Attractive ...\", \"rating\": 3.8, \"ratingCount\": 183, \"position\": 2}, {\"title\": \"HRTC Amritsar to Dharamshala Bus Booking: Timings, Fares\", \"link\": \"https://www.abhibus.com/bus-tickets/hrtc-amritsar-dharamshala-bus-booking\", \"displayedLink\": \"https://www.abhibus.com › HRTC Bus Routes\", \"snippet\": \"Amritsar to Dharamshala distance in km by road is approximately 420 kilometres. The travel time from Amritsar to Dharamshala by road is approximately 07:00 hr.\", \"rating\": 4.8, \"ratingCount\": 526138, \"position\": 3}, {\"title\": \"Amritsar to Dharamshala Volvo AC Sleeper Bus\", \"link\": \"https://www.goibibo.com/bus/amritsar-to-dharamshala-volvo-ac-sleeper-bus-ticket-booking/\", \"displayedLink\": \"https://www.goibibo.com › bus › amritsar-to-dharamsh...\", \"snippet\": \"1 buses Starts at 12:10 ₹385 Starts from 1 Buses 27 seats … is around 4h 5m. The cheapest bus fare available between Amritsar to Dharamshala is ₹ 385.\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 4}, {\"title\": \"Amritsar to Dharamsala - 4 ways to travel via train, bus, taxi ...\", \"link\": \"https://www.rome2rio.com/s/Amritsar/Dharamsala\", \"displayedLink\": \"https://www.rome2rio.com › Amritsar › Dharamsala\", \"snippet\": \"The cheapest way to get from Amritsar to Dharamsala costs only $24, and the quickest way takes just 3¼ hours. Find the travel option that best suits you.\", \"position\": 5}, {\"title\": \"Amritsar to Dharamshala Bus: 1 + Buses from ₹800\", \"link\": \"https://www.easemytrip.com/bus/amritsar-to-dharamshala-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"1 buses available, fares from ₹800 to ₹800. 152 Km 4h 50m … ticket price starts from INR 800 per passenger. The lowest bus fare from amritsar to dharamshala is ...\", \"position\": 6}, {\"title\": \"Amritsar to Dharamsala - Multiple Options To Reach By ...\", \"link\": \"https://www.makemytrip.com/routeplanner/amritsar-dharamsala.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › amritsar-...\", \"snippet\": \"The journey takes approximately 3 hours, depending on traffic, road conditions and the time of travel. Starting at₹12,410\", \"position\": 7}, {\"title\": \"Dharamshala (Himachal Pradesh) to Amritsar Bus\", \"link\": \"https://www.redbus.in/bus-tickets/dharamshala-to-amritsar\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Duration : 4 hrs 27 mins. Ticket Price : INR 385.00 Bus. Ticket prices on redBus range from INR 385 - INR 2088.00 depending on the bus type and features. road ...\", \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Dharamshala local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Top Bike On Rent in Hpbose Dharamshala\", \"link\": \"https://www.justdial.com/Dharamshala/Bike-On-Rent-in-Hpbose-Dharamshala/nct-10045668\", \"displayedLink\": \"https://www.justdial.com › ... › 3+ Listings\", \"snippet\": \"Bike On Rent In Hpbose Dharamshala, Dharamshala: Rental Price Guide. Charges depend on the vehicle type, engine capacity, rental duration, season, kilometre ...\", \"position\": 1}, {\"title\": \"Dharamshala to North West Taxi Service - TaxiWale\", \"link\": \"https://taxiwale.com/dharamshala/outstation-taxi/north-west\", \"displayedLink\": \"https://taxiwale.com › dharamshala › outstation-taxi › n...\", \"snippet\": \"Book reliable taxi services, outstation cabs, and group bus rentals in Dharamshala and across Himachal Pradesh with TaxiWale. Affordable rates\", \"date\": \"11 Nov 2026\", \"position\": 2}, {\"title\": \"Taxi Fare in Dharamshala | ₹11/km | Fare Calculator 2026\", \"link\": \"https://www.trivenicabs.in/taxi-fare/dharamshala\", \"displayedLink\": \"https://www.trivenicabs.in › Taxi Fare\", \"snippet\": \"Taxi rates in Dharamshala start at ₹11/km for a sedan, ₹15/km for an SUV and ₹25/km for a Tempo Traveller. The minimum fare and surcharges ...\", \"date\": \"26 Nov 2026\", \"position\": 3}, {\"title\": \"Dharamshala Rent Bike – Options, Prices & Local Tips\", \"link\": \"https://www.facebook.com/fb-answers/dharamshala-rent-bike/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › dharamshala-...\", \"snippet\": \"Most rentals in Dharamshala are Activa or similar scooters rather than bicycles. Rates are around ₹500 per day for a month-long rental, and you can contact ...\", \"position\": 4}, {\"title\": \"Top Bike On Rent Indian in Dharamshala\", \"link\": \"https://www.justdial.com/Dharamshala/Bike-On-Rent-Indian/nct-11664380\", \"displayedLink\": \"https://www.justdial.com › ... › 4+ Listings\", \"snippet\": \"Cost-effective: Renting a bike is generally much cheaper than hiring a taxi or taking public transportation. You can save a lot of money on transportation costs ...\", \"position\": 5}, {\"title\": \"Top Scooters On Rent For Tourist Taxi in Kotwali Bazaar ...\", \"link\": \"https://www.justdial.com/Dharamshala/Scooters-On-Rent-for-Tourist-Taxi-in-Kotwali-Bazaar-Dharamshala/nct-11164521-att-taxitou\", \"displayedLink\": \"https://www.justdial.com › nct-11164521-att-taxitou\", \"snippet\": \"Scooters on rent in Dharamshala are typically priced between Rs. 300 and Rs. 600 per day for standard petrol scooters, with weekly rates offering a discount ...\", \"position\": 6}, {\"title\": \"Book Mini Bus in Dharamshala - Local Taxi\", \"link\": \"https://localtaxi.in/book-mini-bus-in-dharamshala/\", \"displayedLink\": \"https://localtaxi.in › ... › Dharamshala\", \"snippet\": \"Compare verified Local Taxi rates for popular routes, then book online or request an exact quote. Book Mini Bus ↓. Dharamshala city taxi guide. Mini Bus taxi ...\", \"position\": 7}, {\"title\": \"Top Motorcycle Taxi Services in Dharamshala\", \"link\": \"https://www.justdial.com/Dharamshala/Motorcycle-Taxi-Services/nct-11299021\", \"displayedLink\": \"https://www.justdial.com › ... › 2+ Listings\", \"snippet\": \"Ak Tour & Travel is a gem for anyone looking for vehicle rentals at reasonable prices. Their fleet is well-maintained, and the staff is friendly and helpful ...\", \"position\": 8}, {\"title\": \"Rent Bike in Dharamshala: Prices, Contacts & Tips\", \"link\": \"https://www.facebook.com/fb-answers/rent-bike-in-dharamshala/\", \"displayedLink\": \"https://www.facebook.com › fb-answers › rent-bike-in-...\", \"snippet\": \"Daily rates are fairly standard across Dharamshala, with scooters like Activa typically at ₹500/day and Royal Enfield Bullets around ₹1000/day.\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Dharamshala festivals events weather in March 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Best Time to Visit Dharamshala 2027: Month by Month\", \"link\": \"https://suzutravels.com/best-time-to-visit-dharamshala/?srsltid=AY6E9626IFubCwgduJHfVfiW2jWLUHmukOF2wCsXXLIVN6Djb0gwiTS4\", \"displayedLink\": \"https://suzutravels.com › Himachal\", \"snippet\": \"The best time to visit Dharamshala and McLeod Ganj is March to June and October to November: clear skies, views of the snowy Dhauladhar and ...\", \"date\": \"11 Dec 2026\", \"position\": 1}, {\"title\": \"Festivals in Dharamshala, McLeodganj and Bir\", \"link\": \"https://onthehills.in/guides/festivals-and-annual-events-in-the-dhauladhar\", \"displayedLink\": \"https://onthehills.in › Guides\", \"snippet\": \"The Dhauladhar's big dates: Losar, Tibetan New Year, on 7 February 2027; Tibetan opera at TIPA in March or April; the Dalai Lama's birthday ...\", \"date\": \"20 Nov 2026\", \"position\": 2}, {\"title\": \"Best Time to Visit Dharamshala and McLeod Ganj\", \"link\": \"https://vibrant.holiday/best-time-to-visit-dharamshala\", \"displayedLink\": \"https://vibrant.holiday › Holiday Guides\", \"snippet\": \"Summer vacation (3 May to 6 June 2027): the easiest time for Gujarat's families and the most crowded. · Diwali vacation (Diwali on 29 October ...\", \"date\": \"5 days ago\", \"position\": 3}, {\"title\": \"Weather / When to Visit\", \"link\": \"https://tushita.info/being-here/weather-when-to-visit/\", \"displayedLink\": \"https://tushita.info › being-here › weather-when-to-visit\", \"snippet\": \"March March is one of the best months to come to this area. It gets sunnier and slowly warmer (0 to 15°C) as the month progresses, though usually it is still ...\", \"position\": 4}, {\"title\": \"Best Time to Visit Dharamshala and McLeodganj\", \"link\": \"https://www.stayvista.com/blog/best-time-to-visit-dharamshala/\", \"displayedLink\": \"https://www.stayvista.com › Home › Guides & Itineraries\", \"snippet\": \"Peak March to June and September to … 20°C to 35°C. Pleasant weather is ideal for outdoor activities and sightseeing in Dharamshala. March 10 ( ...\", \"date\": \"14 Sept 2024\", \"rating\": 5, \"ratingCount\": 1, \"position\": 5}, {\"title\": \"Dharamshala (Upper) Crowd Calendar 2026-27\", \"link\": \"https://www.travelmetry.com/destinations/dharamshala-upper/crowd-calendar\", \"displayedLink\": \"https://www.travelmetry.com › ... › Dharamshala (Upper)\", \"snippet\": \"Dharamshala (Upper) is at peak rush in every good-weather month, Busiest: March 2027 (100/100). 70 Cold, about 10°C, dryShoulder season. A mela or festival at ...\", \"position\": 6}, {\"title\": \"Dharmsala, Himachal Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/dharmsala/188520/march-weather/188520\", \"displayedLink\": \"https://www.accuweather.com › march-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 82°. 51°. 2. 82°. 54°. 3. 84° ... Temperatures giving a complete picture of how March weather will actually feel in ...\", \"position\": 7}, {\"title\": \"Dharamshala & McLeodganj in March: Weather, Snow & ...\", \"link\": \"https://travelcoffee.in/blog/dharamshala-mcleodganj-in-march\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"The weather is transitioning from winter to spring, with daytime temperatures around 12 to 22 degrees Celsius, cool but comfortable mornings, ...\", \"date\": \"16 Mar 2026\", \"position\": 8}, {\"title\": \"Dharamshala in March: weather, crowds & what to pack - Tavora\", \"link\": \"https://tavora.in/weekend/dharamshala/march\", \"displayedLink\": \"https://tavora.in › ... › Dharamshala\", \"snippet\": \"Yes: March is one of the best months to go for Dharamshala. Days are around 17°C and nights around 10°C, with about 8 rainy days. Tibetan Losar ...\", \"date\": \"2 Dec 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Dharamshala attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"25+ Best Places to Visit in Dharamshala & McLeodganj ...\", \"link\": \"https://travelcoffee.in/blog/best-places-to-visit-in-dharamshala-mcleodganj\", \"displayedLink\": \"https://travelcoffee.in › Blog\", \"snippet\": \"It is generally open from around 9 AM to 5 PM and tends to be closed on Sundays and certain Tibetan holidays. There is a small entry fee for the ...\", \"date\": \"18 Mar 2026\", \"position\": 1}, {\"title\": \"THE 30 BEST Places to Visit in Dharamsala (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g319724-Activities-Dharamsala_Kangra_District_Himachal_Pradesh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Dharamsala\", \"snippet\": \"The admission fee is about 100/- for Indian visitors. One can plan around 2-3 hours. We visited as a family on a weekday.\", \"position\": 2}, {\"title\": \"30 Places to Visit in Dharamshala\", \"link\": \"https://www.thrillophilia.com/places-to-visit-in-dharamshala\", \"displayedLink\": \"https://www.thrillophilia.com › ... › Dharamshala\", \"snippet\": \"Timings: Open 24 hours Entry Fee: 2600 INR for trekking … destination from 9:00 AM in the morning to 6:00 PM in the evening. The fee to enter the ground is INR ...\", \"position\": 3}, {\"title\": \"Dharamshala Tourist Guide: 10 Best Places to Visit in 2026\", \"link\": \"https://www.thomascook.in/blog/india-holidays/top-tourist-places-in-dharamshala/\", \"displayedLink\": \"https://www.thomascook.in › Blog › India Holidays\", \"snippet\": \"1. Timings: Open all day · 2. Entry Fee: Free · 3. Best Time to Visit: March to June and September to November\", \"date\": \"5 Feb 2026\", \"position\": 4}, {\"title\": \"Dharamshala Top Free Places to Visit | Himachal Pradesh ...\", \"link\": \"https://www.facebook.com/anujsbucket/videos/dharamshala-top-free-places-to-visit-himachal-pradesh-planning-a-trip-to-dharams/41659343623656975/\", \"displayedLink\": \"1 week ago\", \"snippet\": \"John – 7 AM to 6 PM | Entry Free 2️⃣ Bhagsunag Temple – 9 AM to 9 PM | Entry Free 3️⃣ Bhagsunag Waterfall – Open All Day | Entry Free 4️⃣ ...\", \"position\": 5}, {\"title\": \"Dharamshala: Full-Day Sightseeing Tour with Lunch\", \"link\": \"https://www.getyourguide.com/en-gb/dharamsala-kangra-district-l32255/dharamshala-full-day-sightseeing-tour-with-lunch-t1144645/\", \"displayedLink\": \"https://www.getyourguide.com › en-gb › dharamshala-f...\", \"snippet\": \"Explore Dharamshala and McLeod Ganj on a full-day tour. Visit the Dalai Lama Temple, Norbulingka Institute, and more. Free cancellationCancel up to 24 hours in ...\", \"rating\": 5, \"ratingCount\": 1, \"position\": 6}, {\"title\": \"to help you plan your trip to Dharamshala, McLeod Ganj, ...\", \"link\": \"https://www.instagram.com/reel/DaDRTUPoFEw/?hl=en\", \"displayedLink\": \"9.6K+ likes  ·  6 months ago\", \"snippet\": \"⛰️ Top 10 Places to Visit: 1. Dharamshala Cricket Stadium – Entry Fee ₹30 per person. 2. Dharamshala Ropeway – Ticket Price ₹800.\", \"date\": \"6 months ago\", \"position\": 7}, {\"title\": \"Dharamshala\", \"link\": \"https://hpecotourism.com/dharamshala\", \"displayedLink\": \"https://hpecotourism.com › dharamshala\", \"snippet\": \"Best time to visit Dharamshala is from March through June in the summer and from December through February in winter with there being a good chance of ...\", \"position\": 8}, {\"title\": \"6 Joyful Weeks in Dharamshala - Here's What I Did\", \"link\": \"https://www.onmycanvas.com/places-visit-dharamshala-travel-guide/\", \"displayedLink\": \"https://www.onmycanvas.com › places-visit-dharamshal...\", \"snippet\": \"Narrating my 6 weeks in Dharamshala to help you plan your Dhramshala trip. Best advice: Don't rush to see the places to visit in Dharamshala ...\", \"date\": \"27 Sept 2019\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Punjab",
+   "city": "Amritsar",
+   "dest": "Dharamshala",
+   "lang": "Punjabi",
+   "d1": "2027-03-13",
+   "d2": "2027-03-14",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਧਰਮਸ਼ਾਲਾ 2 ਦਿਨ ਦਾ ਸਫ਼ਰ",
+   "summary": "ਇਹ 2 ਦਿਨਾਂ ਦਾ ਸਫ਼ਰ ਤੁਹਾਨੂੰ ਅੰਮ੍ਰਿਤਸਰ ਦੇ ਪਵਿੱਤਰ ਮਾਹੌਲ ਤੋਂ ਧਰਮਸ਼ਾਲਾ ਦੇ ਸੁੰਦਰ ਪਹਾੜਾਂ ਤੱਕ ਲੈ ਜਾਵੇਗਾ। ਤੁਸੀਂ ਦਲਾਈ ਲਾਮਾ ਮੰਦਰ, ਤਸੁਗਲਾਗਖਾਂਗ ਕੰਪਲੈਕਸ, ਨੋਰਬੁਲਿੰਕਾ ਇੰਸਟੀਚਿਊਟ, ਸਟੇਟ ਵਾਰ ਮੈਮੋਰੀਅਲ ਅਤੇ ਦ ਸਕਾਈ ਹਿਮਾਲਿਆ ਵਰਗੇ ਖੂਬਸੂਰਤ ਸਥਾਨ ਵੇਖੋਗੇ। ਇਸ ਵਿੱਚ ਮੈਕਲੋਡ ਗੰਜ ਸਟੇਸ਼ਨ, ਭਗਸੂ ਨਾਗ ਮੰਦਰ, ਸੀ.ਐਨ.ਆਈ ਚਰਚ ਅਤੇ ਦ ਤਿੱਬਤ ਮਿਊਜ਼ੀਅਮ ਵੀ ਸ਼ਾਮਲ ਹਨ। ਰਾਡੀਸਨ ਬਲੂ ਰਿਜ਼ੋਰਟ (Radisson Blu Resort Dharamshala) ਵਿੱਚ ਰੁਕਣਾ ਤੁਹਾਡੇ ਆਰਾਮ ਲਈ ਬਹੁਤ ਵਧੀਆ ਰਹੇਗਾ।",
+   "why_visit": "ਧਰਮਸ਼ਾਲਾ ਤਿੱਬਤੀ ਸੱਭਿਆਚਾਰ ਅਤੇ ਕੁਦਰਤੀ ਸੁੰਦਰਤਾ ਦਾ ਅਨੋਖਾ ਸੁਮੇਲ ਹੈ। ਇੱਥੇ ਤੁਸੀਂ ਪਹਾੜਾਂ ਦੀਆਂ ਹਸਤੀਆਂ, ਸ਼ਾਂਤ ਮਾਹੌਲ ਅਤੇ ਬੋਧੀ ਮੱਠਾਂ ਦਾ ਆਨੰਦ ਮਾਣ ਸਕਦੇ ਹੋ। ਮਾਰਚ ਦਾ ਮਹੀਨਾ ਇੱਥੇ ਘੁੰਮਣ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਹੈ ਕਿਉਂਕਿ ਮੌਸਮ ਸਾਫ਼ ਅਤੇ ਸੁਹਾਵਣਾ ਹੁੰਦਾ ਹੈ।",
+   "weather": "ਮਾਰਚ ਵਿੱਚ ਦਿਨ ਦਾ ਤਾਪਮਾਨ 14°C ਤੋਂ 22°C ਅਤੇ ਰਾਤ ਨੂੰ 8°C ਤੋਂ 17°C ਦੇ ਵਿਚਕਾਰ ਰਹਿੰਦਾ ਹੈ। ਪਿਛਲੇ ਸਾਲ ਇਸੇ ਸਮੇਂ 13.5mm ਮੀਂਹ ਪਿਆ ਸੀ। ਠੰਡੀ ਹਵਾ ਚੱਲਦੀ ਹੈ, ਇਸ ਲਈ ਹਲਕੇ ਗਰਮ ਕੱਪੜੇ ਪਾਓ। ਇਹ ਅੰਕੜੇ ਪਿਛਲੇ ਸਾਲ ਦੇ ਅਸਲ ਮੌਸਮ ਉੱਤੇ ਅਧਾਰਤ ਹਨ।",
+   "packing": [
+    "ਹਲਕੇ ਗਰਮ ਕੱਪੜੇ ਕਿਉਂਕਿ ਰਾਤ ਨੂੰ ਠੰਡ ਹੁੰਦੀ ਹੈ।",
+    "ਮੀਂਹ ਤੋਂ ਬਚਣ ਲਈ ਛਤਰੀ ਜਾਂ ਰੇਨਕੋਟ ਜ਼ਰੂਰੀ ਹੈ।",
+    "ਪਹਾੜੀ ਰਸਤਿਆਂ ਲਈ ਆਰਾਮਦਾਇਕ ਜੁੱਤੀਆਂ।",
+    "ਧੁੱਪ ਤੋਂ ਬਚਾਅ ਲਈ ਸਨਗਲਾਸ ਅਤੇ ਟੋਪੀ।",
+    "ਦਵਾਈਆਂ ਅਤੇ ਨਿੱਜੀ ਸਫਾਈ ਦਾ ਸਮਾਨ।",
+    "ਕੈਮਰਾ ਤਾਂ ਜੋ ਸੁੰਦਰ ਨਜ਼ਾਰਿਆਂ ਦੀਆਂ ਤਸਵੀਰਾਂ ਲੈ ਸਕੋ।",
+    "ਪਾਣੀ ਦੀ ਬੋਤਲ ਅਤੇ ਕੁਝ ਸਨੈਕਸ।"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "train ਅਤੇ taxi",
+     "from": "ਅੰਮ੍ਰਿਤਸਰ ਜੰਕਸ਼ਨ",
+     "to": "ਧਰਮਸ਼ਾਲਾ ਸਟੇਸ਼ਨ",
+     "duration": "3h 55m",
+     "fare": "₹1750 - ₹2400",
+     "how": "ਸਭ ਤੋਂ ਪਹਿਲਾਂ ਅੰਮ੍ਰਿਤਸਰ ਜੰਕਸ਼ਨ ਤੋਂ ਧਰਮਸ਼ਾਲਾ ਸਟੇਸ਼ਨ ਲਈ train ਲਓ। ਸਟੇਸ਼ਨ ਪਹੁੰਚਣ ਤੋਂ ਬਾਅਦ, ਉੱਥੋਂ ਧਰਮਸ਼ਾਲਾ ਸ਼ਹਿਰ ਜਾਣ ਲਈ taxi ਜਾਂ ਸਥਾਨਕ ਬੱਸ ਲਓ। ਇਹ ਆਖਰੀ ਪੜਾਅ ਲਗਭਗ 30 ਮਿੰਟ ਦਾ ਹੈ।"
+    },
+    {
+     "mode": "bus",
+     "option": "bus",
+     "from": "ਅੰਮ੍ਰਿਤਸਰ",
+     "to": "ਧਰਮਸ਼ਾਲਾ",
+     "duration": "4h 42m",
+     "fare": "₹385",
+     "how": "ਅੰਮ੍ਰਿਤਸਰ ਬੱਸ ਸਟੈਂਡ ਤੋਂ ਧਰਮਸ਼ਾਲਾ ਲਈ ਬੱਸ ਲਓ। ਸਫ਼ਰ ਲਗਭਗ 4 ਘੰਟੇ 42 ਮਿੰਟ ਦਾ ਹੈ। ਬੱਸ ਧਰਮਸ਼ਾਲਾ ਬੱਸ ਸਟੈਂਡ ਉੱਤੇ ਰੁਕੇਗੀ, ਜਿੱਥੋਂ ਤੁਸੀਂ ਆਪਣੇ ਹੋਟਲ ਲਈ taxi ਲੈ ਸਕਦੇ ਹੋ।"
+    }
+   ],
+   "recommended_mode": "bus ਸਭ ਤੋਂ ਵਧੀਆ ਵਿਕਲਪ ਹੈ ਕਿਉਂਕਿ ਇਹ ਸਸਤਾ ਹੈ ਅਤੇ ਸਫ਼ਰ ਦਾ ਸਮਾਂ ਵੀ ਠੀਕ ਹੈ। ਬੱਸ ਰਾਹੀਂ ਤੁਸੀਂ ਆਰਾਮ ਨਾਲ ਪਹਾੜੀ ਰਸਤਿਆਂ ਦਾ ਨਜ਼ਾਰਾ ਲੈ ਸਕਦੇ ਹੋ ਅਤੇ ਪ੍ਰਤੀ ਵਿਅਕਤੀ ਖਰਚਾ ਵੀ ਘੱਟ ਆਉਂਦਾ ਹੈ।",
+   "return_trip": "ਵਾਪਸੀ ਲਈ ਵੀ ਤੁਸੀਂ bus ਜਾਂ train ਦੀ ਵਰਤੋਂ ਕਰ ਸਕਦੇ ਹੋ। ਯਾਤਰਾ ਦਾ ਸਮਾਂ ਲਗਭਗ 5 ਘੰਟੇ ਹੈ। ਰਾਤ ਦੀ ਬੱਸ ਲੈ ਕੇ ਤੁਸੀਂ ਸਵੇਰ ਤੱਕ ਵਾਪਸ ਅੰਮ੍ਰਿਤਸਰ ਪਹੁੰਚ ਸਕਦੇ ਹੋ ਜਾਂ ਫਿਰ ਦਿਨ ਦੀ train ਲੈ ਸਕਦੇ ਹੋ।",
+   "hotel_reason": "ਰਾਡੀਸਨ ਬਲੂ ਰਿਜ਼ੋਰਟ (Radisson Blu Resort Dharamshala) ਵਿੱਚ ਪਹਾੜਾਂ ਦੇ ਨਜ਼ਾਰੇ ਵਾਲੇ ਕਮਰੇ ਅਤੇ ਸਪਾ ਦੀ ਸਹੂਲਤ ਹੈ। ਇਹ ਹੋਟਲ ਸ਼ਹਿਰ ਦੇ ਕੇਂਦਰ ਵਿੱਚ ਹੈ ਜਿਸ ਨਾਲ ਸਾਰੇ ਮੁੱਖ ਸਥਾਨ ਨੇੜੇ ਪੈਂਦੇ ਹਨ ਅਤੇ ਸੁਰੱਖਿਆ ਵੀ ਵਧੀਆ ਮਿਲਦੀ ਹੈ।",
+   "local_transport": [
+    {
+     "mode": "taxi",
+     "best_for": "ਪੂਰੇ ਪਰਿਵਾਰ ਜਾਂ ਸਮਾਨ ਨਾਲ ਸਫ਼ਰ ਕਰਨ ਲਈ",
+     "cost": "₹11 - ₹15 ਪ੍ਰਤੀ ਕਿਲੋਮੀਟਰ"
+    },
+    {
+     "mode": "bike",
+     "best_for": "ਆਜ਼ਾਦੀ ਅਤੇ ਘੱਟ ਖਰਚੇ ਲਈ",
+     "cost": "₹300 - ₹600 ਪ੍ਰਤੀ ਦਿਨ"
+    },
+    {
+     "mode": "mini bus",
+     "best_for": "ਸਮੂਹ ਯਾਤਰਾ ਲਈ",
+     "cost": "ਪ੍ਰਤੀ ਵਾਹਨ ਦਰ"
+    }
+   ],
+   "costs": [
+    {
+     "item": "ਸਫ਼ਰ ਦੋਵੇਂ ਪਾਸੇ",
+     "amount": 1770
+    },
+    {
+     "item": "ਰਿਹਾਇਸ਼",
+     "amount": 11000
+    },
+    {
+     "item": "ਭੋਜਨ",
+     "amount": 4000
+    },
+    {
+     "item": "ਸਥਾਨਕ ਆਵਾਜਾਈ",
+     "amount": 2000
+    },
+    {
+     "item": "ਐਂਟਰੀ ਫੀਸ",
+     "amount": 500
+    }
+   ],
+   "festivals": "ਮਾਰਚ ਵਿੱਚ ਲਾਸਰ ਯਾਨੀ ਤਿੱਬਤੀ ਨਵਾਂ ਸਾਲ ਮਨਾਇਆ ਜਾਂਦਾ ਹੈ। ਦਲਾਈ ਲਾਮਾ ਦਾ ਜਨਮ ਦਿਨ ਵੀ ਆਉਂਦਾ ਹੈ। ਮਾਰਚ 2027 ਵਿੱਚ ਭੀੜ ਸਭ ਤੋਂ ਵੱਧ ਹੁੰਦੀ ਹੈ ਕਿਉਂਕਿ ਇਹ ਮੌਸਮ ਘੁੰਮਣ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਮੰਨਿਆ ਜਾਂਦਾ ਹੈ।",
+   "tips": [
+    "ਮਾਰਚ ਵਿੱਚ ਮੌਸਮ ਬਦਲਦਾ ਰਹਿੰਦਾ ਹੈ, ਇਸ ਲਈ ਮੀਂਹ ਤੋਂ ਬਚਾਅ ਲਈ ਛਤਰੀ ਨਾਲ ਰੱਖੋ।",
+    "ਧਰਮਸ਼ਾਲਾ ਦੀਆਂ ਸੜਕਾਂ ਪਹਾੜੀ ਹਨ, ਇਸ ਲਈ ਸਫ਼ਰ ਦੌਰਾਨ ਧਿਆਨ ਰੱਖੋ।",
+    "ਮੈਕਲੋਡ ਗੰਜ ਸਟੇਸ਼ਨ ਦੇ ਨੇੜੇ ਭੀੜ ਜ਼ਿਆਦਾ ਹੁੰਦੀ ਹੈ, ਸਵੇਰੇ ਜਲਦੀ ਘੁੰਮਣ ਨਿਕਲੋ।",
+    "ਸਥਾਨਕ taxi ਦੇ ਕਿਰਾਏ ਪਹਿਲਾਂ ਹੀ ਤੈਅ ਕਰ ਲਓ।",
+    "ਤਿੱਬਤ ਮਿਊਜ਼ੀਅਮ ਅਤੇ ਦਲਾਈ ਲਾਮਾ ਮੰਦਰ ਵਿੱਚ ਸ਼ਿਸ਼ਟਾਚਾਰ ਦਾ ਪਾਲਣ ਕਰੋ।",
+    "ਭੋਜਨ ਅਤੇ ਰਿਹਾਇਸ਼ ਪਹਿਲਾਂ ਹੀ ਬੁੱਕ ਕਰ ਲਓ ਕਿਉਂਕਿ ਮਾਰਚ ਵਿੱਚ ਭੀੜ ਬਹੁਤ ਹੁੰਦੀ ਹੈ।"
+   ]
+  },
+  "days": [
+   {
+    "title": "ਧਰਮਸ਼ਾਲਾ ਪਹੁੰਚ ਅਤੇ ਮੈਕਲੋਡਗੰਜ ਦੀ ਸੈਰ",
+    "note": "ਅੱਜ ਦਾ ਦਿਨ ਬਹੁਤ ਰੁੱਝਿਆ ਹੋਇਆ ਹੈ, ਇਸ ਲਈ ਆਰਾਮ ਕਰਨ ਲਈ ਹੋਟਲ ਵਾਪਸ ਆ ਜਾਓ। ਰਾਤ ਨੂੰ ਚੰਗੀ ਨੀਂਦ ਲਓ ਤਾਂ ਜੋ ਕੱਲ੍ਹ ਦੀ ਸੈਰ ਲਈ ਤਾਜ਼ਗੀ ਬਣੀ ਰਹੇ।",
+    "cost": "ਲਗਭਗ 5000 ₹ ਤੋਂ 7000 ₹ ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "11:30 AM",
+      "start": 690,
+      "dur": 45,
+      "leg": null,
+      "en": "Radisson Blu Resort Dharamshala",
+      "name": "ਰਾਡੀਸਨ ਬਲੂ ਰਿਜ਼ੌਰਟ ਧਰਮਸ਼ਾਲਾ (Radisson Blu Resort Dharamshala)",
+      "activity": "ਅੰਮ੍ਰਿਤਸਰ ਤੋਂ ਲਗਭਗ 200 ਕਿਲੋਮੀਟਰ ਦਾ ਸਫ਼ਰ ਤੈਅ ਕਰਕੇ ਇੱਥੇ ਪਹੁੰਚੋ। ਆਪਣੇ ਕਮਰੇ ਵਿੱਚ ਚੈੱਕ-ਇਨ ਕਰੋ ਅਤੇ ਪਹਾੜਾਂ ਦੇ ਸੁੰਦਰ ਨਜ਼ਾਰਿਆਂ ਦਾ ਆਨੰਦ ਲਓ। ਇਹ ਹੋਟਲ ਆਪਣੇ ਸ਼ਾਨਦਾਰ ਕਮਰਿਆਂ, ਬਾਲਕਨੀ ਅਤੇ ਸਪਾ ਲਈ ਬਹੁਤ ਮਸ਼ਹੂਰ ਹੈ, ਜੋ ਦਿਨ ਭਰ ਦੇ ਸਫ਼ਰ ਤੋਂ ਬਾਅਦ ਆਰਾਮ ਕਰਨ ਲਈ ਸਭ ਤੋਂ ਵਧੀਆ ਜਗ੍ਹਾ ਹੈ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਚੈੱਕ-ਇਨ ਕਰਨ ਵੇਲੇ ਆਪਣੇ ਆਈਡੀ ਪਰੂਫ ਜ਼ਰੂਰ ਨਾਲ ਰੱਖੋ।",
+      "rating": 4.8,
+      "ratingCount": 1897,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Skol Culture Cafe",
+      "name": "ਸਕੋਲ ਕਲਚਰ ਕੈਫੇ (Skol Culture Cafe)",
+      "activity": "ਹੋਟਲ ਤੋਂ 4 ਕਿਲੋਮੀਟਰ ਦੂਰ ਇਸ ਵਧੀਆ ਕੈਫੇ ਵਿੱਚ ਜਾਓ। ਇੱਥੇ ਬੈਠ ਕੇ ਖਾਣਾ ਖਾਵੋ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਦੇ ਮਾਹੌਲ ਦਾ ਆਨੰਦ ਲਓ। ਇਸਦੀ ਰੇਟਿੰਗ ਬਹੁਤ ਵਧੀਆ ਹੈ ਅਤੇ ਇਹ ਜਗ੍ਹਾ ਸਥਾਨਕ ਲੋਕਾਂ ਵਿੱਚ ਕਾਫ਼ੀ ਪਸੰਦ ਕੀਤੀ ਜਾਂਦੀ ਹੈ, ਜਿੱਥੇ ਤੁਸੀਂ ਆਰਾਮ ਨਾਲ ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ ਖਾ ਸਕਦੇ ਹੋ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 4.0 ਕਿਲੋਮੀਟਰ, ਲਗਭਗ 15 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ।",
+      "dish": "ਪਨੀਰ ਬਟਰ ਮਸਾਲਾ (veg), ਚਿਕਨ ਕਰੀ (non-veg)",
+      "price": "₹400",
+      "fee": "",
+      "tip": "ਦੁਪਹਿਰ ਦੇ ਖਾਣੇ ਲਈ ਇੱਥੇ ਜਲਦੀ ਪਹੁੰਚੋ ਤਾਂ ਜੋ ਵਧੀਆ ਸੀਟ ਮਿਲ ਸਕੇ।",
+      "rating": 4.9,
+      "ratingCount": 618,
+      "hr": "9 AM–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:40 PM",
+      "start": 820,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Dalai Lama Temple, Tsuglagkhang Complex",
+      "name": "ਦਲਾਈ ਲਾਮਾ ਮੰਦਰ, ਤਸੁਗਲਾਗਖਾਂਗ ਕੰਪਲੈਕਸ (Dalai Lama Temple, Tsuglagkhang Complex)",
+      "activity": "ਇਸ ਪਵਿੱਤਰ ਤੀਰਥ ਸਥਾਨ 'ਤੇ ਜਾਓ ਜਿੱਥੇ ਦਲਾਈ ਲਾਮਾ ਦਾ ਮੰਦਰ, ਮੱਠ, ਸਤੂਪ, ਮਿਊਜ਼ੀਅਮ ਅਤੇ ਲਾਇਬ੍ਰੇਰੀ ਮੌਜੂਦ ਹੈ। ਇਹ ਜਗ੍ਹਾ ਅਧਿਆਤਮਿਕ ਸ਼ਾਂਤੀ ਅਤੇ ਤਿੱਬਤੀ ਸੱਭਿਆਚਾਰ ਨੂੰ ਨੇੜਿਓਂ ਜਾਣਨ ਦਾ ਇੱਕ ਵਧੀਆ ਮੌਕਾ ਹੈ, ਜੋ ਤੁਹਾਡੀ ਯਾਤਰਾ ਦਾ ਇੱਕ ਯਾਦਗਾਰ ਹਿੱਸਾ ਬਣ ਜਾਵੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 0.5 ਕਿਲੋਮੀਟਰ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਲਗਭਗ ₹100",
+      "tip": "ਮੰਦਰ ਦੇ ਅੰਦਰ ਸ਼ਾਂਤੀ ਬਣਾਈ ਰੱਖੋ ਅਤੇ ਸਹੀ ਕੱਪੜੇ ਪਹਿਨ ਕੇ ਜਾਓ।",
+      "rating": 4.7,
+      "ratingCount": 7390,
+      "hr": "5 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:05 PM",
+      "start": 905,
+      "dur": 60,
+      "leg": {
+       "km": 7.5,
+       "min": 25
+      },
+      "en": "Norbulingka Institute",
+      "name": "ਨੋਰਬੁਲਿੰਕਾ ਇੰਸਟੀਚਿਊਟ (Norbulingka Institute)",
+      "activity": "ਇਹ ਤਿੱਬਤੀ ਸੱਭਿਆਚਾਰਕ ਕੇਂਦਰ ਰਵਾਇਤੀ ਕਲਾਵਾਂ, ਵਰਕਸ਼ਾਪਾਂ ਅਤੇ ਇੱਕ ਦੁਕਾਨ ਪੇਸ਼ ਕਰਦਾ ਹੈ ਜਿੱਥੇ ਤੁਸੀਂ ਹੱਥੀਂ ਬਣੀਆਂ ਚੀਜ਼ਾਂ ਦੇਖ ਸਕਦੇ ਹੋ। ਇੱਥੇ ਸਮਾਂ ਬਿਤਾਉਣਾ ਤਿੱਬਤੀ ਵਿਰਾਸਤ ਅਤੇ ਕਲਾਕ੍ਰਿਤੀਆਂ ਬਾਰੇ ਡੂੰਘੀ ਜਾਣਕਾਰੀ ਦਿੰਦਾ ਹੈ, ਜੋ ਸੱਭਿਆਚਾਰ ਪ੍ਰੇਮੀਆਂ ਲਈ ਬਹੁਤ ਖਾਸ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 7.5 ਕਿਲੋਮੀਟਰ, ਲਗਭਗ 25 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਇੱਥੇ ਮਿਲਣ ਵਾਲੀ ਰਵਾਇਤੀ ਕਲਾਕ੍ਰਿਤੀ ਦੀ ਦੁਕਾਨ ਤੋਂ ਕੁਝ ਯਾਦਗਾਰ ਜ਼ਰੂਰ ਖਰੀਦੋ।",
+      "rating": 4.7,
+      "ratingCount": 6397,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:20 PM",
+      "start": 980,
+      "dur": 60,
+      "leg": {
+       "km": 5.5,
+       "min": 15
+      },
+      "en": "State War Memorial",
+      "name": "ਸਟੇਟ ਵਾਰ ਮੈਮੋਰੀਅਲ (State War Memorial)",
+      "activity": "ਇਸ ਯੁੱਧ ਸਮਾਰਕ 'ਤੇ ਜਾਓ ਜੋ ਉੱਚੇ ਦਰੱਖਤਾਂ ਅਤੇ ਬਾਗਾਂ ਦੇ ਵਿਚਕਾਰ ਸਥਿਤ ਹੈ। ਇੱਥੇ ਦੇਸ਼ ਦੇ ਸ਼ਹੀਦ ਸੈਨਿਕਾਂ ਦੇ ਨਾਮ ਲਿਖੇ ਹੋਏ ਹਨ ਜੋ ਉਨ੍ਹਾਂ ਦੀ ਕੁਰਬਾਨੀ ਨੂੰ ਦਰਸਾਉਂਦੇ ਹਨ। ਕੁਦਰਤੀ ਮਾਹੌਲ ਵਿੱਚ ਇਹ ਜਗ੍ਹਾ ਸ਼ਾਂਤੀ ਅਤੇ ਸਤਿਕਾਰ ਦਾ ਅਹਿਸਾਸ ਕਰਵਾਉਂਦੀ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 5.5 ਕਿਲੋਮੀਟਰ, ਲਗਭਗ 15 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਸ਼ਹੀਦਾਂ ਨੂੰ ਸ਼ਰਧਾਂਜਲੀ ਦੇਣ ਲਈ ਇੱਥੇ ਕੁਝ ਸਮਾਂ ਚੁੱਪਚਾਪ ਬਿਤਾਓ।",
+      "rating": 4.5,
+      "ratingCount": 10446,
+      "hr": "8 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 60,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "The Sky Himalaya",
+      "name": "ਦ ਸਕਾਈ ਹਿਮਾਲਿਆ (The Sky Himalaya)",
+      "activity": "ਇਸ ਆਕਰਸ਼ਣ 'ਤੇ ਜਾਓ ਜਿੱਥੇ ਤੁਸੀਂ ਪਹਾੜਾਂ ਦੇ ਸ਼ਾਨਦਾਰ ਨਜ਼ਾਰਿਆਂ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ। ਇਸਦੀ ਰੇਟਿੰਗ ਬਹੁਤ ਉੱਚੀ ਹੈ ਅਤੇ ਇੱਥੇ ਬਿਤਾਇਆ ਸਮਾਂ ਤੁਹਾਨੂੰ ਕੁਦਰਤ ਦੀ ਸੁੰਦਰਤਾ ਦਾ ਅਹਿਸਾਸ ਕਰਵਾਏਗਾ। ਇਹ ਸ਼ਾਮ ਦੀ ਸੈਰ ਲਈ ਇੱਕ ਵਧੀਆ ਥਾਂ ਹੈ ਜਿੱਥੇ ਤੁਸੀਂ ਤਾਜ਼ੀ ਹਵਾ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.5 ਕਿਲੋਮੀਟਰ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਸ਼ਾਮ ਵੇਲੇ ਇੱਥੇ ਸੂਰਜ ਡੁੱਬਣ ਦਾ ਨਜ਼ਾਰਾ ਬਹੁਤ ਸੁੰਦਰ ਹੁੰਦਾ ਹੈ, ਕੈਮਰਾ ਨਾਲ ਰੱਖਣਾ ਨਾ ਭੁੱਲੋ।",
+      "rating": 4.9,
+      "ratingCount": 150,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Monu Punjabi Dhaba Mcleodganj",
+      "name": "ਮੋਨੂ ਪੰਜਾਬੀ ਢਾਬਾ ਮੈਕਲੋਡਗੰਜ (Monu Punjabi Dhaba Mcleodganj)",
+      "activity": "ਸ਼ਾਮ 7:10 ਵਜੇ ਇਸ ਪੰਜਾਬੀ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਰਾਤ ਦਾ ਖਾਣਾ ਖਾਓ। ਇਹ ਜਗ੍ਹਾ ਆਪਣੇ ਸੁਆਦੀ ਪੰਜਾਬੀ ਖਾਣੇ ਲਈ ਜਾਣੀ ਜਾਂਦੀ ਹੈ ਅਤੇ ਇੱਥੋਂ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਨਿੱਘਾ ਹੈ। ਦਿਨ ਭਰ ਦੀ ਸੈਰ ਤੋਂ ਬਾਅਦ ਇੱਥੇ ਪਰਿਵਾਰ ਨਾਲ ਬੈਠ ਕੇ ਖਾਣਾ ਖਾਣਾ ਇੱਕ ਵਧੀਆ ਤਜਰਬਾ ਹੋਵੇਗਾ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.5 ਕਿਲੋਮੀਟਰ, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ।",
+      "dish": "ਸਰ੍ਹੋਂ ਦਾ ਸਾਗ ਅਤੇ ਮੱਕੀ ਦੀ ਰੋਟੀ (veg), ਦਾਲ ਮੱਖਣੀ (veg)",
+      "price": "₹500",
+      "fee": "",
+      "tip": "ਰਾਤ ਦੇ ਖਾਣੇ ਲਈ ਇੱਥੇ ਭੀੜ ਹੋ ਸਕਦੀ ਹੈ, ਇਸ ਲਈ ਸਮੇਂ ਸਿਰ ਪਹੁੰਚੋ।",
+      "rating": 4.8,
+      "ratingCount": 718,
+      "hr": "9 AM–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "ਮੈਕਲੋਡ ਗੰਜ ਦੀਆਂ ਥਾਵਾਂ ਅਤੇ ਵਾਪਸੀ",
+    "note": "ਅੱਜ ਤੁਸੀਂ ਮੈਕਲੋਡ ਗੰਜ ਦੀਆਂ ਖੂਬਸੂਰਤ ਥਾਵਾਂ ਦੇਖੀਆਂ। ਵਾਪਸੀ ਦੀ ਯਾਤਰਾ ਆਰਾਮਦਾਇਕ ਰਹੇਗੀ, ਕਿਰਪਾ ਕਰਕੇ ਆਪਣਾ ਸਮਾਨ ਸੰਭਾਲ ਕੇ ਰੱਖੋ।",
+    "cost": "ਲਗਭਗ ₹1500 ਪ੍ਰਤੀ ਵਿਅਕਤੀ",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:15 AM",
+      "start": 495,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Madras Café McLeod Ganj",
+      "name": "ਮਦਰਾਸ ਕੈਫੇ ਮੈਕਲੋਡ ਗੰਜ (Madras Café McLeod Ganj)",
+      "activity": "ਇਸ ਦੱਖਣੀ ਭਾਰਤੀ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਸਵੇਰ ਦਾ ਨਾਸ਼ਤਾ ਕਰੋ ਜਿੱਥੇ ਤੁਸੀਂ ਤਾਜ਼ੇ ਡੋਸੇ ਅਤੇ ਇਡਲੀ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ। ਇਹ ਜਗ੍ਹਾ ਸਥਾਨਕ ਲੋਕਾਂ ਅਤੇ ਸੈਲਾਨੀਆਂ ਵਿੱਚ ਬਹੁਤ ਮਸ਼ਹੂਰ ਹੈ, ਅਤੇ ਇੱਥੋਂ ਦਾ ਮਾਹੌਲ ਬਹੁਤ ਸ਼ਾਂਤ ਅਤੇ ਪਿਆਰਾ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 5.0 km, ਲਗਭਗ 15 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹55 ਹੈ।",
+      "dish": "ਮਸਾਲਾ ਡੋਸਾ (Veg), ਫਿਲਟਰ ਕੌਫੀ (Veg)",
+      "price": "ਲਗਭਗ ₹250",
+      "fee": "",
+      "tip": "ਸਵੇਰ ਦੀ ਭੀੜ ਤੋਂ ਬਚਣ ਲਈ ਥੋੜ੍ਹਾ ਜਲਦੀ ਪਹੁੰਚੋ ਅਤੇ ਤਾਜ਼ਾ ਭੋਜਨ ਦਾ ਆਨੰਦ ਲਓ।",
+      "rating": 4.8,
+      "ratingCount": 644,
+      "hr": "7 AM–11:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:25 AM",
+      "start": 565,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Dharamshala Skyway - McLeod Ganj Station",
+      "name": "ਧਰਮਸ਼ਾਲਾ ਸਕਾਈਵੇ - ਮੈਕਲੋਡ ਗੰਜ ਸਟੇਸ਼ਨ (Dharamshala Skyway - McLeod Ganj Station)",
+      "activity": "ਇਸ ਸੁੰਦਰ ਟੂਰੀਸਟ ਆਕਰਸ਼ਣ 'ਤੇ ਜਾਓ ਜਿੱਥੇ ਤੁਸੀਂ ਪਹਾੜਾਂ ਦੇ ਸ਼ਾਨਦਾਰ ਨਜ਼ਾਰਿਆਂ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ। ਇਹ ਜਗ੍ਹਾ ਫੋਟੋਗ੍ਰਾਫੀ ਲਈ ਬਹੁਤ ਵਧੀਆ ਹੈ ਅਤੇ ਇੱਥੋਂ ਦੀ ਸ਼ਾਂਤੀ ਮਨ ਨੂੰ ਮੋਹ ਲੈਂਦੀ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 0.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹5 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰੋ ਗੇਟ 'ਤੇ।",
+      "tip": "ਸੂਰਜ ਚੜ੍ਹਨ ਅਤੇ ਡੁੱਬਣ ਦੇ ਸਮੇਂ ਦੇ ਨਜ਼ਾਰਿਆਂ ਦਾ ਆਨੰਦ ਲੈਣ ਲਈ ਇੱਥੇ ਜ਼ਰੂਰ ਰੁਕੋ।",
+      "rating": 4.7,
+      "ratingCount": 3198,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:35 AM",
+      "start": 635,
+      "dur": 60,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "Bhagsu Nag Temple",
+      "name": "ਭਗਸੂ ਨਾਗ ਮੰਦਰ (Bhagsu Nag Temple)",
+      "activity": "ਇਸ ਪ੍ਰਾਚੀਨ ਹਿੰਦੂ ਮੰਦਰ ਦੇ ਦਰਸ਼ਨ ਕਰੋ ਜੋ ਇੱਕ ਸ਼ਾਂਤ ਮਾਹੌਲ ਵਿੱਚ ਸਥਿਤ ਹੈ। ਇੱਥੇ ਇੱਕ ਪਵਿੱਤਰ ਤਲਾਬ ਹੈ ਅਤੇ ਆਲੇ-ਦੁਆਲੇ ਸੁੰਦਰ ਟ੍ਰੇਲਾਂ ਹਨ ਜੋ ਝਰਨੇ ਵੱਲ ਜਾਂਦੀਆਂ ਹਨ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹20 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਮੁਕਤ ਹੈ।",
+      "tip": "ਮੰਦਰ ਦੇ ਆਲੇ-ਦੁਆਲੇ ਸ਼ਾਂਤੀ ਨਾਲ ਘੁੰਮੋ ਅਤੇ ਝਰਨੇ ਵੱਲ ਜਾਣ ਵਾਲੇ ਰਸਤੇ ਦਾ ਆਨੰਦ ਲਓ।",
+      "rating": 4.5,
+      "ratingCount": 10940,
+      "hr": "5 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:45 AM",
+      "start": 705,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "C.N.I Church of St. John in the Wilderness",
+      "name": "ਸੀ.ਐਨ.ਆਈ ਚਰਚ ਆਫ਼ ਸੇਂਟ ਜੌਨ ਇਨ ਦ ਵਿਲਡਰਨੈੱਸ (C.N.I Church of St. John in the Wilderness)",
+      "activity": "ਇਸ 18ਵੀਂ ਸਦੀ ਦੇ ਚਰਚ ਨੂੰ ਦੇਖੋ ਜਿਸਦਾ ਡਿਜ਼ਾਈਨ ਨਿਓ-ਗੋਥਿਕ ਇੱਟਾਂ ਵਾਲਾ ਹੈ। ਇੱਥੇ ਸੁੰਦਰ ਰੰਗੀਨ ਸ਼ੀਸ਼ੇ ਦੀਆਂ ਖਿੜਕੀਆਂ ਅਤੇ ਇੱਕ ਵਾਈਸਰਾਏ ਦੀ ਕਬਰ ਹੈ ਜੋ ਇਤਿਹਾਸ ਪ੍ਰੇਮੀਆਂ ਲਈ ਬਹੁਤ ਖਾਸ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹25 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਮੁਕਤ ਹੈ।",
+      "tip": "ਚਰਚ ਦੇ ਅੰਦਰ ਦੀ ਸ਼ਾਂਤੀ ਮਹਿਸੂਸ ਕਰੋ ਅਤੇ ਇਤਿਹਾਸਕ ਬਣਤਰ ਦੀ ਪ੍ਰਸ਼ੰਸਾ ਕਰੋ।",
+      "rating": 4.4,
+      "ratingCount": 7502,
+      "hr": "9 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:55 PM",
+      "start": 775,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Jimmy’s Himalayan Kitchen",
+      "name": "ਜਿੰਮੀਜ਼ ਹਿਮਾਲੀਅਨ ਕਿਚਨ (Jimmy’s Himalayan Kitchen)",
+      "activity": "ਇਸ ਪੈਨ-ਏਸ਼ੀਅਨ ਰੈਸਟੋਰੈਂਟ ਵਿੱਚ ਦੁਪਹਿਰ ਦਾ ਖਾਣਾ ਖਾਓ ਜਿੱਥੇ ਤੁਸੀਂ ਮੋਮੋਜ਼ ਅਤੇ ਥੁਕਪਾ ਵਰਗੀਆਂ ਸੁਆਦੀ ਡਿਸ਼ਾਂ ਦਾ ਆਨੰਦ ਲੈ ਸਕਦੇ ਹੋ। ਇਹ ਜਗ੍ਹਾ ਸਥਾਨਕ ਅਤੇ ਅੰਤਰਰਾਸ਼ਟਰੀ ਸੈਲਾਨੀਆਂ ਵਿੱਚ ਬਹੁਤ ਪ੍ਰਸਿੱਧ ਹੈ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 1.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹10 ਹੈ।",
+      "dish": "ਥੁਕਪਾ (Veg), ਮੋਮੋਜ਼ (Veg)",
+      "price": "ਲਗਭਗ ₹400",
+      "fee": "",
+      "tip": "ਦੁਪਹਿਰ ਦੀ ਗਰਮੀ ਵਿੱਚ ਤਾਜ਼ਾ ਖਾਣਾ ਖਾਣ ਲਈ ਇੱਥੇ ਆਉਣਾ ਵਧੀਆ ਰਹੇਗਾ।",
+      "rating": 4.7,
+      "ratingCount": 1145,
+      "hr": "10:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:05 PM",
+      "start": 845,
+      "dur": 80,
+      "leg": {
+       "km": 2.0,
+       "min": 10
+      },
+      "en": "The Tibet Museum",
+      "name": "ਦ ਤਿੱਬਤ ਮਿਊਜ਼ੀਅਮ (The Tibet Museum)",
+      "activity": "ਇਸ ਇਤਿਹਾਸਕ ਮਿਊਜ਼ੀਅਮ ਵਿੱਚ ਤਿੱਬਤ ਦੇ ਸੱਭਿਆਚਾਰ ਅਤੇ ਇਤਿਹਾਸ ਬਾਰੇ ਫੋਟੋਆਂ ਅਤੇ ਵੀਡੀਓਜ਼ ਦੇਖੋ। ਇਹ ਇੱਕ ਆਰਾਮਦਾਇਕ ਜਗ੍ਹਾ ਹੈ ਜਿੱਥੇ ਤੁਸੀਂ ਤਿੱਬਤੀ ਜੀਵਨ ਸ਼ੈਲੀ ਬਾਰੇ ਬਹੁਤ ਕੁਝ ਸਿੱਖ ਸਕਦੇ ਹੋ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 2.0 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹20 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "ਚੈੱਕ ਕਰੋ ਗੇਟ 'ਤੇ।",
+      "tip": "ਮਿਊਜ਼ੀਅਮ ਦੇ ਅੰਦਰ ਸ਼ਾਂਤੀ ਬਣਾਈ ਰੱਖੋ ਅਤੇ ਪ੍ਰਦਰਸ਼ਨੀਆਂ ਨੂੰ ਧਿਆਨ ਨਾਲ ਦੇਖੋ।",
+      "rating": 4.7,
+      "ratingCount": 1161,
+      "hr": "9 AM–1 PM, 2–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:30 PM",
+      "start": 990,
+      "dur": 30,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Radisson Blu Resort Dharamshala",
+      "name": "ਰੈਡੀਸਨ ਬਲੂ ਰਿਜ਼ੋਰਟ ਧਰਮਸ਼ਾਲਾ (Radisson Blu Resort Dharamshala)",
+      "activity": "ਚੈੱਕ ਆਊਟ ਕਰੋ ਅਤੇ ਘਰ ਵਾਪਸੀ ਲਈ ਯਾਤਰਾ ਸ਼ੁਰੂ ਕਰੋ। ਪਿਛਲੇ ਦੋ ਦਿਨਾਂ ਦੀਆਂ ਯਾਦਾਂ ਨੂੰ ਤਾਜ਼ਾ ਕਰਦੇ ਹੋਏ ਆਰਾਮ ਨਾਲ ਵਾਪਸ ਜਾਓ।",
+      "travel": "ਪਿਛਲੇ ਸਟਾਪ ਤੋਂ 3.5 km, ਲਗਭਗ 10 ਮਿੰਟ ਟੈਕਸੀ ਜਾਂ ਆਟੋ ਰਾਹੀਂ। ਕਿਰਾਇਆ ਲਗਭਗ ₹35 ਹੈ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ਸਫ਼ਰ ਸ਼ੁਰੂ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਆਪਣਾ ਸਮਾਨ ਚੰਗੀ ਤਰ੍ਹਾਂ ਚੈੱਕ ਕਰ ਲਓ।",
+      "rating": 4.8,
+      "ratingCount": 1897,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 22,
+     "lo": 14,
+     "mm": 0
+    },
+    {
+     "hi": 17,
+     "lo": 8,
+     "mm": 13.5
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Radisson Blu Resort Dharamshala",
+    "rating": 4.8,
+    "ratingCount": 1897,
+    "address": "Village, Kandi PO, Khanyara, Kand, Himachal Pradesh 176215, India",
+    "phone": "+91 189 235 0350",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-blu-resort-dharamshala?cid=a:se+b:gmb+c:apac+i:local+e:rdb+d:ind+h:INHPHIMDHA",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgCSZjkBti2rLBpd4H_JWXWE9gBY60qYMMJ97oigoL6adRho5SfPvOqdTYLWlsfihVyo8u3e1iH2K_xcH0TlVG_UxEg1kFUHcPlIBiumeAXW-2wLKc0XP-sxkOG1x3av9Mp1ZDzyGpejrk",
+    "type": "Hotel"
+   },
+   {
+    "title": "Best Western Plus Revanta MacLeod Dharamshala",
+    "rating": 4.8,
+    "ratingCount": 1248,
+    "address": "Satobari Hills, near Dal Lake, Upper, McLeod Ganj, Dharamshala, Dhial, Himachal Pradesh 176216, India",
+    "phone": "+91 80914 02800",
+    "website": "https://bestwesternplusrevanta.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgbFef3OfdUAp1BGTCYrJem6gfyhGGskOxEt3NCLGp8nidX7Y2W8H0NSxhci4j3nFDpPulzpfxpNkKQDZTTEHhGjZa6fqaVY3FId7TlMVHxYttr-lvNKXLFWMH1KhDxmsc6kkF0",
+    "type": "Hotel"
+   },
+   {
+    "title": "Indulge Mcleodganj PACK",
+    "rating": 4.8,
+    "ratingCount": 603,
+    "address": "Jogiwara Rd, near The Chocolate Log, opposite Tibetan Nunnery, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India",
+    "phone": "+91 11 4119 4494",
+    "website": "https://packstays.com/property/indulge-mcleodganj",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg8tI4cJaJsTaW4ser8AZPHdq8de46I_86N4mZ3SYyOR89ouLb37bma3f2bLT-wazjDCRueirx4T1u0eL4Sg62fYK3ArFan2k-Z-uOL8yID4jV_2Gc56gH2CkuXJsMD1d35VHq4B5l6Wm6f",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Atman, Dharamshala",
+    "rating": 4.7,
+    "ratingCount": 561,
+    "address": "Atman Boutique Resort, Vill. Kandi, Khanyara Rd, Dharamshala, Himachal Pradesh 176218, India",
+    "phone": "+91 95550 88000",
+    "website": "https://www.leisurehotels.co.in/atman-hotel-in-dharamshala/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wgx6fVKgzBCeE5oZ4d8dT8i_qdwoVNv3aXBk3a0cyQW7G19WKG0DwvJqCQ1DCaChWu9uZMazT95zirqJ2HjYyz_fl7XFDR4oQHu-rkqI-9FxExsvObOkyFzAop-9Op98PIySYc3Tg",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "The Belvedere Himalayan Retreat, Mcleodganj",
+    "rating": 4.8,
+    "ratingCount": 338,
+    "address": "1, McLeodganj Rd, McLeod Ganj, Dharamshala, Himachal Pradesh 176215, India",
+    "phone": "+91 95550 88000",
+    "website": "https://www.leisurehotels.co.in/mcleodganj/belvedere-himalayan-retreat/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiDrxWs8VB3wtXibAzZe53pkidPFLZTJ8aQBBpBdptxV6B_1LBt0Ty2snx1ph2BiKg72_DTEWkNag2VnPbvVqu48rRtPhhP_iYPeef8slea9jzr2bSu6IC3Glp7BvYX9fHnZgsR",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Amritsar to Dharamsala - Multiple Options To Reach By ...",
+    "https://www.makemytrip.com/routeplanner/amritsar-dharamsala.html"
+   ],
+   [
+    "Amritsar to Dharamsala -> Distance, Car, Road, Train, ...",
+    "https://www.holidify.com/places/dharamsala/how-to-reach/amritsar-to-dharamsala-1828.html"
+   ],
+   [
+    "Amritsar to Dharamshala Flights, Fares ...",
+    "https://www.makemytrip.com/flights/amritsar-dharamsala-cheap-airtickets.html"
+   ],
+   [
+    "Flight tickets from Amritsar (ATQ) to Dharamsala (DHM) ...",
+    "https://www.skyscanner.co.in/routes/atq/dhm/amritsar-to-dharamsala.html"
+   ],
+   [
+    "Amritsar to Dharamshala (Himachal Pradesh) Bus",
+    "https://www.redbus.in/bus-tickets/amritsar-to-dharamshala"
+   ],
+   [
+    "Amritsar to Dharamshala Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/amritsar-dharamshala_himachal_pradesh-bus-ticket-booking.html"
+   ],
+   [
+    "Top Bike On Rent in Hpbose Dharamshala",
+    "https://www.justdial.com/Dharamshala/Bike-On-Rent-in-Hpbose-Dharamshala/nct-10045668"
+   ],
+   [
+    "Dharamshala to North West Taxi Service - TaxiWale",
+    "https://taxiwale.com/dharamshala/outstation-taxi/north-west"
+   ],
+   [
+    "Best Time to Visit Dharamshala 2027: Month by Month",
+    "https://suzutravels.com/best-time-to-visit-dharamshala/?srsltid=AY6E9626IFubCwgduJHfVfiW2jWLUHmukOF2wCsXXLIVN6Djb0gwiTS4"
+   ],
+   [
+    "Festivals in Dharamshala, McLeodganj and Bir",
+    "https://onthehills.in/guides/festivals-and-annual-events-in-the-dhauladhar"
+   ],
+   [
+    "25+ Best Places to Visit in Dharamshala & McLeodganj ...",
+    "https://travelcoffee.in/blog/best-places-to-visit-in-dharamshala-mcleodganj"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Dharamsala (2026)",
+    "https://www.tripadvisor.in/Attractions-g319724-Activities-Dharamsala_Kangra_District_Himachal_Pradesh.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  },
+  "road_km": 200
+ }
+}

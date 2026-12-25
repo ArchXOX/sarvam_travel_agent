@@ -1,0 +1,517 @@
+{
+ "case": "Lucknow to Varanasi 2d Hindi",
+ "version": "v3.0",
+ "at": "2026-12-25T21:59:40",
+ "ok": true,
+ "seconds": 6.1,
+ "retries": 1,
+ "errors": [
+  "day:6_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops_written_pct": 100.0,
+  "stops_in_language_pct": 100.0,
+  "overview_in_language_pct": 93.9,
+  "repeated_sights": 0,
+  "cost_problems": 0,
+  "odd_flights": 0,
+  "unsupported_names": 0,
+  "unsupported_trains": 1,
+  "far_meals": 0,
+  "idle_gaps": 0,
+  "overlaps": 0,
+  "closed_visits": 0
+ },
+ "facts": "[[[\"Taj Ganges, Varanasi\", \"Nadesar Palace, Raja Bazar Rd, opp. Taksal Cinema hall, Nadesar, Chaukaghat, Varanasi, Uttar Pradesh 221002, India\", \"Grand hotel with refined rooms & suites, plus an outdoor pool, landscaped gardens & a formal eatery.\"], [\"Palace on Ganges- Varanasi\", \"infront of car parking, B-1/158 Assighat, Nagwa Rd, Assi Ghat, Varanasi, Uttar Pradesh 221005, India\", \"Laid-back hotel featuring an art gallery, a library & a rooftop restaurant, plus breakfast.\"], [\"Radisson Hotel Varanasi\", \"The Amayaa, Varanasi cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Modern hotel with free parking, Wi-Fi & breakfast, plus an outdoor pool, a gym & a spa.\"], [\"Pearl Courtyard\", \"D47/200 B, near Girja Ghar Chauraha, opposite NIDAN KENDRA, Godowliya, Luxa, Varanasi, Uttar Pradesh 221010, India\", \"Laid-back hotel in an 1800s building featuring genteel quarters, plus a restaurant & event space.\"], [\"Amritara Suryauday Haveli, Varanasi\", \"72W4+PQ9, B-4/25 Shivala Ghat Road Besides Shiv Mandir Nepali Kothi, Shivala Ghat, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"Elegant rooms, some with river views, in a venue offering a vegetarian restaurant.\"], [\"The Clarks\", \"The Mall Rd, Cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Warm rooms in a laid-back hotel with 3 restaurants, a bar & an outdoor pool, plus breakfast.\"], [\"Om Vilas Benares - Luxury Hotel Resort in Varanasi\", \"off Varanasi Ring Road, Christ Nagar, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"The Fern Residency Sarnath, Series by Marriott\", \"Plot No 15/121 Ashapur Chauraha, Pandeypur-Sarnath Rd, near state Bank of India Ashapur, Pandeypur, Sarnath, Varanasi, Uttar Pradesh 221007, India\", \"Unassuming rooms in a polished hotel featuring meeting & event facilities, plus a restaurant.\"], [\"Costa Riviera Hotel\", \"Subhkamna Complex, C21/4, Maldahiya Rd, Lohamandi, Chetganj, Varanasi, Uttar Pradesh 221002, India\", \"Chic quarters in a polished property offering breakfast & a rooftop pool, plus dining & a spa.\"], [\"Shiva Ganges View\", \"B-14/24, near Andhra Ashram, Mansarover Ghat, Varanasi, Uttar Pradesh 221001, India\", \"Laid-back suites with balconies in a hotel offering breakfast & a rooftop with river views.\"], [\"Hotel Temple On Ganges\", \"B1/152 A-2k, Assi Ghat Rd, Dumraon Colony, Varanasi, Uttar Pradesh 221005, India\", \"Warm rooms, some with river views, in a hotel with an international restaurant & free yoga lessons.\"], [\"HOTEL STAY BANARAS\", \"C-33/52-9A-1A, Chhittupur Rd, near Dalimms Sunbeam School, Sigra, Varanasi, Uttar Pradesh 221002, India\", \"Laid-back hotel featuring simple rooms & basic dorms, plus a terrace & breakfast.\"], [\"Hotel Surya, Kaiser Palace\", \"S. 20/51, A-5, The Mall Rd, Cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Refined hotel offering a cafe/bar, an outdoor pool & a restaurant, plus a spa & breakfast.\"], [\"Dwivedi Hotels Palace On Steps\", \"D21, Rana Mahal Ghat, 11, Bangali Tola Rd, near Dashashwamedh Ghat Road, Ghats of Varanasi, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"Basic rooms with views of the Ganges in a budget hotel offering casual dining & a rooftop lounge.\"], [\"Four Leaf Hotel - Sapphire Blue, Varanasi\", \"S-20/53, Buddha Vihar Colony, Four Leaf Hotel Sapphire Blue, Cantonment Rd, behind Madin Hotel, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Hotel Meraden Grand\", \"57, Patel Nagar, Nadesar, Varanasi cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Elegant rooms in an upmarket hotel offering free parking, several dining options & a rooftop bar.\"], [\"ARCADIA HOTEL VARANASI\", \"near roadways, Water Tank, S17/330 E, Maldahiya, Chetganj, Varanasi, Uttar Pradesh 221002, India\", \"Straightforward rooms in a casual hotel offering a restaurant & an art-filled lobby lounge.\"], [\"Rivatas By Ideal\", \"The Clarks, The Mall Rd, Cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Upscale rooms & suites in a chic property with 2 restaurants & a bar, plus an outdoor pool & a spa.\"], [\"Hotel Castillo\", \"D64/127-A-5, Chhittupura, Sigra, Varanasi, Uttar Pradesh 221002, India\", \"Understated rooms & suites in an informal hotel featuring a cafe & a restaurant, plus event space.\"], [\"Hotel Uday Palace Varanasi\", \"Rajendra Vihar Colony, Newada, Varanasi, Uttar Pradesh 221005, India\", \"Down-to-earth quarters in an unassuming hotel offering a restaurant, plus parking & Wi-Fi.\"], [\"Taj Nadesar Palace, Varanasi\", \"Raja Bazar Rd, opp. Taksal Cinema Hall, Nadesar, Chaukaghat, Varanasi, Uttar Pradesh 221002, India\", \"Genteel rooms & suites in an elegant hotel featuring river views, an upscale spa & a restaurant.\"], [\"Taj Ganges, Varanasi\", \"Nadesar Palace, Raja Bazar Rd, opp. Taksal Cinema hall, Nadesar, Chaukaghat, Varanasi, Uttar Pradesh 221002, India\", \"Grand hotel with refined rooms & suites, plus an outdoor pool, landscaped gardens & a formal eatery.\"], [\"Hotel Surya, Kaiser Palace\", \"S. 20/51, A-5, The Mall Rd, Cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Refined hotel offering a cafe/bar, an outdoor pool & a restaurant, plus a spa & breakfast.\"], [\"Hotel Temple On Ganges\", \"B1/152 A-2k, Assi Ghat Rd, Dumraon Colony, Varanasi, Uttar Pradesh 221005, India\", \"Warm rooms, some with river views, in a hotel with an international restaurant & free yoga lessons.\"], [\"Frosty Fern Hotel & Resort\", \"NH19, Bypass, near Daffi Toll Plaza, behind Banaras Hindu University, Ashokpuram Colony, Dafi, Varanasi, Uttar Pradesh 221011, India\", \"\"], [\"The Parampara\", \"Near, Ring Road, Lamhi, Varanasi, Har Ballabhpur, Uttar Pradesh 221007, India\", \"\"], [\"Four Leaf Hotel - Sapphire Blue, Varanasi\", \"S-20/53, Buddha Vihar Colony, Four Leaf Hotel Sapphire Blue, Cantonment Rd, behind Madin Hotel, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Costa Riviera Hotel\", \"Subhkamna Complex, C21/4, Maldahiya Rd, Lohamandi, Chetganj, Varanasi, Uttar Pradesh 221002, India\", \"Chic quarters in a polished property offering breakfast & a rooftop pool, plus dining & a spa.\"], [\"Pearl Courtyard\", \"D47/200 B, near Girja Ghar Chauraha, opposite NIDAN KENDRA, Godowliya, Luxa, Varanasi, Uttar Pradesh 221010, India\", \"Laid-back hotel in an 1800s building featuring genteel quarters, plus a restaurant & event space.\"], [\"Shri Nilayam Kutir\", \"Piyariya Pokhari, S12/19-4, Andhrapull, Teliyabag, Varanasi, Uttar Pradesh 221002, India\", \"Warmly decorated rooms in an unassuming hotel offering a restaurant, a rooftop eatery & breakfast.\"], [\"The Clarks\", \"The Mall Rd, Cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Warm rooms in a laid-back hotel with 3 restaurants, a bar & an outdoor pool, plus breakfast.\"], [\"ARCADIA HOTEL VARANASI\", \"near roadways, Water Tank, S17/330 E, Maldahiya, Chetganj, Varanasi, Uttar Pradesh 221002, India\", \"Straightforward rooms in a casual hotel offering a restaurant & an art-filled lobby lounge.\"], [\"ILLAM BY THE GHAT\", \"Inter College, Pandey Haveli Rd, near Bengali Tola, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"HOTEL STAY BANARAS\", \"C-33/52-9A-1A, Chhittupur Rd, near Dalimms Sunbeam School, Sigra, Varanasi, Uttar Pradesh 221002, India\", \"Laid-back hotel featuring simple rooms & basic dorms, plus a terrace & breakfast.\"], [\"The ganga view homestay\", \"Sastri Chowk, Ram nagar, Ramnagar, Varanasi, Uttar Pradesh 221008, India\", \"\"], [\"Harsh Palace\", \"93V9+C8J, Varanasi - Gorakhpur Hwy, Umaraha, Barai, Uttar Pradesh 221104, India\", \"\"], [\"Kashi Ganges Inn\", \"Azamgarh Rd, Chhota Lalpur, Pandeypur, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"The Ganges Residency\", \"Infront of Sunbeam Academy Samneghat, Bhagwanpur, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"Radisson Hotel Varanasi\", \"The Amayaa, Varanasi cantonment, Varanasi, Uttar Pradesh 221002, India\", \"Modern hotel with free parking, Wi-Fi & breakfast, plus an outdoor pool, a gym & a spa.\"], [\"Stay Inn's Heritage\", \"D24/31B, Dashashwamedh Ghat, Pandey Ghat, Rajendra Prasad Ghat, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Desi Mandapam Baati Chokha Restaurant\", \"Sankat Mochan Road, Durgakund Rd, near Kewaldham Petrol Pump, Tulsi Manas Mandir Colony, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"Moon Over Kashi - Rooftop & Riverview Restaurant\", \"Rana Mahal Ghat Palace, D21/11 Bangali Tola Road, On Steps, near Chausatti Temple, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Shyam Darbar\", \"D-59/35+35 A-P Chandra Tower Rathyatra Mahmoorganj Rd, Rathyatra Kamachha Rd, Mahmoorganj Rd, opposite Jalan Store, Mahmoorganj, Varanasi, Uttar Pradesh 221010, India\", \"\"], [\"Vanaura Restaurant\", \"SA-9/132-H.M, SUDDHIPUR, Shivpur, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"1916 Cafe & Restaurant\", \"police booth, 1916, inside hotel ganesha palace, opposite Girja Ghar Chauraha, Godowliya, Ramapura Luxa, Varanasi, Uttar Pradesh 221010, India\", \"Burgers, pasta & family-style classic recipes offered in a relaxed outpost inside a boutique hotel.\"], [\"Charcoal Fine Dining\", \"14, Sigra - Mahmoorganj Rd, Near Sarin Inn Hotel, Sigra, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Kriva ~ Cafe & Fine Dining\", \"B, 1/4, Assi - Lanka Rd, Anandbagh, Bhelupur, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"AURUM VARANASI\", \"4th Floor, Luxuria by moustache, D58/20D, Sigra, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"De Once More Cafe & Restaurant | Best Restaurant in Varanasi | Best Cafe in Varanasi |\", \"madhan Mohan, B30/2A-1C, Malviya marg, behind HDFC Bank, near cocassa boutique hotel, Near Ravidas Park, ganga baag colony, Dumraon Colony, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"D SIXTY FOUR benaras- best restaurant in Varanasi | best pure vegetarian restaurant in Varanasi | best fine dine restaurant\", \"D 64/29 gr-1 bank colony , near padmini hotel Mehmoorganj, Sigra, Varanasi, Uttar Pradesh 221010, India\", \"\"], [\"Kesariya Thal | Veg Thali In Varanasi | Best Veg Restaurant in Varanasi | Family Restaurant In Varanasi\", \"1st Floor, Of Hotel Vishwanath, B, 10/7, Sonarpura Road, Krim Kund, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Kesariya Thal\", \"D48, Berywala bhavan, 141-A, Luxa Rd, Godowliya, Sidhgiribagh, Varanasi, Uttar Pradesh 221010, India\", \"\"], [\"Roma's Cafe Diner\", \"24, 2nd, near Ravidas Gate, Lanka, Varanasi, Uttar Pradesh 221005, India\", \"Indian & Continental fast food & mains offered in a white exposed-brick space with city views.\"], [\"La Casa family restaurant\", \"D 3/75, Meer Ghat Dashashwemedh, Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"\"], [\"The River Table | Ganga View Restaurant\", \"Rudra Ganga Hotel, near BHU Trauma Centre Road, Samne Ghat, Ganga Bihar Colony, Lanka, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"Mom's Kitchen Varanasi\", \"above Peter England Showroom, Near Trimurti Hospital, Gilat Bazar, Chotta Chuppepur, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Annamaya Restaurant & Rooms\", \"Raja Katara, C K 39/74-76, Kashi Vishwnath Rd, near Kashi, Govindpura, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Aroma Restaurant\", \"S 17/331-3 Vijay Nagar Colony, Maldahiya, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Shree Shivay Thali Dining Varanasi\", \"GROUND FLOOR S-1/118-6-M-1P, Shivpur - Phulwaria Road, Central Jail Rd, opposite Shivpur, Chotta Chuppepur, Varanasi, Uttar Pradesh 221002, India\", \"Vegetarian courses are served in bronze bowls during the set thali meals at this warm Indian spot.\"], [\"Taamra Restaurant\", \"Rudraksh International Cooperation & Convention Centre, near Nagar Nigam Road, Chhittupura, Sigra, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"De Once More Cafe & Restaurant | Best Restaurant in Varanasi | Best Cafe in Varanasi |\", \"madhan Mohan, B30/2A-1C, Malviya marg, behind HDFC Bank, near cocassa boutique hotel, Near Ravidas Park, ganga baag colony, Dumraon Colony, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"1916 Cafe & Restaurant\", \"police booth, 1916, inside hotel ganesha palace, opposite Girja Ghar Chauraha, Godowliya, Ramapura Luxa, Varanasi, Uttar Pradesh 221010, India\", \"Burgers, pasta & family-style classic recipes offered in a relaxed outpost inside a boutique hotel.\"], [\"Roma's Cafe Diner\", \"24, 2nd, near Ravidas Gate, Lanka, Varanasi, Uttar Pradesh 221005, India\", \"Indian & Continental fast food & mains offered in a white exposed-brick space with city views.\"], [\"Aadha-Aadha Café\", \"D.20/15 Munshi Ghat, near, Dashashwamedh Ghat Rd, Varanasi, Uttar Pradesh 221001, India\", \"European & Indian fast food & breakfast options offered in a brightly colored rooftop space.\"], [\"Terracotta Cafe\", \"B1/146, Pushkar Talab Rd, Assi, Road, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"Jyoti Cafe\", \"Shop No.D 32 2, Dashashwamedh Ghat Road, munshi ghat galli, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Farzi Cafe, Varanasi\", \"3rd Floor, above Max Showroom, Laxmanpur, Shivpur, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Royal Cafe & Dining\", \"Shop no 11-14 2nd floor, IP SIGRA Shopping Mall, Guru Nanak Nagar Colony, Chetganj, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Bowl of Compassion ( Cafe )\", \"D.32/162, Devnathpura, Bengalitola, Uttar Pradesh 221001, India\", \"\"], [\"Niyati Cafe\", \"8255+7XP Manmandir, D 15/5, Dashashwamedh Ghat Rd, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Ashish Cafe\", \"B1/185, Assi Ghat Rd, near Assi, Police Chowki, Varanasi, Uttar Pradesh 221001, India\", \"Multicuisine dishes including Indian & European cuisine, served in a cafe close to the river.\"], [\"D SIXTY FOUR benaras- best restaurant in Varanasi | best pure vegetarian restaurant in Varanasi | best fine dine restaurant\", \"D 64/29 gr-1 bank colony , near padmini hotel Mehmoorganj, Sigra, Varanasi, Uttar Pradesh 221010, India\", \"\"], [\"Cafe 55\", \"520/53-55, Buddha Vihar Colony, 53-56, Cantonment, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Kerala Cafe Since 1962\", \"B20, 44, Bhelupur Rd, Bhelupur, Varanasi, Uttar Pradesh 221010, India\", \"Basic, unpretentious streetside cafe serving a standard menu of familiar Kerala cuisine.\"], [\"K A F U S A\", \"20, behind sigra, Kamla Nagar, Guru Nanak Nagar Colony, Chetganj, thana, Varanasi, Uttar Pradesh 221002, India\", \"\"], [\"Aum Cafe\", \"B1/201, Assi Rd, opp. Shri Ram Janki Math, Assi Ghat, Shivala, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"Assi ka Diljeet Cafe\", \"B1/156, haveli, near hotel, Assi ghat, Shivala, Varanasi, Uttar Pradesh 221005, India\", \"\"], [\"Cafe Green Mama | European Style Cafe & Restaurant\", \"D, 63/10 B-1, 4rth Floor, Sugar Star INN, 63, near GALAXY HOSPITAL, Mahmoorganj, Varanasi, Uttar Pradesh 221010, India\", \"\"], [\"Bunny Cafe Varanasi\", \"D24/29AS, Pandey Ghat, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Varanasi Cafe & Bakery Restaurant\", \"D-3/75, Meer Ghat, Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"\"], [\"Shri Kashi Vishwanath Temple\", \"Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"Landmark riverside temple to Shiva, known for its 18th-century gold-plated spire and sacred well.\"], [\"Assi Ghat Varanasi\", \"Shivala, Varanasi, Uttar Pradesh 221005, India\", \"Religious festivals, performances & yoga classes are held at this iconic riverfront gathering place.\"], [\"Chet Singh Ghat, (Varanasi)\", \"72V4+QW6, in front of Chet Singh fort, Ghats of Varanasi, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"18th-century fortress-style palace with a terrace overlooking the river & stairs to the water.\"], [\"Tulsi Ghat (Varanasi)\", \"Tulsi ghat B2, B 2/40, Assi Rd, Ghats of Varanasi, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Namo ghat\", \"Rajghat, Varanasi, Suzabad, Uttar Pradesh 221001, India\", \"\"], [\"Varanasi Beach\", \"8237+W8M, Katesar, Varanasi, Uttar Pradesh 221008, India\", \"\"], [\"Darbhanga Ghat\", \"near Ahilyabai Ghat, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"Imposing sandstone palace with towering Greek pillars & turrets, with a Shiva temple & a hotel.\"], [\"Chet Singh Fort\", \"72V4+MRC, Ghats of Varanasi, Ghasi Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Pancha Ganga Ghat\", \"7/111, Sonarpura Rd, Ghats of Varanasi, Bangali Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"Landmark ghat & religious site for spiritual bathing, prayer & holiday festival events.\"], [\"Dandi Ghat, (Varanasi)\", \"72W4+QVH, Hanuman Ghat Rd, Hanumaan Ghat, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Dr. Rajendra Prasad Ghat\", \"8256+332, Dashashwamedh Ghat Rd, near Observatory, Man mandir, Ghats of Varanasi, Bangali Tola, Varanasi, Dashashwamegh ghat, Uttar Pradesh 221001, India\", \"Riverside platform & stairs used for religious ceremonies & named for the first president of India.\"], [\"Bhonsale Ghat, (Varanasi)\", \"8278+4F7, Near Ganga Mahal Gate, Ghats of Varanasi, Ghasi Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"Palatial ghat made from stone in 1780 by the Bhosale family during the rule of the Maratha Empire.\"], [\"Manikarnika Ghat\", \"near Lalita Ghat, Ghats of Varanasi, Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"One of the city's oldest ghats, this iconic site is a storied spot for traditional Hindu cremations.\"], [\"Shivala Ghat, (Varanasi)\", \"Ghats of Varanasi, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Rani Laxmibai Janmasthali Varanasi\", \"72Q4+W7J, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Bharat Kala Bhavan Museum, (BHU Varanasi)\", \"Banaras Hindu University, Semi Circle Road No. 3 Opp Institute of Mgmt Studies, Varanasi, Uttar Pradesh 221005, India\", \"University museum focused on art & archeology, with sculptures, paintings, jewelry, textiles & more.\"], [\"Shri Satyanarayan Tulsi Manas Temple, (Varanasi)\", \"Durgakund, Anandbagh, Bhelupur, Varanasi, Uttar Pradesh 221005, India\", \"Stately Hindu temple with white marble construction, landscaped gardens & numerous engravings.\"], [\"Shri kashi Vishwanath Jyotirlinga, (Varanasi)\", \"40,41, CK 37, Bansphatak Rd, Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"\"], [\"Sarnath Varanasi Uttar Pradesh\", \"92JG+7MR, Mulgandh Kuti Vihar Path, Sarnath, Varanasi, Uttar Pradesh 221007, India\", \"\"], [\"Dashashwamedh Ghat\", \"Dashashwamedh Ghat Rd, Ghats of Varanasi, Godowlia, Varanasi, Uttar Pradesh 221001, India\", \"Bustling riverside steps down to the Ganges River, used for religious rituals daily.\"], [\"Shri Kashi Vishwanath Temple\", \"Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"Landmark riverside temple to Shiva, known for its 18th-century gold-plated spire and sacred well.\"], [\"Dashashwamedh Ghat\", \"Dashashwamedh Ghat Rd, Ghats of Varanasi, Godowlia, Varanasi, Uttar Pradesh 221001, India\", \"Bustling riverside steps down to the Ganges River, used for religious rituals daily.\"], [\"Assi Ghat Varanasi\", \"Shivala, Varanasi, Uttar Pradesh 221005, India\", \"Religious festivals, performances & yoga classes are held at this iconic riverfront gathering place.\"], [\"Tulsi Ghat (Varanasi)\", \"Tulsi ghat B2, B 2/40, Assi Rd, Ghats of Varanasi, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Archaeological Buddhist Remains of Sarnath, (Varanasi)\", \"92JF+8RR, Rishpattan Rd, Sarnath, Varanasi, Uttar Pradesh 221007, India\", \"\"], [\"Manikarnika Ghat\", \"near Lalita Ghat, Ghats of Varanasi, Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"One of the city's oldest ghats, this iconic site is a storied spot for traditional Hindu cremations.\"], [\"Rani Laxmibai Janmasthali Varanasi\", \"72Q4+W7J, Shivala, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Shri kashi Vishwanath Jyotirlinga, (Varanasi)\", \"40,41, CK 37, Bansphatak Rd, Lahori Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"\"], [\"Kashi Dham Museum\", \"BRAMHA GHAT, K. 20-124/125, Rajmandir, Ghasi Tola, Varanasi, Domari, Uttar Pradesh 221001, India\", \"\"], [\"Ramnagar Fort\", \"Varanasi Rd, Ram nagar, Ramnagar, Uttar Pradesh 221008, India\", \"Sandstone fort & royal residence with a museum that has vintage cars, costumes, an armory & more.\"], [\"Jantar Mantar, (Varanasi)\", \"Man Mandir Ghat, Dashashwamedh Ghat Rd, Observatory, Man mandir, Rajendra Prasad Ghat, Dashaswmedh, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Bharat Kala Bhavan Museum, (BHU Varanasi)\", \"Banaras Hindu University, Semi Circle Road No. 3 Opp Institute of Mgmt Studies, Varanasi, Uttar Pradesh 221005, India\", \"University museum focused on art & archeology, with sculptures, paintings, jewelry, textiles & more.\"], [\"Darbhanga Ghat\", \"near Ahilyabai Ghat, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"Imposing sandstone palace with towering Greek pillars & turrets, with a Shiva temple & a hotel.\"], [\"Sarnath Buddhist Temple, (Varanasi)\", \"92JG+8MW, Sarnath Sta Rd, Pandeypur, Sarnath, Varanasi, Uttar Pradesh 221007, India\", \"Expansive Buddhist temple complex with a museum, multiple shrines & an archaeological excavation.\"], [\"Sarnath Museum Varanasi\", \"Museum, 9918, Sarnath, Varanasi, Uttar Pradesh 221007, India\", \"Archeological museum with many artifacts excavated at Sarnath dating from the 3rd century BCE.\"], [\"Dhamek Stupa Sarnath, (Varanasi)\", \"Dhamekh Stupa, Sarnath, Varanasi, Uttar Pradesh 221007, India\", \"Circular stone 43m-tall Buddhist shrine with bird & script carvings, dating back to 500 CE.\"], [\"Scindia Ghat, (Varanasi)\", \"Dattatreya math, Sindhia ghat, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Virtual Experiential Museum, (Varanasi)\", \"8256+39M, Manmandir Ghat, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"\"], [\"Man Singh Observatory\", \"Man Mandir Ghat, Dashashwamedh Ghat Rd, Observatory, Man mandir, Bangali Tola, Varanasi, Uttar Pradesh 221001, India\", \"Historic 1700s observatory attached to a palace, offering views of the Ganges River from its roof.\"], [\"Ashoka Pillar\", \"92JF+H3X, Dharmapala Rd, Singhpur, Sarnath, Varanasi, Khajuhi, Uttar Pradesh 221007, India\", \"Glass enclosure containing sandstone remains of an ancient column built by Emperor Ashoka.\"]], [{\"searchParameters\": {\"q\": \"Lucknow to Varanasi train name number departure time duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Lucknow To Varanasi Trains | Book From 55 ...\", \"link\": \"https://www.makemytrip.com/railways/lucknow-varanasi-train-tickets.html\", \"displayedLink\": \"https://www.makemytrip.com › IRCTC Train Tickets\", \"snippet\": \"This includes trains like SHRAMJIVI EXP, which departs from Lucknow at 21:30 and reaches Varanasi by 02:25 in approximately 04:55hrs. Having this daily train ...\", \"rating\": 4.6, \"ratingCount\": 1960035, \"position\": 1}, {\"title\": \"LUCKNOW JN (LJN) to VARANASI JN (BSB) Trains\", \"link\": \"https://www.railyatri.in/lucknow-jn-to-varanasi-jn-trains\", \"displayedLink\": \"https://www.railyatri.in › lucknow-jn-to-varanasi-jn-trains\", \"snippet\": \"Lucknow Jn to Varanasi Jn train time. The Lucknow Jn to Varanasi Jn train takes between 4 Hours 0 Minutes to 9 Hours 45 Minutes. The traveller can select a ...\", \"rating\": 4.4, \"ratingCount\": 1293173, \"position\": 2}, {\"title\": \"Lucknow to Varanasi Trains - 32 Trains Ticket Price, Time ...\", \"link\": \"https://www.ixigo.com/by-train-rail/lucknow-to-varanasi-by-train\", \"displayedLink\": \"https://www.ixigo.com › by-train-rail › lucknow-to-var...\", \"snippet\": \"20402 LKO BSB SF EXP leaves Lucknow LKO at 18:00 and reaches Varanasi BSB at 22:40. The price of LKO BSB SF EXP ticket is 145 INR. The train operates on Mon, ...\", \"rating\": 4.8, \"ratingCount\": 3727192, \"position\": 3}, {\"title\": \"Lucknow to Varanasi Jn Trains\", \"link\": \"https://erail.in/trains-between-stations/lucknow-LKO/varanasi-jn-BSB\", \"displayedLink\": \"https://erail.in › trains-between-stations › lucknow-LKO\", \"snippet\": \"Lucknow to Varanasi Jn Trains · 12318AKAL TAKHAT EXP. M T W · 13152KOLKATA EXPRESS. Daily. 20:5117:10LKO. Lucknow · 12392SHRAMJIVI EXP. Daily. 21:30LKO. Lucknow.\", \"position\": 4}, {\"title\": \"Lucknow to Varanasi Trains - Book from 73 Trains\", \"link\": \"https://www.goibibo.com/trains/lucknow-to-varanasi-trains/\", \"displayedLink\": \"https://www.goibibo.com › Train Ticket Booking\", \"snippet\": \"The fastest train from Lucknow to Varanasi is Dbrg Rajdhani (20504). It departs from Lucknow at 18:50 and arrives at Varanasi at 22:50. It takes only 4h 0m to ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Lucknow to Varanasi Trains: Book from 32 ...\", \"link\": \"https://www.confirmtkt.com/trains/lucknow-to-varanasi-train-tickets\", \"displayedLink\": \"https://www.confirmtkt.com › trains › lucknow-to-varan...\", \"snippet\": \"14260 EKATMATA EXP departs Lucknow at 23:55 and reaches Varanasi at 05:45 Running days: Sat. How do I book Lucknow to Varanasi train tickets? Booking Lucknow to ...\", \"rating\": 4.9, \"ratingCount\": 1652707, \"position\": 6}, {\"title\": \"Lucknow to Varanasi Train — Timings, Ticket Price, ...\", \"link\": \"https://www.redbus.in/train-tickets/lucknow-to-varanasi-trains\", \"displayedLink\": \"https://www.redbus.in › Train Tickets\", \"snippet\": \"The fastest is JAT GHY SPL (04624) and the cheapest is 19305 (DADN KYQ EXP). Fares run from 200.0 to 2205.0. Lucknow to Varanasi Train Route Overview.\", \"position\": 7}, {\"title\": \"Lucknow to Varanasi Trains | Book From 20 Trains\", \"link\": \"https://www.easemytrip.com/railways/lucknow-to-varanasi-train-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › railways › lucknow-to-var...\", \"snippet\": \"Train Name (No.) · Time of Departure · Time of Arrival ; Bsb Intercity (24204) · 06:35 · 11:55 ; Begumpura Exp (12238) · 07:20 · 12:30 ; Ddn Bnrs Exp (15120) · 08:00 · 15: ...\", \"position\": 8}, {\"title\": \"04218⇒04218S/Lucknow - Varanasi Intercity SF Special ...\", \"link\": \"https://indiarailinfo.com/train/timetable/lucknow-varanasi-intercity-sf-special-04218s/20519/336/334\", \"displayedLink\": \"https://indiarailinfo.com › train › timetable › lucknow-v...\", \"snippet\": \"Lucknow - Varanasi Intercity SF Special (UnReserved)/04218S Train Time Table Departs @ 16:30 Arrives @ 21:50 Journey Time:5h 20m 10 halts halts India Rail ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Lucknow to Varanasi flight nearest airport duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Lucknow to Varanasi Flights, Fares @ ...\", \"link\": \"https://www.makemytrip.com/flights/lucknow-varanasi-cheap-airtickets.html\", \"displayedLink\": \"https://www.makemytrip.com › Flight Booking\", \"snippet\": \"Flights from Lucknow to Varanasi take approximately 4h 50m on non-stop services. IndiGo, Air India operate flights from Amausi Airport (LKO) to Varanasi ...\", \"rating\": 4.9, \"ratingCount\": 426008, \"position\": 1}, {\"title\": \"Cheap Flight Fares from Lucknow (LKO) to Varanasi (VNS)\", \"link\": \"https://www.skyscanner.co.in/routes/lko/vns/lucknow-to-varanasi.html\", \"displayedLink\": \"https://www.skyscanner.co.in › ... › Lucknow\", \"snippet\": \"Right now, ₹ 6,105 is the cheapest price we've found for a one-way Lucknow to Varanasi flight. The best price for a return plane ticket is ₹ 10,964. Bear in ...\", \"position\": 2}, {\"title\": \"Lucknow to Varanasi Flights\", \"link\": \"https://www.goindigo.in/domestic-flights/lucknow-to-varanasi-flights.html\", \"displayedLink\": \"https://www.goindigo.in › Flights › Domestic Flights\", \"snippet\": \"Book Lucknow to Varanasi flight tickets at cheapest price. Airfares at ₹7461 and avail IndiGo flight offers, 10% discount and cashback on goIndiGo.in ...\", \"position\": 3}, {\"title\": \"Flights from Lucknow (LKO) to Varanasi (VNS)\", \"link\": \"https://www.easemytrip.ae/flights/lucknow-lko-to-varanasi-vns/\", \"displayedLink\": \"https://www.easemytrip.ae › Flights\", \"snippet\": \"Cheapest Fares. Fare. Date ; Lowest Airfare. AED390. 02 November 2026 ; Cheapest Airfare Within 30 Days. AED390. 02 November 2026 ; Cheapest Airfare Within 90 Days.\", \"position\": 4}, {\"title\": \"Lucknow to Varanasi - Flight Schedule\", \"link\": \"https://www.makemytrip.com/flights/lucknow-varanasi-flight-schedule.html\", \"displayedLink\": \"https://www.makemytrip.com › ... › Flight Schedule\", \"snippet\": \"Fastest flight, 4 hrs 50 mins ; First flight, 06:00 to 14:55, Air India AI-9642 | AI-2567 ; Last flight, 21:55 to 06:55, IndiGo 6E-6480 | 6E-6246 ; Airports ...\", \"position\": 5}, {\"title\": \"Lucknow Airport (LKO) to Varanasi Airport (VNS) - 6 ways ...\", \"link\": \"https://www.rome2rio.com/s/Lucknow-Airport-LKO/Varanasi-Airport-VNS\", \"displayedLink\": \"https://www.rome2rio.com › Lucknow-Airport-LKO\", \"snippet\": \"The best way to get from Lucknow Airport (LKO) to Varanasi Airport (VNS) is to fly which takes 3h 35m and costs ₹8,000 - ₹16,000. Alternatively, you can bus, ...\", \"position\": 6}, {\"title\": \"Lucknow to Varanasi Flights, Fares @ INR ...\", \"link\": \"https://www.airindia.com/en-in/book-flights/lucknow-to-varanasi-flights\", \"displayedLink\": \"https://www.airindia.com › Book Flights\", \"snippet\": \"Lucknow to Varanasi flight duration ;. 6h 35m (for direct flights) ; Lucknow to Varanasi flights : 6 (*flight frequency varies) ; Lucknow to Varanasi Flight ...\", \"rating\": 4.8, \"ratingCount\": 176000, \"position\": 7}, {\"title\": \"Varanasi to Lucknow Distance - 246 km, Flight, Road\", \"link\": \"https://www.ixigo.com/flights/varanasi-vns-to-lucknow-lko-distance\", \"displayedLink\": \"https://www.ixigo.com › Flights\", \"snippet\": \"Direct flights from Varanasi to Lucknow typically take around 5h 20m. Travel time may vary depending on air traffic and weather conditions. What is the starting ...\", \"rating\": 4.8, \"ratingCount\": 168413, \"position\": 8}, {\"title\": \"Lucknow to Varanasi Flight Schedule, Time & Duration\", \"link\": \"https://www.cleartrip.com/flight-schedule/lucknow-varanasi-flight-time-duration.html\", \"displayedLink\": \"https://www.cleartrip.com › ... › Flights from Lucknow\", \"snippet\": \"Aerial Distance, 244 KM ; Flight Duration, 4h 50m - 13h 35m ; Airport codes flights from Lucknow to Varanasi, Lucknow- LKO, Varanasi- VNS ; Number of Daily Flights ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Lucknow to Varanasi bus and road distance duration fare\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Lucknow to Varanasi Bus – Book from 149 Buses, Get ...\", \"link\": \"https://www.redbus.in/bus-tickets/lucknow-to-varanasi\", \"displayedLink\": \"https://www.redbus.in › Bus Booking\", \"snippet\": \"Lucknow to Varanasi Bus Timings & Fare ; Sethi Yatra Company, First Bus - 02:20, Last Bus - 22:00, Duration - 6 hrs 50 mins. VIEW PRICE ; New ...\", \"date\": \"26 Dec 2025\", \"position\": 1}, {\"title\": \"Lucknow to Varanasi Bus Tickets Booking Online\", \"link\": \"https://www.makemytrip.com/bus-tickets/lucknow-varanasi-bus-ticket-booking.html\", \"displayedLink\": \"https://www.makemytrip.com › Bus Ticket\", \"snippet\": \"Lucknow to Varanasi Bus Timings And Fare ; PTC-SkyBus. 2 Buses on this route. ₹560 Onwards. First bus: 10:30 PM. Last bus: 11:30 PM ; Sethi Yatra Company. 2 ...\", \"rating\": 4.1, \"ratingCount\": 1443, \"position\": 2}, {\"title\": \"Lucknow to Varanasi Bus – 109+ Buses, Fare Starts @ ₹480\", \"link\": \"https://www.abhibus.com/buses/10545/Lucknow-Varanasi\", \"displayedLink\": \"https://www.abhibus.com › Bus Routes\", \"snippet\": \"109. Starting Fare. ₹480. Distance Between Lucknow to Varanasi by Road. Distance. 265Km. Time Taken. 07:04hr.\", \"position\": 3}, {\"title\": \"Lucknow to Varanasi Bus from ₹330\", \"link\": \"https://www.uber.com/in/en/r/intercity/lucknow-uttar-pradesh-to-varanasi-uttar-pradesh/bus/\", \"displayedLink\": \"https://www.uber.com › intercity › bus\", \"snippet\": \"Travel from Lucknow to Varanasi by bus, a journey of approximately 332 km that takes around 6 hours 19 minutes on average. Buses on this route start from ...\", \"position\": 4}, {\"title\": \"Lucknow to Varanasi Bus Tickets Booking Online\", \"link\": \"https://www.goibibo.com/bus/lucknow-to-varanasi-bus-tickets/\", \"displayedLink\": \"https://www.goibibo.com › ... › Popular Bus Routes\", \"snippet\": \"Covering a distance of approximately 264 Km, the journey typically takes around 7h 11m. This popular route offers over 100 daily options. The first bus departs ...\", \"rating\": 4.6, \"ratingCount\": 1798200, \"position\": 5}, {\"title\": \"Lucknow to Varanasi Bus: 52 + Buses from ₹499\", \"link\": \"https://www.easemytrip.com/bus/lucknow-to-varanasi-bus-tickets/\", \"displayedLink\": \"https://www.easemytrip.com › Bus\", \"snippet\": \"Lucknow to Varanasi Bus Fare and Schedule ; Goyal Travels, A/C, Seater Sleeper, Deluxe, ₹699, 6h 05m, 02:40 ; ASHOK TOUR AND TRAVELS, A/C, Seater, ₹749, 7h 25m ...\", \"position\": 6}, {\"title\": \"Lucknow to Varanasi - Multiple Options To Reach By Train, ...\", \"link\": \"https://www.makemytrip.com/routeplanner/lucknow-varanasi.html\", \"displayedLink\": \"https://www.makemytrip.com › routeplanner › lucknow-...\", \"snippet\": \"LucknowtoVaranasi ; Recommended. Train · 3hr 38min ; Cheapest. Bus. AC, Seater, Sleeper · 7hr ; Cab · 5hr 5min ; Fastest. Flight · 40min.\", \"position\": 7}, {\"title\": \"Lucknow to Varanasi Bus Tickets Booking Online\", \"link\": \"https://www.ixigo.com/buses/lucknow-varanasi-sts\", \"displayedLink\": \"https://www.ixigo.com › buses › lucknow-varanasi-sts\", \"snippet\": \"The minimum bus ticket booking fare is Rs 480 and goes up to Rs 10000, depending on the bus type and bus partner you have chosen. Lucknow to Varanasi Bus Ticket ...\", \"rating\": 4.8, \"ratingCount\": 298648, \"position\": 8}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Varanasi local transport auto taxi bike rental rates\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Taxi Services In Varanasi Near You | New Cabs & On-Time ...\", \"link\": \"https://www.makemytrip.com/car-rental/varanasi-city-cabs.html\", \"displayedLink\": \"https://www.makemytrip.com › Cabs\", \"snippet\": \"₹4342. + ₹714 (Taxes & Charges). Lucknow to Varanasi Cabs. 315 kms |5 hr 12 mins (appx.) 315 kms included. Extra fare ₹19/km after 315 kms.\", \"rating\": 4.5, \"ratingCount\": 178838, \"position\": 1}, {\"title\": \"Vehicle Rental in Varanasi | Car, Bike, Bus, Cab & More\", \"link\": \"https://transrentals.in/varanasi\", \"displayedLink\": \"https://transrentals.in › varanasi\", \"snippet\": \"Rent cars, bikes, buses & trucks in Varanasi. Self-drive & chauffeur options available. Compare prices from verified vendors.\", \"position\": 2}, {\"title\": \"Varanasi Transport Price Guide 2026 | Fare Hub and Links\", \"link\": \"https://www.kashitaxi.in/en/varanasi-transport-price-guide-2026\", \"displayedLink\": \"https://www.kashitaxi.in › varanasi-transport-price-guid...\", \"snippet\": \"Varanasi Transport Price Guide 2026 ; Vehicle, City drop, Night (10 PM–5 AM). Sedan (Dzire/Etios), 4 seats, ₹899, +₹300 ; Package, Sedan, Ertiga, Innova, 12- ...\", \"position\": 3}, {\"title\": \"Vehicle Rental Price List of Rahul Taxi Services in Anand ...\", \"link\": \"https://www.justdial.com/Varanasi/Rahul-Taxi-Services-Anand-Nagar/0542PX542-X542-230210082029-Y4P7_BZDET/service-catalog-vehicle-rental-price\", \"displayedLink\": \"https://www.justdial.com › ... › Rahul Taxi Services\", \"snippet\": \"Cost of Vehicle on Rent by Rahul Taxi Services in Anand Nagar, Varanasi. Book Car, Bike, Mini Bus, and Tempo Traveller on Rent for Single and Round Trips.\", \"rating\": 4.9, \"ratingCount\": 185, \"position\": 4}, {\"title\": \"Varanasi\", \"link\": \"https://rapido.bike/varanasi/main-page\", \"displayedLink\": \"https://rapido.bike › varanasi › main-page\", \"snippet\": \"Varanasi. Try booking a ride with us now! Book a Ride. Save upto ₹50 on your first Rapido ride. Services available. Beat the traffic with bike rides ...\", \"position\": 5}, {\"title\": \"Car Rental Rates in Varanasi\", \"link\": \"https://www.vidhantravels.com/varanasi/car-rental-rates-list\", \"displayedLink\": \"https://www.vidhantravels.com › varanasi › car-rental-r...\", \"snippet\": \"Top 5 Cab options for hire near me in Varanasi. · Swift Dzire · ₹ 11 per KM · for 4 Passengers · ₹900 · ₹1250 · ₹1800 · ₹11/km · Book.\", \"rating\": 4.8, \"ratingCount\": 1044, \"position\": 6}, {\"title\": \"Bike Rental in Varanasi | Flat 100% Cashback\", \"link\": \"https://www.rentrip.in/rent-bike/varanasi\", \"displayedLink\": \"https://www.rentrip.in › rent-bike › varanasi\", \"snippet\": \"Varanasi scooty and bike rent per day. Compare current rental prices by entering your travel dates. The rates depend on the model, travel season, pickup point ...\", \"rating\": 4.8, \"ratingCount\": 15966, \"position\": 7}, {\"title\": \"Bike Rentals in Varanasi, Hire Two Wheeler\", \"link\": \"https://www.sulekha.com/bike-rentals/varanasi\", \"displayedLink\": \"https://www.sulekha.com › Varanasi › Vehicle Rentals\", \"snippet\": \"30 Bike Rentals in Varanasi - Hire two wheeler rent in Varanasi with Zero Deposit for long drive, mountain ride, solo travel.\", \"rating\": 4.7, \"ratingCount\": 63, \"position\": 8}, {\"title\": \"Varanasi taxi & Cab service | Car, Bike, scooty, mini bus ...\", \"link\": \"https://www.filmingindo.com/transport-car-bus-auto-bike-bicycle/\", \"displayedLink\": \"https://www.filmingindo.com › transport-car-bus-auto-...\", \"snippet\": \"We can provide the vehicles for Airport Pick-up/drop, half day/full days sightseeing in affordable price. BIKE & BICYCLE. If you are a solo traveller and would ...\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Varanasi festivals events weather in February 2027\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"Varanasi Events & Things to Do, Feb 2027 | TripSapien\", \"link\": \"https://www.tripsapien.com/things-to-do/varanasi-in/february-2027\", \"displayedLink\": \"https://www.tripsapien.com › things-to-do › february-2...\", \"snippet\": \"February in Varanasi averages 27°C / 80°F highs, 13°C / 55°F nights, and about 2 rainy days. Expect 27°C/80°F days and about 2 rainy ones in February. ...\", \"position\": 1}, {\"title\": \"Banaras Lit Fest 2027: 5 reasons to visit Varanasi in February\", \"link\": \"https://www.facebook.com/banaraslitfest/posts/still-deciding-your-february-plans-here-are-5-reasons-why-banaras-lit-fest-2027/122254049156355256/\", \"displayedLink\": \"4 reactions  ·  1 week ago\", \"snippet\": \"7th FEB 2027, festival held at Taj Ganges, Varanasi, scheduled for 4th to 7th February 2027. dances on outdoor stages,\", \"date\": \"1 week ago\", \"position\": 2}, {\"title\": \"Best Time to Visit Varanasi (2027) - Weather, Festivals & ...\", \"link\": \"https://tripmyayodhya.com/blog/best-time-to-visit-varanasi-2027-month-wise-weather-festivals-travel-guide/\", \"displayedLink\": \"https://tripmyayodhya.com › Travel Guides & Blogs\", \"snippet\": \"February and March offer a pleasant balance before the heat builds. February 25°C / 11°C 4. February?▼ Pleasant. Daytime temperatures around 25 ...\", \"date\": \"8 Dec 2026\", \"position\": 3}, {\"title\": \"The wait ends in February.  4–7 February 2027 | Banaras Lit ...\", \"link\": \"https://www.facebook.com/banaraslitfest/videos/the-wait-ends-in-february-47-february-2027kashi-blf-again-fest-varanasi/1321919636801586/\", \"displayedLink\": \"20+ reactions  ·  6 months ago\", \"snippet\": \"festival scheduled for 4-7 February 2027 at Taj Ganges, Varanasi, as a celebration of literature, art, and ideas.\", \"date\": \"6 months ago\", \"position\": 4}, {\"title\": \"Varanasi, Uttar Pradesh, India Monthly Weather\", \"link\": \"https://www.accuweather.com/en/in/varanasi/206681/february-weather/206681\", \"displayedLink\": \"https://www.accuweather.com › february-weather\", \"snippet\": \"2027 · 10-Day. S. M. T. W. T. F. S. 1. 71°. 48°. 2. 76°. 50°. 3. 77° ... Temperatures giving a complete picture of how February weather will actually feel in ...\", \"position\": 5}, {\"title\": \"Best Time to Visit in Varanasi | Temperature, Weather & ...\", \"link\": \"https://www.makemytrip.com/tripideas/varanasi/best-time-to-visit\", \"displayedLink\": \"https://www.makemytrip.com › ... › Places › Varanasi\", \"snippet\": \"These are the best months to visit Varanasi as the weather is cool and the average temperature ranges between 5-16 degrees Celsius. See the sprawling ghats and ...\", \"position\": 6}, {\"title\": \"Explore Vibrant Events in Varanasi\", \"link\": \"https://kashi.gov.in/listing/events\", \"displayedLink\": \"https://kashi.gov.in › listing › events\", \"snippet\": \"Discover a rich tapestry of cultural, religious, and traditional events in Varanasi. Browse through our event listings for a memorable experience in the heart ...\", \"position\": 7}, {\"title\": \"Losar 2027 in Sarnath Varanasi: 7 Feb Dates, Temples & ...\", \"link\": \"https://www.kashitaxi.in/en/losar-2027-sarnath-varanasi-guide\", \"displayedLink\": \"https://www.kashitaxi.in › losar-2027-sarnath-varanasi-...\", \"snippet\": \"Amavasya (6 Feb) or Banaras Lit Fest (4–7 Feb). 7 February is also the closing day of Banaras Lit Fest at Hotel Taj follows Mauni Amavasya (Saturday, 6 ...\", \"position\": 8}, {\"title\": \"Best Time to Visit Varanasi 2027: Month by ... - Suzu Travels\", \"link\": \"https://suzutravels.com/best-time-to-visit-varanasi/?srsltid=AY6E962r7kSHn2CnLxwTlnozG-o7LtYUTtHPR_KQ3gZD2WobI8CRHZ-4\", \"displayedLink\": \"https://suzutravels.com › Domestic Travel category\", \"snippet\": \"Varanasi weather month by month ; January, 21.9°C / 9.0°C · 16 mm ; February, 26.7°C / 12.4°C · 22 mm ; March, 32.8°C / 16.7°C · 11 mm ; April, 38.9°C ...\", \"date\": \"11 Dec 2026\", \"position\": 9}], \"credits\": 1}, {\"searchParameters\": {\"q\": \"Varanasi attractions entry fee opening hours closed day\", \"gl\": \"in\", \"hl\": \"en\", \"type\": \"search\", \"engine\": \"google\"}, \"organic\": [{\"title\": \"THE 30 BEST Places to Visit in Varanasi (2026)\", \"link\": \"https://www.tripadvisor.in/Attractions-g297685-Activities-Varanasi_Varanasi_District_Uttar_Pradesh.html\", \"displayedLink\": \"https://www.tripadvisor.in › ... › Varanasi\", \"snippet\": \"Spend 13 Hours - +1 from ₹6,500 per adult (price varies by group size) Varanasi Evening Ganga Aarti Tour. Varanasi Sunrise Boat Ride with Walking Tour … ...\", \"position\": 1}, {\"title\": \"Tourist Attractions\", \"link\": \"https://vdavns.com/tourist\", \"displayedLink\": \"https://vdavns.com › tourist\", \"snippet\": \"Beautiful Attractions In Varanasi · Shri Kashi Vishwanath Temple >> · Dashashwamedh Ghat >> · Assi Ghat >> · New Vishwanath Temple >> · Banaras Hindu University (BHU) ...\", \"position\": 2}, {\"title\": \"10 TOP Things to Do in Varanasi December 2026\", \"link\": \"https://www.expedia.ca/Things-To-Do-In-Varanasi.d3724.Travel-Guide-Activities\", \"displayedLink\": \"https://www.expedia.ca › Asia › India\", \"snippet\": \"2-Hour Walk & Explore The Ghats Of Varanasi With Guide. Activity duration is 2 hours and 30 minutes. 2h 30m · Price is CA $34 per adult* ; Varanasi Day Tour with ...\", \"position\": 3}, {\"title\": \"Varanasi Temples & Museum Timings – Opening & ...\", \"link\": \"https://holyvoyages.com/varanasi/opening-and-closing-time-temple-of-varanasi-in-varanasi.aspx\", \"displayedLink\": \"https://holyvoyages.com › Varanasi Tourism\", \"snippet\": \"Opening Time: 3:00 am Closing Time: 11:00 pm … 1:00 pm – 9:00 pm. The Kashi Vishwanath Temple usually opens at around 3:00 am and closes by 11:00 pm,\", \"rating\": 5, \"ratingCount\": 6548, \"position\": 4}, {\"title\": \"15 Best Tourist Places to Visit in Varanasi (Banaras)\", \"link\": \"https://www.easemytrip.com/blog/places-to-visit-in-varanasi\", \"displayedLink\": \"https://www.easemytrip.com › Blog\", \"snippet\": \"Early morning hours are ideal while visiting the Kashi Vishwanath Temple area. Travel Tip: Visitors should check the latest entry guidelines ...\", \"date\": \"16 Dec 2026\", \"position\": 5}, {\"title\": \"Things to Do in Varanasi – Top Experiences & Activities\", \"link\": \"https://visitkashi.com/things-to-do-in-varanasi.php\", \"displayedLink\": \"https://visitkashi.com › things-to-do-in-varanasi\", \"snippet\": \"Free Entry ♡. Free 12 PM – 3 PM. No hidden fees, no surprise charges. Minimum 2 nights / 3 days is recommended for a meaningful Varanasi experience.\", \"position\": 6}, {\"title\": \"The BEST Things to Do in Varanasi - Top Activities in 2026\", \"link\": \"https://www.getyourguide.com/varanasi-l32154/ttd/\", \"displayedLink\": \"https://www.getyourguide.com › India › Uttar Pradesh\", \"snippet\": \"The must-see attractions in Varanasi are: Shri Kashi Vishwanath Temple Dashashwamedh Ghat Ganga Aarti place, Assi Ghat Ganga Aarti Kashi Varanasi Subah e ...\", \"position\": 7}, {\"title\": \"Kashi Vishwanath Temple ticket booking will remain closed on ...\", \"link\": \"https://www.facebook.com/61555678751079/posts/kashi-vishwanath-temple-ticket-booking-will-remain-closed-on-november-9-and-10-d/122329685990189291/\", \"displayedLink\": \"30+ reactions  ·  1 month ago\", \"snippet\": \"The Temple is open for all days including Sunday. 3:00 AM To 4:00 AM 4:00 AM To 11:00 AM. Open 12:00 PM To 7:00 PM. Darshan ticket: ₹300 per ...\", \"date\": \"1 month ago\", \"position\": 8}, {\"title\": \"Places to Visit In Varanasi\", \"link\": \"https://www.incredibleindia.gov.in/en/uttar-pradesh/varanasi\", \"displayedLink\": \"https://www.incredibleindia.gov.in › ... › Uttar Pradesh\", \"snippet\": \"Explore the beauty of Varanasi, India's spiritual capital. Discover why Varanasi is one of India's most popular tourist destinations.\", \"position\": 9}], \"credits\": 1}]]",
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-25",
+  "q": {
+   "state": "Uttar Pradesh",
+   "city": "Lucknow",
+   "dest": "Varanasi",
+   "lang": "Hindi",
+   "d1": "2027-02-20",
+   "d2": "2027-02-21",
+   "n": 2,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "लखनऊ से वाराणसी 2 दिवसीय यात्रा",
+   "summary": "यह 2 दिन की यात्रा 20 फरवरी 2027 को लखनऊ से शुरू होकर 21 फरवरी 2027 को समाप्त होगी। आप और आपके साथी तानसेन नगर के ऐतिहासिक घाट और मंदिरों की शांति का आनंद लेंगे। इस दौरान आप ताज़ नादेसर पैलेस (Taj Nadesar Palace) में ठहरेंगे। यह योजना स्थानीय संस्कृति और आध्यात्म को करीब से जानने का एक शानदार मौका है।",
+   "why_visit": "वారణसी दुनिया के सबसे पुराने जीवित शहरों में से एक है। यहाँ गंगा किनारे की आरती और प्राचीन मंदिर मन को शांति देते हैं। फरवरी में मौसम बहुत सुहावना होता है। आप यहाँ की संस्कृति, साहित्य और आध्यात्म का गहरा अनुभव ले सकते हैं।",
+   "weather": "फरवरी में दिन का तापमान लगभग 27°C और रात में 13°C रहता है। पिछले साल इसी समय 18-30°C और 17-30°C के बीच तापमान था और बारिश 0mm हुई थी। हल्की ठंड के कारण गर्म कपड़े पहनें। सूती और आरामदायक कपड़े सबसे अच्छे रहेंगे।",
+   "packing": [
+    "गर्म कपड़े क्योंकि रात में तापमान 13°C तक गिर जाता है।",
+    "हल्के सूती कपड़े दिन के समय 27°C गर्मी के लिए।",
+    "गंगा घाट पर चलने के लिए आरामदायक जूते।",
+    "बारिश की हल्की संभावना के लिए एक छोटी छतरी।",
+    "धार्मिक स्थलों पर जाने के लिए शालीन और पारंपरिक कपड़े।",
+    "धूप से बचने के लिए धूप का चश्मा और टोपी।",
+    "व्यक्तिगत दवाइयाँ और पानी की बोतल।"
+   ],
+   "getting_there": [
+    {
+     "mode": "ट्रेन",
+     "option": "श्रमजीवी एक्सप्रेस (SHRAMJIVI EXP)",
+     "from": "लखनऊ जंक्शन (LJN)",
+     "to": "वाराणसी जंक्शन (BSB)",
+     "duration": "4 घंटे 55 मिनट",
+     "fare": "145 INR प्रति व्यक्ति",
+     "how": "सबसे पहले लखनऊ जंक्शन (LJN) पहुँचें। वहाँ से ट्रेन पकड़कर वाराणसी जंक्शन (BSB) जाएँ। ट्रेन रात 21:30 बजे प्रस्थान करती है और सुबह 02:25 बजे पहुँचती है। स्टेशन से बाहर निकलकर एक टैक्सी या ऑटो लें और ताज़ नादेसर पैलेस (Taj Nadesar Palace) तक सड़क मार्ग से जाएँ। यह आखिरी कदम लगभग 30 मिनट लेगा।"
+    },
+    {
+     "mode": "फ्लाइट",
+     "option": "फ्लाइट",
+     "from": "लखनऊ एयरपोर्ट (LKO)",
+     "to": "वाराणसी एयरपोर्ट (VNS)",
+     "duration": "4 घंटे 50 मिनट",
+     "fare": "6105 INR से 10964 INR प्रति व्यक्ति",
+     "how": "सबसे पहले लखनऊ एयरपोर्ट (LKO) पहुँचें। वहाँ से वाराणसी एयरपोर्ट (VNS) के लिए फ्लाइट लें। उड़ान लगभग 4 घंटे 50 मिनट की होती है। लैंडिंग के बाद एयरपोर्ट से बाहर निकलें और प्री-पेड टैक्सी या कैब बुक करें। फिर सड़क मार्ग से अपने होटल ताज़ नादेसर पैलेस (Taj Nadesar Palace) तक जाएँ। यह आखिरी कदम लगभग 1 से 1.5 घंटे लेगा।"
+    }
+   ],
+   "recommended_mode": "ट्रेन से यात्रा करना सबसे अच्छा विकल्प है। यह किफायती है और रात भर की यात्रा के बाद सुबह सीधे वाराणसी पहुँचा देती है। सड़क यात्रा भी अच्छी है लेकिन ट्रेन सबसे आरामदायक है।",
+   "return_trip": "21 फरवरी को वापसी के लिए आप ट्रेन या फ्लाइट का उपयोग कर सकते हैं। ट्रेन रात में उपलब्ध है। सड़क मार्ग से कैब भी बुक की जा सकती है। वापसी का किराया लगभग ट्रेन के समान ही रहेगा।",
+   "hotel_reason": "ताज़ नादेसर पैलेस (Taj Nadesar Palace) एक शानदार होटल है। यहाँ नदी के सुंदर दृश्य, एक बेहतरीन स्पा और रेस्तरां है। इसकी रेटिंग 4.8 है। यह स्थान घाटों के करीब है जिससे दर्शन करना आसान होता है।",
+   "local_transport": [
+    {
+     "mode": "ऑटो रिक्शा",
+     "best_for": "कम दूरी और घाटों के बीच छोटी यात्रा",
+     "cost": "100 INR से 200 INR"
+    },
+    {
+     "mode": "टैक्सी",
+     "best_for": "पूरे दिन की शहर यात्रा और सामान के साथ आराम",
+     "cost": "899 INR से 1250 INR"
+    },
+    {
+     "mode": "बाइक किराए पर",
+     "best_for": "स्वतंत्र रूप से शहर की गलियों में घूमना",
+     "cost": "500 INR से 800 INR प्रतिदिन"
+    }
+   ],
+   "costs": [
+    {
+     "item": "यात्रा दोनों तरफ",
+     "amount": 290
+    },
+    {
+     "item": "ठहरना",
+     "amount": 11000
+    },
+    {
+     "item": "भोजन",
+     "amount": 3000
+    },
+    {
+     "item": "स्थानीय परिवहन",
+     "amount": 1500
+    },
+    {
+     "item": "प्रवेश शुल्क",
+     "amount": 500
+    }
+   ],
+   "festivals": "4 से 7 फरवरी 2027 तक ताज़ गंगा (Taj Ganges) में बनारस लिट फेस्ट आयोजित होगा। यह साहित्य, कला और विचारों का एक बड़ा उत्सव है। फरवरी का महीना घूमने के लिए बहुत अच्छा है।",
+   "tips": [
+    "घाटों पर सुबह जल्दी जाएँ ताकि भीड़ कम मिले और शांति का आनंद ले सकें।",
+    "मंदिरों में प्रवेश के लिए अपने साथ जूते बाहर उतारने की सुविधा रखें।",
+    "स्थानीय बाजारों में मोलभाव करना सामान्य बात है।",
+    "गंगा आरती के समय सुरक्षा निर्देशों का पालन करें।",
+    "होटल ताज़ नादेसर पैलेस (Taj Nadesar Palace) में पहले से बुकिंग कर लें।",
+    "सर्दियों के मौसम में शाम के समय घाटों पर हल्की जैकेट साथ रखें।"
+   ]
+  },
+  "days": [
+   {
+    "title": "वाराणसी की आध्यात्मिक शुरुआत",
+    "note": "शाम को दशाश्वमेध घाट और रानी लक्ष्मीबाई जन्मस्थली देखने के बाद रात में क्रिया रेस्तरां में स्वादिष्ट भोजन का आनंद लें। यह दिन आध्यात्मिकता और स्थानीय संस्कृति से भरा रहेगा।",
+    "cost": "लगभग ₹1300 प्रति व्यक्ति",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Taj Nadesar Palace, Varanasi",
+      "name": "ताज नाडेसर पैलेस (Taj Nadesar Palace)",
+      "activity": "लखनऊ से यात्रा करके वाराणसी पहुँचें और इस शानदार होटल में चेक-इन करें। यहाँ की नदी के सुंदर दृश्य, उच्च श्रेणी का स्पा और बेहतरीन रेस्तरां आपकी यात्रा को आरामदायक बनाते हैं। 4.8 रेटिंग वाला यह होटल विश्राम के लिए एकदम सही है।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होटल रिसेप्शन पर अपनी आईडी और बुकिंग की पुष्टि पहले ही कर लें।",
+      "rating": 4.8,
+      "ratingCount": 2080,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:40 PM",
+      "start": 820,
+      "dur": 60,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "Desi Mandapam Baati Chokha Restaurant",
+      "name": "देसी मंडपम बाटी चोखा रेस्तरां (Desi Mandapam Baati Chokha Restaurant)",
+      "activity": "होटल से 8.5 किमी दूर इस प्रसिद्ध उत्तर भारतीय रेस्तरां में जाएँ। यहाँ की बाटी चोखा और अन्य स्थानीय व्यंजन बेहद स्वादिष्ट हैं। 4.9 रेटिंग और हजारों समीक्षाओं के साथ यह जगह प्रामाणिक स्वाद का अनुभव कराती है।",
+      "travel": "पिछले स्टॉप से 8.5 किमी, लगभग 25 मिनट टैक्सी या ऑटो द्वारा।",
+      "dish": "बाटी चोखा (Veg), दाल बाटी (Veg)",
+      "price": "लगभग ₹300 प्रति व्यक्ति",
+      "fee": "",
+      "tip": "दोपहर के व्यस्त समय से बचने के लिए थोड़ा जल्दी पहुँचें।",
+      "rating": 4.9,
+      "ratingCount": 16967,
+      "hr": "11 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:50 PM",
+      "start": 890,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Assi Ghat Varanasi",
+      "name": "अस्सी घाट वाराणसी (Assi Ghat Varanasi)",
+      "activity": "इस ऐतिहासिक घाट पर जाएँ जहाँ धार्मिक उत्सव, सांस्कृतिक कार्यक्रम और योग कक्षाएं आयोजित होती हैं। यह घाट स्थानीय लोगों और पर्यटकों के मिलने का केंद्र है। 4.6 रेटिंग के साथ यह नदी के किनारे शांति का अनुभव कराता है।",
+      "travel": "पिछले स्टॉप से 1.0 किमी, लगभग 10 मिनट टैक्सी या ऑटो द्वारा।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश निःशुल्क है।",
+      "tip": "घाट पर आरामदायक जूते पहनकर आएं।",
+      "rating": 4.6,
+      "ratingCount": 78292,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:00 PM",
+      "start": 960,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Dashashwamedh Ghat",
+      "name": "दशाश्वमेध घाट (Dashashwamedh Ghat)",
+      "activity": "गंगा नदी के किनारे स्थित इस व्यस्त घाट पर दैनिक धार्मिक अनुष्ठान देखें। यह वाराणसी का सबसे प्रमुख घाट है जहाँ शाम की गंगा आरती होती है। 4.6 रेटिंग वाला यह स्थान आध्यात्मिकता और जीवंत संस्कृति का अद्भुत संगम है।",
+      "travel": "पिछले स्टॉप से 3.0 किमी, लगभग 10 मिनट टैक्सी या ऑटो द्वारा।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश निःशुल्क है।",
+      "tip": "भीड़ से बचने के लिए शाम की आरती से पहले पहुँचें।",
+      "rating": 4.6,
+      "ratingCount": 72660,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:10 PM",
+      "start": 1030,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Rani Laxmibai Janmasthali Varanasi",
+      "name": "रानी लक्ष्मीबाई जन्मस्थली वाराणसी (Rani Laxmibai Janmasthali Varanasi)",
+      "activity": "भारत की वीरांगना रानी लक्ष्मीबाई की जन्मस्थली पर जाकर उनके साहस और इतिहास को याद करें। यह स्थान पर्यटकों के लिए प्रेरणादायक है। 4.6 रेटिंग के साथ यह स्थान स्थानीय इतिहास जानने के लिए महत्वपूर्ण है।",
+      "travel": "पिछले स्टॉप से 3.0 किमी, लगभग 10 मिनट टैक्सी या ऑटो द्वारा।",
+      "dish": "",
+      "price": "",
+      "fee": "प्रवेश शुल्क लगभग ₹20 से ₹50 के बीच हो सकता है, गेट पर जाँच लें।",
+      "tip": "ऐतिहासिक स्थल होने के कारण सम्मानपूर्वक व्यवहार करें।",
+      "rating": 4.6,
+      "ratingCount": 512,
+      "hr": "5 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:10 PM",
+      "start": 1150,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Kriva ~ Cafe & Fine Dining",
+      "name": "क्रिवा कैफे एंड फाइन डाइनिंग (Kriva ~ Cafe & Fine Dining)",
+      "activity": "शाम के भोजन के लिए इस प्रसिद्ध शाकाहारी रेस्तरां में जाएँ। यहाँ का फाइन डाइनिंग अनुभव और शुद्ध शाकाहारी भोजन बहुत लोकप्रिय है। 4.7 रेटिंग के साथ यह जगह रात के भोजन के लिए आदर्श है।",
+      "travel": "पिछले स्टॉप से 0.5 किमी, लगभग 10 मिनट टैक्सी या ऑटो द्वारा।",
+      "dish": "मिसल पाव (Veg), पनीर टिक्का (Veg)",
+      "price": "लगभग ₹400 प्रति व्यक्ति",
+      "fee": "",
+      "tip": "टेबल बुक करने के लिए पहले कॉल कर लें।",
+      "rating": 4.7,
+      "ratingCount": 1352,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "वाराणसी दर्शन और प्रस्थान",
+    "note": "आज का दिन वाराणसी के मंदिरों और सारनाथ की यात्रा से भरा रहा। अब होटल से चेक आउट करके लखनऊ के लिए वापसी की यात्रा शुरू करें। अपनी यात्रा सुरक्षित रखें।",
+    "cost": "लगभग ₹1300",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Cafe 55",
+      "name": "Cafe 55 (Cafe 55)",
+      "activity": "यहाँ सुबह का नाश्ता करें। यह कॉफी शॉप बहुत अच्छी मानी जाती है। यहाँ बैठकर आराम से नाश्ता और कॉफी का आनंद लें। यह आपकी यात्रा की एक सुखद शुरुआत होगी।",
+      "travel": "पिछले स्टॉप से 1.5 किमी है, लगभग 10 मिनट में टैक्सी या ऑटो से पहुँचें।",
+      "dish": "पैनकेक, सैंडविच",
+      "price": "₹300",
+      "fee": "",
+      "tip": "यहाँ की बेहतरीन कॉफी का आनंद लें और नाश्ता अच्छी तरह करें।",
+      "rating": 4.8,
+      "ratingCount": 803,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:40 AM",
+      "start": 580,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 30
+      },
+      "en": "Shri Satyanarayan Tulsi Manas Temple, (Varanasi)",
+      "name": "श्री सत्यनारायण तुलसी मानस मंदिर, (Varanasi)",
+      "activity": "यह एक भव्य हिंदू मंदिर है जिसे सफेद संगमरमर से बनाया गया है। यहाँ सुंदर लैंडस्केप्ड गार्डन और कई नक्काशीदार मूर्तियां हैं। यहाँ शांति का अनुभव होता है और यह वाराणसी की संस्कृति को करीब से जानने के लिए बहुत अच्छा स्थान है।",
+      "travel": "पिछले स्टॉप से 9.0 किमी है, लगभग 30 मिनट में टैक्सी या ऑटो से जाएँ।",
+      "dish": "",
+      "price": "",
+      "fee": "चेक एट द गेट",
+      "tip": "मंदिर के अंदर शांति बनाए रखें और नक्काशीदार दीवारों को ध्यान से देखें।",
+      "rating": 4.6,
+      "ratingCount": 11550,
+      "hr": "5:30 AM–12 PM, 3:30–9 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:25 AM",
+      "start": 685,
+      "dur": 60,
+      "leg": {
+       "km": 16.0,
+       "min": 45
+      },
+      "en": "Archaeological Buddhist Remains of Sarnath, (Varanasi)",
+      "name": "आर्कियोलॉजिकल बौद्ध अवशेष सारनाथ, (Varanasi)",
+      "activity": "सारनाथ में प्राचीन बौद्ध अवशेषों का भ्रमण करें। यह एक महत्वपूर्ण पुरातात्विक स्थल है। यहाँ स्तूप और प्राचीन खंडहर देखने को मिलते हैं। यह स्थान बौद्ध इतिहास और शांति का प्रतीक है। यहाँ समय बिताना बहुत सुकून भरा अनुभव है।",
+      "travel": "पिछले स्टॉप से 16.0 किमी है, लगभग 45 मिनट में टैक्सी या ऑटो से जाएँ।",
+      "dish": "",
+      "price": "",
+      "fee": "चेक एट द गेट",
+      "tip": "पुरातात्विक स्थलों की सुरक्षा का ध्यान रखें और गाइड की मदद लें।",
+      "rating": 4.6,
+      "ratingCount": 25598,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:00 PM",
+      "start": 780,
+      "dur": 60,
+      "leg": {
+       "km": 12.5,
+       "min": 35
+      },
+      "en": "Kesariya Thal",
+      "name": "केसरिया थाल (Kesariya Thal)",
+      "activity": "यह एक प्रसिद्ध शाकाहारी रेस्तरां है। यहाँ स्थानीय उत्तर भारतीय स्वाद का आनंद लें। यहाँ का भोजन बहुत स्वादिष्ट और स्वच्छ होता है। दोपहर के भोजन के लिए यह एक बेहतरीन जगह है। यहाँ बैठकर आराम से भोजन का आनंद लें।",
+      "travel": "पिछले स्टॉप से 12.5 किमी है, लगभग 35 मिनट में टैक्सी या ऑटो से जाएँ।",
+      "dish": "कढ़ाई पनीर, दाल मखनी",
+      "price": "₹500",
+      "fee": "",
+      "tip": "यहाँ के स्थानीय शाकाहारी व्यंजनों का स्वाद अवश्य लें।",
+      "rating": 4.8,
+      "ratingCount": 1564,
+      "hr": "11 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:00 PM",
+      "start": 900,
+      "dur": 30,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "Taj Nadesar Palace, Varanasi",
+      "name": "ताज नादेसर पैलेस, वाराणसी (Taj Nadesar Palace, Varanasi)",
+      "activity": "यहाँ से होटल से चेक आउट करें। यह एक बेहद शानदार और सुरुचिपूर्ण होटल है। यहाँ के कमरे बहुत आरामदायक हैं। नदी के सुंदर दृश्य, एक अपस्केल स्पा और एक रेस्तरां यहाँ की विशेषता है। यहाँ से प्रस्थान करने से पहले इन सुविधाओं का आनंद लें।",
+      "travel": "पिछले स्टॉप से 5.0 किमी है, लगभग 15 मिनट में टैक्सी या ऑटो से जाएँ।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "होटल से चेक आउट करें और सामान के साथ टैक्सी लेकर घर की यात्रा शुरू करें।",
+      "rating": 4.8,
+      "ratingCount": 2080,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 30,
+     "lo": 18,
+     "mm": 0
+    },
+    {
+     "hi": 30,
+     "lo": 17,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Taj Nadesar Palace, Varanasi",
+    "rating": 4.8,
+    "ratingCount": 2080,
+    "address": "Raja Bazar Rd, opp. Taksal Cinema Hall, Nadesar, Chaukaghat, Varanasi, Uttar Pradesh 221002, India",
+    "phone": "+91 542 666 0002",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-nadesar-palace-varanasi?utm_source=google&utm_campaign=taj-nadesar-palace-varanasi&utm_medium=local",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiW6RPUvwk7hvK63al77O4OJYutX2dd47ePVtkHykhhxdBMG0IG5wtCxuzoGDB9ubWJoMWHKKYUFFM_HHZ9OAWJLszQS3srN78zknumRpZ97LNNHi7XcHtXYS2pRa8vO_gBfhAIMcd616Xw",
+    "type": "Hotel"
+   },
+   {
+    "title": "ILLAM BY THE GHAT",
+    "rating": 4.9,
+    "ratingCount": 285,
+    "address": "Inter College, Pandey Haveli Rd, near Bengali Tola, Bangali Tola, Varanasi, Uttar Pradesh 221001, India",
+    "phone": "+91 91373 93360",
+    "website": "https://illambytheghat.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiMKMtMHjRmiMcVkL9ATpUqYS5Eo2cZZ58Cmx7Y9DxVH15eT8GSQu8_zPedFeeRnI30mDwybpyRBcA-B4ORPlbwVhuFZ6CPhIjRD97dX50mpofh6wp35mW4FxavQH64y5ihiKdWUaWSJnnv",
+    "type": "Hotel"
+   },
+   {
+    "title": "Taj Ganges, Varanasi",
+    "rating": 4.5,
+    "ratingCount": 9327,
+    "address": "Nadesar Palace, Raja Bazar Rd, opp. Taksal Cinema hall, Nadesar, Chaukaghat, Varanasi, Uttar Pradesh 221002, India",
+    "phone": "+91 542 666 0001",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-ganges-varanasi?utm_source=Google&utm_medium=Local&utm_campaign=Taj-Ganges-Varanasi",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wil1bcpvzHCuQ2sIYuT28HqyHKF6mItSlIlsQHU2LtZomfHXGx42M5w2DXMe2aD-0AZudW0tf2dmc7Euw0FoyctfY5uH6n5BxyNiU6ap0YkUtGnes31i5EfDeNi968r17bTf-pB",
+    "type": "Hotel"
+   },
+   {
+    "title": "Four Leaf Hotel - Sapphire Blue, Varanasi",
+    "rating": 4.5,
+    "ratingCount": 817,
+    "address": "S-20/53, Buddha Vihar Colony, Four Leaf Hotel Sapphire Blue, Cantonment Rd, behind Madin Hotel, Varanasi, Uttar Pradesh 221002, India",
+    "phone": "+91 98999 00263",
+    "website": "https://www.fourleafhotels.com/best-boutique-hotels-in-varanasi/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjMFCbznSGRETbmM-LMes5YqV_cEVQ6UlQbIu3BV_BzwAfFmm0oiloJ3i-klpDRgnbzc21uXIWExShbCb06fXBE3PkWuASC91dUNdwvgAk8bDRejsqe2nkLDjC0Op4BCjsIOGt6",
+    "type": "Hotel"
+   },
+   {
+    "title": "Frosty Fern Hotel & Resort",
+    "rating": 4.6,
+    "ratingCount": 304,
+    "address": "NH19, Bypass, near Daffi Toll Plaza, behind Banaras Hindu University, Ashokpuram Colony, Dafi, Varanasi, Uttar Pradesh 221011, India",
+    "phone": "",
+    "website": "https://www.frostyfernresort.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wj3jU0ru0esPwSxysDrCTHpvHACa9JFyae-sbIOyoiJp5eA8AS4v2v-pLY4K_UqqcegY6X-Hxm2qWURRgyD2uHN6nIRLLxjYlxPRG8eXyFvtwOaeFTQ7SkZjF8mHvhiBPL5r19hr5cs2lM0",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Lucknow To Varanasi Trains | Book From 55 ...",
+    "https://www.makemytrip.com/railways/lucknow-varanasi-train-tickets.html"
+   ],
+   [
+    "LUCKNOW JN (LJN) to VARANASI JN (BSB) Trains",
+    "https://www.railyatri.in/lucknow-jn-to-varanasi-jn-trains"
+   ],
+   [
+    "Lucknow to Varanasi Flights, Fares @ ...",
+    "https://www.makemytrip.com/flights/lucknow-varanasi-cheap-airtickets.html"
+   ],
+   [
+    "Cheap Flight Fares from Lucknow (LKO) to Varanasi (VNS)",
+    "https://www.skyscanner.co.in/routes/lko/vns/lucknow-to-varanasi.html"
+   ],
+   [
+    "Lucknow to Varanasi Bus – Book from 149 Buses, Get ...",
+    "https://www.redbus.in/bus-tickets/lucknow-to-varanasi"
+   ],
+   [
+    "Lucknow to Varanasi Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/lucknow-varanasi-bus-ticket-booking.html"
+   ],
+   [
+    "Taxi Services In Varanasi Near You | New Cabs & On-Time ...",
+    "https://www.makemytrip.com/car-rental/varanasi-city-cabs.html"
+   ],
+   [
+    "Vehicle Rental in Varanasi | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/varanasi"
+   ],
+   [
+    "Varanasi Events & Things to Do, Feb 2027 | TripSapien",
+    "https://www.tripsapien.com/things-to-do/varanasi-in/february-2027"
+   ],
+   [
+    "Banaras Lit Fest 2027: 5 reasons to visit Varanasi in February",
+    "https://www.facebook.com/banaraslitfest/posts/still-deciding-your-february-plans-here-are-5-reasons-why-banaras-lit-fest-2027/122254049156355256/"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Varanasi (2026)",
+    "https://www.tripadvisor.in/Attractions-g297685-Activities-Varanasi_Varanasi_District_Uttar_Pradesh.html"
+   ],
+   [
+    "Tourist Attractions",
+    "https://vdavns.com/tourist"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": [
+    "10964"
+   ]
+  },
+  "road_km": 345
+ }
+}
