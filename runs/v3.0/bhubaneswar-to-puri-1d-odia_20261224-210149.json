@@ -1,0 +1,357 @@
+{
+ "case": "Bhubaneswar to Puri 1d Odia",
+ "version": "v3.0",
+ "at": "2026-12-24T21:01:49",
+ "ok": true,
+ "seconds": 12.2,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops": 5,
+  "stops_written_pct": 100.0,
+  "in_language_pct": 100.0,
+  "avg_activity_chars": 127,
+  "repeated_sights": 0,
+  "overlaps": 0,
+  "visits_outside_hours": 0,
+  "unsupported_train_numbers": 0
+ },
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-24",
+  "q": {
+   "state": "Odisha",
+   "city": "Bhubaneswar",
+   "dest": "Puri",
+   "lang": "Odia",
+   "d1": "2027-02-13",
+   "d2": "2027-02-13",
+   "n": 1,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "ଭୁବନେଶ୍ୱର ରୁ ପୁରୀ ଦିନିକିଆ ଯାତ୍ରା",
+   "summary": "ଏହି ଯୋଜନା ଅନୁସାରେ ଆପଣ ଭୁବନେଶ୍ୱରରୁ ପୁରୀକୁ 2027-02-13 ରେ ଗୋଟିଏ ଦିନ ପାଇଁ ଯାତ୍ରା କରିବେ। ରାସ୍ତାର ଦୂରତା ପ୍ରାୟ 66 କିଲୋମିଟର। ଆପଣ ଶ୍ରୀ ଗୁଣ୍ଡିଚା ମନ୍ଦିର, ପୁରୀ ଏବଂ ବ୍ଲୁ ଫ୍ଲାଗ ବିଚ୍ ବୁଲିବେ। ରହିବା ପାଇଁ ମହାସୁରା କିଙ୍ଗସ ଟାୱାର (Mahasuara King's Tower) ହୋଟେଲ ବୁକ୍ ହୋଇଛି। ଏହି ଟ୍ରିପ୍ 2 ଜଣ ଯାତ୍ରୀଙ୍କ ପାଇଁ ଉଦ୍ଦିଷ୍ଟ।",
+   "why_visit": "ଫେବୃଆରୀ ମାସରେ ପୁରୀର ପାଗ ବହୁତ ଭଲ ଥାଏ। ସମୁଦ୍ର କୂଳ ଶାନ୍ତ ରହେ ଏବଂ ତାପମାତ୍ରା 18 ରୁ 28 ଡିଗ୍ରୀ ମଧ୍ୟରେ ରହେ। ଆପଣ ଶ୍ରୀ ଗୁଣ୍ଡିଚା ମନ୍ଦିର ଦର୍ଶନ କରିପାରିବେ ଏବଂ ବ୍ଲୁ ଫ୍ଲାଗ ବିଚ୍ ରେ ଆରାମ କରିପାରିବେ। ଏହା ଏକ ଆଧ୍ୟାତ୍ମିକ ଏବଂ ପ୍ରାକୃତିକ ଅନୁଭୂତି ଦେବ।",
+   "weather": "ଗତ ବର୍ଷ ଫେବୃଆରୀ ମାସରେ ଦିନର ତାପମାତ୍ରା 18 ରୁ 28 ଡିଗ୍ରୀ ସେଲସିୟସ ମଧ୍ୟରେ ଥିଲା। ରାତିରେ 18 ଡିଗ୍ରୀ ଏବଂ ଦିନରେ 28 ଡିଗ୍ରୀ ରହୁଥିଲା। ବର୍ଷା 0 ମିଲିମିଟର ହୋଇଥିଲା। ତେଣୁ ହାଲୁକା ଉଲ୍ ଲୁଗା ପିନ୍ଧନ୍ତୁ। ଏହି ତଥ୍ୟ ଗତ ବର୍ଷର ପ୍ରକୃତ ପାଗ ଉପରେ ଆଧାରିତ।",
+   "packing": [
+    "ହାଲୁକା ଉଲ୍ ଲୁଗା କାରଣ ରାତିରେ ତାପମାତ୍ରା 18 ଡିଗ୍ରୀ ରହେ।",
+    "ସୂର୍ଯ୍ୟମୁଖୀ ଟୋପି ଏବଂ ଚଷମା କାରଣ ଦିନରେ ଖରା ଭଲ ଥାଏ।",
+    "ଆରାମଦାୟକ ଜୋତା କାରଣ ମନ୍ଦିର ଏବଂ ବିଚ୍ ବୁଲିବାକୁ ପଡିବ।",
+    "ଛତା କିମ୍ବା ରେନକୋଟ୍ କାରଣ ବର୍ଷା ହେବାର ସମ୍ଭାବନା କମ୍।",
+    "ପାଣି ବୋତଲ ଏବଂ ସ୍ନାକ୍ସ ଯାତ୍ରା ସମୟରେ ପିଇବା ପାଇଁ।",
+    "ସନସ୍କ୍ରିନ୍ ଲୋସନ ସମୁଦ୍ର କୂଳରେ ଚର୍ମ ରକ୍ଷା ପାଇଁ।",
+    "କ୍ୟାମେରା ଫଟୋ ଉଠାଇବା ପାଇଁ ସୁନ୍ଦର ସ୍ଥାନ ଗୁଡିକରେ।"
+   ],
+   "getting_there": [
+    {
+     "mode": "ଟ୍ରେନ୍",
+     "option": "ଟ୍ରେନ୍ ଏବଂ ରାସ୍ତା",
+     "from": "ଭୁବନେଶ୍ୱର",
+     "to": "ପୁରୀ",
+     "duration": "1H 50M",
+     "fare": "200",
+     "how": "ପ୍ରଥମେ ଆପଣ ଭୁବନେଶ୍ୱର ଷ୍ଟେସନକୁ ଯାଆନ୍ତୁ। ସେଠାରେ VANDE BHARAT EXP ଟ୍ରେନ୍ ଧରନ୍ତୁ। ଏହି ଟ୍ରେନ୍ ପୁରୀ ଷ୍ଟେସନରେ ପହଞ୍ଚିବା ପାଇଁ ପ୍ରାୟ 1 ଘଣ୍ଟା 5 ମିନିଟ୍ ସମୟ ନେବ। ଟ୍ରେନ୍ ପହଞ୍ଚିବା ପରେ ଷ୍ଟେସନରୁ ବାହାରି ପୁରୀ ସହରକୁ ରାସ୍ତା ଦେଇ ଯାଆନ୍ତୁ। ଶେଷରେ ଆପଣ ନିଜ ହୋଟେଲ ପାଖରେ ପହଞ୍ଚିବେ।"
+    },
+    {
+     "mode": "ଫ୍ଲାଇଟ୍",
+     "option": "ଫ୍ଲାଇଟ୍ ଏବଂ ରାସ୍ତା",
+     "from": "ଭୁବନେଶ୍ୱର",
+     "to": "ପୁରୀ",
+     "duration": "1H 30M",
+     "fare": "2260",
+     "how": "ପ୍ରଥମେ ଆପଣ ବିଜୁ ପଟ୍ଟନାୟକ ବିମାନବନ୍ଦରକୁ ଯାଆନ୍ତୁ। ସେଠାରୁ ପୁରୀ ପାଇଁ ଫ୍ଲାଇଟ୍ ଧରନ୍ତୁ। ଫ୍ଲାଇଟ୍ ପୁରୀ ନିକଟରେ ଥିବା ବିମାନବନ୍ଦରରେ ପହଞ୍ଚିବା ପାଇଁ ପ୍ରାୟ 34 ମିନିଟ୍ ନେବ। ବିମାନବନ୍ଦରରୁ ବାହାରି ରାସ୍ତା ଦେଇ ପୁରୀ ସହର ଆଡକୁ ଯାଆନ୍ତୁ। ଶେଷରେ ନିଜ ହୋଟେଲ ପାଖରେ ପହଞ୍ଚିବେ।"
+    }
+   ],
+   "recommended_mode": "ଟ୍ରେନ୍ ରେ ଯିବା ସବୁଠାରୁ ଭଲ କାରଣ ଏହା ଶସ୍ତା ଏବଂ ସିଧା ପୁରୀ ଷ୍ଟେସନରେ ପହଞ୍ଚାଏ। ରାସ୍ତା ଯାତ୍ରା ମଧ୍ୟ ସହଜ ଏବଂ ସମୟ କମ୍ ଲାଗେ।",
+   "return_trip": "ଫେରିବା ପାଇଁ ଆପଣ ସେହି ଟ୍ରେନ୍ କିମ୍ବା ବସ୍ ବ୍ୟବହାର କରିପାରିବେ। ଯାତ୍ରା ଶେଷରେ ପୁରୀରୁ ଭୁବନେଶ୍ୱର ଫେରିବେ ଏବଂ ନିଜ ଘରକୁ ଯିବେ।",
+   "hotel_reason": "ମହାସୁରା କିଙ୍ଗସ ଟାୱାର (Mahasuara King's Tower) ହୋଟେଲ 4.7 ରେଟିଂ ବିଶିଷ୍ଟ। ଏଠାରେ ରହିବା ଦ୍ୱାରା ଆପଣ ସମୁଦ୍ର କୂଳ ଏବଂ ମନ୍ଦିର ପାଖରେ ସହଜରେ ବୁଲିପାରିବେ।",
+   "local_transport": [
+    {
+     "mode": "ଅଟୋ",
+     "best_for": "ସ୍ଥାନୀୟ ଛୋଟ ଯାତ୍ରା",
+     "cost": "100"
+    },
+    {
+     "mode": "ବାଇକ୍ ଭଡା",
+     "best_for": "ନିଜ ଇଚ୍ଛାରେ ବୁଲିବା",
+     "cost": "350"
+    },
+    {
+     "mode": "କ୍ୟାବ୍",
+     "best_for": "ପରିବାର ସହ ଯାତ୍ରା",
+     "cost": "1500"
+    }
+   ],
+   "costs": [
+    {
+     "item": "ଯାତ୍ରା",
+     "amount": 100
+    },
+    {
+     "item": "ରହିବା",
+     "amount": 2000
+    },
+    {
+     "item": "ଖାଦ୍ୟ",
+     "amount": 500
+    },
+    {
+     "item": "ସ୍ଥାନୀୟ ପରିବହନ",
+     "amount": 100
+    },
+    {
+     "item": "ପ୍ରବେଶ ଶୁଳ୍କ",
+     "amount": 0
+    }
+   ],
+   "festivals": "ଫେବୃଆରୀ ମାସରେ ସାଧୁ ଉତ୍ସବ 18 ରୁ 20 ତାରିଖ ପର୍ଯ୍ୟନ୍ତ ହେବ। ଏହା ମହାମା ଧର୍ମର ସାଧୁମାନଙ୍କର ପର୍ବ। ଏହା ସହିତ ମାଘ ମେଳା ମଧ୍ୟ ପାଳନ କରାଯାଏ। ଏହି ସମୟରେ ପୁରୀରେ ଆଧ୍ୟାତ୍ମିକ ପରିବେଶ ରହେ।",
+   "tips": [
+    "ଟ୍ରେନ୍ ଟିକେଟ୍ ଆଗରୁ ବୁକ୍ କରନ୍ତୁ କାରଣ ଫେବୃଆରୀରେ ଭିଡ ଅଧିକ ରହେ।",
+    "ଶ୍ରୀ ଗୁଣ୍ଡିଚା ମନ୍ଦିର ଯିବା ପୂର୍ବରୁ ସ୍ଥାନୀୟ ନିୟମ ମାନନ୍ତୁ।",
+    "ବ୍ଲୁ ଫ୍ଲାଗ ବିଚ୍ ରେ ପ୍ଲାଷ୍ଟିକ ବ୍ୟବହାର କରନ୍ତୁ ନାହିଁ।",
+    "ହୋଟେଲ ପାଖରେ ବାଇକ୍ ଭଡା ନେଲେ ଖର୍ଚ୍ଚ କମ୍ ହେବ।",
+    "ପାଣିପାଗ ଯାଞ୍ଚ କରି ହାଲୁକା ଲୁଗା ସାଥିରେ ରଖନ୍ତୁ।",
+    "ସ୍ଥାନୀୟ ଖାଦ୍ୟ ଚାଖିବା ପାଇଁ ସକାଳୁ ବଜାର ଯାଆନ୍ତୁ।"
+   ]
+  },
+  "days": [
+   {
+    "title": "ପୁରୀ ଦର୍ଶନ ଏବଂ ସମୁଦ୍ର କୂଳ ବୁଲିବା",
+    "note": "ସନ୍ଧ୍ୟା ସମୟରେ ପୁରୀ ସମୁଦ୍ର କୂଳରେ ବୁଲିବାର ମଜା ନିଅନ୍ତୁ। ଘରକୁ ଫେରିବା ପୂର୍ବରୁ ସ୍ଥାନୀୟ ଦୋକାନରୁ କିଛି ସ୍ମୃତିଚିହ୍ନ କିଣି ନିଅନ୍ତୁ।",
+    "cost": "ପ୍ରାୟ ୨୦୦୦ ରୁ ୩୦୦୦ ଟଙ୍କା",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "8:30 AM",
+      "start": 510,
+      "dur": 45,
+      "leg": null,
+      "en": "Mahasuara King's Tower",
+      "name": "ମହସୁରା କିଙ୍ଗସ୍ ଟାୱାର (Mahasuara King's Tower)",
+      "activity": "ଏହି ହୋଟେଲରେ ପହଞ୍ଚିବା ପରେ ଚେକ୍ ଇନ୍ କରନ୍ତୁ ଏବଂ ବିଶ୍ରାମ ନିଅନ୍ତୁ। ଏହା ଏକ ସୁନ୍ଦର ହୋଟେଲ ଯେଉଁଠାରେ ଆପଣ ଆରାମରେ ନିଜର ଦିନ ଆରମ୍ଭ କରିପାରିବେ।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ହୋଟେଲରେ ପହଞ୍ଚିବା ପରେ ରିସେପ୍ସନରୁ ଚାବି ନିଅନ୍ତୁ ଏବଂ ବିଶ୍ରାମ କରନ୍ତୁ।",
+      "rating": 4.7,
+      "ratingCount": 788,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:10 PM",
+      "start": 730,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "Mehfil- Rooftop Restaurant and Cafe",
+      "name": "ମେହଫିଲ୍- ରୁଫଟପ୍ ରେଷ୍ଟୁରାଣ୍ଟ ଆଣ୍ଡ କାଫେ (Mehfil- Rooftop Restaurant and Cafe)",
+      "activity": "ଏହି ରେଷ୍ଟୁରାଣ୍ଟରେ ମଧ୍ୟାହ୍ନ ଭୋଜନ କରନ୍ତୁ। ଏହାର ଛାତ ଉପରୁ ଦୃଶ୍ୟ ବହୁତ ସୁନ୍ଦର ଏବଂ ଖାଦ୍ୟ ମଧ୍ୟ ସ୍ୱାଦିଷ୍ଟ। ଏହା ସ୍ଥାନୀୟ ଲୋକଙ୍କ ମଧ୍ୟରେ ଲୋକପ୍ରିୟ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୦.୫ କିମି ଦୂର, ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ଆସନ୍ତୁ। ଭଡ଼ା ପ୍ରାୟ ୫୦ ରୁ ୧୦୦ ଟଙ୍କା।",
+      "dish": "ପନିର ଟିକ୍କା (ଭେଜ), ବଟର ନାନ୍ (ଭେଜ)",
+      "price": "୩୦୦ ରୁ ୫୦୦ ଟଙ୍କା",
+      "fee": "",
+      "tip": "ଟେବୁଲ୍ ବୁକ୍ କରିବାକୁ ଆଗରୁ ଫୋନ୍ କରି ଜଣାଇ ଦିଅନ୍ତୁ।",
+      "rating": 4.7,
+      "ratingCount": 3092,
+      "hr": "8 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "1:20 PM",
+      "start": 800,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Shree Gundicha Temple, Puri",
+      "name": "ଶ୍ରୀ ଗୁଣ୍ଡିଚା ମନ୍ଦିର, ପୁରୀ (Shree Gundicha Temple, Puri)",
+      "activity": "ଏହି କଳିଙ୍ଗ ଶୈଳୀର ବାଲିପଥର ମନ୍ଦିର ଜଗନ୍ନାଥଙ୍କ ଉଦ୍ଦେଶ୍ୟରେ ନିର୍ମିତ। ଏହା ବଗିଚା ଦ୍ୱାରା ଘେରି ରହିଛି ଏବଂ ଦର୍ଶନ କରିବା ବହୁତ ଶାନ୍ତିଦାୟକ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୧.୫ କିମି ଦୂର, ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ଆସନ୍ତୁ। ଭଡ଼ା ପ୍ରାୟ ୧୦୦ ରୁ ୧୫୦ ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "ମାଗଣା",
+      "tip": "ମନ୍ଦିର ଭିତରେ ଜୋତା ବାହାରେ ରଖନ୍ତୁ ଏବଂ ଶାନ୍ତିରେ ଦର୍ଶନ କରନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 6799,
+      "hr": "6 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:30 PM",
+      "start": 870,
+      "dur": 105,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Blue Flag Beach",
+      "name": "ବ୍ଲୁ ଫ୍ଲାଗ୍ ବିଚ୍ (Blue Flag Beach)",
+      "activity": "ଏହି ପ୍ରଶସ୍ତ ବାଲିଆ ସମୁଦ୍ର କୂଳରେ ପିଲାଙ୍କ ଖେଳପଡ଼ିଆ, ସୁନ୍ଦର ମୂର୍ତ୍ତି ଏବଂ କାଫେ ରହିଛି। ଫିଟନେସ୍ କେନ୍ଦ୍ର ମଧ୍ୟ ଅଛି, ବୁଲିବା ପାଇଁ ଏହା ବହୁତ ଭଲ ସ୍ଥାନ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୩.୫ କିମି ଦୂର, ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ଆସନ୍ତୁ। ଭଡ଼ା ପ୍ରାୟ ୨୦୦ ରୁ ୩୦୦ ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ସମୁଦ୍ର କୂଳରେ ଚାଲିବା ବେଳେ ସୂର୍ଯ୍ୟଙ୍କଠାରୁ ରକ୍ଷା ପାଇବା ପାଇଁ ଟୋପି ପିନ୍ଧନ୍ତୁ।",
+      "rating": 4.6,
+      "ratingCount": 16093,
+      "hr": "5:30 AM–8 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "5:30 PM",
+      "start": 1050,
+      "dur": 30,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "Mahasuara King's Tower",
+      "name": "ମହସୁରା କିଙ୍ଗସ୍ ଟାୱାର (Mahasuara King's Tower)",
+      "activity": "ହୋଟେଲକୁ ଫେରିଆସନ୍ତୁ ଏବଂ ଚେକ୍ ଆଉଟ୍ କରି ଭୁବନେଶ୍ୱର ଅଭିମୁଖେ ଯାତ୍ରା ଆରମ୍ଭ କରନ୍ତୁ। ଘରକୁ ଫେରିବା ପୂର୍ବରୁ ଟିକେ ବିଶ୍ରାମ ନିଅନ୍ତୁ।",
+      "travel": "ପୂର୍ବ ସ୍ଥାନରୁ ୩.୦ କିମି ଦୂର, ୧୦ ମିନିଟ୍ ଟ୍ୟାକ୍ସି କିମ୍ବା ଅଟୋରେ ଆସନ୍ତୁ। ଭଡ଼ା ପ୍ରାୟ ୧୫୦ ରୁ ୨୦୦ ଟଙ୍କା।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "ହୋଟେଲରେ ବିଲ୍ କ୍ଲିୟର କରି ଚାବି ଫେରାଇ ଦିଅନ୍ତୁ।",
+      "rating": 4.7,
+      "ratingCount": 788,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 28,
+     "lo": 18,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Mahasuara King's Tower",
+    "rating": 4.7,
+    "ratingCount": 788,
+    "address": "Medical square, Old Jail Rd, opposite of Purushottam Municipality Car Parking, Kumbharpada, Puri, Odisha 752002, India",
+    "phone": "+91 90409 99521",
+    "website": "http://mahasuarakingstower.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIoe1LjD6DliUdeJgsoPVaPQjk5UxfupdaU_mKmEkOQdFLtmf52oANauuaLcTYJP3Aw72pU0sUCbBA7H0TGwwD0QlBcEoKjywsxz312TsXVlTxl0CfNtSqVRnQ7R_Oo-WF-6IgYDxNnZxq",
+    "type": "Hotel"
+   },
+   {
+    "title": "Taj Puri Resort & Spa, Odisha",
+    "rating": 4.7,
+    "ratingCount": 673,
+    "address": "Jay Jagannath Sterling Circle, No. 545/1546, Sipasarubali, Sipasurubili, Odisha 752001, India",
+    "phone": "+91 6752 667 788",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-puri-resort-spa-odisha?utm_source=google&utm_medium=local&utm_campaign=taj-puri-odisha",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WibEC2Nn_LYqG4DJIEvQ8pUD9TXI812J2CZlJ3vlCgXuqoWjszY0cEmYxCUaSLyoXYfedYnWfwac4jTDtKJkKTLE8afB3P3Ay_mfzDFaHOIafmxCAq2X-e3Z1XLxnmhItjWcs41-hkPt_I",
+    "type": "Hotel"
+   },
+   {
+    "title": "Sayhallo Citrus",
+    "rating": 4.6,
+    "ratingCount": 1473,
+    "address": "From Seabeach, Silicon inn, 300MTR, Baliapanda Rd, Baliapanda Housing Board Colony, Puri, Odisha 752001, India",
+    "phone": "+91 89266 00144",
+    "website": "http://www.sayhallo.in/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wg3SuqUAvo_mq3SxecVgY6fwyqrAMdOQaDPjmPqvYcvyEeAKpV2scXqhKVQHJQgZVfcZYaXqFx8mpiJTgVGoP0wCipx-rpZiBYarR2JOV3m6gAgOnE3QAiTFzxNbKV-1VpY3KIPxnchj9-e",
+    "type": "Hotel"
+   },
+   {
+    "title": "Fortune Beachfront, Puri - Member ITC Hotels' Group",
+    "rating": 4.6,
+    "ratingCount": 931,
+    "address": "Baliapanda Rd, Sipasartubali, Baliapanda Housing Board Colony, Sipasurubili, Odisha 752001, India",
+    "phone": "+91 6752 665 544",
+    "website": "https://www.itchotels.com/in/en/fortunebeachfront-puri",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgZMwQmrOcYEFCt6VC0tYvJaZ0SY_88tkgI4wWT7J3krPQKnLioUQY0maunJjeeXw_UPscZ2fJQZfP8lCQms2OzPbvNJbFSsVcurCjbRKwPR5twZMj8P31ZsJRDNKMfo7of2QQb",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hotel Sea Forest",
+    "rating": 4.8,
+    "ratingCount": 242,
+    "address": "Plot No. 1129/5095, Puri - Konark Marine Drive Road, Baliguali Road, Puri, Odisha 752004, India",
+    "phone": "+91 90909 01118",
+    "website": "https://www.hotelseaforest.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Whja4dW_wdfdwx-UESzdjGd9hMwXOuOUgoOSqESRQRpgZECTd3KSAqPiFObJ-Q-22FJUxZPUDMdLk4JZDmGFcBLmtFeQ75Cx0RYMmXx1SUpmXbxDxPDXrW5oXPW8YO4LFml2u96wUPXxzpv",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Bhubaneswar To Puri Trains | Book From 34 ...",
+    "https://www.makemytrip.com/railways/bhubaneswar-puri-train-tickets.html"
+   ],
+   [
+    "BHUBANESWAR (BBS) to PURI (PURI) Trains",
+    "https://www.railyatri.in/bhubaneswar-to-puri-trains"
+   ],
+   [
+    "Cheap flights from Bhubaneswar to India - Skyscanner",
+    "https://www.skyscanner.com.sg/routes/bbi/in/bhubaneswar-to-india.html"
+   ],
+   [
+    "Cheap flights from Bhubaneswar to anywhere - Skyscanner",
+    "https://www.skyscanner.ae/flights-from/bbi/cheap-flights-from-bhubaneswar-airport.html"
+   ],
+   [
+    "Bhubaneswar to Puri Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/bhubaneswar-puri-bus-ticket-booking.html"
+   ],
+   [
+    "Bhubaneswar to Puri AC Bus Ticket Booking Online",
+    "https://www.goibibo.com/bus/bhubaneswar-to-puri-ac-bus-ticket-booking/"
+   ],
+   [
+    "Bike Rental in Puri | New Year: Flat 100% Cashback",
+    "https://www.rentrip.in/rent-bike/puri"
+   ],
+   [
+    "Bike & Scooty Rental in Puri | Best Rates Near Sea Beach ...",
+    "https://puriride.in/"
+   ],
+   [
+    "Best Time to Visit Puri: Nov to Feb",
+    "https://vibrant.holiday/best-time-to-visit-puri"
+   ],
+   [
+    "Best Time to Visit in Puri | Temperature, Weather & Seasons",
+    "https://www.makemytrip.com/tripideas/puri/best-time-to-visit"
+   ],
+   [
+    "20 Places to Visit in Puri in 2026 | Top Tourist Attractions & ...",
+    "https://www.makemytrip.com/tripideas/places-to-visit-in-puri"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Puri (2026)",
+    "https://www.tripadvisor.in/Attractions-g503703-Activities-Puri_Puri_District_Odisha.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  }
+ }
+}

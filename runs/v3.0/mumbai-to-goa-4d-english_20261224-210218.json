@@ -1,0 +1,763 @@
+{
+ "case": "Mumbai to Goa 4d English",
+ "version": "v3.0",
+ "at": "2026-12-24T21:02:18",
+ "ok": true,
+ "seconds": 14.1,
+ "retries": 1,
+ "errors": [
+  "day:5_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops": 21,
+  "stops_written_pct": 100.0,
+  "in_language_pct": 100.0,
+  "avg_activity_chars": 219,
+  "repeated_sights": 0,
+  "overlaps": 0,
+  "visits_outside_hours": 0,
+  "unsupported_train_numbers": 0
+ },
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-24",
+  "q": {
+   "state": "Maharashtra",
+   "city": "Mumbai",
+   "dest": "Goa",
+   "lang": "English",
+   "d1": "2027-02-11",
+   "d2": "2027-02-14",
+   "n": 4,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "Mumbai to Goa 4-Day Escape",
+   "summary": "This 4-day trip takes you from Mumbai to Goa from 11 February to 14 February 2027 for 2 travellers. You will explore Velsao Beach, Cabo View Point, Heart Shape Lake, Sinquerim Fort, Candolim Beach, Mandrem Beach, and Reis Magos Fort. Stay at ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa). Enjoy warm days and cool nights with almost no rain.",
+   "why_visit": "Goa in February offers excellent weather with warm days around 32°C and cool nights near 20°C. The famous Goa Carnival takes place from 6 to 9 February 2027, bringing vibrant street parades. You can relax on pristine beaches like Velsao, Candolim, and Mandrem while exploring historic forts and scenic viewpoints.",
+   "weather": "Daytime temperatures reach around 32°C to 35°C while nights drop to about 18°C to 21°C. Rain is almost absent, with 0mm expected across all four days. The figures are from last year. Wear light cotton clothes, sunscreen, sunglasses, and a hat for daytime heat, plus a light jacket for cooler evenings by the sea.",
+   "packing": [
+    "Light cotton clothes for warm sunny days around 32°C",
+    "A light jacket or shawl for cool nights near 20°C",
+    "Sunscreen and sunglasses to protect from strong sunshine",
+    "Comfortable walking shoes for beach walks and fort trails",
+    "A reusable water bottle to stay hydrated in dry heat",
+    "Beach towel and swimwear for Velsao Beach and other shores",
+    "A small backpack for daily sightseeing and market visits"
+   ],
+   "getting_there": [
+    {
+     "mode": "train",
+     "option": "train to Madgaon then road",
+     "from": "Mumbai",
+     "to": "Goa",
+     "duration": "9 to 16 hours",
+     "fare": "₹250 to ₹1500 per person",
+     "how": "Board a train from Mumbai to Madgaon at the nearest railhead. After reaching Madgaon, hire a taxi or take a local bus to your hotel in North Goa. The last leg involves a road transfer of roughly 2 hours depending on your exact destination."
+    },
+    {
+     "mode": "flight",
+     "option": "flight to Dabolim then road",
+     "from": "Mumbai",
+     "to": "Goa",
+     "duration": "1 hour 5m to 1 hour 16m",
+     "fare": "₹2500 to ₹7245 per person",
+     "how": "Take a flight from Chhatrapati Shivaji International Airport to Goa Dabolim Airport. After landing, collect your luggage and board a pre-booked taxi or airport shuttle to Panjim or your resort. The final road leg takes about 30 to 45 minutes depending on traffic."
+    }
+   ],
+   "recommended_mode": "Choose the flight option because it saves the most time with a journey of about 1 hour 5m to 1 hour 16m, letting you enjoy more of your 4 days in Goa instead of spending 9 to 16 hours on a train or 12 to 15 hours on a bus.",
+   "return_trip": "On 14 February 2027, travel back to Mumbai using the same flight or train option. Book your return journey in advance to secure seats. Allow extra time for airport transfers or station arrivals to catch your onward transport comfortably.",
+   "hotel_reason": "Stay at ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa) because it offers direct beach access, an outdoor pool, a spa, and fine dining. Its premium location provides a peaceful base for exploring North and South Goa.",
+   "local_transport": [
+    {
+     "mode": "scooty",
+     "best_for": "Independent beach hopping and short trips",
+     "cost": "₹300 to ₹400 per day"
+    },
+    {
+     "mode": "taxi",
+     "best_for": "Fort visits and group travel",
+     "cost": "₹300 for first 3 km then ₹26 per km"
+    },
+    {
+     "mode": "bike",
+     "best_for": "Scenic coastal roads and villages",
+     "cost": "₹200 to ₹350 per day"
+    }
+   ],
+   "costs": [
+    {
+     "item": "flight",
+     "amount": 6000
+    },
+    {
+     "item": "train",
+     "amount": 500
+    },
+    {
+     "item": "stay",
+     "amount": 20000
+    },
+    {
+     "item": "food",
+     "amount": 6000
+    },
+    {
+     "item": "local transport and entry fees",
+     "amount": 3000
+    }
+   ],
+   "festivals": "Goa Carnival 2027 is expected from 6 to 9 February 2027 across Porvorim, Panaji, Margao, Vasco, Mapusa, and Morjim. Shiv Jayanti falls on 19 February 2027 in Ponda, Sanquelim, and Bicholim. These events bring lively parades, music, and street food to the state.",
+   "tips": [
+    "Carry cash as many beach shacks and local vendors do not accept cards.",
+    "Book your return flight or train at least a week in advance for better fares.",
+    "Wear sunscreen and a hat during daytime visits to Sinquerim Fort and beaches.",
+    "Rent a scooty early in the day to avoid afternoon heat near Mandrem Beach.",
+    "Try to visit Cabo View Point and Heart Shape Lake during sunrise for fewer crowds.",
+    "Check local taxi rates before hiring, as union charges can be higher than quoted."
+   ]
+  },
+  "days": [
+   {
+    "title": "Arrival and Coastal Exploration in Goa",
+    "note": "After a relaxing rest at the resort, enjoy a sophisticated dinner featuring re-imagined Goan cuisine and craft cocktails at Cavatina.",
+    "cost": "Approximately ₹4000 to ₹6000 per person for meals, local transport, and entry fees.",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa)",
+      "activity": "Check in and settle into your premium resort quarters. Unfussy rooms come with dining, a spa, an outdoor pool, and direct beach access, making it a perfect place to unwind after your journey from Mumbai.",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Settle in quickly and take a refreshing dip in the outdoor pool to relax after the long trip.",
+      "rating": 4.7,
+      "ratingCount": 12807,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 60,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "The Coastal Tawa",
+      "name": "The Coastal Tawa (The Coastal Tawa)",
+      "activity": "Enjoy a hearty lunch at this casual bi-level Goan restaurant. It focuses on seafood platters, thali meals, and other traditional cuisine, offering a relaxed setting to taste local flavours.",
+      "travel": "Take a taxi or auto for about 15.0 km, which takes roughly 45 minutes from the resort.",
+      "dish": "Seafood thali (non-veg), Goan fish curry rice (non-veg)",
+      "price": "₹800 to ₹1200",
+      "fee": "",
+      "tip": "Try the seafood platter and ask the staff for their daily special thali to get the best local taste.",
+      "rating": 4.6,
+      "ratingCount": 4648,
+      "hr": "7:30 AM–11 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:55 PM",
+      "start": 955,
+      "dur": 105,
+      "leg": {
+       "km": 19.5,
+       "min": 55
+      },
+      "en": "Velsao Beach",
+      "name": "Velsao Beach (Velsao Beach)",
+      "activity": "Spend time at this sizable sandy beach located in a remote, scenic area. It offers a tranquil environment away from the crowds, ideal for a peaceful walk and enjoying the sunset views.",
+      "travel": "Hire a taxi or auto for about 19.5 km, which takes roughly 55 minutes from the restaurant.",
+      "dish": "",
+      "price": "",
+      "fee": "To check at the gate",
+      "tip": "Carry water and wear comfortable shoes as the beach area is spread out and mostly natural.",
+      "rating": 4.4,
+      "ratingCount": 5519,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "5:55 PM",
+      "start": 1075,
+      "dur": 60,
+      "leg": {
+       "km": 5.0,
+       "min": 15
+      },
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa)",
+      "activity": "Return to the resort to rest and freshen up. The premium rooms provide a spa, dining, and an outdoor pool with direct beach access, giving you a comfortable break before dinner.",
+      "travel": "Take a taxi or auto for about 5.0 km, which takes roughly 15 minutes from the beach.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Relax by the outdoor pool or book a quick spa treatment to unwind after the beach visit.",
+      "rating": 4.7,
+      "ratingCount": 12807,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:45 PM",
+      "start": 1185,
+      "dur": 60,
+      "leg": {
+       "km": 15.0,
+       "min": 45
+      },
+      "en": "Cavatina",
+      "name": "Cavatina (Cavatina)",
+      "activity": "Dine at this fine dining restaurant serving re-imagined Goan dishes and Feni craft cocktails. The contemporary setting provides an elegant way to end your first day with local culinary creativity.",
+      "travel": "Take a taxi or auto for about 15.0 km, which takes roughly 45 minutes from the resort.",
+      "dish": "Re-imagined Goan prawn balchao (non-veg), Feni craft cocktail (veg)",
+      "price": "₹1500 to ₹2500",
+      "fee": "",
+      "tip": "Make a reservation in advance and try the Feni cocktail paired with the Goan main course.",
+      "rating": 4.6,
+      "ratingCount": 2275,
+      "hr": "12:30–3 PM, 7–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Exploring Panaji and North Goa",
+    "note": "After dinner, take a leisurely stroll around the Panaji streets to soak in the local culture. Rest well tonight as you have an exciting day ahead tomorrow.",
+    "cost": "Approximately ₹3000 to ₹4500 per person",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:50 AM",
+      "start": 590,
+      "dur": 60,
+      "leg": {
+       "km": 39.5,
+       "min": 110
+      },
+      "en": "Jungle Café - Bistro & Bar",
+      "name": "Jungle Café - Bistro & Bar (Jungle Café - Bistro & Bar)",
+      "activity": "Enjoy a relaxed morning breakfast at this charming cafe. Settle into the warm, leafy atmosphere and take in the local vibes before heading out to explore the sights of Panaji today.",
+      "travel": "From your hotel, take a taxi or auto for about 110 minutes covering 39.5 km.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Order a fresh coffee and try their light morning bites to start the day right.",
+      "rating": 4.6,
+      "ratingCount": 2425,
+      "hr": "9 AM–12:30 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:20 AM",
+      "start": 680,
+      "dur": 60,
+      "leg": {
+       "km": 10.0,
+       "min": 30
+      },
+      "en": "Viewing point",
+      "name": "Viewing point (Viewing point)",
+      "activity": "Visit this scenic overlook to take in sweeping views of the surrounding landscape. It is a wonderful spot to pause, breathe in the fresh air, and capture some memorable photographs of the region.",
+      "travel": "Travel 10.0 km by taxi or auto in about 30 minutes from the cafe.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate for the entry fee.",
+      "tip": "Carry your camera and arrive early to enjoy the best natural lighting.",
+      "rating": 4.6,
+      "ratingCount": 188,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Pickled Mango",
+      "name": "Pickled Mango (Pickled Mango)",
+      "activity": "Head to this highly rated restaurant for a delicious midday meal. The welcoming setting and excellent service make it a perfect place to refuel with authentic local flavors before continuing your afternoon sightseeing.",
+      "travel": "Drive 2.5 km by taxi or auto in about 10 minutes from the viewing point.",
+      "dish": "Veg Thali, Non-Veg Fish Curry",
+      "price": "₹400 to ₹600 per person",
+      "fee": "",
+      "tip": "",
+      "rating": 4.9,
+      "ratingCount": 1206,
+      "hr": "7:30–10:30 AM, 12:30–3 PM, 7:30–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:25 PM",
+      "start": 865,
+      "dur": 60,
+      "leg": {
+       "km": 18.5,
+       "min": 55
+      },
+      "en": "Cabo View Point, Panjim",
+      "name": "Cabo View Point, Panjim (Cabo View Point, Panjim)",
+      "activity": "Explore this popular tourist attraction known for its panoramic coastal views. Wander around the area, appreciate the scenic beauty, and soak in the lively Panjim atmosphere that makes this spot truly worth your visit.",
+      "travel": "Take a taxi or auto for about 55 minutes covering 18.5 km to reach the destination.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate for the entry fee.",
+      "tip": "Wear comfortable walking shoes as there is some walking around the viewpoint area.",
+      "rating": 4.5,
+      "ratingCount": 975,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:15 PM",
+      "start": 975,
+      "dur": 105,
+      "leg": {
+       "km": 18.0,
+       "min": 50
+      },
+      "en": "Heart Shape Lake",
+      "name": "Heart Shape Lake (Heart Shape Lake)",
+      "activity": "Spend time at this unique lake shaped like a heart. Relax by the water, enjoy the peaceful surroundings, and take plenty of photos. It is a lovely way to unwind and experience a different side of Goa's natural beauty.",
+      "travel": "Ride a taxi or auto for about 50 minutes covering 18.0 km from Cabo View Point.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate for the entry fee.",
+      "tip": "Bring a hat and sunscreen as you will be outdoors for over an hour.",
+      "rating": 4.4,
+      "ratingCount": 1199,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "8:00 PM",
+      "start": 1200,
+      "dur": 60,
+      "leg": {
+       "km": 20.5,
+       "min": 60
+      },
+      "en": "Copperleaf Panaji",
+      "name": "Copperleaf Panaji (Copperleaf Panaji)",
+      "activity": "Conclude your evening with a wonderful dinner at this seafood restaurant. Indulge in fresh coastal dishes, enjoy the cozy ambiance, and savor the excellent hospitality that makes this place a memorable end to your day.",
+      "travel": "Take a taxi or auto for about 60 minutes covering 20.5 km to reach the restaurant.",
+      "dish": "Goan Prawn Curry, Grilled Fish",
+      "price": "₹800 to ₹1200 per person",
+      "fee": "",
+      "tip": "",
+      "rating": 4.6,
+      "ratingCount": 4619,
+      "hr": "11:30 AM–3:30 PM, 7–11 PM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Beach Hopping and Goan Flavours",
+    "note": "Enjoy a peaceful night after your beach hopping. Rest well to prepare for your final day exploring more of Goa's beautiful coastline and culture.",
+    "cost": "₹1700",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:25 AM",
+      "start": 565,
+      "dur": 60,
+      "leg": {
+       "km": 30.5,
+       "min": 85
+      },
+      "en": "Larder & Folk",
+      "name": "Larder & Folk (Larder & Folk)",
+      "activity": "Start your morning with a relaxed breakfast at this charming cafe. Enjoy the warm, rustic ambience and a hearty spread that sets a cheerful tone for exploring the coastal sights of North Goa today.",
+      "travel": "Arrive from your accommodation and check in. The journey covers roughly 30.5 km and takes about 85 minutes by taxi or auto.",
+      "dish": "Veggie Benedict, Fresh Fruit Smoothie",
+      "price": "₹350",
+      "fee": "",
+      "tip": "Try to arrive a few minutes early to secure a comfortable window seat for people watching.",
+      "rating": 4.6,
+      "ratingCount": 984,
+      "hr": "9 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:55 AM",
+      "start": 655,
+      "dur": 105,
+      "leg": {
+       "km": 10.5,
+       "min": 30
+      },
+      "en": "Sinquerim Fort",
+      "name": "Sinquerim Fort (Sinquerim Fort)",
+      "activity": "Explore the remains of this historic coastal fortress perched near the shoreline. It is highly worth visiting for the spectacular panoramic ocean views and the magical sunsets that paint the sky over the Arabian Sea.",
+      "travel": "Travel 10.5 km by taxi or auto, which takes about 30 minutes from Larder & Folk.",
+      "dish": "",
+      "price": "",
+      "fee": "To check at the gate",
+      "tip": "Carry a light jacket as the coastal breeze can feel quite cool in the late afternoon.",
+      "rating": 4.5,
+      "ratingCount": 20684,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "12:50 PM",
+      "start": 770,
+      "dur": 60,
+      "leg": {
+       "km": 1.0,
+       "min": 10
+      },
+      "en": "Palms n Sands Beach Restobar Candolim",
+      "name": "Palms n Sands Beach Restobar Candolim (Palms n Sands Beach Restobar Candolim)",
+      "activity": "Savor a delicious lunch at this casual beachfront spot known for its fresh seafood and Goan specialties. The relaxed vibe and direct sea breeze make it a perfect midday break after your morning sightseeing.",
+      "travel": "Drive 1.0 km by taxi or auto, taking about 10 minutes from Sinquerim Fort.",
+      "dish": "Fish Recheado, Goan Prawn Curry",
+      "price": "₹600",
+      "fee": "",
+      "tip": "Order the catch of the day early since the kitchen gets busy around noon.",
+      "rating": 4.7,
+      "ratingCount": 22860,
+      "hr": "11 AM–1 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:00 PM",
+      "start": 840,
+      "dur": 105,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Candolim Beach",
+      "name": "Candolim Beach (Candolim Beach)",
+      "activity": "Spend the afternoon at this lively sandy shore famous for its vibrant sunset views and exciting parasailing activities. You can also stroll past the beachside shacks serving cold beer and fresh seafood, plus browse a nearby local market.",
+      "travel": "Cover 2.5 km by taxi or auto, which takes about 10 minutes from Palms n Sands Beach Restobar Candolim.",
+      "dish": "",
+      "price": "",
+      "fee": "To check at the gate",
+      "tip": "Apply sunscreen generously before heading out to enjoy the beach comfortably.",
+      "rating": 4.5,
+      "ratingCount": 49649,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:00 PM",
+      "start": 1020,
+      "dur": 105,
+      "leg": {
+       "km": 26.5,
+       "min": 75
+      },
+      "en": "Mandrem Beach",
+      "name": "Mandrem Beach (Mandrem Beach)",
+      "activity": "Wind down your sightseeing at this relaxed and relatively secluded stretch of sand. Accessed via a quaint wooden bridge, it offers lounge chairs and covered cafes where you can unwind away from the busier crowds.",
+      "travel": "Drive 26.5 km by taxi or auto, taking approximately 75 minutes from Candolim Beach.",
+      "dish": "",
+      "price": "",
+      "fee": "To check at the gate",
+      "tip": "Bring a camera to capture the peaceful wooden bridge and tranquil shoreline.",
+      "rating": 4.6,
+      "ratingCount": 7820,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:30 PM",
+      "start": 1170,
+      "dur": 60,
+      "leg": {
+       "km": 9.5,
+       "min": 30
+      },
+      "en": "The Bodhi Tree Cafe and Bar",
+      "name": "The Bodhi Tree Cafe and Bar (The Bodhi Tree Cafe and Bar)",
+      "activity": "Conclude your evening with a delightful dinner at this highly rated cafe. The warm, inviting atmosphere and excellent menu make it a wonderful place to relax and reflect on your day of coastal exploration.",
+      "travel": "Travel 9.5 km by taxi or auto, taking about 30 minutes from Mandrem Beach.",
+      "dish": "Truffle Mushroom Pasta, Grilled Chicken Skewers",
+      "price": "₹700",
+      "fee": "",
+      "tip": "Reserve a table in advance if possible to avoid waiting during the weekend dinner rush.",
+      "rating": 4.8,
+      "ratingCount": 10102,
+      "hr": "10:30 AM–12:15 AM",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "Farewell Morning in Goa",
+    "note": "After checking out, enjoy a comfortable taxi ride back to Mumbai. Expect traffic to be light on Sunday morning. Keep some snacks handy for the long drive.",
+    "cost": "₹1300",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "9:25 AM",
+      "start": 565,
+      "dur": 60,
+      "leg": {
+       "km": 30.5,
+       "min": 85
+      },
+      "en": "Caravela Cafe And Bistro",
+      "name": "Caravela Cafe And Bistro (Caravela Cafe And Bistro)",
+      "activity": "Enjoy a relaxed breakfast at this charming cafe. Settle into the welcoming atmosphere and savor freshly brewed coffee alongside light, flavorful dishes. It is a perfect way to start your final morning, offering a calm retreat before you head out.",
+      "travel": "",
+      "dish": "Veggie Omelette, Fresh Fruit Salad",
+      "price": "₹300",
+      "fee": "",
+      "tip": "Try to grab a window seat for a pleasant view of the surroundings.",
+      "rating": 4.5,
+      "ratingCount": 3600,
+      "hr": "8 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:35 AM",
+      "start": 635,
+      "dur": 105,
+      "leg": {
+       "km": 3.5,
+       "min": 10
+      },
+      "en": "Reis Magos Fort",
+      "name": "Reis Magos Fort (Reis Magos Fort)",
+      "activity": "Explore this beautifully restored 16th-century fortress perched above the river. Wander through the historic ramparts and visit the cultural center inside. The location is worth your time because it offers sweeping panoramic views of the river and the sea, giving you a deep sense of Goa's rich colonial past.",
+      "travel": "Take a taxi or auto for about 10 minutes covering 3.5 km.",
+      "dish": "",
+      "price": "",
+      "fee": "Check at the gate",
+      "tip": "Wear comfortable shoes as there is quite a bit of walking on the fort grounds.",
+      "rating": 4.4,
+      "ratingCount": 11475,
+      "hr": "9:30 AM–5 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 16.5,
+       "min": 50
+      },
+      "en": "The Royal Cafe",
+      "name": "The Royal Cafe (The Royal Cafe)",
+      "activity": "Indulge in a delightful lunch at this highly rated restaurant. The menu features excellent coastal flavors and fresh ingredients. It is worth visiting because the cozy ambiance and consistently great reviews make it a reliable spot to enjoy a satisfying meal before your departure.",
+      "travel": "Take a taxi or auto for about 50 minutes covering 16.5 km.",
+      "dish": "Goan Fish Curry, Chicken Xacuti",
+      "price": "₹500",
+      "fee": "",
+      "tip": "Order their signature seafood platter if you enjoy coastal cuisine.",
+      "rating": 4.9,
+      "ratingCount": 995,
+      "hr": "7:30 AM–1:30 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "4:25 PM",
+      "start": 985,
+      "dur": 30,
+      "leg": {
+       "km": 48.0,
+       "min": 135
+      },
+      "en": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+      "name": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa (ITC Grand Goa, a Luxury Collection Resort & Spa, Goa)",
+      "activity": "Check out from the premium resort after a relaxing stay. Unfussy quarters await with dining options, a spa, an outdoor pool, and direct beach access. It is worth staying here because the luxury amenities and serene beachfront setting provide a perfect final base to unwind before you travel home.",
+      "travel": "Take a taxi or auto for about 135 minutes covering 48.0 km.",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "Collect your luggage early to avoid waiting at the front desk.",
+      "rating": 4.7,
+      "ratingCount": 12807,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 35,
+     "lo": 21,
+     "mm": 0
+    },
+    {
+     "hi": 35,
+     "lo": 18,
+     "mm": 0
+    },
+    {
+     "hi": 36,
+     "lo": 18,
+     "mm": 0
+    },
+    {
+     "hi": 33,
+     "lo": 18,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "ITC Grand Goa, a Luxury Collection Resort & Spa, Goa",
+    "rating": 4.7,
+    "ratingCount": 12807,
+    "address": "Arossim Beach Rd, Arossim, Goa 403712, India",
+    "phone": "+91 832 272 1234",
+    "website": "https://www.marriott.com/en-us/hotels/goilc-itc-grand-goa-a-luxury-collection-resort-and-spa-goa/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WglCIOY_2bgm-OSnqDxEz-v-Ir_QzaFrU5febFO_b3fwmSKSnFiLAC5A6T3weSbk0Yl3dK5HXn7fJ5tFSvIASHJN483S2UAYcNCO42bukeciSSIBLe4UuBiUd7-cDWH2iIlJmzz1u9y-OU",
+    "type": "Hotel"
+   },
+   {
+    "title": "Taj Exotica Resort & Spa, Goa",
+    "rating": 4.7,
+    "ratingCount": 7830,
+    "address": "Beach Road, Calwaddo, Benaulim, Goa 403716, India",
+    "phone": "+91 832 668 3333",
+    "website": "https://www.tajhotels.com/en-in/hotels/taj-exotica-goa?utm_medium=local&utm_source=google&utm_campaign=taj-exotica-goa",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjCn7XG2DRNueGtttn8E469ZFcdqAvTe4J0AjJyGfd2wSvpUs1N96pXt1dBYzm20MLZz6X0xwLvCaFX8bv_-aNr_tL1IXEkHy-d25q2deZ2tQ87Thdgpwd6nG4cj90XSsLbm29Xjm7WlAq4",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Novotel Goa Candolim",
+    "rating": 4.6,
+    "ratingCount": 19263,
+    "address": "Anna Waddo, Main, Candolim Rd, Candolim, Goa 403515, India",
+    "phone": "",
+    "website": "https://all.accor.com/lien_externe.svlt?goto=fiche_hotel&code_hotel=8855&merchantid=seo-maps-IN-8855&sourceid=aw-cen&utm_medium=seo%20maps&utm_source=google%20Maps&utm_campaign=seo%20maps",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBcr-kPqeXW1f1ronVsFTuO_bXKhe8mJBlI89rjjszUQfBiortjaFgIOSapu_TszcQFmpZb4C7L12hNDQWAYPZwjIzkRlZxA3c9XGfC1pRseilcbDIUvf-pkAuYlSl_g5GSOqsGgCzZly5",
+    "type": "Hotel"
+   },
+   {
+    "title": "Hard Rock Hotel Goa",
+    "rating": 4.6,
+    "ratingCount": 15026,
+    "address": "370/14, Bishop Alex Dias Rd, Porba Vaddo, Bardez, Calangute, Goa 403516, India",
+    "phone": "+91 832 674 5555",
+    "website": "https://www.hardrockhotels.com/goa",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh5sIMIa65wwr3BSIu8FhP77pV7xWYCW2tYc56PnW4FeD90t-M8ebpBgXKZ54RHmnrs-gOdh_HEWQIRQjdVS7v8GiNiBt8F2acmY17x5r_IvMrdbz49IanozzZ7MmKyir2xeWg8",
+    "type": "Hotel"
+   },
+   {
+    "title": "Grand Hyatt Goa",
+    "rating": 4.6,
+    "ratingCount": 14009,
+    "address": "P.O, Goa University, Aldeia de Goa, Bambolim, Goa 403206, India",
+    "phone": "+91 832 664 1234",
+    "website": "https://www.hyatt.com/grand-hyatt/en-US/goagh-grand-hyatt-goa?src=corp_lclb_google_seo_goagh&utm_source=google&utm_medium=organic&utm_campaign=lmr",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wh7V7y9u2rJN6n7WITsMsvtFSQxMhnhOcYTun-SSDimD4uMjis3wn0n2AlW1QerlSACTinL49yWMAQvutmAHBNX-6ycD4Nkm5tJgguqhkgOmnfxLBYnn3ZS6HCWexiE5DvmzIVD",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Mumbai to Goa Trains: Book from 18 ...",
+    "https://www.confirmtkt.com/trains/mumbai-to-goa-train-tickets"
+   ],
+   [
+    "Mumbai to Goa Trains - 18 Trains Ticket Price, Time Table, ...",
+    "https://www.ixigo.com/by-train-rail/mumbai-to-goa-by-train"
+   ],
+   [
+    "Mumbai to Goa Flights",
+    "https://www.makemytrip.com/flights/mumbai-goa-cheap-airtickets.html"
+   ],
+   [
+    "Mumbai to Goa Flights",
+    "https://www.goibibo.com/flights/mumbai-to-goa-flights/"
+   ],
+   [
+    "Mumbai to Goa Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/mumbai-goa-bus-ticket-booking.html"
+   ],
+   [
+    "Mumbai to Goa Bus – 85+ Buses, Fare Starts @ ₹1200",
+    "https://www.abhibus.com/buses/45/Mumbai-Goa"
+   ],
+   [
+    "Price List of Vehicle on Rent Rentnhop (Easy Bike Rental) ...",
+    "https://www.justdial.com/Goa/Rentnhop-Easy-Bike-Rental-Fatima-Colony/0832PX832-X832-220302144635-L6S1_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Scooty Rental in Goa Price",
+    "https://www.facebook.com/fb-answers/scooty-rental-in-goa-price/"
+   ],
+   [
+    "Goa in February 2027: Weather, Carnival Dates & 4-Day Plan",
+    "https://suzutravels.com/goa-in-february/?srsltid=AY6E9636Lb8OZ5OAoLdXqmLU4sQFIA5EtAFtwuxuGvr9jKAyvIiQR7P_"
+   ],
+   [
+    "Goa in February 2027: Carnival, Weather & Where to Stay",
+    "https://stayvilmaris.com/blog/goa-in-february"
+   ],
+   [
+    "THE 30 BEST Places to Visit in Goa (2026)",
+    "https://www.tripadvisor.in/Attractions-g297604-Activities-Goa.html"
+   ],
+   [
+    "North Goa Tour - Full-Day Sightseeing",
+    "https://letsgoa.co.in/activity/ActivityDetails/ActivityPackageDetail/local-and-heritage-in-goa/full-day-sightseeing"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  }
+ }
+}

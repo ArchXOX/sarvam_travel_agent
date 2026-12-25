@@ -1,0 +1,657 @@
+{
+ "case": "Bengaluru to Munnar 3d Hindi",
+ "version": "v3.0",
+ "at": "2026-12-24T20:57:42",
+ "ok": true,
+ "seconds": 10.5,
+ "retries": 0,
+ "errors": [],
+ "error": "",
+ "scores": {
+  "stops": 17,
+  "stops_written_pct": 100.0,
+  "in_language_pct": 100.0,
+  "avg_activity_chars": 174,
+  "repeated_sights": 0,
+  "overlaps": 0,
+  "visits_outside_hours": 0,
+  "unsupported_train_numbers": 0
+ },
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-24",
+  "q": {
+   "state": "Karnataka",
+   "city": "Bengaluru",
+   "dest": "Munnar",
+   "lang": "Hindi",
+   "d1": "2027-02-12",
+   "d2": "2027-02-14",
+   "n": 3,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "बैंगलोर से मुन्नार 3 दिन की यात्रा",
+   "summary": "यह 3 दिन की यात्रा बैंगलोर से मुन्नार के खूबसूरत हिल स्टेशन तक है। आप एराविकुलम नेशनल पार्क, कोलुकुमाली टी एस्टेट और लॉकहार्ट गैप व्यू जैसी जगहों का आनंद लेंगे। यह योजना Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar (मुन्नार) में रुकने और स्थानीय परिवहन की सुविधा देती है।",
+   "why_visit": "मुन्नार अपनी हरी-भरी चाय की बागान, धुंध भरी पहाड़ियाँ और शांत वातावरण के लिए प्रसिद्ध है। यहाँ की ठंडी जलवायु और प्राकृतिक सुंदरता इसे फरवरी में घूमने के लिए एक आदर्श स्थान बनाती है।",
+   "weather": "फरवरी में मुन्नार का मौसम सुखद रहता है। दिन का तापमान 13°C से 25°C और रात का 14°C से 24°C के बीच रहता है। पिछले साल के आंकड़ों के अनुसार हल्की बारिश (0.5mm से 1.0mm) हुई थी। हल्की जैकेट और आरामदायक कपड़े पहनें।",
+   "packing": [
+    "गर्म कपड़े क्योंकि रात में ठंडक होती है।",
+    "बारिश से बचने के लिए छाता या रेनकोट।",
+    "चलने के लिए आरामदायक जूते।",
+    "धूप से बचने के लिए सनस्क्रीन और टोपी।",
+    "कैमरा और पावर बैंक।",
+    "हल्के स्नैक्स और पानी की बोतल।",
+    "मेडिकल किट और आवश्यक दवाइयाँ।"
+   ],
+   "getting_there": [
+    {
+     "mode": "flight",
+     "option": "बैंगलोर एयरपोर्ट से कोच",
+     "from": "बैंगलोर एयरपोर्ट (BLR)",
+     "to": "मुन्नार",
+     "duration": "2 घंटे 45 मिनट",
+     "fare": "₹5,500 प्रति व्यक्ति",
+     "how": "सबसे पहले बैंगलोर एयरपोर्ट पहुँचें। वहाँ से कोच्चि एयरपोर्ट के लिए उड़ान लें। कोच्चि से मुन्नार लगभग 105 किलोमीटर दूर है। कोच्चि एयरपोर्ट से बस या टैक्सी लेकर मुन्नार पहुँचें।"
+    },
+    {
+     "mode": "train",
+     "option": "बैंगलोर से एर्नाकुलम और फिर सड़क",
+     "from": "बैंगलोर (SBC)",
+     "to": "मुन्नार",
+     "duration": "12 घंटे",
+     "fare": "₹450 प्रति व्यक्ति स्लीपर",
+     "how": "बैंगलोर स्टेशन से एर्नाकुलम के लिए ट्रेन लें। ट्रेन यात्रा के बाद एर्नाकुलम स्टेशन उतरें। एर्नाकुलम से मुन्नार लगभग 120 किलोमीटर है। वहाँ से बस या टैक्सी लेकर मुन्नार पहुँचें।"
+    }
+   ],
+   "recommended_mode": "ट्रेन से यात्रा करना सबसे अच्छा विकल्प है क्योंकि यह किफायती है। ट्रेन से एर्नाकुलम उतरकर सड़क मार्ग से मुन्नार जाना सुविधाजनक रहता है और बजट भी कम लगता है।",
+   "return_trip": "वापसी पर आप उसी ट्रेन या बस से बैंगलोर लौट सकते हैं। सड़क मार्ग से वापसी में लगभग 11 घंटे का समय लगेगा। टिकट पहले से बुक करना बेहतर रहेगा।",
+   "hotel_reason": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar (मुन्नार) अपनी शानदार सुविधाओं जैसे इन्फिनिटी पूल और स्पा के कारण चुना गया है। यहाँ का 4.8 रेटिंग इसे एक बेहतरीन विकल्प बनाता है।",
+   "local_transport": [
+    {
+     "mode": "टैक्सी",
+     "best_for": "पूरे दिन की साइटसीइंग",
+     "cost": "₹1500 - ₹4000 प्रति दिन"
+    },
+    {
+     "mode": "बाइक",
+     "best_for": "स्वतंत्र और सस्ता सफर",
+     "cost": "₹399 - ₹800 प्रति दिन"
+    },
+    {
+     "mode": "शेयर्ड ऑटो",
+     "best_for": "छोटी दूरी के लिए",
+     "cost": "₹50 - ₹100 प्रति सवारी"
+    }
+   ],
+   "costs": [
+    {
+     "item": "यात्रा दोनों तरफ",
+     "amount": 1100
+    },
+    {
+     "item": "ठहरना",
+     "amount": 15000
+    },
+    {
+     "item": "भोजन",
+     "amount": 3000
+    },
+    {
+     "item": "स्थानीय परिवहन",
+     "amount": 2500
+    },
+    {
+     "item": "प्रवेश शुल्क",
+     "amount": 500
+    }
+   ],
+   "festivals": "फरवरी में मुन्नार में न्यू ईयर के जश्न की यादें ताज़ा होती हैं। यहाँ स्थानीय संगीत, कैंपफायर और बीबीक्यू का आयोजन होता है। धुंध भरे पहाड़ों में यह समय बहुत खास होता है।",
+   "tips": [
+    "एराविकुलम नेशनल पार्क के लिए ऑनलाइन परमिट बुक करें।",
+    "कोलुकुमाली टी एस्टेट सुबह जल्दी जाएँ।",
+    "ठंड से बचने के लिए जैकेट साथ रखें।",
+    "सड़क यात्रा के दौरान पानी और स्नैक्स रखें।",
+    "होटल के इन्फिनिटी पूल का आनंद लें।",
+    "स्थानीय टैक्सी ड्राइवरों से मोलभाव करें।"
+   ]
+  },
+  "days": [
+   {
+    "title": "मन्नार में आगमन और चाय बागान",
+    "note": "आज का दिन मन्नार की प्राकृतिक सुंदरता और शानदार रिसॉर्ट में आराम करने से भरा है। चाय बागान और व्यू पॉइंट की यात्रा बहुत यादगार रहेगी। रात को समृद्धि रेस्टोरेंट में स्वादिष्ट भोजन का आनंद लें। मौसम ठंडा है इसलिए गर्म कपड़े रखें।",
+    "cost": "लगभग ₹4000",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:30 PM",
+      "start": 750,
+      "dur": 45,
+      "leg": null,
+      "en": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+      "name": "ब्लैंकेट होटल एंड स्पा (Blanket Hotel & Spa)",
+      "activity": "बेंगलुरु से 429 किमी का सफर तय करके मन्नार पहुंचें। चेक इन के बाद इस शानदार रिसॉर्ट में आराम करें। यहां का इन्फिनिटी पूल और स्पा बहुत शानदार है। यह जगह दिन भर की थकान मिटाने के लिए एकदम सही है।",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "चेक इन के समय आईडी प्रूफ जरूर साथ रखें।",
+      "rating": 4.8,
+      "ratingCount": 5990,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:30 PM",
+      "start": 810,
+      "dur": 60,
+      "leg": {
+       "km": 4.0,
+       "min": 15
+      },
+      "en": "Parakkat Spice Merchant Restaurant - Munnar",
+      "name": "पराक्कट स्पाइस मर्चेंट रेस्टोरेंट (Parakkat Spice Merchant Restaurant)",
+      "activity": "रिसॉर्ट से 4 किमी दूर इस रेस्टोरेंट में जाएं। यहां स्थानीय मसालों से बने स्वादिष्ट व्यंजन मिलते हैं। यह जगह मन्नार की संस्कृति और स्वाद को करीब से जानने के लिए बहुत अच्छी है।",
+      "travel": "पिछले स्टॉप से 4.0 किमी, लगभग 15 मिनट टैक्सी या ऑटो से।",
+      "dish": "वेज कोफ्ता, नॉन-वेज चिकन रोस्ट (वेज या नॉन-वेज)",
+      "price": "₹300 से ₹500",
+      "fee": "",
+      "tip": "दोपहर के भोजन के लिए यहां जल्दी पहुंचें।",
+      "rating": 4.8,
+      "ratingCount": 5102,
+      "hr": "7:30 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:40 PM",
+      "start": 880,
+      "dur": 60,
+      "leg": {
+       "km": 0.5,
+       "min": 10
+      },
+      "en": "2nd Mile View Point",
+      "name": "सेकंड माइल व्यू पॉइंट (2nd Mile View Point)",
+      "activity": "यहां की प्राकृतिक सुंदरता देखें। यह जगह आसपास के पहाड़ों और घाटियों का बेहतरीन नजारा देती है। फोटोग्राफी के लिए यह बहुत अच्छी जगह है और यहां शांति का अनुभव होता है।",
+      "travel": "पिछले स्टॉप से 0.5 किमी, लगभग 10 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "लगभग ₹10 प्रति व्यक्ति, गेट पर चेक करें।",
+      "tip": "कैमरा साथ रखें और अच्छी तस्वीरें लें।",
+      "rating": 4.6,
+      "ratingCount": 5438,
+      "hr": "8 AM–7 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "4:05 PM",
+      "start": 965,
+      "dur": 105,
+      "leg": {
+       "km": 8.5,
+       "min": 25
+      },
+      "en": "Kolukkumalai Tea Estate",
+      "name": "कोलुकुमालाई टी एस्टेट (Kolukkumalai Tea Estate)",
+      "activity": "इस हरे-भरे चाय बागान में जाएं। यहां जीप टूर और पक्षी देखने का मौका मिलता है। खड़ी पहाड़ियों के बीच यह जगह बहुत खूबसूरत है। चाय की महक और प्रकृति का आनंद लें।",
+      "travel": "पिछले स्टॉप से 8.5 किमी, लगभग 25 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "लगभग ₹75 वयस्कों के लिए, गेट पर चेक करें।",
+      "tip": "ठंडी हवा के लिए जैकेट जरूर रखें।",
+      "rating": 4.5,
+      "ratingCount": 2970,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "rest",
+      "at": "6:10 PM",
+      "start": 1090,
+      "dur": 60,
+      "leg": {
+       "km": 6.0,
+       "min": 20
+      },
+      "en": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+      "name": "ब्लैंकेट होटल एंड स्पा (Blanket Hotel & Spa)",
+      "activity": "दिन भर घूमने के बाद वापस होटल लौटें। यहां के स्पा में आराम करें। इन्फिनिटी पूल में समय बिताएं। यह दिन की थकान मिटाने का सबसे अच्छा तरीका है।",
+      "travel": "पिछले स्टॉप से 6.0 किमी, लगभग 20 मिनट टैक्सी या ऑटो से।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "रात के आराम के लिए कमरे को अच्छी तरह तैयार रखें।",
+      "rating": 4.8,
+      "ratingCount": 5990,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:20 PM",
+      "start": 1160,
+      "dur": 60,
+      "leg": {
+       "km": 3.0,
+       "min": 10
+      },
+      "en": "MUNNAR SAMRUDHI RESTAURANT",
+      "name": "मन्नार समृद्धि रेस्टोरेंट (MUNNAR SAMRUDHI RESTAURANT)",
+      "activity": "रात के खाने के लिए इस रेस्टोरेंट में जाएं। यहां का माहौल बहुत अच्छा है। स्थानीय और दक्षिण भारतीय व्यंजन यहां मिलते हैं। परिवार के साथ डिनर का आनंद लें।",
+      "travel": "पिछले स्टॉप से 3.0 किमी, लगभग 10 मिनट टैक्सी या ऑटो से।",
+      "dish": "वेज बिरयानी, नॉन-वेज मटन करी (वेज या नॉन-वेज)",
+      "price": "₹400 से ₹600",
+      "fee": "",
+      "tip": "डिनर के लिए टेबल पहले से बुक कर लें।",
+      "rating": 4.7,
+      "ratingCount": 4111,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "मन्नार के प्राकृतिक स्थल और भोजन",
+    "note": "आज का दिन प्रकृति और स्वादिष्ट भोजन से भरा है। शाम को मैक्सी कैफे में आराम से भोजन करें और अगले दिन की तैयारी करें। मौसम थोड़ा ठंडा और बारिश वाला हो सकता है, इसलिए गर्म कपड़े रखें।",
+    "cost": "लगभग ₹1700 प्रति व्यक्ति",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:25 AM",
+      "start": 505,
+      "dur": 60,
+      "leg": {
+       "km": 9.0,
+       "min": 25
+      },
+      "en": "Spice Aromas Open Air Restaurant",
+      "name": "स्पाइस अरोमास ओपन एयर रेस्टोरेंट (Spice Aromas Open Air Restaurant)",
+      "activity": "यहाँ सुबह का नाश्ता करें। यह रेस्टोरेंट अपनी खुली हवा और बेहतरीन स्थानीय स्वाद के लिए प्रसिद्ध है। यहाँ बैठकर प्रकृति का आनंद लेना इस दिन की शुरुआत को बहुत सुखद बना देगा।",
+      "travel": "",
+      "dish": "इडली और डोसा (शाकाहारी)",
+      "price": "लगभग ₹200 प्रति व्यक्ति",
+      "fee": "",
+      "tip": "सुबह की शांति का पूरा आनंद लें और स्थानीय नाश्ते का स्वाद लें।",
+      "rating": 4.9,
+      "ratingCount": 1805,
+      "hr": "8 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "10:25 AM",
+      "start": 625,
+      "dur": 150,
+      "leg": {
+       "km": 21.5,
+       "min": 60
+      },
+      "en": "Eravikulam National Park",
+      "name": "एराविकुलम नेशनल पार्क (Eravikulam National Park)",
+      "activity": "यहाँ जंगली बकरियों और हरियाली को देखें। यह प्राकृतिक क्षेत्र बहुत सुंदर है। यहाँ पहाड़ पर जाने के लिए बसें उपलब्ध हैं। वन्यजीवों को देखने और प्रकृति का आनंद लेने के लिए यह जगह बहुत अच्छी है।",
+      "travel": "पिछले स्थान से 21.5 किमी, लगभग 60 मिनट टैक्सी या ऑटो से, लगभग ₹500",
+      "dish": "",
+      "price": "",
+      "fee": "लगभग ₹200, बंद होने की स्थिति में गेट पर पुष्टि करें",
+      "tip": "ठंडे मौसम के लिए गर्म कपड़े साथ रखें और वन्यजीवों से सुरक्षित दूरी बनाए रखें।",
+      "rating": 4.3,
+      "ratingCount": 24431,
+      "hr": "7 AM–4 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:30 PM",
+      "start": 810,
+      "dur": 60,
+      "leg": {
+       "km": 11.5,
+       "min": 35
+      },
+      "en": "Top Station Multi Cuisine Restaurant",
+      "name": "टॉप स्टेशन मल्टी कुज़ीन रेस्टोरेंट (Top Station Multi Cuisine Restaurant)",
+      "activity": "यहाँ दोपहर का भोजन करें। यह रेस्टोरेंट विभिन्न प्रकार के व्यंजनों के लिए जाना जाता है। यहाँ का भोजन स्वादिष्ट है और पहाड़ी माहौल में खाना एक सुखद अनुभव प्रदान करता है।",
+      "travel": "पिछले स्थान से 11.5 किमी, लगभग 35 मिनट टैक्सी या ऑटो से, लगभग ₹300",
+      "dish": "वेज थाली और नॉन-वेज करी (शाकाहारी और मांसाहारी विकल्प)",
+      "price": "लगभग ₹400 प्रति व्यक्ति",
+      "fee": "",
+      "tip": "दोपहर के भोजन के बाद थोड़ी देर आराम करें और अगले स्थल के लिए तैयार हों।",
+      "rating": 4.7,
+      "ratingCount": 1649,
+      "hr": "7 AM–10 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:15 PM",
+      "start": 915,
+      "dur": 80,
+      "leg": {
+       "km": 15.5,
+       "min": 45
+      },
+      "en": "Chinnakanel Waterfalls",
+      "name": "चिन्नकानल वॉटरफॉल्स (Chinnakanal Waterfalls)",
+      "activity": "यहाँ झरने देखें। यह स्थान अपनी प्राकृतिक सुंदरता और शांत वातावरण के लिए प्रसिद्ध है। पानी की आवाज़ और हरियाली मन को शांति देती है। तस्वीरें लेने और प्रकृति का आनंद लेने के लिए यह आदर्श है।",
+      "travel": "पिछले स्थान से 15.5 किमी, लगभग 45 मिनट टैक्सी या ऑटो से, लगभग ₹400",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "फिसलन भरी चट्टानों से सावधान रहें और सुरक्षित दूरी से तस्वीरें लें।",
+      "rating": 4.5,
+      "ratingCount": 3488,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "5:15 PM",
+      "start": 1035,
+      "dur": 60,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "ECHO point Munnar",
+      "name": "इको पॉइंट मन्नार (ECHO point Munnar)",
+      "activity": "यहाँ इको पॉइंट का अनुभव लें। यह मन्नार का मुख्य आकर्षण है। यहाँ आप अपनी आवाज़ गूंजाकर देख सकते हैं। चाय के बागान और सुंदर दृश्य इसे खास बनाते हैं।",
+      "travel": "पिछले स्थान से 14.0 किमी, लगभग 40 मिनट टैक्सी या ऑटो से, लगभग ₹350",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "शांत आवाज में बोलने का प्रयोग करें और चाय बागानों के बीच तस्वीरें लें।",
+      "rating": 4.3,
+      "ratingCount": 7378,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "dinner",
+      "at": "7:40 PM",
+      "start": 1180,
+      "dur": 60,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "Maxi cafe",
+      "name": "मैक्सी कैफे (Maxi cafe)",
+      "activity": "शाम का भोजन यहाँ करें। यह कॉफी शॉप अपनी बेहतरीन कॉफी और स्वादिष्ट भोजन के लिए जानी जाती है। रात के भोजन के साथ दिन का समापन करना एक अच्छा अनुभव है।",
+      "travel": "पिछले स्थान से 14.0 किमी, लगभग 40 मिनट टैक्सी या ऑटो से, लगभग ₹350",
+      "dish": "कॉफी और सैंडविच (शाकाहारी)",
+      "price": "लगभग ₹300 प्रति व्यक्ति",
+      "fee": "",
+      "tip": "ठंडी शाम में गर्म कॉफी का आनंद लें और स्थानीय व्यंजनों को आजमाएं।",
+      "rating": 4.8,
+      "ratingCount": 674,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   },
+   {
+    "title": "मन्नार का अंतिम दिन और विदाई",
+    "note": "आज आप मुन्नार से विदाई लेंगे। वापसी की यात्रा आरामदायक रहेगी। बेंगलुरु पहुँचने के बाद अपनी आगे की योजना बनाएं और आराम करें। सुरक्षित यात्रा करें।",
+    "cost": "लगभग ₹1600",
+    "slots": [
+     {
+      "kind": "breakfast",
+      "at": "8:10 AM",
+      "start": 490,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "The Hornbill Restaurant",
+      "name": "द हॉर्नबिल रेस्टोरेंट (The Hornbill Restaurant)",
+      "activity": "इस शांत और प्राकृतिक स्पा रिट्रीट के रेस्टोरेंट में नाश्ता करें। यहाँ आपको दुनिया भर का और केरल का स्वादिष्ट खाना मिलेगा। पहाड़ों के बीच यह जगह आपके दिन की शुरुआत को बहुत खास और यादगार बना देगी।",
+      "travel": "",
+      "dish": "इडली और डोसा (शाकाहारी)",
+      "price": "₹300",
+      "fee": "",
+      "tip": "यहाँ के स्थानीय व्यंजनों का आनंद लें और प्रकृति के शांत माहौल में अपनी सुबह बिताएं।",
+      "rating": 4.5,
+      "ratingCount": 596,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "9:30 AM",
+      "start": 570,
+      "dur": 105,
+      "leg": {
+       "km": 5.5,
+       "min": 20
+      },
+      "en": "Munnar Rose Garden",
+      "name": "मुन्नार रोज़ गार्डन (Munnar Rose Garden)",
+      "activity": "यहाँ आकर मुन्नार के खूबसूरत गुलाब के बगीचों को देखें। यह जगह अपनी ताज़ा फूलों की खुशबू और हरियाली के लिए बहुत जानी जाती है। परिवार या दोस्तों के साथ घूमने और तस्वीरें खींचने के लिए यह एक बेहतरीन जगह है।",
+      "travel": "पिछले स्टॉप से 1.5 किमी, लगभग 10 मिनट टैक्सी या ऑटो से, किराया लगभग ₹100।",
+      "dish": "",
+      "price": "",
+      "fee": "जाँचने के लिए",
+      "tip": "सुबह की हल्की धूप में फूलों की सुंदरता का आनंद लें और अच्छी तस्वीरें लें।",
+      "rating": 4.3,
+      "ratingCount": 10980,
+      "hr": "8 AM–6 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "11:50 AM",
+      "start": 710,
+      "dur": 60,
+      "leg": {
+       "km": 11.5,
+       "min": 35
+      },
+      "en": "Lockhart Gap View",
+      "name": "लॉकहार्ट गैप व्यू (Lockhart Gap View)",
+      "activity": "यह एक शानदार पिकनिक स्पॉट और हाइकिंग ट्रेल है। यहाँ से चाय के बागानों और घने जंगलों वाले पहाड़ों का अद्भुत नजारा दिखता है। प्रकृति प्रेमियों के लिए यह जगह अपनी शांति और सुंदरता के कारण बहुत खास है।",
+      "travel": "पिछले स्टॉप से 11.5 किमी, लगभग 35 मिनट टैक्सी या ऑटो से, किराया लगभग ₹400।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "हाइकिंग ट्रेल्स पर चलें और चाय के बागानों का मनोरम दृश्य देखकर अपनी यात्रा को यादगार बनाएं।",
+      "rating": 4.7,
+      "ratingCount": 1315,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:15 PM",
+      "start": 795,
+      "dur": 60,
+      "leg": {
+       "km": 7.5,
+       "min": 25
+      },
+      "en": "Planter's Kitchen",
+      "name": "प्लांटर्स किचन (Planter's Kitchen)",
+      "activity": "दोपहर के भोजन के लिए इस मशहूर रेस्टोरेंट में आएं। यहाँ का खाना बहुत स्वादिष्ट होता है और सर्विस भी अच्छी है। स्थानीय और अंतरराष्ट्रीय व्यंजनों का मज़ा लेते हुए आप अपनी भूख मिटा सकते हैं।",
+      "travel": "पिछले स्टॉप से 7.5 किमी, लगभग 25 मिनट टैक्सी या ऑटो से, किराया लगभग ₹300।",
+      "dish": "चिकन करी और नान (मांसाहारी)",
+      "price": "₹500",
+      "fee": "",
+      "tip": "",
+      "rating": 4.5,
+      "ratingCount": 266,
+      "hr": "7:30 AM–10:30 PM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "3:05 PM",
+      "start": 905,
+      "dur": 30,
+      "leg": {
+       "km": 18.0,
+       "min": 50
+      },
+      "en": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+      "name": "ब्लैंकेट होटल एंड स्पा (Blanket Hotel & Spa)",
+      "activity": "चेक आउट करने के बाद बेंगलुरु वापस जाने के लिए यहाँ से प्रस्थान करें। यह एक लग्जरी रिसॉर्ट है जिसमें इनफिनिटी पूल और स्पा है। यहाँ से अपनी वापसी की यात्रा शुरू करें और अपनी यादों को साथ ले जाएं।",
+      "travel": "पिछले स्टॉप से 18.0 किमी, लगभग 50 मिनट टैक्सी या ऑटो से, किराया लगभग ₹700।",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "चेक आउट करें और बेंगलुरु की वापसी यात्रा के लिए अपनी सीट बेल्ट बांध लें।",
+      "rating": 4.8,
+      "ratingCount": 5990,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 25,
+     "lo": 13,
+     "mm": 0.5
+    },
+    {
+     "hi": 24,
+     "lo": 14,
+     "mm": 1.0
+    },
+    {
+     "hi": 25,
+     "lo": 13,
+     "mm": 0.6
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "Blanket Hotel & Spa | Luxury 5 Star Resorts in Munnar",
+    "rating": 4.8,
+    "ratingCount": 5990,
+    "address": "Attukad Waterfalls, Aluva - Munnar Rd, Pallivasal, Keralam 685565, India",
+    "phone": "+91 82818 06633",
+    "website": "https://www.blanketmunnar.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhTz8P9NXTTn2ks8TAeBLklLXMflh4Tzc3C2BscbH7qenelbBihYttghENYp1LadMb0c3ye52kap4XW2cftckYLh6o45clHqzwWinQ7LaTV-BQDXCizDufMR1Ar8K77BKR6TVLt",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "The Valle Munnar",
+    "rating": 4.8,
+    "ratingCount": 1798,
+    "address": "KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India",
+    "phone": "+91 96455 52155",
+    "website": "https://thevallemunnar.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiUTAi8KmU65Gv5jlpzyqZb711W4yfWY4wKQX5yxShHn-3ukINl1mib_F-pBH4U7Qn0vq4qz4s8T7as9TJC0r6-P8fMU7aDuqcv2DDSWBmX9Rfpq_By8Csj4Melz_miv35P17iHYDN4CBND",
+    "type": "Resort hotel"
+   },
+   {
+    "title": "Amber Dale Munnar-Kondody Hotels",
+    "rating": 4.7,
+    "ratingCount": 5815,
+    "address": "KSEB Tunnel Road, Pallivasal, Munnar, Keralam 685565, India",
+    "phone": "+91 94977 15028",
+    "website": "https://kondodyhotels.com/amber-dale-luxury-hotel-spa-munnar.html",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WjmUjuJ8RPuOuXQK9hkxMYk17EiJ-p9S6LAGKWZn-BHCsoVwzDCDb8EFMMTOE0Wcmyqsk4dj_q6C16BMHs7Y6CEupp01Zgf8II0j08mQKGChqV35VtR8XCWZmSKTELcVXEYNCK6IYqfwkw",
+    "type": "Hotel"
+   },
+   {
+    "title": "Chandys Windy Woods 5 Star Resort Munnar",
+    "rating": 4.7,
+    "ratingCount": 3649,
+    "address": "Pallivasal, 2nd Mile, Meencut P.O, Chittiarpuram, Munnar, Keralam 685565, India",
+    "phone": "+91 98466 28888",
+    "website": "https://chandyshotelsandresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgIuzU5qAyATNXezHI5mzuMK_J6aat-cNTrJW1NcKaWwpQAcYCbDoUET622UFrzyWgxjz84k4qJrRGUCVbst7S1FnXVoKCzb_TZP4xMh-JMpenVSro18fwAidsBN1WAwlsrxs5ucU6Hcoji",
+    "type": "Hotel"
+   },
+   {
+    "title": "Parakkat Nature Hotel & Resorts",
+    "rating": 4.6,
+    "ratingCount": 11444,
+    "address": "2nd mile Chithirapuram, Pallivasal, Keralam 685565, India",
+    "phone": "+91 82816 33111",
+    "website": "http://www.parakkatresorts.com/",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhU_XdVLGj91BDZR0W1uoWtdiftQIdNlHTCp_VSltFfHKyDQkThr_HACO7d1V8m6EtbGKe2BtA0mT1e6DVA1g5N8nF16FmjAsO3U9YY4DvSuicSty_DLmFlcp-9cL1xS9bU098",
+    "type": "Resort hotel"
+   }
+  ],
+  "src": [
+   [
+    "Bangalore To MONR Trains | Book From 12 ...",
+    "https://www.makemytrip.com/railways/bangalore-monr-train-tickets.html"
+   ],
+   [
+    "Bangalore to Munnar - Multiple Options To Reach By Cab, ...",
+    "https://www.makemytrip.com/routeplanner/bangalore-munnar.html"
+   ],
+   [
+    "Flight tickets from Bengaluru to Munnar - Skyscanner",
+    "https://www.skyscanner.co.in/routes/blr/32581051/bengaluru-to-munnar.html"
+   ],
+   [
+    "Bangalore to Munnar - Multiple Options To Reach By Cab, ...",
+    "https://www.makemytrip.com/routeplanner/bangalore-munnar.html"
+   ],
+   [
+    "Bangalore to Munnar Bus Tickets Booking Online",
+    "https://www.makemytrip.com/bus-tickets/bangalore-munnar-bus-ticket-booking.html"
+   ],
+   [
+    "Bangalore to Munnar Bus – 17+ Buses, Fare Starts @ ₹923",
+    "https://www.abhibus.com/buses/527/Bangalore-Munnar"
+   ],
+   [
+    "Price List of Vehicle on Rent Munnar Bike Rental in ...",
+    "https://www.justdial.com/Munnar/Munnar-Bike-Rental-Munnar-Colony/9999P4865-4865-160212154558-Z5K4_BZDET/service-catalog-vehicle-rental-price"
+   ],
+   [
+    "Vehicle Rental in Munnar | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/munnar"
+   ],
+   [
+    "Winter Weather in Munnar Kerala, India",
+    "https://weatherspark.com/s/108945/3/Average-Winter-Weather-in-Munnar-Kerala-India"
+   ],
+   [
+    "Would it be fine to visit Munnar in the month of Feb?",
+    "https://www.facebook.com/groups/hvkumar/posts/10156205862974565/"
+   ],
+   [
+    "Munnar Tourist Places 2026-27: Fees, Timings, Plan",
+    "https://tourfly.in/blog/munnar-travel-guide/"
+   ],
+   [
+    "Entry Fees in Munnar Sightseeing Places",
+    "https://www.munnartourguide.com/2012/05/entry-fees-in-munnar-sightseeing-places.html"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  }
+ }
+}

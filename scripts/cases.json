@@ -1,0 +1,7 @@
+[
+ {"state":"Karnataka","city":"Bengaluru","destination":"Munnar","days":3,"language":"Hindi","start":"2027-02-12"},
+ {"state":"Tamil Nadu","city":"Chennai","destination":"Ooty","days":3,"language":"Tamil","start":"2027-02-12"},
+ {"state":"Odisha","city":"Bhubaneswar","destination":"Puri","days":1,"language":"Odia","start":"2027-02-13"},
+ {"state":"Delhi","city":"New Delhi","destination":"Agra","days":1,"language":"Urdu","start":"2027-02-13"},
+ {"state":"Maharashtra","city":"Mumbai","destination":"Goa","days":4,"language":"English","start":"2027-02-11"}
+]

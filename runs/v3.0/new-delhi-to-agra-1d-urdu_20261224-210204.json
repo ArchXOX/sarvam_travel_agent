@@ -1,0 +1,368 @@
+{
+ "case": "New Delhi to Agra 1d Urdu",
+ "version": "v3.0",
+ "at": "2026-12-24T21:02:04",
+ "ok": true,
+ "seconds": 15.5,
+ "retries": 1,
+ "errors": [
+  "day:5_missing"
+ ],
+ "error": "",
+ "scores": {
+  "stops": 5,
+  "stops_written_pct": 100.0,
+  "in_language_pct": 100.0,
+  "avg_activity_chars": 181,
+  "repeated_sights": 0,
+  "overlaps": 0,
+  "visits_outside_hours": 0,
+  "unsupported_train_numbers": 0
+ },
+ "plan": {
+  "version": "v3.0",
+  "on": "2026-12-24",
+  "q": {
+   "state": "Delhi",
+   "city": "New Delhi",
+   "dest": "Agra",
+   "lang": "Urdu",
+   "d1": "2027-02-13",
+   "d2": "2027-02-13",
+   "n": 1,
+   "pax": 2,
+   "ints": []
+  },
+  "o": {
+   "title": "دلی سے آگرہ کا ایک روزہ سفر",
+   "summary": "یہ منصوبہ 13 فروری 2027 کو 2 افراد کے لیے دلی سے آگرہ کا ایک روزہ سفر پیش کرتا ہے۔ آپ ITC Mughal, a Luxury Collection Resort & Spa, Agra (ہوٹل) میں قیام کریں گے اور Taj Mahal (مقام) نیز Gurudwara Guru Kaa Taal Agra (مقام) کی سیر کریں گے۔ یہ مختصر سفر تاریخی مقامات دیکھنے اور ثقافتی لطف اندوز ہونے کے لیے بہترین ہے۔",
+   "why_visit": "آگرہ اپنے تاج محل کی وجہ سے دنیا بھر میں مشہور ہے۔ یہاں آپ تاریخی عمارتوں اور ثقافت کا قریب سے مشاہدہ کر سکتے ہیں۔ 18 سے 27 فروری تک Taj Mahotsav (تہوار) بھی منعقد ہو رہا ہے جس میں فن اور دستکاری کی نمائش ہوگی۔",
+   "weather": "فروری میں آگرہ کا درجہ حرارت دن میں 27°C اور رات میں 14°C تک رہتا ہے۔ پچھلے سال کے اعداد و شمار کے مطابق دن کا درجہ حرارت 11 سے 26°C کے درمیان تھا اور بارش 0mm ہوئی۔ ہلکے گرم کپڑے پہنیں کیونکہ دن میں دھوپ اور رات میں سردی ہوتی ہے۔",
+   "packing": [
+    "ہلکے گرم کپڑے کیونکہ رات کو سردی ہوتی ہے",
+    "آرام دہ جوتے چہل قدمی کے لیے",
+    "دھوپ کے چشمے اور ٹوپی دھوپ کے لیے",
+    "چھتری یا رین کوٹ اگر اچانک بارش ہو",
+    "کیمرہ تاریخی مقامات کی تصاویر کے لیے",
+    "پانی کی بوتل سفر کے دوران ہائیڈریشن کے لیے",
+    "ہلکی جیکٹ شام کی ٹھنڈ کے لیے"
+   ],
+   "getting_there": [
+    {
+     "mode": "ٹرین",
+     "option": "Vande Bharat Express (20172)",
+     "from": "New Delhi (NDLS)",
+     "to": "Agra Cantt (AGC)",
+     "duration": "1 گھنٹہ 36 منٹ",
+     "fare": "تقریباً 1500 سے 2500 روپے فی شخص",
+     "how": "سب سے پہلے New Delhi station پہنچیں اور پلیٹ فارم پر جائیں۔ وہاں سے Vande Bharat Express میں سوار ہو کر Agra Cantt station اتریں۔ آخر میں station سے باہر نکل کر ایک آٹو یا ٹیکسی پکڑیں جو آپ کو سیدھا ITC Mughal, a Luxury Collection Resort & Spa, Agra تک لے جائے گی۔"
+    },
+    {
+     "mode": "فلائٹ",
+     "option": "انڈیگو فلائٹ",
+     "from": "Indira Gandhi International (DEL)",
+     "to": "آگرہ ایئرپورٹ (AGR)",
+     "duration": "1 گھنٹہ 10 منٹ",
+     "fare": "تقریباً 14290 روپے فی شخص",
+     "how": "دلی ایئرپورٹ پہنچیں اور روانگی کے ہال میں جائیں۔ وہاں سے آگرہ کے لیے انڈیگو کی فلائٹ لیں۔ لینڈ کرنے کے بعد ایئرپورٹ سے باہر آئیں اور پری پیڈ ٹیکسی یا کیب بک کریں جو آپ کو شہر کے مرکز اور پھر ITC Mughal, a Luxury Collection Resort & Spa, Agra تک لے جائے گی۔"
+    },
+    {
+     "mode": "بس",
+     "option": "نیوگو بس",
+     "from": "دلی",
+     "to": "آگرہ",
+     "duration": "4 گھنٹے",
+     "fare": "تقریباً 275 سے 499 روپے فی شخص",
+     "how": "دلی کے بس اسٹینڈ سے نیوگو بس کا ٹکٹ خریدیں۔ بس میں بیٹھ کر آگرہ بس اسٹینڈ پہنچیں۔ وہاں سے اتر کر ایک آٹو یا کیب لیں جو آپ کو آپ کے ہوٹل تک لے جائے گا۔"
+    }
+   ],
+   "recommended_mode": "ٹرین کا انتخاب سب سے بہتر ہے کیونکہ Vande Bharat Express تیز ترین سفر فراہم کرتی ہے اور قیمت بھی مناسب ہے۔ یہ راستہ آرام دہ ہے اور آپ کو شہر کے مرکز تک براہ راست پہنچا دیتی ہے۔",
+   "return_trip": "واپسی کے لیے بھی آپ ٹرین یا بس کا استعمال کر سکتے ہیں۔ دلی واپسی پر اسی راستے سے سفر کریں تاکہ وقت کی بچت ہو اور سفر آرام دہ رہے۔",
+   "hotel_reason": "ITC Mughal, a Luxury Collection Resort & Spa, Agra ایک شاندار ہوٹل ہے جس کا ریٹنگ 4.7 ہے۔ یہاں کے خوبصورت باغات، بہترین کھانے اور سپا آپ کے قیام کو یادگار بنائیں گے۔",
+   "local_transport": [
+    {
+     "mode": "آٹو رکشہ",
+     "best_for": "کم فاصلے اور سستی سواری",
+     "cost": "40 سے 60 روپے فی سواری"
+    },
+    {
+     "mode": "کیب",
+     "best_for": "خاندان یا سامان کے ساتھ آرام دہ سفر",
+     "cost": "1800 سے 2500 روپے فی دن"
+    },
+    {
+     "mode": "بائیک رینٹل",
+     "best_for": "خود مختار گھومنا پھرنا",
+     "cost": "1000 روپے فی دن"
+    }
+   ],
+   "costs": [
+    {
+     "item": "سفر دونوں طرف",
+     "amount": 600
+    },
+    {
+     "item": "ٹھہراؤ",
+     "amount": 15000
+    },
+    {
+     "item": "کھانا",
+     "amount": 3000
+    },
+    {
+     "item": "مقامی ٹرانسپورٹ",
+     "amount": 500
+    },
+    {
+     "item": "داخلہ فیس",
+     "amount": 0
+    }
+   ],
+   "festivals": "18 سے 27 فروری 2027 تک Taj Mahotsav منعقد ہو رہا ہے۔ یہ دس روزہ ثقافتی تہوار ہے جہاں فن، دستکاری اور موسیقی کا لطف اٹھایا جا سکتا ہے۔ یہ موقع مقامی ثقافت کو قریب سے دیکھنے کا بہترین موقع ہے۔",
+   "tips": [
+    "تاج محل دیکھنے کے لیے صبح سویرے جائیں تاکہ بھیڑ کم ملے اور تصویریں اچھی آئیں",
+    "فروری میں رات کو سردی ہوتی ہے اس لیے ہلکی گرم جیکٹ ساتھ رکھیں",
+    "مقامی آٹو والوں سے کرایہ پہلے طے کر لیں تاکہ زائد پیسے نہ دینے پڑیں",
+    "ہوٹل کے سپا اور ڈائننگ کا تجربہ ضرور کریں کیونکہ یہ بہت شاندار ہے",
+    "Gurudwara Guru Kaa Taal Agra میں جوتے اتارنے کا خیال رکھیں اور سر ڈھانپیں",
+    "سفر کے دوران پانی کی بوتل اور کچھ خشک میوہ جات ساتھ رکھیں"
+   ]
+  },
+  "days": [
+   {
+    "title": "آگرہ کی شاہی سیر",
+    "note": "آج کا دن تاج محل اور گوردوارہ کی سیر سے بھرپور ہے۔ واپسی پر ہوٹل سے چیک آؤٹ کر کے نیو دہلی کے لیے روانگی کی تیاری کریں۔",
+    "cost": "تقریباً 2,500 سے 4,000 روپے فی شخص",
+    "slots": [
+     {
+      "kind": "arrive",
+      "at": "12:15 PM",
+      "start": 735,
+      "dur": 45,
+      "leg": null,
+      "en": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+      "name": "آئی ٹی سی مغل، ایک لگژری کلیکشن ریزورٹ اینڈ سپا (ITC Mughal, a Luxury Collection Resort & Spa, Agra)",
+      "activity": "یہاں پہنچ کر اپنے شاندار کمروں میں چیک ان کریں اور اس پرتعیش ہوٹل کی خوبصورت باغات اور اعلیٰ درجے کے سپا سے لطف اندوز ہوں۔ یہ جگہ آرام اور شاہانہ انداز کے لیے بہترین ہے تاکہ آپ اپنے سفر کی تھکن دور کر سکیں۔",
+      "travel": "",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک ان کے وقت اپنا شناختی کارڈ ضرور ساتھ رکھیں۔",
+      "rating": 4.7,
+      "ratingCount": 21455,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "lunch",
+      "at": "1:10 PM",
+      "start": 790,
+      "dur": 60,
+      "leg": {
+       "km": 1.5,
+       "min": 10
+      },
+      "en": "Two Saints Bar and Kitchen",
+      "name": "ٹو سینٹس بار اینڈ کچن (Two Saints Bar and Kitchen)",
+      "activity": "دوپہر کے کھانے کے لیے اس شاندار ریستوران کا رخ کریں جہاں کا ماحول بہت پرسکون ہے۔ یہاں کا کھانا تازہ اور ذائقہ دار ہوتا ہے جو آپ کے دن بھر کے سفر کے بعد ایک بہترین تجربہ فراہم کرے گا۔",
+      "travel": "پچھلی جگہ سے 1.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو سے تقریباً 10 منٹ لگیں گے۔ کرایہ تقریباً 100 سے 150 روپے ہے۔",
+      "dish": "سبزہ پالک پنیر، ویج تندوری پلاؤ",
+      "price": "تقریباً 500 سے 700 روپے",
+      "fee": "",
+      "tip": "ریستوران میں ریزرویشن کروانا بہتر رہتا ہے۔",
+      "rating": 4.8,
+      "ratingCount": 2982,
+      "hr": "11 AM–1 AM",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "2:20 PM",
+      "start": 860,
+      "dur": 60,
+      "leg": {
+       "km": 2.5,
+       "min": 10
+      },
+      "en": "Taj Mahal",
+      "name": "تاج محل (Taj Mahal)",
+      "activity": "دن کا سب سے اہم حصہ اس 17ویں صدی کے شاہکار کا دورہ ہے۔ سفید سنگ مرمر سے بنی یہ مقبرہ مغل طرز تعمیر کی بہترین مثال ہے جس کے مینار، مسجد اور ہم آہنگ باغات دیکھنے لائق ہیں۔ یہ محبت کی لازوال علامت ہے۔",
+      "travel": "پچھلی جگہ سے 2.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو سے تقریباً 10 منٹ لگیں گے۔ کرایہ تقریباً 100 سے 150 روپے ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "غیر ملکیوں کے لیے تقریباً 1100 روپے اور مقامی لوگوں کے لیے تقریباً 310 روپے فی شخص۔",
+      "tip": "صبح کی دھوپ سے بچنے کے لیے ٹوپی اور پانی کی بوتل ضرور ساتھ رکھیں۔",
+      "rating": 4.6,
+      "ratingCount": 254229,
+      "hr": "",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "visit",
+      "at": "3:55 PM",
+      "start": 955,
+      "dur": 60,
+      "leg": {
+       "km": 12.5,
+       "min": 35
+      },
+      "en": "Gurudwara Guru Kaa Taal Agra",
+      "name": "گوردوارہ گرو کا تال آگرہ (Gurudwara Guru Kaa Taal Agra)",
+      "activity": "اس وسیع سکھ عبادت گاہ کا دورہ کریں جہاں تاریخی نوادرات اور خوبصورت فن تعمیر موجود ہے۔ اس کے پرسکون باغات اور روحانی ماحول آپ کو ایک منفرد ثقافتی تجربہ فراہم کریں گے۔",
+      "travel": "پچھلی جگہ سے 12.5 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو سے تقریباً 35 منٹ لگیں گے۔ کرایہ تقریباً 400 سے 500 روپے ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "داخلہ فیس چیک کرنے کے لیے گیٹ پر پوچھ لیں۔",
+      "tip": "عبادت گاہ میں داخل ہونے سے پہلے جوتے اتارنا لازمی ہے۔",
+      "rating": 4.7,
+      "ratingCount": 15273,
+      "hr": "Open 24 hours",
+      "open": true,
+      "written": true
+     },
+     {
+      "kind": "depart",
+      "at": "5:35 PM",
+      "start": 1055,
+      "dur": 30,
+      "leg": {
+       "km": 14.0,
+       "min": 40
+      },
+      "en": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+      "name": "آئی ٹی سی مغل، ایک لگژری کلیکشن ریزورٹ اینڈ سپا (ITC Mughal, a Luxury Collection Resort & Spa, Agra)",
+      "activity": "اپنا سامان چیک آؤٹ کریں اور نئی دہلی واپسی کے لیے سفر کی تیاری کریں۔ ہوٹل سے روانگی کے وقت اس کے خوبصورت باغات اور پرتعیش سہولیات کی یادیں ساتھ لے کر جائیں۔",
+      "travel": "پچھلی جگہ سے 14.0 کلومیٹر کا فاصلہ ہے، ٹیکسی یا آٹو سے تقریباً 40 منٹ لگیں گے۔ کرایہ تقریباً 500 سے 600 روپے ہے۔",
+      "dish": "",
+      "price": "",
+      "fee": "",
+      "tip": "چیک آؤٹ کے بعد سامان ہوٹل کے لاکر میں محفوظ رکھیں۔",
+      "rating": 4.7,
+      "ratingCount": 21455,
+      "hr": "",
+      "open": true,
+      "written": true
+     }
+    ]
+   }
+  ],
+  "w": {
+   "past": true,
+   "days": [
+    {
+     "hi": 26,
+     "lo": 11,
+     "mm": 0
+    }
+   ]
+  },
+  "hotels": [
+   {
+    "title": "ITC Mughal, a Luxury Collection Resort & Spa, Agra",
+    "rating": 4.7,
+    "ratingCount": 21455,
+    "address": "Tajganj Ground Floor Fatehabad Road 4 kms and 15 minutes drive from Taj Mahal, Tajganj, Agra, Uttar Pradesh 282001, India",
+    "phone": "+91 562 402 1700",
+    "website": "https://www.marriott.com/en-us/hotels/agrlc-itc-mughal-a-luxury-collection-resort-and-spa-agra/overview/?scid=f2ae0541-1279-4f24-b197-a979c79310b0",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8Wiyji3GGMNsQG0PQpCxNyMF4HKlnCDm5GXmSk8lrcG9blzWbA-iE51C7Qwx3Y7xYCjmp3nvUnTeeUOD4XDxWe6zWbLBcVbNzfudCoJWED1hVkY-v4oZDnWVkdKvtoJO6cvQ5mbfEM3MLHU",
+    "type": "Hotel"
+   },
+   {
+    "title": "Holiday Inn Agra Mg Road, an IHG Hotel",
+    "rating": 4.7,
+    "ratingCount": 10788,
+    "address": "Commercial Complex, 16/2/8, Mahatma Gandhi Marg, Sanjay Palace, Sanjay Place, Civil Lines, Agra, Uttar Pradesh 282002, India",
+    "phone": "+91 562 423 3333",
+    "website": "https://www.ihg.com/holidayinn/hotels/us/en/agra/agrmg/hoteldetail?cm_mmc=GoogleMaps-_-HI-_-IN-_-AGRMG",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WgLWOqFHWPzM3fu4Q42o9jrzFJe-n3h0-Zd-qu8DX_UTO1yHzoVal2pwd8jFyu6tkG31tYM4HFbJxfuFF_bk3XRLu3oVZBCuiwA389aoK7CWuDyKSagOiUmSeq8J34lRTX17jFqaA",
+    "type": "Hotel"
+   },
+   {
+    "title": "The Oberoi Amarvilas, Agra",
+    "rating": 4.7,
+    "ratingCount": 5182,
+    "address": "Taj East Gate Rd, Paktola, Tajganj, Agra, Uttar Pradesh 282001, India",
+    "phone": "+91 562 223 1515",
+    "website": "https://www.oberoihotels.com/hotels-in-agra-amarvilas-resort/?utm_source=GMBlisting&utm_medium=organic",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiBpyw5nBnmhUicRkmZf8aqgWtQhPkGaa9RTK6QOz-E9HAlpsOhANKo339_iv0ETj6f6BUi1MflwWONpVOQl_CY8-_IMAt4ZsY4lhSpimeqhu1dcG4e3qyrftcwleXCMGf_xwoR",
+    "type": "Hotel"
+   },
+   {
+    "title": "Foxoso Taj View Hotel",
+    "rating": 4.7,
+    "ratingCount": 1522,
+    "address": "Plot No. 4/305, near Police Chowki Road, Baluganj, Rakabganj, Agra, Uttar Pradesh 282001, India",
+    "phone": "+91 93554 44126",
+    "website": "https://www.foxosohotels.com/taj-mahal-view-hotels-agra/agra-hotels",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WhUPtTOAxuJyUiYTxCCGdlrdafdDcqiJwdSNVDiAvw_vyOEVg-sOkvDnK8x9upN64YFk3AT0ZBpPFrUZdZ6Wa2xOgzTi_3f5kMBNgqiHc0m9YzgC0MTYMziWpVPMB_UUk0Uv5E",
+    "type": "Hotel"
+   },
+   {
+    "title": "Radisson Hotel Agra",
+    "rating": 4.6,
+    "ratingCount": 24625,
+    "address": "C-2, C-1, 1, Fatehabad Rd, Taj Nagri Phase 2, Agra, Uttar Pradesh 282004, India",
+    "phone": "+91 562 233 3333",
+    "website": "https://www.radissonhotels.com/en-us/hotels/radisson-agra?cid=a:se+b:gmb+c:apac+i:local+e:rad+d:ind+h:INUPAGR1",
+    "img": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiVT0MAOIsYeM81cBoRoH4cjH0X2XuyNW5iHBYYGboE_5jHm7USeLqg6dQ4p3eGNrMHkEfOgJLZxlVDv2X6bdLpNzAmAyukUer2i29zhdG7za4054KsyrrsJnxxUZIO6Sl02Uo",
+    "type": "Hotel"
+   }
+  ],
+  "src": [
+   [
+    "Delhi To Agra Trains | Book From 114 Trains, Timetable, Fare",
+    "https://www.makemytrip.com/railways/delhi-agra-train-tickets.html"
+   ],
+   [
+    "New Delhi to Agra Trains - 69 Trains Ticket Price, Time ...",
+    "https://www.ixigo.com/by-train-rail/new-delhi-to-agra-by-train"
+   ],
+   [
+    "Delhi to Agra Flight",
+    "https://www.makemytrip.com/flights/new_delhi-agra-cheap-airtickets.html"
+   ],
+   [
+    "Delhi to Agra Air Distance: Km & Miles - Flights",
+    "https://www.easemytrip.com/flights/distance-delhi-del-to-agra-agr/"
+   ],
+   [
+    "Delhi to Agra Bus - Book from 770 Buses, Get Up ... - redBus",
+    "https://www.redbus.in/bus-tickets/delhi-to-agra"
+   ],
+   [
+    "Delhi to Agra Bus from ₹190",
+    "https://www.uber.com/in/en/r/intercity/new-delhi-new-delhi-to-agra-uttar-pradesh/bus/"
+   ],
+   [
+    "Vehicle Rental in Agra | Car, Bike, Bus, Cab & More",
+    "https://transrentals.in/agra"
+   ],
+   [
+    "Top Bike On Rent in Transport Nagar - Agra",
+    "https://www.justdial.com/Agra/Bike-On-Rent-in-Transport-Nagar/nct-10045668"
+   ],
+   [
+    "Taj Mahotsav Agra",
+    "https://www.incredibleindia.gov.in/en/festivals-and-events/uttar-pradesh/taj-mahotsav-agra"
+   ],
+   [
+    "Taj Mahotsav 2027 isn't staying inside one ground this ...",
+    "https://www.instagram.com/p/Dg2wj8Kn0cZ/"
+   ],
+   [
+    "Visitors Information | Archaeological Survey of India, Agra ...",
+    "https://asiagracircle.in/visitor-information.html"
+   ],
+   [
+    "Places to Visit in Agra: Top 10 and a One-Day Itinerary",
+    "https://www.foxosohotels.com/blog/places-to-visit-in-agra"
+   ]
+  ],
+  "warnings": {
+   "train_numbers": []
+  }
+ }
+}

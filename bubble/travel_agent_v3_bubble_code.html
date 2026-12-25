@@ -1,0 +1,211 @@
+<div id="sf" class="sf"></div>
+<style>
+.sf{--ink:#14302e;--mut:#5b706d;--line:#d9e3e0;--bg:#f3f7f5;--card:#fff;--pri:#0b6b62;--pri2:#084f49;--acc:#e9a13b;--soft:#e4f1ee;--bad:#a5341f;font:16px/1.55 "Noto Sans",system-ui,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg);min-height:100vh;width:100%;text-align:left}
+.sf *{box-sizing:border-box}.sf h1,.sf h2,.sf h3,.sf p,.sf ul{margin:0;padding:0}.sf button,.sf input,.sf select{font:inherit;color:inherit}
+.sf .top{background:var(--pri2);color:#fff;padding:34px 20px 92px}.sf .wrap{max-width:980px;margin:0 auto}
+.sf h1{font-size:clamp(28px,5vw,42px);line-height:1.15;font-weight:750}.sf .top p{margin-top:8px;max-width:56ch;color:#cfe5e1}
+.sf .main{padding:0 16px 60px;margin-top:-64px}.sf .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin-bottom:16px}
+.sf .grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.sf label.f{display:block;font-weight:600;font-size:14px}
+.sf label.f input,.sf label.f select{display:block;width:100%;height:46px;margin-top:6px;padding:0 12px;border:1px solid #b9c9c5;border-radius:9px;background:#fff;font-weight:400;font-size:16px}
+.sf :focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.sf .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}.sf .chip{border:1px solid #b9c9c5;background:#fff;border-radius:99px;padding:6px 14px;cursor:pointer;font-size:14px}.sf .chip[aria-pressed=true]{background:var(--pri);border-color:var(--pri);color:#fff}
+.sf .btn{border:0;border-radius:10px;background:var(--pri);color:#fff;font-weight:650;padding:12px 20px;cursor:pointer;min-height:46px}.sf .btn:hover{background:var(--pri2)}.sf .btn:disabled{opacity:.55;cursor:default}
+.sf .btn.alt{background:#fff;color:var(--pri2);border:1px solid var(--pri)}.sf .btn.alt:hover{background:var(--soft)}.sf .btn.sm{padding:6px 14px;min-height:38px;font-size:14px}.sf .btn.rec{background:var(--bad);color:#fff;border-color:var(--bad)}
+.sf .voice{display:flex;gap:14px;align-items:center;background:var(--soft);border-radius:11px;padding:14px;margin-bottom:18px}.sf .voice p{font-size:14px;color:var(--mut)}.sf .voice b{display:block;color:var(--ink);font-size:15px}
+.sf .err{color:var(--bad);font-weight:600;margin-top:12px}.sf .row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.sf .mt{margin-top:18px}.sf .mut{color:var(--mut);font-size:14px}
+.sf .steps{list-style:none}.sf .steps li{padding:8px 0 8px 30px;position:relative;color:var(--mut)}.sf .steps li:before{content:"";position:absolute;left:4px;top:14px;width:12px;height:12px;border-radius:50%;border:2px solid #a9bcb8}.sf .steps li.on{color:var(--ink);font-weight:600}.sf .steps li.on:before{border-color:var(--acc);background:var(--acc)}.sf .steps li.ok:before{border-color:var(--pri);background:var(--pri)}
+.sf h2,.sf h3{font-weight:700}.sf h2{font-size:25px;line-height:1.3}.sf h3{font-size:19px;margin-bottom:12px;line-height:1.35}
+.sf .hotel{display:grid;grid-template-columns:150px 1fr;gap:16px}.sf .hotel img{width:150px;height:130px;object-fit:cover;border-radius:10px;background:var(--soft)}.sf .hotel strong{font-size:18px}
+.sf .rate{display:inline-block;background:#fff3dc;color:#6b4300;border-radius:6px;padding:1px 8px;font-size:13px;font-weight:650}.sf a{color:var(--pri);font-weight:600}
+.sf .opt{border-top:1px solid var(--line);padding:12px 0}.sf .opt:first-of-type{border-top:0;padding-top:0}
+.sf details{background:var(--card);border:1px solid var(--line);border-radius:14px;margin-bottom:12px}.sf summary{cursor:pointer;padding:16px 20px;font-weight:700;font-size:18px}.sf summary small{display:block;font-weight:400;color:var(--mut);font-size:14px}.sf .in{padding:0 20px 20px}
+.sf .stop{display:grid;grid-template-columns:86px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.sf .stop time{font-weight:700;color:var(--pri)}.sf .kv{font-size:14px;color:var(--mut)}
+.sf table{width:100%;border-collapse:collapse}.sf td{padding:8px 0;border-top:1px solid var(--line)}.sf td:last-child{text-align:right;white-space:nowrap}.sf .sum td{font-weight:750;border-top:2px solid var(--ink)}
+.sf ul.l{padding-left:20px}.sf ul.l li{margin:5px 0}.sf .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.sf .two>.card{margin:0}.sf .two{margin-bottom:16px}
+@media(max-width:680px){.sf .grid,.sf .two{grid-template-columns:1fr}.sf .hotel{grid-template-columns:1fr}.sf .hotel img{width:100%;height:170px}.sf .stop{grid-template-columns:1fr;gap:2px}.sf .voice{align-items:flex-start;flex-direction:column}}
+@media print{.sf .top,.sf .form,.sf .noprint{display:none!important}.sf .main{margin:0}.sf .card,.sf details{break-inside:avoid}}
+</style>
+<script>
+(function(){
+"use strict";
+/* Put your hosted Python address between the quotes, with no slash at the end. */
+var API="https://YOUR-APP.onrender.com", MAXD=7;
+var HUB={"Andhra Pradesh":"Vijayawada","Arunachal Pradesh":"Itanagar","Assam":"Guwahati","Bihar":"Patna","Chhattisgarh":"Raipur","Delhi":"New Delhi","Goa":"Panaji","Gujarat":"Ahmedabad","Haryana":"Gurugram","Himachal Pradesh":"Shimla","Jammu and Kashmir":"Srinagar","Jharkhand":"Ranchi","Karnataka":"Bengaluru","Kerala":"Kochi","Ladakh":"Leh","Madhya Pradesh":"Bhopal","Maharashtra":"Mumbai","Manipur":"Imphal","Meghalaya":"Shillong","Mizoram":"Aizawl","Nagaland":"Dimapur","Odisha":"Bhubaneswar","Puducherry":"Puducherry","Punjab":"Amritsar","Rajasthan":"Jaipur","Sikkim":"Gangtok","Tamil Nadu":"Chennai","Telangana":"Hyderabad","Tripura":"Agartala","Uttar Pradesh":"Lucknow","Uttarakhand":"Dehradun","West Bengal":"Kolkata","Andaman and Nicobar Islands":"Port Blair","Chandigarh":"Chandigarh","Lakshadweep":"Kavaratti","Dadra and Nagar Haveli and Daman and Diu":"Daman"};
+var DEST=["Agra","Alleppey","Amritsar","Andaman Islands","Araku Valley","Auli","Bengaluru","Chennai","Chikmagalur","Coorg","Darjeeling","Dehradun","Delhi","Dharamshala","Gangtok","Goa","Gokarna","Gulmarg","Guwahati","Hampi","Hyderabad","Jaipur","Jaisalmer","Jodhpur","Kanyakumari","Kaziranga","Khajuraho","Kochi","Kodaikanal","Kolkata","Kovalam","Leh","Lonavala","Madurai","Mahabaleshwar","Manali","Mount Abu","Mumbai","Munnar","Mussoorie","Mysuru","Nainital","Ooty","Puducherry","Puri","Rameswaram","Rann of Kutch","Rishikesh","Shillong","Shimla","Srinagar","Tawang","Thanjavur","Tirupati","Udaipur","Varanasi","Varkala","Visakhapatnam","Wayanad","Yercaud"];
+var POP=["Goa","Munnar","Ooty","Jaipur","Manali","Varanasi","Coorg","Puducherry"];
+var LANG=[["English","en-IN","English"],["Hindi","hi-IN","हिन्दी"],["Tamil","ta-IN","தமிழ்"],["Telugu","te-IN","తెలుగు"],["Kannada","kn-IN","ಕನ್ನಡ"],["Malayalam","ml-IN","മലയാളം"],["Bengali","bn-IN","বাংলা"],["Marathi","mr-IN","मराठी"],["Gujarati","gu-IN","ગુજરાતી"],["Punjabi","pa-IN","ਪੰਜਾਬੀ"],["Odia","od-IN","ଓଡ଼ିଆ"],["Assamese","","অসমীয়া"],["Urdu","","اردو"],["Nepali","","नेपाली"]];
+var INT=["Nature","Temples","Beaches","History","Food","Adventure","Shopping","Family friendly"];
+var LK="getting ret stay others around days cost total weather pack tips events hours fee map listen reviews route print share".split(" ");
+var LT={English:"Getting there|Return journey|Where to stay|Other well-reviewed stays|Getting around|Day-by-day plan|Estimated cost|Total|Weather|What to pack|Useful tips|Festivals and crowds|Hours|Entry|Map|Listen|reviews|Open this day's route|Print or save PDF|Share on WhatsApp",
+Hindi:"कैसे पहुँचें|वापसी की यात्रा|कहाँ ठहरें|अन्य अच्छे होटल|स्थानीय परिवहन|दिन-वार योजना|अनुमानित खर्च|कुल|मौसम|क्या साथ रखें|उपयोगी सुझाव|त्योहार और भीड़|समय|प्रवेश|नक्शा|सुनें|समीक्षाएँ|इस दिन का रास्ता देखें|प्रिंट या PDF|WhatsApp पर भेजें",
+Tamil:"எப்படி செல்வது|திரும்பும் பயணம்|எங்கு தங்குவது|மற்ற நல்ல விடுதிகள்|உள்ளூர் போக்குவரத்து|நாள் வாரியான திட்டம்|மதிப்பிட்ட செலவு|மொத்தம்|வானிலை|எடுத்துச் செல்ல வேண்டியவை|பயனுள்ள குறிப்புகள்|திருவிழாக்கள் மற்றும் கூட்டம்|நேரம்|நுழைவு|வரைபடம்|கேளுங்கள்|மதிப்புரைகள்|இந்த நாளின் வழி|அச்சிடு அல்லது PDF|WhatsApp-இல் பகிர்",
+Telugu:"ఎలా చేరుకోవాలి|తిరుగు ప్రయాణం|ఎక్కడ బస చేయాలి|ఇతర మంచి హోటళ్లు|స్థానిక రవాణా|రోజువారీ ప్రణాళిక|అంచనా ఖర్చు|మొత్తం|వాతావరణం|తీసుకెళ్లాల్సినవి|ఉపయోగకరమైన సూచనలు|పండుగలు మరియు రద్దీ|సమయం|ప్రవేశం|మ్యాప్|వినండి|సమీక్షలు|ఈ రోజు మార్గం|ప్రింట్ లేదా PDF|WhatsAppలో పంచుకోండి",
+Kannada:"ತಲುಪುವುದು ಹೇಗೆ|ಹಿಂತಿರುಗುವ ಪ್ರಯಾಣ|ಎಲ್ಲಿ ತಂಗಬೇಕು|ಇತರ ಉತ್ತಮ ಹೋಟೆಲ್‌ಗಳು|ಸ್ಥಳೀಯ ಸಾರಿಗೆ|ದಿನವಾರು ಯೋಜನೆ|ಅಂದಾಜು ವೆಚ್ಚ|ಒಟ್ಟು|ಹವಾಮಾನ|ಏನು ಕೊಂಡೊಯ್ಯಬೇಕು|ಉಪಯುಕ್ತ ಸಲಹೆಗಳು|ಹಬ್ಬಗಳು ಮತ್ತು ಜನಸಂದಣಿ|ಸಮಯ|ಪ್ರವೇಶ|ನಕ್ಷೆ|ಕೇಳಿ|ವಿಮರ್ಶೆಗಳು|ಈ ದಿನದ ಮಾರ್ಗ|ಮುದ್ರಿಸಿ ಅಥವಾ PDF|WhatsApp ನಲ್ಲಿ ಹಂಚಿಕೊಳ್ಳಿ",
+Malayalam:"എങ്ങനെ എത്താം|മടക്കയാത്ര|എവിടെ താമസിക്കാം|മറ്റ് മികച്ച ഹോട്ടലുകൾ|പ്രാദേശിക ഗതാഗതം|ദിവസം തിരിച്ചുള്ള പദ്ധതി|ഏകദേശ ചെലവ്|ആകെ|കാലാവസ്ഥ|എന്തെല്ലാം കരുതണം|ഉപകാരപ്രദമായ നിർദ്ദേശങ്ങൾ|ഉത്സവങ്ങളും തിരക്കും|സമയം|പ്രവേശനം|മാപ്പ്|കേൾക്കുക|റിവ്യൂകൾ|ഈ ദിവസത്തെ വഴി|പ്രിന്റ് അല്ലെങ്കിൽ PDF|WhatsApp-ൽ പങ്കിടുക",
+Bengali:"কীভাবে পৌঁছাবেন|ফেরার যাত্রা|কোথায় থাকবেন|অন্যান্য ভালো হোটেল|স্থানীয় যাতায়াত|দিন অনুযায়ী পরিকল্পনা|আনুমানিক খরচ|মোট|আবহাওয়া|কী সঙ্গে নেবেন|দরকারি পরামর্শ|উৎসব ও ভিড়|সময়|প্রবেশ|মানচিত্র|শুনুন|রিভিউ|এই দিনের পথ দেখুন|প্রিন্ট বা PDF|WhatsApp-এ শেয়ার করুন",
+Marathi:"कसे पोहोचावे|परतीचा प्रवास|कुठे राहावे|इतर चांगली हॉटेल्स|स्थानिक वाहतूक|दिवसनिहाय योजना|अंदाजे खर्च|एकूण|हवामान|काय सोबत घ्यावे|उपयुक्त सूचना|सण आणि गर्दी|वेळ|प्रवेश|नकाशा|ऐका|परीक्षणे|या दिवसाचा मार्ग|प्रिंट किंवा PDF|WhatsApp वर पाठवा",
+Gujarati:"કેવી રીતે પહોંચવું|પરત મુસાફરી|ક્યાં રોકાવું|અન્ય સારી હોટેલો|સ્થાનિક પરિવહન|દિવસવાર યોજના|અંદાજિત ખર્ચ|કુલ|હવામાન|શું સાથે રાખવું|ઉપયોગી સૂચનો|તહેવારો અને ભીડ|સમય|પ્રવેશ|નકશો|સાંભળો|સમીક્ષાઓ|આ દિવસનો માર્ગ|પ્રિન્ટ અથવા PDF|WhatsApp પર શેર કરો",
+Punjabi:"ਕਿਵੇਂ ਪਹੁੰਚੀਏ|ਵਾਪਸੀ ਦਾ ਸਫ਼ਰ|ਕਿੱਥੇ ਠਹਿਰੀਏ|ਹੋਰ ਚੰਗੇ ਹੋਟਲ|ਸਥਾਨਕ ਆਵਾਜਾਈ|ਦਿਨ-ਵਾਰ ਯੋਜਨਾ|ਅੰਦਾਜ਼ਨ ਖਰਚਾ|ਕੁੱਲ|ਮੌਸਮ|ਕੀ ਨਾਲ ਰੱਖੀਏ|ਲਾਭਦਾਇਕ ਸੁਝਾਅ|ਤਿਉਹਾਰ ਅਤੇ ਭੀੜ|ਸਮਾਂ|ਦਾਖਲਾ|ਨਕਸ਼ਾ|ਸੁਣੋ|ਸਮੀਖਿਆਵਾਂ|ਇਸ ਦਿਨ ਦਾ ਰਸਤਾ|ਪ੍ਰਿੰਟ ਜਾਂ PDF|WhatsApp 'ਤੇ ਭੇਜੋ",
+Odia:"କିପରି ପହଞ୍ଚିବେ|ଫେରିବା ଯାତ୍ରା|କେଉଁଠି ରହିବେ|ଅନ୍ୟ ଭଲ ହୋଟେଲ|ସ୍ଥାନୀୟ ପରିବହନ|ଦିନ ଅନୁସାରେ ଯୋଜନା|ଆନୁମାନିକ ଖର୍ଚ୍ଚ|ମୋଟ|ପାଣିପାଗ|କଣ ସାଙ୍ଗରେ ନେବେ|ଉପଯୋଗୀ ପରାମର୍ଶ|ପର୍ବ ଓ ଭିଡ଼|ସମୟ|ପ୍ରବେଶ|ମାନଚିତ୍ର|ଶୁଣନ୍ତୁ|ସମୀକ୍ଷା|ଏହି ଦିନର ରାସ୍ତା|ପ୍ରିଣ୍ଟ କିମ୍ବା PDF|WhatsApp ରେ ପଠାନ୍ତୁ",
+Assamese:"কেনেকৈ যাব|উভতনি যাত্ৰা|ক'ত থাকিব|অন্যান্য ভাল হোটেল|স্থানীয় পৰিবহন|দিন অনুসৰি পৰিকল্পনা|আনুমানিক খৰচ|মুঠ|বতৰ|কি লগত নিব|উপযোগী পৰামৰ্শ|উৎসৱ আৰু ভিৰ|সময়|প্ৰৱেশ|মানচিত্ৰ|শুনক|পৰ্যালোচনা|এই দিনৰ পথ|প্ৰিণ্ট বা PDF|WhatsApp ত পঠিয়াওক",
+Urdu:"کیسے پہنچیں|واپسی کا سفر|کہاں ٹھہریں|دیگر اچھے ہوٹل|مقامی آمدورفت|دن وار منصوبہ|تخمینی خرچ|کل|موسم|کیا ساتھ رکھیں|مفید مشورے|تہوار اور ہجوم|اوقات|داخلہ|نقشہ|سنیں|جائزے|اس دن کا راستہ|پرنٹ یا PDF|WhatsApp پر بھیجیں",
+Nepali:"कसरी पुग्ने|फर्कने यात्रा|कहाँ बस्ने|अन्य राम्रा होटल|स्थानीय यातायात|दिनअनुसार योजना|अनुमानित खर्च|जम्मा|मौसम|के साथमा लैजाने|उपयोगी सुझाव|चाडपर्व र भीड|समय|प्रवेश|नक्सा|सुन्नुहोस्|समीक्षा|यस दिनको बाटो|प्रिन्ट वा PDF|WhatsApp मा पठाउनुहोस्"};
+var NOTE={English:"To arrive by this time, leave the evening before or take an early flight.|Check train, bus and flight times and fares before you book.",
+Hindi:"इस समय तक पहुँचने के लिए एक शाम पहले निकलें या सुबह की जल्दी फ्लाइट लें।|बुक करने से पहले ट्रेन, बस और फ्लाइट का समय और किराया जाँच लें।",
+Tamil:"இந்த நேரத்திற்குள் வர, முந்தைய நாள் மாலையே புறப்படுங்கள் அல்லது அதிகாலை விமானத்தில் செல்லுங்கள்.|முன்பதிவு செய்யும் முன் ரயில், பேருந்து, விமான நேரம் மற்றும் கட்டணத்தைச் சரிபார்க்கவும்.",
+Telugu:"ఈ సమయానికి చేరుకోవాలంటే ముందు రోజు సాయంత్రమే బయలుదేరండి లేదా తెల్లవారుజామున విమానంలో వెళ్లండి.|బుక్ చేసే ముందు రైలు, బస్సు, విమాన సమయాలు మరియు ధరలు సరిచూసుకోండి.",
+Kannada:"ಈ ಸಮಯಕ್ಕೆ ತಲುಪಲು ಹಿಂದಿನ ಸಂಜೆಯೇ ಹೊರಡಿ ಅಥವಾ ಬೆಳಗಿನ ಜಾವದ ವಿಮಾನದಲ್ಲಿ ಹೋಗಿ.|ಬುಕ್ ಮಾಡುವ ಮೊದಲು ರೈಲು, ಬಸ್ ಮತ್ತು ವಿಮಾನದ ಸಮಯ ಹಾಗೂ ದರವನ್ನು ಪರಿಶೀಲಿಸಿ.",
+Malayalam:"ഈ സമയത്ത് എത്താൻ തലേന്ന് വൈകുന്നേരം പുറപ്പെടുക അല്ലെങ്കിൽ അതിരാവിലെയുള്ള വിമാനത്തിൽ പോകുക.|ബുക്ക് ചെയ്യുന്നതിന് മുമ്പ് ട്രെയിൻ, ബസ്, വിമാന സമയവും നിരക്കും പരിശോധിക്കുക.",
+Bengali:"এই সময়ে পৌঁছাতে আগের দিন সন্ধ্যায় রওনা দিন বা ভোরের ফ্লাইট নিন।|বুক করার আগে ট্রেন, বাস ও ফ্লাইটের সময় এবং ভাড়া যাচাই করুন।",
+Marathi:"या वेळेपर्यंत पोहोचण्यासाठी आदल्या संध्याकाळी निघा किंवा पहाटेचे विमान घ्या.|बुक करण्यापूर्वी ट्रेन, बस आणि विमानाची वेळ व भाडे तपासा.",
+Gujarati:"આ સમયે પહોંચવા આગલી સાંજે નીકળો અથવા વહેલી સવારની ફ્લાઇટ લો.|બુક કરતા પહેલાં ટ્રેન, બસ અને ફ્લાઇટનો સમય અને ભાડું તપાસો.",
+Punjabi:"ਇਸ ਸਮੇਂ ਤੱਕ ਪਹੁੰਚਣ ਲਈ ਇੱਕ ਸ਼ਾਮ ਪਹਿਲਾਂ ਨਿਕਲੋ ਜਾਂ ਸਵੇਰ ਦੀ ਜਲਦੀ ਫਲਾਈਟ ਲਓ।|ਬੁੱਕ ਕਰਨ ਤੋਂ ਪਹਿਲਾਂ ਰੇਲ, ਬੱਸ ਅਤੇ ਫਲਾਈਟ ਦਾ ਸਮਾਂ ਅਤੇ ਕਿਰਾਇਆ ਜਾਂਚੋ।",
+Odia:"ଏହି ସମୟରେ ପହଞ୍ଚିବା ପାଇଁ ପୂର୍ବ ଦିନ ସନ୍ଧ୍ୟାରେ ବାହାରନ୍ତୁ କିମ୍ବା ଭୋର ବିମାନରେ ଯାଆନ୍ତୁ।|ବୁକ୍ କରିବା ପୂର୍ବରୁ ଟ୍ରେନ୍, ବସ୍ ଓ ବିମାନର ସମୟ ଏବଂ ଭଡ଼ା ଯାଞ୍ଚ କରନ୍ତୁ।",
+Assamese:"এই সময়ত উপস্থিত হ'বলৈ আগদিনা সন্ধিয়াই ওলাওক বা ৰাতিপুৱাৰ বিমানত যাওক।|বুক কৰাৰ আগতে ৰে'ল, বাছ আৰু বিমানৰ সময় আৰু ভাড়া পৰীক্ষা কৰক।",
+Urdu:"اس وقت تک پہنچنے کے لیے ایک شام پہلے نکلیں یا صبح سویرے کی پرواز لیں۔|بک کرنے سے پہلے ٹرین، بس اور پرواز کے اوقات اور کرایہ جانچ لیں۔",
+Nepali:"यो समयमा पुग्न अघिल्लो साँझ नै निस्कनुहोस् वा बिहान सबेरैको उडान लिनुहोस्।|बुक गर्नुअघि रेल, बस र उडानको समय तथा भाडा जाँच गर्नुहोस्।"};
+function labels(l){var v=(LT[l]||LT.English).split("|"),o={};LK.forEach(function(k,i){o[k]=v[i]});v=(NOTE[l]||NOTE.English).split("|");o.early=v[0];o.check=v[1];return o}
+var root=document.getElementById("sf"); if(!root||root.dataset.ready)return; root.dataset.ready="1";
+var S={busy:false,plan:null,interests:[],audio:null};
+function $(s){return root.querySelector(s)}
+function esc(v){if(v==null)return"";if(typeof v==="object")v=Object.values(v).join(", ");return String(v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function arr(v){return Array.isArray(v)?v:(v?[v]:[])}
+function iso(d){return d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0")}
+function pd(s){var a=s.split("-");return new Date(+a[0],a[1]-1,+a[2])}
+function add(d,n){var x=new Date(d);x.setDate(x.getDate()+n);return x}
+function ndays(a,b){return Math.round((pd(b)-pd(a))/864e5)+1}
+function gmap(q){return"https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(q)}
+function link(u,t){return/^https?:\/\//i.test(u||"")?'<a target="_blank" rel="noopener noreferrer" href="'+esc(u)+'">'+esc(t)+"</a>":""}
+function norm(s){return String(s||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
+
+function form(){
+ var t=iso(new Date());
+ root.innerHTML='<header class="top"><div class="wrap"><h1>Plan your whole trip in one go</h1><p>Tell us where and when. You get stays, food, places, travel and a timed plan for every day, in your language.</p></div></header>'+
+ '<div class="main"><div class="wrap"><form class="card form" novalidate>'+
+ '<div class="voice"><button type="button" class="btn alt" id="mic">Speak your trip</button><p id="vmsg"><b>Say it in any Indian language</b>For example: “From Karnataka to Munnar, 10 January to 12 January”</p></div>'+
+ '<div class="grid"><label class="f">Starting state<select id="st"><option value="">Choose a state</option>'+Object.keys(HUB).map(function(s){return"<option>"+s+"</option>"}).join("")+'</select></label>'+
+ '<label class="f">Starting city<input id="city" autocomplete="off" placeholder="Filled from the state, change if needed"></label>'+
+ '<div><label class="f">Destination<input id="de" list="dl" autocomplete="off" placeholder="Choose or type a place in India"></label><datalist id="dl">'+DEST.map(function(s){return'<option value="'+s+'">'}).join("")+'</datalist><div class="chips" id="pop">'+POP.map(function(s){return'<button type="button" class="chip">'+s+"</button>"}).join("")+'</div></div>'+
+ '<label class="f">Plan language<select id="la">'+LANG.map(function(l){return'<option value="'+l[0]+'">'+l[2]+(l[0]==="English"?"":" ("+l[0]+")")+"</option>"}).join("")+'</select></label>'+
+ '<label class="f">First day<input type="date" id="d1" min="'+t+'"></label><label class="f">Last day<input type="date" id="d2" min="'+t+'"></label>'+
+ '<label class="f">Travellers<input type="number" id="nt" min="1" max="20" value="2"></label>'+
+ '<div><span class="f" style="font-weight:600;font-size:14px">Interests (optional)</span><div class="chips" id="int">'+INT.map(function(s){return'<button type="button" class="chip" aria-pressed="false">'+s+"</button>"}).join("")+'</div></div></div>'+
+ '<div class="row mt"><button class="btn" id="go">Plan my trip</button><span class="mut">Trips of up to '+MAXD+' days</span></div><p class="err" id="er" role="alert"></p></form><div id="out" aria-live="polite"></div></div></div>';
+ $("#st").onchange=function(){$("#city").value=HUB[this.value]||""};
+ $("#pop").onclick=function(e){if(e.target.matches(".chip"))$("#de").value=e.target.textContent};
+ $("#int").onclick=function(e){var b=e.target;if(!b.matches(".chip"))return;var on=b.getAttribute("aria-pressed")!=="true";b.setAttribute("aria-pressed",on);S.interests=on?S.interests.concat(b.textContent):S.interests.filter(function(x){return x!==b.textContent})};
+ $("#d1").onchange=function(){$("#d2").min=this.value;if(!$("#d2").value||$("#d2").value<this.value)$("#d2").value=iso(add(pd(this.value),2))};
+ $("#mic").onclick=mic; $("form").onsubmit=function(e){e.preventDefault();run()};
+}
+
+async function call(path,body){
+ var c=new AbortController(),t=setTimeout(function(){c.abort()},180000),form=body instanceof FormData;
+ try{
+  var r=await fetch(API+path,{method:"POST",body:form?body:JSON.stringify(body),headers:form?{}:{"Content-Type":"application/json"},signal:c.signal}),j=await r.json().catch(function(){return{}});
+  if(!r.ok){var e=new Error("Service returned "+r.status);e.shown=typeof j.detail==="string"?j.detail:Array.isArray(j.detail)&&j.detail[0]?String(j.detail[0].msg||"").replace(/^Value error, /,""):"";throw e}
+  return j;
+ }finally{clearTimeout(t)}
+}
+
+/* voice */
+var MON=["jan","feb","mar","apr","may","jun","jul","aug","sep","oct","nov","dec"];
+function parseVoice(txt){
+ var o={},t=" "+norm(txt)+" ",now=new Date();now.setHours(0,0,0,0);
+ var hit=[];Object.keys(HUB).forEach(function(s){[s,HUB[s]].concat(s==="Karnataka"?["Bangalore"]:s==="Delhi"?["Delhi"]:s==="Maharashtra"?["Bombay","Pune"]:[]).forEach(function(n){var i=t.indexOf(" "+norm(n)+" ");if(i>=0)hit.push({i:i,s:s,c:n===s?HUB[s]:n,len:n.length,n:norm(n)})})});
+ var from=hit.filter(function(h){return/ (from|starting|start|starting from|leaving|in) $/.test(t.slice(0,h.i+1))}).sort(function(a,b){return b.len-a.len})[0];
+ var ds=DEST.concat(Object.keys(HUB)).map(function(d){return{d:d,i:t.indexOf(" "+norm(d)+" ")}}).filter(function(x){return x.i>=0&&!(from&&x.i===from.i)});
+ var to=ds.filter(function(x){return/ (to|visit|for|in|see|reach) $/.test(t.slice(0,x.i+1))})[0]||ds[0];
+ if(!from&&hit.length)from=hit.filter(function(h){return!to||h.i!==to.i})[0];
+ if(!to){var m=t.match(/ (?:to|visit) ([a-z]+(?: (?!from|on|for|in|and|between)[a-z]+)?) /);if(m&&!/^(go|travel|plan|visit|take)/.test(m[1]))to={d:m[1].replace(/\b\w/g,function(c){return c.toUpperCase()})}}
+ if(from){o.state=from.s;o.city=from.c} if(to)o.dest=to.d;
+ var L=LANG.filter(function(l){return new RegExp(" in "+l[0].toLowerCase()+" ").test(t)})[0];if(L)o.lang=L[0];
+ var ms="(jan|feb|mar|apr|may|jun|jul|aug|sep|oct|nov|dec)[a-z]*",f=[],re=new RegExp(" (\\d{1,2})(?:st|nd|rd|th)?(?: of)? "+ms+"(?= )| "+ms+" (\\d{1,2})(?:st|nd|rd|th)?(?= )","g"),x;
+ while((x=re.exec(t)))f.push({d:+(x[1]||x[4]),m:MON.indexOf(x[2]||x[3]),i:x.index});
+ var short=t.match(new RegExp(" (\\d{1,2})(?:st|nd|rd|th)? (?:to|and|until|till) (\\d{1,2})(?:st|nd|rd|th)?(?: of)? "+ms))||null;
+ if(short)f=[{d:+short[1],m:MON.indexOf(short[3])},{d:+short[2],m:MON.indexOf(short[3])}];
+ var mshort=t.match(new RegExp(" "+ms+" (\\d{1,2})(?:st|nd|rd|th)? (?:to|and|until|till) (\\d{1,2})(?:st|nd|rd|th)? "));
+ if(!short&&mshort)f=[{d:+mshort[2],m:MON.indexOf(mshort[1])},{d:+mshort[3],m:MON.indexOf(mshort[1])}];
+ function mk(q,after){var y=(after||now).getFullYear(),d=new Date(y,q.m,q.d);if(d<(after||now))d=new Date(y+1,q.m,q.d);return d}
+ var a=f[0]?mk(f[0]):/ day after tomorrow /.test(t)?add(now,2):/ tomorrow /.test(t)?add(now,1):/ next weekend /.test(t)?add(now,(6-now.getDay()+7)%7+7):/ weekend /.test(t)?add(now,(6-now.getDay()+7)%7):null,b=a&&f[1]?mk(f[1],a):null;
+ var W={one:1,two:2,three:3,four:4,five:5,six:6,seven:7},n=t.match(/ (\d+|one|two|three|four|five|six|seven) days? /);
+ if(a&&!b)b=add(a,(n?(W[n[1]]||+n[1]):/ weekend /.test(t)?2:3)-1);
+ if(a){o.d1=iso(a);o.d2=iso(b)} return o;
+}
+async function mic(){
+ var b=$("#mic"),m=$("#vmsg");
+ if(S.rec){S.rec.stop();return}
+ try{var st=await navigator.mediaDevices.getUserMedia({audio:true})}catch(e){m.innerHTML="<b>Microphone is blocked</b>Allow it in your browser, or fill in the form below.";return}
+ var ch=[],r=new MediaRecorder(st);S.rec=r;b.textContent="Stop";b.classList.add("rec");m.innerHTML="<b>Listening</b>Say your start, destination and dates, then press Stop.";
+ var tm=setTimeout(function(){if(r.state!=="inactive")r.stop()},25000);
+ r.ondataavailable=function(e){ch.push(e.data)};
+ r.onstop=async function(){
+  clearTimeout(tm);S.rec=null;st.getTracks().forEach(function(t){t.stop()});b.textContent="Speak your trip";b.classList.remove("rec");b.disabled=true;m.innerHTML="<b>Understanding what you said</b>";
+  try{var type=(r.mimeType||"audio/webm").split(";")[0];await heard(new File(ch,"voice."+(type.indexOf("mp4")>=0?"mp4":type.indexOf("ogg")>=0?"ogg":"webm"),{type:type}))}
+  catch(e){m.innerHTML="<b>That didn't come through</b>"+(e.shown?esc(e.shown):"Try again, or fill in the form below.")}
+  b.disabled=false;
+ };r.start();
+}
+async function heard(file){
+ var fd=new FormData();fd.append("file",file,file.name);var x=await call("/transcribe",fd),t=(x.transcript||"").trim(),m=$("#vmsg");if(!t)throw new Error("empty");
+ var o=fill(parseVoice(t)),miss=[];if(!$("#st").value)miss.push("starting state");if(!$("#de").value)miss.push("destination");if(!$("#d1").value)miss.push("dates");
+ m.innerHTML="<b>Heard: “"+esc(t)+"”</b>"+(miss.length?"Please add: "+miss.join(", ")+".":"Check the details below, then plan your trip.");return o;
+}
+function fill(o){if(o.state){$("#st").value=o.state;$("#city").value=o.city}if(o.dest)$("#de").value=o.dest;if(o.lang)$("#la").value=o.lang;if(o.d1){$("#d1").value=o.d1;$("#d2").min=o.d1;$("#d2").value=o.d2}return o}
+
+/* run */
+function steps(q){$("#out").innerHTML='<div class="card"><h3>Planning '+esc(q.dest)+'</h3><p>Searching live results, building the timetable and writing '+q.n+(q.n===1?" day":" days")+' in '+esc(q.lang)+'.</p><p class="mut" id="wait">This usually takes under a minute.</p></div>';return setTimeout(function(){var w=$("#wait");if(w)w.textContent="Still working. The first plan after a quiet period can take a minute longer."},40000)}
+async function run(){
+ if(S.busy)return;var q={state:$("#st").value,city:$("#city").value.trim(),dest:$("#de").value.trim(),lang:$("#la").value,d1:$("#d1").value,d2:$("#d2").value,pax:Math.min(20,Math.max(1,+$("#nt").value||1)),ints:S.interests.slice()},er=$("#er"),e="";
+ if(!q.state)e="Choose your starting state.";else if(!q.dest)e="Choose a destination.";else if(!q.d1||!q.d2)e="Pick your first and last day.";else if(q.d1<iso(new Date()))e="The first day is in the past.";else if(q.d2<q.d1)e="The last day must be on or after the first day.";else if(ndays(q.d1,q.d2)>MAXD)e="Trips can be up to "+MAXD+" days. Shorten the dates and try again.";
+ q.city=q.city||HUB[q.state];if(!e&&norm(q.city)===norm(q.dest))e="Start and destination are the same place.";er.textContent=e;if(e)return;
+ q.n=ndays(q.d1,q.d2);stop();S.busy=true;$("#go").disabled=true;var st=steps(q);$("#out").scrollIntoView({behavior:"smooth",block:"start"});
+ try{var P=await plan(q);S.plan=P;try{localStorage.setItem("sf_plan3",JSON.stringify(P))}catch(_){}show(P)}
+ catch(x){console.log("[trip]",x);$("#out").innerHTML='<div class="card"><h3>The plan could not be finished</h3><p>'+(navigator.onLine===false?"You appear to be offline.":x.shown?esc(x.shown)+" Your details are still filled in.":"The planner could not be reached. Your details are still filled in, so you can try again.")+"</p></div>"}
+ clearTimeout(st);S.busy=false;$("#go").disabled=false;
+}
+async function plan(q){
+ var P=await call("/plan",{state:q.state,city:q.city,destination:q.dest,language:q.lang,start:q.d1,end:q.d2,travellers:q.pax,interests:q.ints});
+ P.lab=labels(q.lang);return P;
+}
+
+/* results */
+function rating(p,L){return'<span class="rate">★ '+esc(p.rating)+" · "+Number(p.ratingCount||0).toLocaleString("en-IN")+" "+esc(L.reviews)+"</span>"}
+function rs(v){v=String(v==null?"":v).trim();return/^[\d,.\s–-]+$/.test(v)&&v?"₹"+v:v}
+function money(n){return"₹"+Math.round(n).toLocaleString("en-IN")}
+function num(v){var m=String(v==null?"":v).replace(/,/g,"").match(/\d+(\.\d+)?/g);if(!m)return 0;return m.length>1?(+m[0]+ +m[1])/2:+m[0]}
+function show(P){
+ var q=P.q,o=P.o,L=P.lab,h=P.hotels[0],G=q.dest+", India",code=(LANG.find(function(l){return l[0]===q.lang})||[])[1],h1=[];
+ function c(t,b){return'<section class="card"><h3>'+esc(t)+"</h3>"+b+"</section>"}
+ function list(a){return'<ul class="l">'+arr(a).map(function(x){return"<li>"+esc(x)+"</li>"}).join("")+"</ul>"}
+ var A='<div dir="'+(q.lang==="Urdu"?"rtl":"ltr")+'"><section class="card"><h2>'+esc(o.title||q.dest)+'</h2><p class="mut">'+esc(q.city)+" → "+esc(q.dest)+" · "+pd(q.d1).toLocaleDateString("en-IN",{day:"numeric",month:"short"})+" – "+pd(q.d2).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})+" · "+q.pax+'</p><p style="margin-top:12px">'+esc(o.summary)+'</p><p style="margin-top:8px">'+esc(o.why_visit)+'</p><div class="row mt noprint">'+(code?'<button class="btn sm" data-say="o">'+esc(L.listen)+"</button>":"")+'<button class="btn alt sm" data-do="print">'+esc(L.print)+'</button><a class="btn alt sm" style="text-decoration:none" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text='+encodeURIComponent(brief(P))+'">'+esc(L.share)+'</a></div></section>';
+ var gq=encodeURIComponent(q.city+" to "+q.dest+" flights "+q.d1);
+ A+=c(L.getting,arr(o.getting_there).map(function(g){return'<div class="opt"><strong>'+esc(g.mode)+(g.option?": "+esc(g.option):"")+'</strong><p class="kv">'+[g.from&&g.to?g.from+" → "+g.to:"",g.duration,rs(g.fare)].filter(Boolean).map(esc).join(" · ")+"</p><p>"+esc(g.how)+"</p></div>"}).join("")+(o.recommended_mode?"<p><strong>"+esc(o.recommended_mode)+"</strong></p>":"")+'<p style="margin-top:10px"><strong>'+esc(L.ret)+":</strong> "+esc(o.return_trip)+'</p><p class="kv" style="margin-top:10px">'+esc(L.check)+'</p><p class="row noprint" style="margin-top:10px">'+link("https://www.irctc.co.in/nget/train-search","IRCTC")+link("https://www.redbus.in/","redBus")+link("https://www.google.com/travel/flights?q="+gq,"Google Flights")+link("https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent(q.city)+"&destination="+encodeURIComponent(G),L.map)+"</p>");
+ A+=c(L.stay,'<div class="hotel">'+(/^https:/.test(h.img||"")?'<img alt="" src="'+esc(h.img)+'" referrerpolicy="no-referrer">':"<div></div>")+"<div><strong>"+esc(h.title)+"</strong><br>"+rating(h,L)+'<p style="margin-top:6px">'+esc(o.hotel_reason)+'</p><p class="kv">'+esc(h.address)+(h.phone?" · "+esc(h.phone):"")+'</p><p class="row noprint">'+link(gmap(h.title+" "+q.dest),L.map)+link("https://www.google.com/travel/search?q="+encodeURIComponent(h.title+" "+q.dest),"Google Hotels")+link(h.website,"Website")+"</p></div></div>"+(P.hotels.length>1?'<p style="margin-top:14px"><strong>'+esc(L.others)+"</strong></p>"+'<ul class="l">'+P.hotels.slice(1).map(function(x){return"<li>"+link(gmap(x.title+" "+q.dest),x.title)+" "+rating(x,L)+"</li>"}).join("")+"</ul>":""));
+ A+='<h2 style="margin:26px 0 12px">'+esc(L.days)+"</h2>";
+ P.days.forEach(function(d,i){var dt=add(pd(q.d1),i),stops=[];
+  var T=d.slots.map(function(s){if(s.kind==="visit")stops.push(s.en+", "+q.dest);
+   return'<div class="stop"><time>'+s.at+"</time><div><strong>"+esc(s.name)+"</strong> "+rating(s,L)+(s.kind==="arrive"&&s.at==="12:30 PM"?"<p><strong>"+esc(L.early)+"</strong></p>":"")+"<p>"+esc(s.activity)+"</p>"+(s.dish?"<p><strong>"+esc(s.dish)+"</strong>"+(s.price?" · "+esc(rs(s.price)):"")+"</p>":"")+'<p class="kv">'+[s.travel,s.leg?s.leg.km+" km · "+s.leg.min+" min":"",s.fee?L.fee+": "+s.fee:"",s.hr&&s.kind==="visit"?L.hours+": "+s.hr:""].filter(Boolean).map(esc).join(" · ")+" · "+link(gmap(s.en+" "+q.dest),L.map)+"</p>"+(s.tip?'<p class="kv">'+esc(s.tip)+"</p>":"")+"</div></div>"}).join("");
+  var w=P.w&&P.w.days[i],hq=encodeURIComponent(h.title+", "+q.dest),rt=stops.length?"https://www.google.com/maps/dir/?api=1&origin="+hq+"&destination="+hq+"&waypoints="+encodeURIComponent(stops.filter(function(x,k){return stops.indexOf(x)===k}).slice(0,8).join("|")):"";
+  A+="<details"+(i===0?" open":"")+"><summary>"+(i+1)+". "+esc(d.title)+"<small>"+dt.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"})+(w?" · "+w.lo+"–"+w.hi+"°C"+(P.w.past?" (last year)":""):"")+(d.cost?" · "+esc(d.cost):"")+'</small></summary><div class="in"><p class="row noprint">'+(code?'<button class="btn sm" data-say="'+i+'">'+esc(L.listen)+"</button>":"")+(rt?link(rt,L.route):"")+"</p>"+T+(d.note?'<p style="margin-top:12px">'+esc(d.note)+"</p>":"")+"</div></details>"});
+ var sum=0,rows=arr(o.costs).map(function(x){var n=num(x.amount);sum+=n;return"<tr><td>"+esc(x.item)+"</td><td>"+money(n)+"</td></tr>"}).join("");
+ A+='<div style="height:4px"></div>'+c(L.cost,"<table>"+rows+'<tr class="sum"><td>'+esc(L.total)+" × 1</td><td>"+money(sum)+'</td></tr><tr class="sum"><td>'+esc(L.total)+" × "+q.pax+"</td><td>"+money(sum*q.pax)+"</td></tr></table>");
+ A+='<div class="two">'+c(L.around,arr(o.local_transport).map(function(t){return'<div class="opt"><strong>'+esc(t.mode)+"</strong> · "+esc(rs(t.cost))+"<p>"+esc(t.best_for)+"</p></div>"}).join(""))+c(L.weather,"<p>"+esc(o.weather)+"</p>")+"</div>"+'<div class="two">'+c(L.pack,list(o.packing))+c(L.tips,list(o.tips))+"</div>";
+ if(o.festivals)A+=c(L.events,"<p>"+esc(o.festivals)+"</p>");
+ A+='<section class="card"><p class="mut" dir="ltr">Ratings, hours and addresses are from Google Maps results, checked on '+pd(P.on).toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})+'. Prices, travel times and schedules are estimates: confirm them before you book. In an emergency in India, call 112.</p><details style="margin:14px 0 0"><summary style="font-size:15px;padding:10px 14px">Web sources</summary><div class="in"><ul class="l">'+P.src.map(function(s){return"<li>"+link(s[1],s[0])+"</li>"}).join("")+"</ul></div></details></section></div>";
+ var out=$("#out");out.innerHTML=A;out.onclick=function(e){var b=e.target.closest("[data-say],[data-do]");if(!b)return;if(b.dataset.do){out.querySelectorAll("details").forEach(function(d){d.open=true});window.print()}else say(b,P,code)};
+}
+function brief(P){return(P.o.title||P.q.dest)+"\n"+P.q.d1+" – "+P.q.d2+"\n"+P.lab.stay+": "+P.hotels[0].title+"\n"+P.days.map(function(d,i){return(i+1)+". "+d.title+": "+d.slots.map(function(s){return s.at+" "+s.name}).join(", ")}).join("\n")}
+function stop(){if(S.audio){S.audio.off=true;S.audio.a.pause();S.audio.b.textContent=S.audio.t;S.audio=null}}
+async function say(b,P,code){
+ if(S.audio&&S.audio.b===b){stop();return}stop();var me=S.audio={b:b,t:b.textContent,a:new Audio(),off:false};
+ var k=b.dataset.say,d=P.days[+k],t=k==="o"?[P.o.summary,P.o.why_visit].join(" "):[d.title+"."].concat(d.slots.map(function(s){return s.at+", "+s.name+". "+s.activity})).join(" ");
+ var parts=[],cur="";t.replace(/\([A-Za-z0-9 ,.&'-]+\)/g,"").split(/(?<=[.!?।])\s+/).forEach(function(s){if((cur+s).length>450&&cur){parts.push(cur);cur=""}cur+=s+" "});if(cur.trim())parts.push(cur);
+ b.textContent="…";
+ try{for(var i=0;i<parts.length&&!me.off;i++){var r=await call("/speak",{text:parts[i].slice(0,1200),code:code});if(me.off)return;b.textContent="■";me.a.src="data:audio/wav;base64,"+r.audios[0];await me.a.play();await new Promise(function(z,x){me.a.onended=z;me.a.onpause=function(){if(me.off)z()};me.a.onerror=x})}}
+ catch(e){console.log("[trip] audio",e)}
+ if(!me.off){b.textContent=me.t;S.audio=null}
+}
+form();try{var old=JSON.parse(localStorage.getItem("sf_plan3"));if(old&&old.q&&old.q.d2>=iso(new Date())){S.plan=old;show(old)}}catch(_){}
+window.__sf={parseVoice:parseVoice,heard:heard,fill:fill,call:call,state:S};
+})();
+</script>
