@@ -13,6 +13,7 @@ FLIGHT = re.compile("flight|फ्लाइट|फ़्लाइट|विम�
 NOT_NAMES = {"veg", "non", "nonveg", "vegetarian", "the", "and", "approx", "approximately"}
 FAR_MEAL = 40    # minutes of travel for a meal
 IDLE = 90        # minutes with nothing planned
+LONG_REST = 150
 SHORT_TRIP = 200  # km; below this a flight makes little sense
 
 
@@ -64,6 +65,8 @@ def score_plan(plan: dict, facts: str | None = None) -> dict:
             spare = b["start"] - a["start"] - a["dur"] - (b["leg"]["min"] if b["leg"] else 0)
             overlaps += spare < 0
             gaps += spare > IDLE
+        # Long rests count as empty time too, so relabelling a gap does not improve the score.
+        gaps += sum(s["kind"] == "rest" and s["dur"] > LONG_REST for s in d["slots"])
     texts = [s["activity"] for s in slots if s["written"]]
     overview = [t for t in _strings({k: v for k, v in plan["o"].items() if k != "costs"}) if len(t) > 3]
     flights = [g for g in plan["o"].get("getting_there") or [] if FLIGHT.search(all_text([g.get("mode")]))]

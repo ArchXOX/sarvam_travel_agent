@@ -24,7 +24,7 @@ def client(monkeypatch, tmp_path):
         monkeypatch.setenv(k, v)
     config.get_settings.cache_clear()
     with TestClient(main.app) as c:
-        main.app.state.planner = Planner(FakeSearch(), FakeSarvam())
+        main.app.state.planner = Planner(FakeSearch(), FakeSarvam(), "s")
         c.folder = tmp_path
         yield c
     config.get_settings.cache_clear()
@@ -32,17 +32,18 @@ def client(monkeypatch, tmp_path):
 
 def test_recovers_from_bad_and_partial_replies():
     stats = RunStats()
-    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam()).plan(trip(), stats))
+    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam(), "s").plan(trip(), stats))
     scores = recording.score_plan(plan, '12671')
     assert scores["stops_written_pct"] == 100 and scores["stops_in_language_pct"] == 100
     assert scores["overlaps"] == scores["repeated_sights"] == scores["closed_visits"] == 0
-    assert plan["warnings"]["train_numbers"] == ["99999"]
+    assert "99999" not in str(plan["o"])  # a train number with no source is removed
+    assert [c["amount"] for c in plan["o"]["costs"]][:2] == [1800, 5000]
     assert stats.retries > 0
 
 
 def test_gives_a_clear_error_when_the_model_keeps_failing():
     with pytest.raises(PlanError):
-        asyncio.run(Planner(FakeSearch(), FakeSarvam(broken=True)).plan(trip(), RunStats()))
+        asyncio.run(Planner(FakeSearch(), FakeSarvam(broken=True), "s").plan(trip(), RunStats()))
 
 
 def test_limits_per_visitor_and_per_day(client):
@@ -55,7 +56,7 @@ def test_limits_per_visitor_and_per_day(client):
 
 
 def test_failed_trip_is_given_back_but_counts_towards_the_total(client):
-    main.app.state.planner = Planner(FakeSearch(), FakeSarvam(broken=True))
+    main.app.state.planner = Planner(FakeSearch(), FakeSarvam(broken=True), "s")
     codes = [client.post("/plan", json=BODY).status_code for _ in range(4)]
     assert codes == [502, 502, 502, 429]
 
@@ -90,7 +91,7 @@ def test_limit_is_exact_when_requests_arrive_together(tmp_path):
 
 
 def test_saved_runs_become_a_comparison_table(tmp_path, monkeypatch):
-    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam()).plan(trip(), RunStats()))
+    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam(), "s").plan(trip(), RunStats()))
     for version in ("v3.0", "v3.1"):
         monkeypatch.setattr(config, "VERSION", version)
         recording.save_run(str(tmp_path), "Munnar", plan, 12.3, RunStats(), facts="nothing")
@@ -102,7 +103,7 @@ def test_saved_runs_become_a_comparison_table(tmp_path, monkeypatch):
 
 
 def test_rating_pages_hide_the_version_and_feed_the_table(tmp_path, monkeypatch):
-    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam()).plan(trip(), RunStats()))
+    plan = asyncio.run(Planner(FakeSearch(), FakeSarvam(), "s").plan(trip(), RunStats()))
     recording.save_run(str(tmp_path / "runs"), "Munnar", plan, 12.3, RunStats())
     pages, runs = tmp_path / "pages", str(tmp_path / "runs")
     sheets.main(runs, str(pages))

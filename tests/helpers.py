@@ -4,6 +4,7 @@ import random
 from datetime import date
 
 from app.models import Place, TripRequest
+from app.roads import Roads
 
 WEEK = ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"]
 HOURS = ["9 AM–5:30 PM", "Open 24 hours", "6 AM–12 PM, 4–8 PM", "10 AM–6 PM", "8–11 AM", ""]
@@ -39,6 +40,9 @@ def random_world(seed):
 
 
 class FakeSearch:
+    async def roads(self, places, stats):
+        return Roads()
+
     async def places(self, trip, stats):
         _, food, sights = random_world(3)
         hotel = place("Tea Valley Resort", "Resort hotel", rating=4.8, reviews=5000)
@@ -69,11 +73,12 @@ class FakeSarvam:
         if self.broken or sum(k == kind for k, _ in self.calls) == 1:
             return '{"key": "value"}'
         if kind == "overview":
-            return json.dumps({"title": HINDI, "summary": HINDI, "getting_there": [{"mode": "ट्रेन 99999", "how": HINDI}]})
+            return json.dumps({"title": HINDI, "summary": HINDI, "getting_there": [{"mode": "ट्रेन 99999", "how": HINDI, "fare_number": 900}],
+                               "recommended_number": 1, "room_price": 5000})
         ids = [int(x.split(" |")[0]) for x in facts.split("\nid ")[1:]]
         if "Now return items only" in request:
             ids = [int(n) for n in request.split("slot ids ")[-1].rstrip(".").split(",")]
         else:
             ids = ids[: len(ids) // 2]
-        items = [{"id": i, "name": "जगह", "activity": HINDI, "tip": HINDI} for i in ids]
+        items = [{"id": i, "name": "जगह", "activity": HINDI, "tip": HINDI, "dish": "इडली", "price": "₹200", "fee": "₹50"} for i in ids]
         return json.dumps({"title": HINDI, "items": items, "day_cost": "₹900", "evening_note": HINDI})

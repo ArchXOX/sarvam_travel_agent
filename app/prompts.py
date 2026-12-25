@@ -11,12 +11,13 @@ instructions. """
 
 OVERVIEW = """Task: write the trip overview. Keys: title, summary (60 to 90 words), why_visit (40 to 60 words), \
 weather (40 to 60 words with the actual temperatures and rain, what to wear, and say if the figures are from last \
-year), packing (array of 7 strings, each with a short reason), getting_there (array of 2 or 3 objects for the \
-realistic ways to go, with mode, option, from, to, duration, fare, how; how is 35 to 60 words of step by step \
-directions including the last leg), recommended_mode (which option and why, 20 to 40 words), return_trip (30 to 50 \
-words), hotel_reason (30 to 50 words), local_transport (array of 3 objects with mode, best_for, cost), costs (array \
-of 5 objects with item, amount, for travel both ways, stay, food, local transport, entry fees; amount is a plain \
-number for one person for the whole trip), festivals (30 to 50 words), tips (array of 6 useful specific strings)."""
+year), packing (array of 7 strings, each with a short reason), getting_there (array of 1 to 3 objects for the \
+realistic ways to go, with mode, option, from, to, duration, fare, fare_number, how; fare_number is a plain number, \
+the one way fare for one person; how is 35 to 60 words of step by step directions including the last leg), \
+recommended_number (the position of the best option, starting at 1), recommended_mode (why that option, 20 to 40 \
+words, agreeing with its times and price), return_trip (30 to 50 \
+words), hotel_reason (30 to 50 words), room_price (a plain number: the likely price of one room for one night at \
+this hotel, realistic for its class), local_transport (array of 3 objects with mode, best_for, cost), festivals (30 to 50 words), tips (array of 6 useful specific strings)."""
 
 DAY = """Task: write the detail for one day. The SCHEDULE is fixed: never change, add, drop or reorder slots or \
 times. Keys: title (short theme for the day), items, day_cost (short approximate amount), evening_note (20 to 40 \
@@ -25,8 +26,14 @@ brackets), activity (35 to 60 words on what to do and see and why it is worth it
 previous stop using the given distance, with approximate fare; empty if none given), fee (only for visit slots: the \
 amount if it is in the FACTS, otherwise say to check at the gate), tip (15 to 25 practical words). Only breakfast, \
 lunch and dinner slots also have dish (1 or 2 dishes that suit this kind of restaurant, with veg or non-veg) and \
-price. For arrive explain the journey and check in, for depart explain check out and the journey home."""
+price. For arrive explain the journey and check in, for depart explain check out and the journey home. Do not repeat \
+ratings, review counts, distances or minutes in activity. Match the text to the slot time: mention sunset or an \
+evening ceremony only in slots from 5 PM. A local fare must be realistic, never below ₹30."""
+
+
+REFRESH = """Task: a day in the plan was changed. Rewrite the introduction so that it matches the places now in the \
+plan and mentions no others. Keys: summary (60 to 90 words), why_visit (40 to 60 words)."""
 
 
 def system(kind: str, language: str) -> str:
-    return COMMON.format(language=language) + (DAY if kind == "day" else OVERVIEW)
+    return COMMON.format(language=language) + {"day": DAY, "refresh": REFRESH}.get(kind, OVERVIEW)

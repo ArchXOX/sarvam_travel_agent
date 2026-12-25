@@ -11,6 +11,7 @@ from .scoring import score_plan
 def save_run(folder: str, case: str, plan: dict | None, seconds: float, stats, error: str = "",
              facts: str | None = None) -> Path:
     now = datetime.now()
+    plan = {k: v for k, v in plan.items() if k != "ticket"} if plan else None
     record = {"case": case, "version": config.VERSION, "at": now.isoformat(timespec="seconds"),
               "ok": plan is not None, "seconds": round(seconds, 1), "retries": stats.retries,
               "errors": stats.errors, "error": error, "scores": score_plan(plan, facts) if plan else None,

@@ -1,14 +1,17 @@
-"""The web API that the Bubble page calls."""
+"""The web API, and the page itself at the main address."""
 import json
 import logging
 import time
 from contextlib import asynccontextmanager
+from pathlib import Path
 
 import httpx
 from fastapi import FastAPI, File, HTTPException, Request, UploadFile
 from fastapi.middleware.cors import CORSMiddleware
+from fastapi.responses import HTMLResponse
 from pydantic import BaseModel, Field
 
+from .changes import Change, Editor, Look
 from .config import VERSION, get_settings
 from .models import PlanError, RunStats, TripRequest
 from .planner import Planner
@@ -18,6 +21,7 @@ from .store import LimitReached, Store
 
 log = logging.getLogger("uvicorn.error")
 MAX_AUDIO = 5_000_000
+PAGE = Path(__file__).parent.parent / "bubble" / "travel_agent_v3_bubble_code.html"
 
 
 class Speech(BaseModel):
@@ -33,7 +37,7 @@ async def lifespan(app: FastAPI):
         raise RuntimeError("Add these to your .env file: " + ", ".join(missing).upper())
     async with httpx.AsyncClient() as client:
         app.state.sarvam = Sarvam(client, s)
-        app.state.planner = Planner(Search(client, s), app.state.sarvam)
+        app.state.planner = Planner(Search(client, s), app.state.sarvam, s.visitor_salt)
         app.state.store = Store(s.data_dir, s.visitor_salt)
         yield
 
@@ -54,11 +58,21 @@ def address(request: Request) -> str:
 
 def take(request: Request, kind: str) -> None:
     s = get_settings()
-    limits = (s.trips_per_visitor, s.trips_per_day) if kind == "trip" else (s.voice_per_visitor, s.voice_per_day)
+    limits = {"trip": (s.trips_per_visitor, s.trips_per_day), "change": (s.changes_per_visitor, s.changes_per_day),
+              "look": (s.looks_per_visitor, s.looks_per_day), "voice": (s.voice_per_visitor, s.voice_per_day)}
     try:
-        request.app.state.store.take(address(request), kind, *limits)
+        request.app.state.store.take(address(request), kind, *limits[kind])
     except LimitReached as e:
         raise HTTPException(429, str(e)) from e
+
+
+@app.get("/", response_class=HTMLResponse, include_in_schema=False)
+def page():
+    """The same page as in Bubble, talking to this server."""
+    code = PAGE.read_text("utf-8").replace("https://YOUR-APP.onrender.com", "")
+    return ('<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Travel agent</title>'
+            '<meta name="viewport" content="width=device-width, initial-scale=1"></head>'
+            f'<body style="margin:0">{code}</body></html>')
 
 
 @app.get("/health")
@@ -87,6 +101,34 @@ async def plan(trip: TripRequest, request: Request):
             state.store.give_back(address(request), "trip")
         row = state.store.log(VERSION, trip, ok, round((time.perf_counter() - started) * 1000), stats)
         log.info("trip %s", json.dumps(row, ensure_ascii=False))
+
+
+@app.post("/options")
+async def options(look: Look, request: Request):
+    """Places that could replace one stop. Uses no Sarvam calls."""
+    take(request, "look")
+    try:
+        return {"options": await Editor(request.app.state.planner).options(look, RunStats())}
+    except PlanError as e:
+        raise HTTPException(409, str(e)) from e
+
+
+@app.post("/change")
+async def change(body: Change, request: Request):
+    """Changes a stop, a day or the hotel, and returns the whole updated plan."""
+    take(request, "change")
+    stats, started, ok = RunStats(), time.perf_counter(), False
+    try:
+        result = await Editor(request.app.state.planner).apply(body, stats)
+        ok = True
+        return result
+    except PlanError as e:
+        raise HTTPException(409, str(e)) from e
+    finally:
+        if not ok:
+            request.app.state.store.give_back(address(request), "change")
+        log.info("change %s", json.dumps({"action": body.action, "ok": ok, "retries": stats.retries,
+                                          "ms": round((time.perf_counter() - started) * 1000)}))
 
 
 @app.post("/transcribe")

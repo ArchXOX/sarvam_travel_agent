@@ -3,10 +3,11 @@
 [![tests](https://github.com/ArchXOX/sarvam_travel_agent/actions/workflows/tests.yml/badge.svg)](https://github.com/ArchXOX/sarvam_travel_agent/actions/workflows/tests.yml)
 
 Type or speak a trip and get a timed, day-by-day plan for travel in India, in one of 14 languages: where to stay and
-eat, what to see, how to get there and roughly what it costs.
+eat, what to see, how to get there and roughly what it costs. Then change any part of it: swap or remove a place, plan
+a day again, switch to indoor places for rain, or move to another hotel.
 
 **Built with:** Python, FastAPI, Sarvam AI (`sarvam-105b`, speech to text, text to speech), Google Serper, Open-Meteo,
-SQLite, pytest and Bubble.
+OSRM, SQLite, pytest and Bubble.
 
 > **Status:** the Python backend works and is tested. Hosting it and connecting the Bubble page is in progress.
 
@@ -26,6 +27,7 @@ flowchart TD
     F --> G{Complete and in the right script?}
     G -- no: ask only for missing stops --> F
     G -- yes --> H[Finished plan]
+    H -- change a stop, a day or the hotel --> E
 ```
 
 ## Interesting parts
@@ -33,6 +35,10 @@ flowchart TD
 - **Fair ranking:** a Bayesian average stops a 5.0 from 12 reviews beating a 4.8 from 6,000.
 - **Tested scheduling:** automated tests check hundreds of random trips for overlaps, repeats and closed places.
 - **Handles bad model replies:** keeps every valid stop and asks again only for the missing ones.
+- **Changes only what is needed:** swapping one stop rebuilds that day and rewrites only the affected stops. Places
+  are offered only if they are open and fit the timetable.
+- **Stores no trips:** the browser keeps the plan in a signed, compressed ticket, so changes work after a restart and
+  an edited ticket is refused.
 - **Checks train numbers:** flags five-digit numbers that never appeared in the search results.
 - **Protects credits:** daily limits per visitor and in total, plus cached searches. Addresses are never stored.
 
@@ -57,7 +63,8 @@ pytest
 uvicorn app.main:app --reload
 ```
 
-Add your keys to `.env` before the last command, then open http://127.0.0.1:8000/docs.
+Add your keys to `.env` before the last command, then open http://127.0.0.1:8000 for the page, or
+http://127.0.0.1:8000/docs for the API.
 
 To save real test runs and compare versions:
 
@@ -73,11 +80,15 @@ python -m scripts.sheets       # make pages for people to rate
 |---|---|
 | `app/search.py` | Google results, weather and city location |
 | `app/ranking.py` | Rating, type filters and duplicate removal |
+| `app/roads.py` | Driving times between places |
 | `app/scheduling.py` | The timetable |
+| `app/costs.py` | Adds up the cost of the trip |
 | `app/sarvam.py`, `app/prompts.py` | Calls to Sarvam and its instructions |
 | `app/checks.py` | Checks on Sarvam's replies |
 | `app/scoring.py` | Scores for finished plans |
 | `app/planner.py` | One trip from start to finish |
+| `app/changes.py` | Changes to a finished plan |
+| `app/tickets.py` | The signed copy of a plan that the browser keeps |
 | `app/store.py` | Daily limits and the run log |
 | `scripts/` | Saves test runs and compares versions |
 | `tests/` | Automated tests that use no credits |
@@ -87,8 +98,8 @@ python -m scripts.sheets       # make pages for people to rate
 ## Limitations
 
 - Fares and train times come from search snippets, so check them before booking.
-- Road times are estimated from straight-line distance, not live traffic.
+- Driving times come from the free OSRM demo server, without live traffic. A busy app should run its own.
 - The language check looks at the script, so it cannot tell Hindi from Marathi.
 
 [`CHANGELOG.md`](CHANGELOG.md) records the problems found in each version and how they were fixed.
-Developed with AI coding assistance.
+Road data © OpenStreetMap contributors. Developed with AI coding assistance.

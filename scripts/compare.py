@@ -11,7 +11,7 @@ ROWS = [("stops_written_pct", "Stops written % (higher is better)"),
         ("odd_flights", "Flights suggested for short trips"),
         ("unsupported_names", "Names not found in the search results"),
         ("unsupported_trains", "Train numbers not found in the search results"),
-        ("far_meals", "Meals over 40 minutes away"), ("idle_gaps", "Empty gaps over 90 minutes"),
+        ("far_meals", "Meals over 40 minutes away"), ("idle_gaps", "Long empty periods"),
         ("overlaps", "Overlapping stops"), ("closed_visits", "Visits while closed")]
 QUESTIONS = ["travel", "costs", "language", "detail", "easy_to_follow"]
 

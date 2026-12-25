@@ -34,6 +34,8 @@ def test_cost_mistakes(costs, n, expected):
 
 def test_far_meals_gaps_and_overlaps():
     s = scoring.score_plan(make([slot("breakfast", 480, minutes=110), slot(start=800), slot(start=865, en="B")]))
+    rest = scoring.score_plan(make([slot("rest", 600, 200)]))
+    assert rest["idle_gaps"] == 1
     assert (s["far_meals"], s["idle_gaps"], s["overlaps"]) == (1, 1, 1)
 
 

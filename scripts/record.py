@@ -40,7 +40,7 @@ async def main(limit: int | None, redo: bool) -> None:
     cases = load_cases()[:limit]
     async with httpx.AsyncClient() as client:
         search = Search(client, settings)
-        planner = Planner(search, Sarvam(client, settings))
+        planner = Planner(search, Sarvam(client, settings), "test runs")
         for number, (case, trip) in enumerate(cases, 1):
             label = f"{number}/{len(cases)} {case}"
             if case in finished and finished[case]["ok"] and finished[case].get("facts") is not None:

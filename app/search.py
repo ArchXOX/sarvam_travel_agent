@@ -1,4 +1,4 @@
-"""Live data: Serper for Google results, Open-Meteo for weather and locations."""
+"""Live data: Serper for Google results, Open-Meteo for weather and locations, OSRM for roads."""
 import hashlib
 import json
 import time
@@ -9,6 +9,7 @@ import httpx
 
 from .config import Settings
 from .models import Place, RunStats, TripRequest
+from .roads import Roads
 
 SERPER = "https://google.serper.dev"
 
@@ -79,6 +80,11 @@ class Search:
         groups = await self._serper("maps", place_queries(trip), stats)
         return [[p for r in g.get("places", []) if (p := to_place(r))] for g in groups]
 
+    async def find(self, name: str, destination: str, stats: RunStats) -> list[Place]:
+        """Google Maps results for one place that the visitor typed."""
+        groups = await self._serper("maps", [f"{name} {destination} India"], stats)
+        return [p for r in groups[0].get("places", []) if (p := to_place(r))]
+
     async def web(self, trip: TripRequest, stats: RunStats) -> list[dict]:
         return await self._serper("search", web_queries(trip), stats)
 
@@ -113,3 +119,27 @@ class Search:
         except (httpx.HTTPError, ValueError, KeyError, TypeError) as e:
             stats.errors.append(f"weather:{type(e).__name__}")
             return None
+
+    async def roads(self, places: list[Place], stats: RunStats) -> Roads:
+        """Driving times between all places, in one request. Saved, because roads rarely change."""
+        points = list({(p.lat, p.lon): p for p in places}.values())[:95]  # the service allows 100
+        where = ";".join(f"{p.lon:.5f},{p.lat:.5f}" for p in points)
+        url = f"{self.settings.routing_url}/table/v1/driving/{where}"
+        file = self.cache / f"road_{hashlib.sha256(url.encode()).hexdigest()[:24]}.json"
+        try:
+            if file.exists():
+                data = json.loads(file.read_text("utf-8"))
+            else:
+                r = await self.client.get(url, params={"annotations": "duration,distance"}, timeout=25,
+                                          headers={"User-Agent": "sarvam-travel-agent (student project)"})
+                r.raise_for_status()
+                data = {k: r.json()[k] for k in ("durations", "distances")}
+                size = len(points)
+                if any(len(t) != size or any(len(row) != size for row in t) for t in data.values()):
+                    raise ValueError("unexpected road table")
+                self.cache.mkdir(parents=True, exist_ok=True)
+                file.write_text(json.dumps(data), "utf-8")
+            return Roads(points, data["durations"], data["distances"])
+        except (httpx.HTTPError, ValueError, KeyError, TypeError) as e:
+            stats.errors.append(f"roads:{type(e).__name__}")
+            return Roads()

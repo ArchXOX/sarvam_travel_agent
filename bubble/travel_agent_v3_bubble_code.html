@@ -23,6 +23,8 @@
 .sf table{width:100%;border-collapse:collapse}.sf td{padding:8px 0;border-top:1px solid var(--line)}.sf td:last-child{text-align:right;white-space:nowrap}.sf .sum td{font-weight:750;border-top:2px solid var(--ink)}
 .sf ul.l{padding-left:20px}.sf ul.l li{margin:5px 0}.sf .two{display:grid;grid-template-columns:1fr 1fr;gap:16px}.sf .two>.card{margin:0}.sf .two{margin-bottom:16px}
 @media(max-width:680px){.sf .grid,.sf .two{grid-template-columns:1fr}.sf .hotel{grid-template-columns:1fr}.sf .hotel img{width:100%;height:170px}.sf .stop{grid-template-columns:1fr;gap:2px}.sf .voice{align-items:flex-start;flex-direction:column}}
+.sf .in>.row{margin-bottom:14px}.sf [hidden]{display:none!important}.sf .pick{background:var(--soft);border-radius:11px;padding:14px;margin-top:10px}.sf .pick button.o{display:block;width:100%;text-align:start;background:#fff;border:1px solid #b9c9c5;border-radius:9px;padding:10px 12px;margin-bottom:8px;cursor:pointer}.sf .pick button.o:hover{border-color:var(--pri)}.sf .pick button:disabled{opacity:.55;cursor:default}.sf .pick input{flex:1 1 220px;min-width:0;height:42px;padding:0 12px;border:1px solid #b9c9c5;border-radius:9px;background:#fff}
+.sf .link{border:0;background:none;color:var(--pri);font-weight:600;font-size:14px;text-decoration:underline;padding:6px 0;cursor:pointer}.sf .link:disabled{opacity:.55;cursor:default}.sf .bar{position:sticky;bottom:12px;z-index:5;background:var(--ink);color:#fff;border-radius:11px;padding:10px 16px;margin-bottom:16px;display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}.sf .bar .btn{background:#fff;color:var(--pri2)}.sf .bar .btn:hover{background:var(--soft)}
 @media print{.sf .top,.sf .form,.sf .noprint{display:none!important}.sf .main{margin:0}.sf .card,.sf details{break-inside:avoid}}
 </style>
 <script>
@@ -64,9 +66,25 @@ Odia:"ଏହି ସମୟରେ ପହଞ୍ଚିବା ପାଇଁ ପୂର�
 Assamese:"এই সময়ত উপস্থিত হ'বলৈ আগদিনা সন্ধিয়াই ওলাওক বা ৰাতিপুৱাৰ বিমানত যাওক।|বুক কৰাৰ আগতে ৰে'ল, বাছ আৰু বিমানৰ সময় আৰু ভাড়া পৰীক্ষা কৰক।",
 Urdu:"اس وقت تک پہنچنے کے لیے ایک شام پہلے نکلیں یا صبح سویرے کی پرواز لیں۔|بک کرنے سے پہلے ٹرین، بس اور پرواز کے اوقات اور کرایہ جانچ لیں۔",
 Nepali:"यो समयमा पुग्न अघिल्लो साँझ नै निस्कनुहोस् वा बिहान सबेरैको उडान लिनुहोस्।|बुक गर्नुअघि रेल, बस र उडानको समय तथा भाडा जाँच गर्नुहोस्।"};
-function labels(l){var v=(LT[l]||LT.English).split("|"),o={};LK.forEach(function(k,i){o[k]=v[i]});v=(NOTE[l]||NOTE.English).split("|");o.early=v[0];o.check=v[1];return o}
+/* labels for changing a plan */
+var CK="change again rainy here undo remove type use wait away none close done".split(" ");
+var CT={English:"Change|Plan this day again|Rainy day plan|Stay here instead|Undo|Remove this place|Or type a place name in English|Use this place|Updating your plan…|away|No other listed place fits here. You can type one.|Close|Your plan is updated.",
+Hindi:"बदलें|इस दिन की योजना फिर से बनाएँ|बारिश के दिन की योजना|यहाँ ठहरें|पहले जैसा करें|यह जगह हटाएँ|या जगह का नाम अंग्रेज़ी में लिखें|यह जगह चुनें|योजना बदली जा रही है…|दूर|सूची की कोई और जगह यहाँ ठीक नहीं बैठती। आप नाम लिख सकते हैं।|बंद करें|आपकी योजना बदल गई है।",
+Tamil:"மாற்று|இந்த நாளை மீண்டும் திட்டமிடு|மழை நாள் திட்டம்|இங்கே தங்கு|முந்தையதற்குத் திரும்பு|இந்த இடத்தை நீக்கு|அல்லது இடத்தின் பெயரை ஆங்கிலத்தில் எழுதுங்கள்|இந்த இடத்தைப் பயன்படுத்து|திட்டம் மாற்றப்படுகிறது…|தொலைவில்|பட்டியலில் உள்ள வேறு இடம் பொருந்தவில்லை. நீங்கள் ஒன்றை எழுதலாம்.|மூடு|உங்கள் திட்டம் மாற்றப்பட்டது.",
+Telugu:"మార్చండి|ఈ రోజును మళ్లీ ప్లాన్ చేయండి|వర్షపు రోజు ప్రణాళిక|ఇక్కడ బస చేయండి|మునుపటిలా చేయండి|ఈ ప్రదేశాన్ని తీసివేయండి|లేదా ప్రదేశం పేరును ఇంగ్లీషులో రాయండి|ఈ ప్రదేశాన్ని ఎంచుకోండి|ప్రణాళిక మారుతోంది…|దూరం|జాబితాలోని మరో ప్రదేశం ఇక్కడ సరిపోదు. మీరు పేరు రాయవచ్చు.|మూసివేయండి|మీ ప్రణాళిక మారింది.",
+Kannada:"ಬದಲಿಸಿ|ಈ ದಿನವನ್ನು ಮತ್ತೆ ಯೋಜಿಸಿ|ಮಳೆಯ ದಿನದ ಯೋಜನೆ|ಇಲ್ಲಿ ತಂಗಿ|ಹಿಂದಿನಂತೆ ಮಾಡಿ|ಈ ಸ್ಥಳವನ್ನು ತೆಗೆಯಿರಿ|ಅಥವಾ ಸ್ಥಳದ ಹೆಸರನ್ನು ಇಂಗ್ಲಿಷ್‌ನಲ್ಲಿ ಬರೆಯಿರಿ|ಈ ಸ್ಥಳವನ್ನು ಆರಿಸಿ|ಯೋಜನೆ ಬದಲಾಗುತ್ತಿದೆ…|ದೂರ|ಪಟ್ಟಿಯ ಬೇರೆ ಸ್ಥಳ ಇಲ್ಲಿ ಹೊಂದುವುದಿಲ್ಲ. ನೀವು ಹೆಸರು ಬರೆಯಬಹುದು.|ಮುಚ್ಚಿ|ನಿಮ್ಮ ಯೋಜನೆ ಬದಲಾಗಿದೆ.",
+Malayalam:"മാറ്റുക|ഈ ദിവസം വീണ്ടും പ്ലാൻ ചെയ്യുക|മഴ ദിവസത്തെ പദ്ധതി|ഇവിടെ താമസിക്കുക|പഴയതുപോലെ ആക്കുക|ഈ സ്ഥലം ഒഴിവാക്കുക|അല്ലെങ്കിൽ സ്ഥലത്തിന്റെ പേര് ഇംഗ്ലീഷിൽ എഴുതുക|ഈ സ്ഥലം തിരഞ്ഞെടുക്കുക|പദ്ധതി മാറ്റുന്നു…|അകലെ|പട്ടികയിലെ മറ്റൊരു സ്ഥലവും ഇവിടെ ചേരുന്നില്ല. നിങ്ങൾക്ക് പേര് എഴുതാം.|അടയ്ക്കുക|നിങ്ങളുടെ പദ്ധതി മാറ്റി.",
+Bengali:"বদলান|এই দিনটি আবার পরিকল্পনা করুন|বৃষ্টির দিনের পরিকল্পনা|এখানে থাকুন|আগের মতো করুন|এই জায়গাটি বাদ দিন|অথবা জায়গার নাম ইংরেজিতে লিখুন|এই জায়গাটি নিন|পরিকল্পনা বদলানো হচ্ছে…|দূরে|তালিকার আর কোনো জায়গা এখানে মানায় না। আপনি নাম লিখতে পারেন।|বন্ধ করুন|আপনার পরিকল্পনা বদলানো হয়েছে।",
+Marathi:"बदला|या दिवसाची योजना पुन्हा करा|पावसाळी दिवसाची योजना|इथे राहा|पूर्वीसारखे करा|हे ठिकाण काढा|किंवा ठिकाणाचे नाव इंग्रजीत लिहा|हे ठिकाण निवडा|योजना बदलत आहे…|अंतरावर|यादीतील दुसरे ठिकाण इथे बसत नाही. तुम्ही नाव लिहू शकता.|बंद करा|तुमची योजना बदलली आहे.",
+Gujarati:"બદલો|આ દિવસની યોજના ફરી બનાવો|વરસાદી દિવસની યોજના|અહીં રોકાઓ|પહેલાં જેવું કરો|આ સ્થળ કાઢી નાખો|અથવા સ્થળનું નામ અંગ્રેજીમાં લખો|આ સ્થળ પસંદ કરો|યોજના બદલાઈ રહી છે…|દૂર|યાદીનું બીજું કોઈ સ્થળ અહીં બેસતું નથી. તમે નામ લખી શકો છો.|બંધ કરો|તમારી યોજના બદલાઈ ગઈ છે.",
+Punjabi:"ਬਦਲੋ|ਇਸ ਦਿਨ ਦੀ ਯੋਜਨਾ ਦੁਬਾਰਾ ਬਣਾਓ|ਮੀਂਹ ਵਾਲੇ ਦਿਨ ਦੀ ਯੋਜਨਾ|ਇੱਥੇ ਠਹਿਰੋ|ਪਹਿਲਾਂ ਵਰਗਾ ਕਰੋ|ਇਹ ਥਾਂ ਹਟਾਓ|ਜਾਂ ਥਾਂ ਦਾ ਨਾਮ ਅੰਗਰੇਜ਼ੀ ਵਿੱਚ ਲਿਖੋ|ਇਹ ਥਾਂ ਚੁਣੋ|ਯੋਜਨਾ ਬਦਲੀ ਜਾ ਰਹੀ ਹੈ…|ਦੂਰ|ਸੂਚੀ ਦੀ ਕੋਈ ਹੋਰ ਥਾਂ ਇੱਥੇ ਠੀਕ ਨਹੀਂ ਬੈਠਦੀ। ਤੁਸੀਂ ਨਾਮ ਲਿਖ ਸਕਦੇ ਹੋ।|ਬੰਦ ਕਰੋ|ਤੁਹਾਡੀ ਯੋਜਨਾ ਬਦਲ ਗਈ ਹੈ।",
+Odia:"ବଦଳାନ୍ତୁ|ଏହି ଦିନର ଯୋଜନା ପୁଣି କରନ୍ତୁ|ବର୍ଷା ଦିନର ଯୋଜନା|ଏଠାରେ ରୁହନ୍ତୁ|ପୂର୍ବ ପରି କରନ୍ତୁ|ଏହି ସ୍ଥାନ ହଟାନ୍ତୁ|କିମ୍ବା ସ୍ଥାନର ନାମ ଇଂରାଜୀରେ ଲେଖନ୍ତୁ|ଏହି ସ୍ଥାନ ବାଛନ୍ତୁ|ଯୋଜନା ବଦଳୁଛି…|ଦୂର|ତାଲିକାର ଅନ୍ୟ କୌଣସି ସ୍ଥାନ ଏଠାରେ ଖାପ ଖାଉନାହିଁ। ଆପଣ ନାମ ଲେଖିପାରିବେ।|ବନ୍ଦ କରନ୍ତୁ|ଆପଣଙ୍କ ଯୋଜନା ବଦଳିଗଲା।",
+Assamese:"সলনি কৰক|এই দিনটোৰ পৰিকল্পনা আকৌ কৰক|বৰষুণৰ দিনৰ পৰিকল্পনা|ইয়াত থাকক|আগৰ দৰে কৰক|এই ঠাইখন আঁতৰাওক|বা ঠাইৰ নাম ইংৰাজীত লিখক|এই ঠাইখন বাছক|পৰিকল্পনা সলনি হৈ আছে…|দূৰত|তালিকাৰ আন কোনো ঠাই ইয়াত নিমিলে। আপুনি নাম লিখিব পাৰে।|বন্ধ কৰক|আপোনাৰ পৰিকল্পনা সলনি হ'ল।",
+Urdu:"تبدیل کریں|اس دن کا منصوبہ دوبارہ بنائیں|بارش کے دن کا منصوبہ|یہاں ٹھہریں|پہلے جیسا کریں|یہ جگہ ہٹائیں|یا جگہ کا نام انگریزی میں لکھیں|یہ جگہ منتخب کریں|منصوبہ تبدیل ہو رہا ہے…|دور|فہرست کی کوئی اور جگہ یہاں نہیں بیٹھتی۔ آپ نام لکھ سکتے ہیں۔|بند کریں|آپ کا منصوبہ تبدیل ہو گیا ہے۔",
+Nepali:"बदल्नुहोस्|यस दिनको योजना फेरि बनाउनुहोस्|वर्षाको दिनको योजना|यहाँ बस्नुहोस्|पहिलेजस्तै गर्नुहोस्|यो ठाउँ हटाउनुहोस्|वा ठाउँको नाम अङ्ग्रेजीमा लेख्नुहोस्|यो ठाउँ छान्नुहोस्|योजना बदलिँदै छ…|टाढा|सूचीको अर्को ठाउँ यहाँ मिल्दैन। तपाईं नाम लेख्न सक्नुहुन्छ।|बन्द गर्नुहोस्|तपाईंको योजना बदलियो।"};
+function labels(l){var v=(LT[l]||LT.English).split("|"),o={};LK.forEach(function(k,i){o[k]=v[i]});v=(NOTE[l]||NOTE.English).split("|");o.early=v[0];o.check=v[1];v=(CT[l]||CT.English).split("|");CK.forEach(function(k,i){o["c_"+k]=v[i]});return o}
 var root=document.getElementById("sf"); if(!root||root.dataset.ready)return; root.dataset.ready="1";
-var S={busy:false,plan:null,interests:[],audio:null};
+var S={busy:false,plan:null,interests:[],audio:null,past:[]};
 function $(s){return root.querySelector(s)}
 function esc(v){if(v==null)return"";if(typeof v==="object")v=Object.values(v).join(", ");return String(v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function arr(v){return Array.isArray(v)?v:(v?[v]:[])}
@@ -159,13 +177,54 @@ async function run(){
  if(!q.state)e="Choose your starting state.";else if(!q.dest)e="Choose a destination.";else if(!q.d1||!q.d2)e="Pick your first and last day.";else if(q.d1<iso(new Date()))e="The first day is in the past.";else if(q.d2<q.d1)e="The last day must be on or after the first day.";else if(ndays(q.d1,q.d2)>MAXD)e="Trips can be up to "+MAXD+" days. Shorten the dates and try again.";
  q.city=q.city||HUB[q.state];if(!e&&norm(q.city)===norm(q.dest))e="Start and destination are the same place.";er.textContent=e;if(e)return;
  q.n=ndays(q.d1,q.d2);stop();S.busy=true;$("#go").disabled=true;var st=steps(q);$("#out").scrollIntoView({behavior:"smooth",block:"start"});
- try{var P=await plan(q);S.plan=P;try{localStorage.setItem("sf_plan3",JSON.stringify(P))}catch(_){}show(P)}
+ try{var P=await plan(q);S.past=[];keep(P);show(P)}
  catch(x){console.log("[trip]",x);$("#out").innerHTML='<div class="card"><h3>The plan could not be finished</h3><p>'+(navigator.onLine===false?"You appear to be offline.":x.shown?esc(x.shown)+" Your details are still filled in.":"The planner could not be reached. Your details are still filled in, so you can try again.")+"</p></div>"}
  clearTimeout(st);S.busy=false;$("#go").disabled=false;
 }
 async function plan(q){
  var P=await call("/plan",{state:q.state,city:q.city,destination:q.dest,language:q.lang,start:q.d1,end:q.d2,travellers:q.pax,interests:q.ints});
  P.lab=labels(q.lang);return P;
+}
+function keep(P){S.plan=P;try{localStorage.setItem("sf_plan4",JSON.stringify(P))}catch(_){}}
+
+/* changing a plan: only the part that changes is planned again */
+function openDays(){return Array.prototype.map.call($("#out").querySelectorAll("details.day"),function(d){return d.open})}
+function redraw(P,open,day){
+ var y=window.scrollY;stop();show(P);$("#out").querySelectorAll("details.day").forEach(function(d,i){d.open=!!open[i]});
+ if(day==null){window.scrollTo(0,0);$("#out").scrollIntoView({block:"start"})}else window.scrollTo(0,y);
+}
+function lock(on,text){S.busy=on;root.querySelectorAll("#go,#out button").forEach(function(b){b.disabled=on});if(text!=null)$("#say").textContent=text;$("#bar").hidden=!on&&!text&&!S.past.length}
+async function change(body,day){
+ if(S.busy)return;var P=S.plan,L=P.lab,open=openDays();lock(true,L.c_wait);
+ try{
+  var N=await call("/change",Object.assign({ticket:P.ticket},body));N.lab=L;S.busy=false;
+  S.past.push(P);if(S.past.length>10)S.past.shift();keep(N);redraw(N,open,day);lock(false,L.c_done);
+ }catch(e){console.log("[trip] change",e);lock(false,e.shown||"The planner could not be reached. Your plan has not changed.")}
+}
+function undo(){if(S.busy||!S.past.length)return;var open=openDays(),P=S.past.pop();keep(P);redraw(P,open,0);lock(false,"")}
+async function pick(b,day,n){
+ var L=S.plan.lab,s=S.plan.days[day].slots[n-1],box=b.closest(".stop").querySelector(".pick");
+ if(!box.hidden){box.hidden=true;b.setAttribute("aria-expanded","false");return}
+ root.querySelectorAll(".pick").forEach(function(x){x.hidden=true});root.querySelectorAll("[data-pick]").forEach(function(x){x.setAttribute("aria-expanded","false")});
+ b.setAttribute("aria-expanded","true");box.hidden=false;box.innerHTML='<p class="mut">…</p>';
+ var list=[],bad="";try{list=(await call("/options",{ticket:S.plan.ticket,day:day,stop:n})).options}catch(e){bad=e.shown||"The planner could not be reached."}
+ var at=' data-day="'+day+'" data-stop="'+n+'"';
+ box.innerHTML=(bad?'<p class="err" style="margin:0 0 10px">'+esc(bad)+"</p>":list.length?"":'<p class="mut" style="margin-bottom:10px">'+esc(L.c_none)+"</p>")+
+ list.map(function(x){return'<button type="button" class="o" data-use="'+esc(x.title)+'"'+at+"><strong>"+esc(x.title)+"</strong> "+rating(x,L)+'<br><span class="kv">'+esc(x.type)+" · "+x.km+" km · "+x.min+" min "+esc(L.c_away)+"</span></button>"}).join("")+
+ '<div class="row"><input maxlength="80" aria-label="'+esc(L.c_type)+'" placeholder="'+esc(L.c_type)+'"><button type="button" class="btn sm" data-typed'+at+">"+esc(L.c_use)+'</button></div><div class="row" style="margin-top:6px">'+(s.kind==="visit"?'<button type="button" class="link" data-remove'+at+">"+esc(L.c_remove)+"</button>":"")+'<button type="button" class="link" data-close>'+esc(L.c_close)+"</button></div>";
+ if(S.busy)box.querySelectorAll("button").forEach(function(x){x.disabled=true});
+}
+function edit(b){
+ var d=b.dataset,day=+d.day,n=+d.stop;
+ if("undo" in d)undo();
+ else if("pick" in d)pick(b,day,n);
+ else if("close" in d){var s=b.closest(".stop");s.querySelector(".pick").hidden=true;var o=s.querySelector("[data-pick]");o.setAttribute("aria-expanded","false");o.focus()}
+ else if("use" in d)change({action:"place",day:day,stop:n,title:d.use},day);
+ else if("typed" in d){var i=b.parentNode.querySelector("input"),v=i.value.trim();if(v)change({action:"place",day:day,stop:n,title:v,typed:true},day);else i.focus()}
+ else if("remove" in d)change({action:"remove",day:day,stop:n},day);
+ else if("again" in d)change({action:d.again,day:day},day);
+ else if("hotel" in d)change({action:"hotel",title:d.hotel});
+ else return false;return true;
 }
 
 /* results */
@@ -180,19 +239,19 @@ function show(P){
  var A='<div dir="'+(q.lang==="Urdu"?"rtl":"ltr")+'"><section class="card"><h2>'+esc(o.title||q.dest)+'</h2><p class="mut">'+esc(q.city)+" → "+esc(q.dest)+" · "+pd(q.d1).toLocaleDateString("en-IN",{day:"numeric",month:"short"})+" – "+pd(q.d2).toLocaleDateString("en-IN",{day:"numeric",month:"short",year:"numeric"})+" · "+q.pax+'</p><p style="margin-top:12px">'+esc(o.summary)+'</p><p style="margin-top:8px">'+esc(o.why_visit)+'</p><div class="row mt noprint">'+(code?'<button class="btn sm" data-say="o">'+esc(L.listen)+"</button>":"")+'<button class="btn alt sm" data-do="print">'+esc(L.print)+'</button><a class="btn alt sm" style="text-decoration:none" target="_blank" rel="noopener noreferrer" href="https://wa.me/?text='+encodeURIComponent(brief(P))+'">'+esc(L.share)+'</a></div></section>';
  var gq=encodeURIComponent(q.city+" to "+q.dest+" flights "+q.d1);
  A+=c(L.getting,arr(o.getting_there).map(function(g){return'<div class="opt"><strong>'+esc(g.mode)+(g.option?": "+esc(g.option):"")+'</strong><p class="kv">'+[g.from&&g.to?g.from+" → "+g.to:"",g.duration,rs(g.fare)].filter(Boolean).map(esc).join(" · ")+"</p><p>"+esc(g.how)+"</p></div>"}).join("")+(o.recommended_mode?"<p><strong>"+esc(o.recommended_mode)+"</strong></p>":"")+'<p style="margin-top:10px"><strong>'+esc(L.ret)+":</strong> "+esc(o.return_trip)+'</p><p class="kv" style="margin-top:10px">'+esc(L.check)+'</p><p class="row noprint" style="margin-top:10px">'+link("https://www.irctc.co.in/nget/train-search","IRCTC")+link("https://www.redbus.in/","redBus")+link("https://www.google.com/travel/flights?q="+gq,"Google Flights")+link("https://www.google.com/maps/dir/?api=1&origin="+encodeURIComponent(q.city)+"&destination="+encodeURIComponent(G),L.map)+"</p>");
- A+=c(L.stay,'<div class="hotel">'+(/^https:/.test(h.img||"")?'<img alt="" src="'+esc(h.img)+'" referrerpolicy="no-referrer">':"<div></div>")+"<div><strong>"+esc(h.title)+"</strong><br>"+rating(h,L)+'<p style="margin-top:6px">'+esc(o.hotel_reason)+'</p><p class="kv">'+esc(h.address)+(h.phone?" · "+esc(h.phone):"")+'</p><p class="row noprint">'+link(gmap(h.title+" "+q.dest),L.map)+link("https://www.google.com/travel/search?q="+encodeURIComponent(h.title+" "+q.dest),"Google Hotels")+link(h.website,"Website")+"</p></div></div>"+(P.hotels.length>1?'<p style="margin-top:14px"><strong>'+esc(L.others)+"</strong></p>"+'<ul class="l">'+P.hotels.slice(1).map(function(x){return"<li>"+link(gmap(x.title+" "+q.dest),x.title)+" "+rating(x,L)+"</li>"}).join("")+"</ul>":""));
+ A+=c(L.stay,'<div class="hotel">'+(/^https:/.test(h.img||"")?'<img alt="" src="'+esc(h.img)+'" referrerpolicy="no-referrer">':"<div></div>")+"<div><strong>"+esc(h.title)+"</strong><br>"+rating(h,L)+'<p style="margin-top:6px">'+esc(o.hotel_reason)+'</p><p class="kv">'+esc(h.address)+(h.phone?" · "+esc(h.phone):"")+'</p><p class="row noprint">'+link(gmap(h.title+" "+q.dest),L.map)+link("https://www.google.com/travel/search?q="+encodeURIComponent(h.title+" "+q.dest),"Google Hotels")+link(h.website,"Website")+"</p></div></div>"+(P.hotels.length>1?'<p style="margin-top:14px"><strong>'+esc(L.others)+"</strong></p>"+'<ul class="l">'+P.hotels.slice(1).map(function(x){return"<li>"+link(gmap(x.title+" "+q.dest),x.title)+" "+rating(x,L)+(P.ticket?' <button type="button" class="link noprint" data-hotel="'+esc(x.title)+'">'+esc(L.c_here)+"</button>":"")+"</li>"}).join("")+"</ul>":""));
  A+='<h2 style="margin:26px 0 12px">'+esc(L.days)+"</h2>";
  P.days.forEach(function(d,i){var dt=add(pd(q.d1),i),stops=[];
-  var T=d.slots.map(function(s){if(s.kind==="visit")stops.push(s.en+", "+q.dest);
-   return'<div class="stop"><time>'+s.at+"</time><div><strong>"+esc(s.name)+"</strong> "+rating(s,L)+(s.kind==="arrive"&&s.at==="12:30 PM"?"<p><strong>"+esc(L.early)+"</strong></p>":"")+"<p>"+esc(s.activity)+"</p>"+(s.dish?"<p><strong>"+esc(s.dish)+"</strong>"+(s.price?" · "+esc(rs(s.price)):"")+"</p>":"")+'<p class="kv">'+[s.travel,s.leg?s.leg.km+" km · "+s.leg.min+" min":"",s.fee?L.fee+": "+s.fee:"",s.hr&&s.kind==="visit"?L.hours+": "+s.hr:""].filter(Boolean).map(esc).join(" · ")+" · "+link(gmap(s.en+" "+q.dest),L.map)+"</p>"+(s.tip?'<p class="kv">'+esc(s.tip)+"</p>":"")+"</div></div>"}).join("");
+  var T=d.slots.map(function(s,k){if(s.kind==="visit")stops.push(s.en+", "+q.dest);
+   return'<div class="stop"><time>'+s.at+"</time><div><strong>"+esc(s.name)+"</strong> "+rating(s,L)+(s.kind==="arrive"&&s.at==="12:30 PM"?"<p><strong>"+esc(L.early)+"</strong></p>":"")+"<p>"+esc(s.activity)+"</p>"+(s.dish?"<p><strong>"+esc(s.dish)+"</strong>"+(s.price?" · "+esc(rs(s.price)):"")+"</p>":"")+'<p class="kv">'+[s.travel,s.leg?s.leg.km+" km · "+s.leg.min+" min":"",s.fee?L.fee+": "+s.fee:"",s.hr&&s.kind==="visit"?L.hours+": "+s.hr:""].filter(Boolean).map(esc).join(" · ")+" · "+link(gmap(s.en+" "+q.dest),L.map)+"</p>"+(s.tip?'<p class="kv">'+esc(s.tip)+"</p>":"")+(P.ticket&&/^(visit|breakfast|lunch|dinner)$/.test(s.kind)?'<div class="noprint"><button type="button" class="link" aria-expanded="false" aria-label="'+esc(L.c_change+": "+s.name)+'" data-pick data-day="'+i+'" data-stop="'+(k+1)+'">'+esc(L.c_change)+'</button><div class="pick" hidden></div></div>':"")+"</div></div>"}).join("");
   var w=P.w&&P.w.days[i],hq=encodeURIComponent(h.title+", "+q.dest),rt=stops.length?"https://www.google.com/maps/dir/?api=1&origin="+hq+"&destination="+hq+"&waypoints="+encodeURIComponent(stops.filter(function(x,k){return stops.indexOf(x)===k}).slice(0,8).join("|")):"";
-  A+="<details"+(i===0?" open":"")+"><summary>"+(i+1)+". "+esc(d.title)+"<small>"+dt.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"})+(w?" · "+w.lo+"–"+w.hi+"°C"+(P.w.past?" (last year)":""):"")+(d.cost?" · "+esc(d.cost):"")+'</small></summary><div class="in"><p class="row noprint">'+(code?'<button class="btn sm" data-say="'+i+'">'+esc(L.listen)+"</button>":"")+(rt?link(rt,L.route):"")+"</p>"+T+(d.note?'<p style="margin-top:12px">'+esc(d.note)+"</p>":"")+"</div></details>"});
+  A+='<details class="day"'+(i===0?" open":"")+"><summary>"+(i+1)+". "+esc(d.title)+"<small>"+dt.toLocaleDateString("en-IN",{weekday:"long",day:"numeric",month:"long"})+(w?" · "+w.lo+"–"+w.hi+"°C"+(P.w.past?" (last year)":""):"")+(d.cost?" · "+esc(d.cost):"")+'</small></summary><div class="in"><p class="row noprint">'+(code?'<button class="btn sm" data-say="'+i+'">'+esc(L.listen)+"</button>":"")+(rt?link(rt,L.route):"")+(P.ticket?["day","rainy"].map(function(a){return'<button type="button" class="btn alt sm" data-again="'+a+'" data-day="'+i+'">'+esc(a==="day"?L.c_again:L.c_rainy)+"</button>"}).join(""):"")+"</p>"+T+(d.note?'<p style="margin-top:12px">'+esc(d.note)+"</p>":"")+"</div></details>"});
  var sum=0,rows=arr(o.costs).map(function(x){var n=num(x.amount);sum+=n;return"<tr><td>"+esc(x.item)+"</td><td>"+money(n)+"</td></tr>"}).join("");
  A+='<div style="height:4px"></div>'+c(L.cost,"<table>"+rows+'<tr class="sum"><td>'+esc(L.total)+" × 1</td><td>"+money(sum)+'</td></tr><tr class="sum"><td>'+esc(L.total)+" × "+q.pax+"</td><td>"+money(sum*q.pax)+"</td></tr></table>");
  A+='<div class="two">'+c(L.around,arr(o.local_transport).map(function(t){return'<div class="opt"><strong>'+esc(t.mode)+"</strong> · "+esc(rs(t.cost))+"<p>"+esc(t.best_for)+"</p></div>"}).join(""))+c(L.weather,"<p>"+esc(o.weather)+"</p>")+"</div>"+'<div class="two">'+c(L.pack,list(o.packing))+c(L.tips,list(o.tips))+"</div>";
  if(o.festivals)A+=c(L.events,"<p>"+esc(o.festivals)+"</p>");
- A+='<section class="card"><p class="mut" dir="ltr">Ratings, hours and addresses are from Google Maps results, checked on '+pd(P.on).toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})+'. Prices, travel times and schedules are estimates: confirm them before you book. In an emergency in India, call 112.</p><details style="margin:14px 0 0"><summary style="font-size:15px;padding:10px 14px">Web sources</summary><div class="in"><ul class="l">'+P.src.map(function(s){return"<li>"+link(s[1],s[0])+"</li>"}).join("")+"</ul></div></details></section></div>";
- var out=$("#out");out.innerHTML=A;out.onclick=function(e){var b=e.target.closest("[data-say],[data-do]");if(!b)return;if(b.dataset.do){out.querySelectorAll("details").forEach(function(d){d.open=true});window.print()}else say(b,P,code)};
+ A+='<section class="card"><p class="mut" dir="ltr">Ratings, hours and addresses are from Google Maps results, checked on '+pd(P.on).toLocaleDateString("en-IN",{day:"numeric",month:"long",year:"numeric"})+'. Prices, travel times and schedules are estimates: confirm them before you book. In an emergency in India, call 112.</p><details style="margin:14px 0 0"><summary style="font-size:15px;padding:10px 14px">Web sources</summary><div class="in"><ul class="l">'+P.src.map(function(s){return"<li>"+link(s[1],s[0])+"</li>"}).join("")+"</ul></div></details></section>"+'<div class="bar noprint" id="bar"'+(S.past.length?"":" hidden")+'><span id="say" role="status"></span>'+(S.past.length?'<button type="button" class="btn sm" data-undo>'+esc(L.c_undo)+"</button>":"")+"</div></div>";
+ var out=$("#out");out.innerHTML=A;out.onclick=function(e){var b=e.target.closest("button");if(!b||edit(b)||!(b.dataset.say||b.dataset.do))return;if(b.dataset.do){out.querySelectorAll("details").forEach(function(d){d.open=true});window.print()}else say(b,P,code)};
 }
 function brief(P){return(P.o.title||P.q.dest)+"\n"+P.q.d1+" – "+P.q.d2+"\n"+P.lab.stay+": "+P.hotels[0].title+"\n"+P.days.map(function(d,i){return(i+1)+". "+d.title+": "+d.slots.map(function(s){return s.at+" "+s.name}).join(", ")}).join("\n")}
 function stop(){if(S.audio){S.audio.off=true;S.audio.a.pause();S.audio.b.textContent=S.audio.t;S.audio=null}}
@@ -205,7 +264,7 @@ async function say(b,P,code){
  catch(e){console.log("[trip] audio",e)}
  if(!me.off){b.textContent=me.t;S.audio=null}
 }
-form();try{var old=JSON.parse(localStorage.getItem("sf_plan3"));if(old&&old.q&&old.q.d2>=iso(new Date())){S.plan=old;show(old)}}catch(_){}
-window.__sf={parseVoice:parseVoice,heard:heard,fill:fill,call:call,state:S};
+form();try{var old=JSON.parse(localStorage.getItem("sf_plan4"));if(old&&old.q&&old.q.d2>=iso(new Date())){S.plan=old;show(old)}}catch(_){}
+window.__sf={parseVoice:parseVoice,heard:heard,fill:fill,call:call,state:S,labels:labels};
 })();
 </script>

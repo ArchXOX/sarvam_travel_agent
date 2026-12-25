@@ -54,6 +54,11 @@ def sights(places: list[Place], destination: str) -> list[Place]:
     return drop_duplicates(_ranked(places, keep), destination)
 
 
+def _same_name(a: str, b: str) -> bool:
+    """'fatehsagarpal' and 'fatehsagar' are the same lake."""
+    return min(len(a), len(b)) >= 7 and (a in b or b in a)
+
+
 def drop_duplicates(places: list[Place], destination: str) -> list[Place]:
     """Google often lists one sight twice, e.g. 'Doddabetta Peak' and 'Doddabetta Highest Point'."""
     ignore = COMMON | set(norm(destination).split())
@@ -61,9 +66,13 @@ def drop_duplicates(places: list[Place], destination: str) -> list[Place]:
     def words(p: Place) -> set[str]:
         return {w for w in norm(p.title).split() if len(w) > 3 and w not in ignore}
 
+    def core(p: Place) -> str:
+        return "".join(w for w in norm(p.title).split() if w not in ignore)
+
     kept: list[Place] = []
     for p in places:
-        same = any(distance_km(p, o) < 0.05 or (distance_km(p, o) < 1.5 and words(p) & words(o)) for o in kept)
+        same = any(distance_km(p, o) < 0.05 or (distance_km(p, o) < 1.5 and words(p) & words(o))
+                   or (distance_km(p, o) < 6 and _same_name(core(p), core(o))) for o in kept)
         if not same:
             kept.append(p)
     return kept
